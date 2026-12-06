@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T18:51:35Z",
+  "updated": "2026-12-06T19:43:14Z",
   "games": [
     {
       "id": "hub",
@@ -20,6 +20,39 @@
       },
       "released": "2026-12-06",
       "media": {}
+    },
+    {
+      "id": "paw_pop",
+      "status": "live",
+      "name": {
+        "de": "Paw Pop",
+        "en": "Paw Pop"
+      },
+      "tagline": {
+        "de": "Tiere tauschen, Kombos knallen lassen",
+        "en": "Swap animals, pop big combos"
+      },
+      "description": {
+        "de": "Tausche Tiere, bilde Dreierreihen und lass Spezialsteine krachen. Mit Abenteuer-Karte, Missionen und Rassen-Skins aus dem Sterne-Shop.",
+        "en": "Swap animals, match three and set off special tiles. With an adventure map, missions and breed skins from the star shop."
+      },
+      "android": {
+        "package": "com.yaaidgames.paw_pop",
+        "version_name": "0.4.18",
+        "version_code": 18,
+        "min_version_code": 0,
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.18/paw_pop.apk",
+        "apk_sha256": "6f389f434cb37ed49ba71667e28beaafbc1b899b926ed6092e223670a7e0f55b",
+        "apk_size": 57571464
+      },
+      "ios": {
+        "bundle": "com.yaaidgames.pawpop",
+        "url_scheme": "yaaid-pawpop"
+      },
+      "released": "2026-12-06",
+      "media": {
+        "poster": "media/paw_pop/poster.png"
+      }
     }
   ]
 }

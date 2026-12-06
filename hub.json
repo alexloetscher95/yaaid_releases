@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T21:32:31Z",
+  "updated": "2026-12-06T21:41:07Z",
   "games": [
     {
       "id": "hub",
@@ -260,6 +260,48 @@
       },
       "media": {
         "poster": "media/igloo_glide/poster.png"
+      }
+    },
+    {
+      "id": "shard_swipe",
+      "status": "live",
+      "name": {
+        "de": "Shard Swipe",
+        "en": "Shard Swipe"
+      },
+      "tagline": {
+        "de": "Leuchtende Kristalle in Scherben schneiden",
+        "en": "Slice glowing crystals into shards"
+      },
+      "description": {
+        "de": "Kristalle fliegen hoch, ein Wisch schneidet alles, was er kreuzt. Grosse Kristalle teilen sich, kleine zerspringen. Bleib bei einer Farbe, bau Ketten und weich den grauen Steinen aus.",
+        "en": "Crystals fly up and one swipe cuts everything it crosses. Big crystals split, small ones shatter. Stick to one colour, build chains and dodge the grey stones."
+      },
+      "colors": {
+        "bg": "#E3DCF7",
+        "heading": "#1E1B2E",
+        "on_bg": "#5B4A8C",
+        "primary": "#8B4DFF",
+        "primary_dark": "#6A2FD6",
+        "tint": "#F1EEFA"
+      },
+      "feedback_key": "ss-0a03518432",
+      "android": {
+        "package": "com.yaaidgames.shard_swipe",
+        "version_name": "0.1.4",
+        "version_code": 4,
+        "min_version_code": 0,
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.4/shard_swipe.apk",
+        "apk_sha256": "0fd8723f289bdb7851d606abb896f48d63bce6d9a4abcf18dc32f45fb8d0de80",
+        "apk_size": 30370193
+      },
+      "ios": {
+        "bundle": "com.yaaidgames.shardswipe",
+        "url_scheme": "yaaid-shardswipe"
+      },
+      "released": "2026-12-06",
+      "media": {
+        "poster": "media/shard_swipe/poster.png"
       }
     }
   ]

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T22:47:43Z",
+  "updated": "2026-12-06T22:48:55Z",
   "games": [
     {
       "id": "hub",
@@ -249,8 +249,20 @@
       },
       "released": "2026-12-06",
       "media": {
-        "poster": "media/hearthwood/poster.png"
-      }
+        "poster": "media/hearthwood/poster.png",
+        "screenshots": [
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.14/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.14/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.14/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.14/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.14/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.14/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.14/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.14/shot_08.jpg"
+        ],
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.14/trailer.ogv"
+      },
+      "feedback_key": "hw-4b8d20c6e1"
     },
     {
       "id": "igloo_glide",

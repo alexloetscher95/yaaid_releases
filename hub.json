@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T21:58:10Z",
+  "updated": "2026-12-06T22:44:07Z",
   "games": [
     {
       "id": "hub",
@@ -51,7 +51,18 @@
       },
       "released": "2026-12-06",
       "media": {
-        "poster": "media/paw_pop/poster.png"
+        "poster": "media/paw_pop/poster.png",
+        "screenshots": [
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.19/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.19/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.19/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.19/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.19/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.19/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.19/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.19/shot_08.jpg"
+        ],
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.19/trailer.ogv"
       },
       "whats_new": {
         "de": [
@@ -70,7 +81,8 @@
       "known_issues": {
         "de": [],
         "en": []
-      }
+      },
+      "feedback_key": "pp-7f3c1e9a52"
     },
     {
       "id": "paint_splash",

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T19:43:14Z",
+  "updated": "2026-12-06T19:43:25Z",
   "games": [
     {
       "id": "hub",
@@ -52,6 +52,39 @@
       "released": "2026-12-06",
       "media": {
         "poster": "media/paw_pop/poster.png"
+      }
+    },
+    {
+      "id": "paint_splash",
+      "status": "live",
+      "name": {
+        "de": "Paint Splash",
+        "en": "Paint Splash"
+      },
+      "tagline": {
+        "de": "Pixelbilder mit Farbklecksen fertig malen",
+        "en": "Finish pixel pictures with paint splashes"
+      },
+      "description": {
+        "de": "Schiess Farbkleckse in der richtigen Reihenfolge und mal Pixelbilder fertig. Ohne Käufe, ohne Werbung, jedes Level ist lösbar.",
+        "en": "Shoot paint splashes in the right order to finish pixel pictures. No purchases, no ads, every level can be solved."
+      },
+      "android": {
+        "package": "com.yaaidgames.paint_splash",
+        "version_name": "0.2.14",
+        "version_code": 14,
+        "min_version_code": 0,
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.14/paint_splash.apk",
+        "apk_sha256": "b3868d437ef35e1d418ba88ef03ceed87b13941ea3960a4d10064026e055acbf",
+        "apk_size": 30376163
+      },
+      "ios": {
+        "bundle": "com.yaaidgames.paintsplash",
+        "url_scheme": "yaaid-paintsplash"
+      },
+      "released": "2026-12-06",
+      "media": {
+        "poster": "media/paint_splash/poster.png"
       }
     }
   ]

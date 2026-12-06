@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T19:43:34Z",
+  "updated": "2026-12-06T19:43:44Z",
   "games": [
     {
       "id": "hub",
@@ -118,6 +118,39 @@
       "released": "2026-12-06",
       "media": {
         "poster": "media/hilltop_hamlet/poster.png"
+      }
+    },
+    {
+      "id": "reclaim_the_realm",
+      "status": "live",
+      "name": {
+        "de": "Reclaim the Realm",
+        "en": "Reclaim the Realm"
+      },
+      "tagline": {
+        "de": "Das Königreich Stück für Stück zurückholen",
+        "en": "Win back the realm piece by piece"
+      },
+      "description": {
+        "de": "Bau dein Dorf aus, erfülle Missionen und hol das Königreich Gebiet für Gebiet zurück.",
+        "en": "Grow your village, complete missions and win back the realm one area at a time."
+      },
+      "android": {
+        "package": "com.yaaidgames.reclaim_the_realm",
+        "version_name": "0.2.26",
+        "version_code": 26,
+        "min_version_code": 0,
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.26/reclaim_the_realm.apk",
+        "apk_sha256": "49c1c7d39e3d965eb6ac488dfb9fed06b17f899b8e1a45f71cb79b85cd9fbbb4",
+        "apk_size": 39624647
+      },
+      "ios": {
+        "bundle": "com.yaaidgames.reclaimtherealm",
+        "url_scheme": "yaaid-reclaimtherealm"
+      },
+      "released": "2026-12-06",
+      "media": {
+        "poster": "media/reclaim_the_realm/poster.png"
       }
     }
   ]

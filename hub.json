@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T22:50:07Z",
+  "updated": "2026-12-06T23:11:05Z",
   "games": [
     {
       "id": "hub",
@@ -11,15 +11,31 @@
       },
       "android": {
         "package": "com.yaaidgames.hub",
-        "version_name": "0.1.2",
-        "version_code": 2,
+        "version_name": "0.2.3",
+        "version_code": 3,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.1.2/hub.apk",
-        "apk_sha256": "10c0fc583dcfc912719c902557fe6ffa1e08349544d020b67fbad348f90101cf",
-        "apk_size": 29736693
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.3/hub.apk",
+        "apk_sha256": "b8db267c4bbf0599d7d9912d16c50226533ccb24e7510b601bfe4045ca3fa930",
+        "apk_size": 30196591
       },
-      "released": "2026-12-06",
-      "media": {}
+      "released": "2026-12-07",
+      "media": {
+        "poster": "media/hub/poster.png",
+        "screenshots": [
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.3/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.3/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.3/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.3/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.3/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.3/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.3/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.3/shot_08.jpg"
+        ]
+      },
+      "description": {
+        "de": "Every yaaid game to test: install, update, open.",
+        "en": "Every yaaid game to test: install, update, open."
+      }
     },
     {
       "id": "paw_pop",

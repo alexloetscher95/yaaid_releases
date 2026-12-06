@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T21:15:30Z",
+  "updated": "2026-12-06T21:32:31Z",
   "games": [
     {
       "id": "hub",
@@ -202,6 +202,64 @@
       "released": "2026-12-06",
       "media": {
         "poster": "media/hearthwood/poster.png"
+      }
+    },
+    {
+      "id": "igloo_glide",
+      "status": "live",
+      "name": {
+        "de": "Igloo Glide",
+        "en": "Igloo Glide"
+      },
+      "tagline": {
+        "de": "Pinguine übers Eis nach Hause rutschen",
+        "en": "Slide the penguins home over the ice"
+      },
+      "description": {
+        "de": "Schieb die Pinguine übers Eis. Sie rutschen, bis etwas sie stoppt. Bring jeden in das Iglu seiner Farbe, mit möglichst wenigen Zügen.",
+        "en": "Push the penguins across the ice. They slide until something stops them. Get each one into the igloo of its colour, in as few moves as possible."
+      },
+      "colors": {
+        "bg": "#D3E9F6",
+        "heading": "#1E1B2E",
+        "on_bg": "#3C6A86",
+        "primary": "#FF6B4A",
+        "primary_dark": "#D44E30",
+        "tint": "#ECF5FB"
+      },
+      "feedback_key": "ig-5c2e8a71d4",
+      "android": {
+        "package": "com.yaaidgames.igloo_glide",
+        "version_name": "0.1.2",
+        "version_code": 2,
+        "min_version_code": 0,
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.2/igloo_glide.apk",
+        "apk_sha256": "276777238be4c78f1bc9a15415171e2e11cc2d43a107a03dea838eaf533f8bf9",
+        "apk_size": 30173783
+      },
+      "ios": {
+        "bundle": "com.yaaidgames.iglooglide",
+        "url_scheme": "yaaid-iglooglide"
+      },
+      "released": "2026-12-06",
+      "whats_new": {
+        "de": [
+          "Erste Testversion"
+        ],
+        "en": [
+          "First test build"
+        ]
+      },
+      "test_task": {
+        "de": "Spiel die ersten 5 Level. Wo war unklar, wie die Pinguine rutschen?",
+        "en": "Play the first 5 levels. Where was it unclear how the penguins slide?"
+      },
+      "known_issues": {
+        "de": [],
+        "en": []
+      },
+      "media": {
+        "poster": "media/igloo_glide/poster.png"
       }
     }
   ]

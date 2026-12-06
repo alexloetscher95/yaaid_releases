@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T21:48:49Z",
+  "updated": "2026-12-06T21:51:21Z",
   "games": [
     {
       "id": "hub",
@@ -302,6 +302,48 @@
       "released": "2026-12-06",
       "media": {
         "poster": "media/shard_swipe/poster.png"
+      }
+    },
+    {
+      "id": "slice_simmer",
+      "status": "live",
+      "name": {
+        "de": "Slice & Simmer",
+        "en": "Slice & Simmer"
+      },
+      "tagline": {
+        "de": "Schneid, was das Rezept braucht",
+        "en": "Slice what the recipe needs"
+      },
+      "description": {
+        "de": "Gemüse fliegt hoch, oben steht das Rezept des Gasts. Schneide nur, was noch fehlt: Falsches oder Verdorbenes verdirbt den Topf. Rezept voll, servieren, der nächste Gast bestellt.",
+        "en": "Vegetables fly up and the guest's recipe sits on top. Slice only what is still missing: anything wrong or spoiled ruins the pot. Fill the recipe, serve it, and the next guest orders."
+      },
+      "colors": {
+        "bg": "#F9E2C6",
+        "heading": "#1E1B2E",
+        "on_bg": "#8A5A2B",
+        "primary": "#F2662E",
+        "primary_dark": "#C94C1B",
+        "tint": "#FFF4E6"
+      },
+      "feedback_key": "ss-8d41b7e2c9",
+      "android": {
+        "package": "com.yaaidgames.slice_simmer",
+        "version_name": "0.1.2",
+        "version_code": 2,
+        "min_version_code": 0,
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.2/slice_simmer.apk",
+        "apk_sha256": "b4e041ce19611a1d216e079ffee31edd46f975f74a6ceec3dc53a02fec38dcca",
+        "apk_size": 30434799
+      },
+      "ios": {
+        "bundle": "com.yaaidgames.slicesimmer",
+        "url_scheme": "yaaid-slicesimmer"
+      },
+      "released": "2026-12-06",
+      "media": {
+        "poster": "media/slice_simmer/poster.png"
       }
     }
   ]

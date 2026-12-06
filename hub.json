@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T19:43:54Z",
+  "updated": "2026-12-06T21:15:30Z",
   "games": [
     {
       "id": "hub",
@@ -38,12 +38,12 @@
       },
       "android": {
         "package": "com.yaaidgames.paw_pop",
-        "version_name": "0.4.18",
-        "version_code": 18,
+        "version_name": "0.4.19",
+        "version_code": 19,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.18/paw_pop.apk",
-        "apk_sha256": "6f389f434cb37ed49ba71667e28beaafbc1b899b926ed6092e223670a7e0f55b",
-        "apk_size": 57571464
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.19/paw_pop.apk",
+        "apk_sha256": "4f60c8309c282cc11d3a0e50d5535ba819f19732b1e19651b12b98d64be077cf",
+        "apk_size": 57592553
       },
       "ios": {
         "bundle": "com.yaaidgames.pawpop",
@@ -52,6 +52,24 @@
       "released": "2026-12-06",
       "media": {
         "poster": "media/paw_pop/poster.png"
+      },
+      "whats_new": {
+        "de": [
+          "Interaktives Tutorial in den ersten Leveln",
+          "Update direkt im Spiel"
+        ],
+        "en": [
+          "Interactive tutorial in the first levels",
+          "Updates right inside the game"
+        ]
+      },
+      "test_task": {
+        "de": "Spiel Level 1 bis 3 ohne Hilfe. War das Tutorial klar? Wo hast du gezögert?",
+        "en": "Play levels 1 to 3 without help. Was the tutorial clear? Where did you hesitate?"
+      },
+      "known_issues": {
+        "de": [],
+        "en": []
       }
     },
     {

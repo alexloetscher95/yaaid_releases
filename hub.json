@@ -1,5 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T00:00:00Z",
-  "games": []
+  "updated": "2026-12-06T18:51:35Z",
+  "games": [
+    {
+      "id": "hub",
+      "status": "live",
+      "name": {
+        "de": "Yaaid Hub",
+        "en": "Yaaid Hub"
+      },
+      "android": {
+        "package": "com.yaaidgames.hub",
+        "version_name": "0.1.2",
+        "version_code": 2,
+        "min_version_code": 0,
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.1.2/hub.apk",
+        "apk_sha256": "10c0fc583dcfc912719c902557fe6ffa1e08349544d020b67fbad348f90101cf",
+        "apk_size": 29736693
+      },
+      "released": "2026-12-06",
+      "media": {}
+    }
+  ]
 }

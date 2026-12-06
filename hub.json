@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T21:41:07Z",
+  "updated": "2026-12-06T21:48:49Z",
   "games": [
     {
       "id": "hub",
@@ -230,12 +230,12 @@
       "feedback_key": "ig-5c2e8a71d4",
       "android": {
         "package": "com.yaaidgames.igloo_glide",
-        "version_name": "0.1.2",
-        "version_code": 2,
+        "version_name": "0.1.3",
+        "version_code": 3,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.2/igloo_glide.apk",
-        "apk_sha256": "276777238be4c78f1bc9a15415171e2e11cc2d43a107a03dea838eaf533f8bf9",
-        "apk_size": 30173783
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.3/igloo_glide.apk",
+        "apk_sha256": "a9f1cd5dc3551e1dc26c1a17c04eaa4413ab4949d72212fa682fe926f83976c8",
+        "apk_size": 30178024
       },
       "ios": {
         "bundle": "com.yaaidgames.iglooglide",

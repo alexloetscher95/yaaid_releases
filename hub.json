@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T21:51:21Z",
+  "updated": "2026-12-06T21:58:10Z",
   "games": [
     {
       "id": "hub",
@@ -330,11 +330,11 @@
       "feedback_key": "ss-8d41b7e2c9",
       "android": {
         "package": "com.yaaidgames.slice_simmer",
-        "version_name": "0.1.2",
-        "version_code": 2,
+        "version_name": "0.1.3",
+        "version_code": 3,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.2/slice_simmer.apk",
-        "apk_sha256": "b4e041ce19611a1d216e079ffee31edd46f975f74a6ceec3dc53a02fec38dcca",
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.3/slice_simmer.apk",
+        "apk_sha256": "b0c05232d1849cf5f7f5415baf4bec6ac3f887c3cda365bc8e658f5e141b4073",
         "apk_size": 30434799
       },
       "ios": {

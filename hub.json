@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T23:31:02Z",
+  "updated": "2026-12-06T23:33:03Z",
   "games": [
     {
       "id": "hub",
@@ -446,6 +446,74 @@
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.3/shot_05.jpg"
         ],
         "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.3/trailer.ogv"
+      }
+    },
+    {
+      "id": "lighthouse_logic",
+      "status": "live",
+      "name": {
+        "de": "Lighthouse Logic",
+        "en": "Lighthouse Logic"
+      },
+      "tagline": {
+        "de": "Jedes Boot braucht genau ein Licht",
+        "en": "Every boat needs exactly one light"
+      },
+      "description": {
+        "de": "Setz Leuchttürme aufs Wasser. Ihr Licht reicht bis zum nächsten Fels. Jedes Boot muss von genau einem Turm beleuchtet werden, und die Zahlen an den Felsen verraten, wie viele Türme daneben stehen. Jedes Rätsel hat genau eine Lösung.",
+        "en": "Place lighthouses on the water. Their light reaches to the next rock. Every boat must be lit by exactly one lighthouse, and the numbers on the rocks tell how many stand next to them. Every puzzle has exactly one solution."
+      },
+      "colors": {
+        "bg": "#E7F1F4",
+        "heading": "#1B2433",
+        "on_bg": "#33405A",
+        "primary": "#E5533D",
+        "primary_dark": "#B83A28",
+        "tint": "#DCEBF0"
+      },
+      "feedback_key": "ll-a0e9734e8f",
+      "android": {
+        "package": "com.yaaidgames.lighthouse_logic",
+        "version_name": "0.1.2",
+        "version_code": 2,
+        "min_version_code": 0,
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.2/lighthouse_logic.apk",
+        "apk_sha256": "57150704abf2085f43d81f5622cab7fb616ffc6d97f2179534901f0e8bb6f83a",
+        "apk_size": 30244766
+      },
+      "released": "2026-12-07",
+      "ios": {
+        "bundle": "com.yaaidgames.lighthouselogic",
+        "url_scheme": "yaaid-lighthouselogic"
+      },
+      "whats_new": {
+        "de": [
+          "Erste Testversion: 48 Level in 4 Buchten und ein Tagesrätsel"
+        ],
+        "en": [
+          "First test build: 48 levels in 4 bays and a daily puzzle"
+        ]
+      },
+      "test_task": {
+        "de": "Spiel das Tutorial und die ersten 6 Level. War klar, wie das Licht läuft und was die Zahlen am Fels bedeuten?",
+        "en": "Play the tutorial and the first 6 levels. Was it clear how the light travels and what the rock numbers mean?"
+      },
+      "known_issues": {
+        "de": [],
+        "en": []
+      },
+      "media": {
+        "poster": "media/lighthouse_logic/poster.png",
+        "screenshots": [
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.2/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.2/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.2/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.2/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.2/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.2/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.2/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.2/shot_08.jpg"
+        ]
       }
     }
   ]

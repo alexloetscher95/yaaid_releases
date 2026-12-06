@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T19:43:25Z",
+  "updated": "2026-12-06T19:43:34Z",
   "games": [
     {
       "id": "hub",
@@ -85,6 +85,39 @@
       "released": "2026-12-06",
       "media": {
         "poster": "media/paint_splash/poster.png"
+      }
+    },
+    {
+      "id": "hilltop_hamlet",
+      "status": "live",
+      "name": {
+        "de": "Hilltop Hamlet",
+        "en": "Hilltop Hamlet"
+      },
+      "tagline": {
+        "de": "Ein Dorf auf dem Hügel aufbauen",
+        "en": "Build a village on the hill"
+      },
+      "description": {
+        "de": "Sammle Holz und Stein, bau Werkbank und Häuser und lass dein Dorf auf der Insel wachsen.",
+        "en": "Gather wood and stone, build a workbench and houses and grow your village on the island."
+      },
+      "android": {
+        "package": "com.yaaidgames.hilltop_hamlet",
+        "version_name": "0.7.27",
+        "version_code": 27,
+        "min_version_code": 0,
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.27/hilltop_hamlet.apk",
+        "apk_sha256": "68d5478693df549a8d00d655172921e0d3dd681784afbe4d8167c22f7f9bc570",
+        "apk_size": 34902711
+      },
+      "ios": {
+        "bundle": "com.yaaidgames.hilltophamlet",
+        "url_scheme": "yaaid-hilltophamlet"
+      },
+      "released": "2026-12-06",
+      "media": {
+        "poster": "media/hilltop_hamlet/poster.png"
       }
     }
   ]

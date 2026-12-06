@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T19:43:44Z",
+  "updated": "2026-12-06T19:43:54Z",
   "games": [
     {
       "id": "hub",
@@ -151,6 +151,39 @@
       "released": "2026-12-06",
       "media": {
         "poster": "media/reclaim_the_realm/poster.png"
+      }
+    },
+    {
+      "id": "hearthwood",
+      "status": "live",
+      "name": {
+        "de": "Hearthwood",
+        "en": "Hearthwood"
+      },
+      "tagline": {
+        "de": "Ein gemütliches Tal bewirtschaften",
+        "en": "Tend a cosy valley"
+      },
+      "description": {
+        "de": "Hack Holz, spiel kleine Mini-Spiele und bring das Herdfeuer im Tal wieder zum Brennen.",
+        "en": "Chop wood, play small mini games and bring the hearth fire in the valley back to life."
+      },
+      "android": {
+        "package": "com.yaaidgames.hearthwood",
+        "version_name": "0.2.14",
+        "version_code": 14,
+        "min_version_code": 0,
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.14/hearthwood.apk",
+        "apk_sha256": "51aef706287f79cb9659db90030b529d4b417ae643886c562bc1563ea718970c",
+        "apk_size": 31905901
+      },
+      "ios": {
+        "bundle": "com.yaaidgames.hearthwood",
+        "url_scheme": "yaaid-hearthwood"
+      },
+      "released": "2026-12-06",
+      "media": {
+        "poster": "media/hearthwood/poster.png"
       }
     }
   ]

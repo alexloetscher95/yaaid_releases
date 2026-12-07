@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T11:07:33Z",
+  "updated": "2026-12-07T11:08:21Z",
   "games": [
     {
       "id": "hub",
@@ -465,7 +465,12 @@
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.3/shot_02.jpg",
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.3/shot_03.jpg",
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.3/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.3/shot_05.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.3/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.3/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.3/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.3/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.3/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.3/shot_10.jpg"
         ],
         "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.3/trailer.ogv"
       }

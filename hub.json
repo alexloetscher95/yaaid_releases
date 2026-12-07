@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T13:18:43Z",
+  "updated": "2026-12-07T14:06:48Z",
   "games": [
     {
       "id": "hub",
@@ -320,12 +320,12 @@
       "feedback_key": "ig-5c2e8a71d4",
       "android": {
         "package": "com.yaaidgames.igloo_glide",
-        "version_name": "0.1.5",
-        "version_code": 5,
+        "version_name": "0.1.6",
+        "version_code": 6,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.5/igloo_glide.apk",
-        "apk_sha256": "df2302341f604c8e457550fee6a0bcabf8851c0cefbd067fd64bcc5b2116e627",
-        "apk_size": 30186534
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.6/igloo_glide.apk",
+        "apk_sha256": "0b2403017236d154f6c638fabe6c676177a498dcf35584579f954cc10c6084d6",
+        "apk_size": 30190630
       },
       "ios": {
         "bundle": "com.yaaidgames.iglooglide",
@@ -334,17 +334,17 @@
       "released": "2026-12-07",
       "whats_new": {
         "de": [
-          "Neu: Tipp-Knopf (Glühbirne neben der Meldungszeile), 3 Tipps pro Level.",
-          "Level 15 und einige Kapitel-Einstiege sind sanfter."
+          "Pinguine rutschen in grossen Levels flüssiger.",
+          "Seit 0.1.5: Tipp-Knopf (Glühbirne neben der Meldungszeile), 3 Tipps pro Level; Level 15 und einige Kapitel-Einstiege sind sanfter."
         ],
         "en": [
-          "New: hint button (light bulb next to the message line), 3 hints per level.",
-          "Level 15 and some chapter openers are gentler."
+          "Penguins slide more smoothly in big levels.",
+          "Since 0.1.5: hint button (light bulb next to the message line), 3 hints per level; level 15 and some chapter openers are gentler."
         ]
       },
       "test_task": {
-        "de": "Nimm einen Tipp, wenn du feststeckst. Hilft er dir weiter? Ist Level 15 jetzt machbar?",
-        "en": "Use a hint when you get stuck. Does it help? Is level 15 doable now?"
+        "de": "Spiel ein grosses Level aus Kapitel 4. Ruckelt das Rutschen noch? Nimm einen Tipp, wenn du feststeckst.",
+        "en": "Play a big level from chapter 4. Does sliding still stutter? Use a hint when you get stuck."
       },
       "known_issues": {
         "de": [],
@@ -353,18 +353,18 @@
       "media": {
         "poster": "media/igloo_glide/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.5/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.5/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.5/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.5/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.5/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.5/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.5/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.5/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.5/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.5/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.6/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.6/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.6/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.6/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.6/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.6/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.6/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.6/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.6/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.6/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.5/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.6/trailer.ogv"
       }
     },
     {

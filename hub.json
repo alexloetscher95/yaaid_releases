@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T20:30:24Z",
+  "updated": "2026-12-07T20:41:39Z",
   "games": [
     {
       "id": "hub",
@@ -262,12 +262,12 @@
       },
       "android": {
         "package": "com.yaaidgames.hearthwood",
-        "version_name": "0.2.15",
-        "version_code": 15,
+        "version_name": "0.2.16",
+        "version_code": 16,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.15/hearthwood.apk",
-        "apk_sha256": "8a200539958e3fac67bc0e456ad0085d5eb713dda5ec3d47d1b2920dcd803c97",
-        "apk_size": 31909997
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/hearthwood.apk",
+        "apk_sha256": "9705804f9c8014d45b8d33f95f8bb5907a6d87a6e9b804a87349441fb33f46c3",
+        "apk_size": 32184254
       },
       "ios": {
         "bundle": "com.yaaidgames.hearthwood",
@@ -277,18 +277,18 @@
       "media": {
         "poster": "media/hearthwood/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.15/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.15/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.15/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.15/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.15/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.15/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.15/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.15/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.15/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.15/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.15/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/trailer.ogv"
       },
       "feedback_key": "hw-4b8d20c6e1"
     },

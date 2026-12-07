@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "hearthwood",
+  "changelog": [],
+  "roadmap": {
+    "de": [
+      "Mondsee: Angeln und Perlentauchen",
+      "Eigene Töne fürs Angeln und Tauchen",
+      "Neue Regionen: Wüste, Berge, Küste"
+    ],
+    "en": [
+      "Moon Lake: fishing and pearl diving",
+      "Own sounds for fishing and diving",
+      "New regions: desert, mountains, coast"
+    ]
+  },
+  "updated": "2026-12-07T22:08:09Z"
+}

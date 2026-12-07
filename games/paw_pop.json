@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "paw_pop",
+  "changelog": [
+    {
+      "version": "0.4.21",
+      "date": "2026-12-07",
+      "de": [
+        "Interaktives Tutorial in den ersten Leveln",
+        "Update direkt im Spiel"
+      ],
+      "en": [
+        "Interactive tutorial in the first levels",
+        "Updates right inside the game"
+      ]
+    }
+  ],
+  "roadmap": {
+    "de": [
+      "Feinere Abstimmung der Level 251 bis 500",
+      "Flüssigere Bildschirmwechsel"
+    ],
+    "en": [
+      "Fine-tuning of levels 251 to 500",
+      "Smoother screen transitions"
+    ]
+  },
+  "updated": "2026-12-07T22:08:09Z"
+}

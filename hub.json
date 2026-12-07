@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T11:09:21Z",
+  "updated": "2026-12-07T12:11:06Z",
   "games": [
     {
       "id": "hub",
@@ -572,11 +572,11 @@
       "feedback_key": "vl-22a773cdab",
       "android": {
         "package": "com.yaaidgames.vine_leap",
-        "version_name": "0.1.2",
-        "version_code": 2,
+        "version_name": "0.1.3",
+        "version_code": 3,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/vine_leap.apk",
-        "apk_sha256": "dc0399c0bff6e0c057ff76de57ef1c52a5d2e75620c50385c8ef05a9f3ab33ac",
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.3/vine_leap.apk",
+        "apk_sha256": "59dccf17fc3d557b93435d314859699901b39ebd679fed2ea1bb1b9f2420e27b",
         "apk_size": 30358068
       },
       "released": "2026-12-07",
@@ -603,18 +603,18 @@
       "media": {
         "poster": "media/vine_leap/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.3/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.3/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.3/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.3/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.3/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.3/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.3/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.3/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.3/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.3/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.3/trailer.ogv"
       }
     }
   ]

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T10:54:10Z",
+  "updated": "2026-12-07T10:55:13Z",
   "games": [
     {
       "id": "hub",
@@ -11,12 +11,12 @@
       },
       "android": {
         "package": "com.yaaidgames.hub",
-        "version_name": "0.2.3",
-        "version_code": 3,
+        "version_name": "0.2.4",
+        "version_code": 4,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.3/hub.apk",
-        "apk_sha256": "b8db267c4bbf0599d7d9912d16c50226533ccb24e7510b601bfe4045ca3fa930",
-        "apk_size": 30196591
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.4/hub.apk",
+        "apk_sha256": "e4b512aa9700b793e938eeef13f21564bb0656d54b38bc68b63341d31a2eefba",
+        "apk_size": 30200687
       },
       "released": "2026-12-07",
       "media": {
@@ -35,6 +35,10 @@
       "description": {
         "de": "Every yaaid game to test: install, update, open.",
         "en": "Every yaaid game to test: install, update, open."
+      },
+      "ios": {
+        "bundle": "com.yaaidgames.hub",
+        "url_scheme": "yaaid-hub"
       }
     },
     {

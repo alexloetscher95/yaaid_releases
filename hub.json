@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T18:49:52Z",
+  "updated": "2026-12-07T19:35:05Z",
   "games": [
     {
       "id": "hub",
@@ -391,33 +391,33 @@
       "feedback_key": "ss-0a03518432",
       "android": {
         "package": "com.yaaidgames.shard_swipe",
-        "version_name": "0.1.4",
-        "version_code": 4,
+        "version_name": "0.1.5",
+        "version_code": 5,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.4/shard_swipe.apk",
-        "apk_sha256": "0fd8723f289bdb7851d606abb896f48d63bce6d9a4abcf18dc32f45fb8d0de80",
-        "apk_size": 30370193
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.5/shard_swipe.apk",
+        "apk_sha256": "5deb06ce46eda52219550b4335de5b9bc2099f7a14ab36afe6528852c89b351d",
+        "apk_size": 30818695
       },
       "ios": {
         "bundle": "com.yaaidgames.shardswipe",
         "url_scheme": "yaaid-shardswipe"
       },
-      "released": "2026-12-06",
+      "released": "2026-12-07",
       "media": {
         "poster": "media/shard_swipe/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.4/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.4/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.4/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.4/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.4/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.4/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.4/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.4/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.4/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.4/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.5/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.5/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.5/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.5/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.5/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.5/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.5/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.5/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.5/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.5/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.4/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.5/trailer.ogv"
       }
     },
     {

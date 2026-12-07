@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T19:35:05Z",
+  "updated": "2026-12-07T20:05:32Z",
   "games": [
     {
       "id": "hub",
@@ -56,12 +56,12 @@
       },
       "android": {
         "package": "com.yaaidgames.paw_pop",
-        "version_name": "0.4.20",
-        "version_code": 20,
+        "version_name": "0.4.21",
+        "version_code": 21,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.20/paw_pop.apk",
-        "apk_sha256": "a419465a10e545f4b02d0e2e06d52fcadbdd427cf72d825b9d4f239c31f5a890",
-        "apk_size": 57596649
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/paw_pop.apk",
+        "apk_sha256": "45c1102cadbb61ced78064f9d8858aaa9a610edf6e1f4102ddde27be61e84603",
+        "apk_size": 57596818
       },
       "ios": {
         "bundle": "com.yaaidgames.pawpop",
@@ -71,18 +71,18 @@
       "media": {
         "poster": "media/paw_pop/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.20/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.20/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.20/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.20/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.20/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.20/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.20/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.20/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.20/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.20/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.20/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/trailer.ogv"
       },
       "whats_new": {
         "de": [

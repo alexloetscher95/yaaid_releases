@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T18:47:15Z",
+  "updated": "2026-12-07T18:49:52Z",
   "games": [
     {
       "id": "hub",
@@ -11,25 +11,23 @@
       },
       "android": {
         "package": "com.yaaidgames.hub",
-        "version_name": "0.2.4",
-        "version_code": 4,
+        "version_name": "0.2.5",
+        "version_code": 5,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.4/hub.apk",
-        "apk_sha256": "e4b512aa9700b793e938eeef13f21564bb0656d54b38bc68b63341d31a2eefba",
-        "apk_size": 30200687
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.5/hub.apk",
+        "apk_sha256": "0ae7804428ea5f2783fec1ec9c18ab128862cfc3b076adde2e4d6dbed0e26982",
+        "apk_size": 30204783
       },
       "released": "2026-12-07",
       "media": {
         "poster": "media/hub/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.3/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.3/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.3/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.3/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.3/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.3/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.3/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.3/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.5/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.5/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.5/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.5/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.5/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.5/shot_06.jpg"
         ]
       },
       "description": {

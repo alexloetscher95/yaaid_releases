@@ -583,33 +583,6 @@
         ],
         "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/trailer.ogv"
       }
-    },
-    {
-      "id": "yaaid_hub_024",
-      "status": "live",
-      "name": {
-        "de": "Yaaid Hub",
-        "en": "Yaaid Hub"
-      },
-      "description": {
-        "de": "Every yaaid game to test: install, update, open.",
-        "en": "Every yaaid game to test: install, update, open."
-      },
-      "android": {
-        "package": "com.yaaidgames.hub",
-        "version_name": "0.2.4",
-        "version_code": 4,
-        "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/yaaid_hub_024-v0.2.4/yaaid_hub_024.apk",
-        "apk_sha256": "e4b512aa9700b793e938eeef13f21564bb0656d54b38bc68b63341d31a2eefba",
-        "apk_size": 30200687
-      },
-      "released": "2026-12-07",
-      "ios": {
-        "bundle": "com.yaaidgames.hub",
-        "url_scheme": "yaaid-hub"
-      },
-      "media": {}
     }
   ]
 }

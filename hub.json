@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T23:37:17Z",
+  "updated": "2026-12-07T08:59:35Z",
   "games": [
     {
       "id": "hub",
@@ -514,6 +514,74 @@
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.2/shot_07.jpg",
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.2/shot_08.jpg"
         ]
+      }
+    },
+    {
+      "id": "vine_leap",
+      "status": "live",
+      "name": {
+        "de": "Vine Leap",
+        "en": "Vine Leap"
+      },
+      "tagline": {
+        "de": "Schwingen, fliegen, greifen",
+        "en": "Swing, fly, grab"
+      },
+      "description": {
+        "de": "Ein Finger, ein Frosch, ein endloser Dschungelfluss. Tippe zum Loslassen, tippe zum Greifen. Die Punkte zeigen den Flug. Seerosen sind Rastplätze, die Mitte gibt Bonus. Spiel Froschhüte frei.",
+        "en": "One finger, one frog, an endless jungle river. Tap to let go, tap to grab. The dots show the flight. Lily pads are safe spots, the middle gives a bonus. Earn frog hats."
+      },
+      "colors": {
+        "bg": "#D6EECB",
+        "heading": "#1E2B1E",
+        "on_bg": "#33452F",
+        "primary": "#FF7A45",
+        "primary_dark": "#D65A28",
+        "tint": "#EAF5E4"
+      },
+      "feedback_key": "vl-22a773cdab",
+      "android": {
+        "package": "com.yaaidgames.vine_leap",
+        "version_name": "0.1.2",
+        "version_code": 2,
+        "min_version_code": 0,
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/vine_leap.apk",
+        "apk_sha256": "dc0399c0bff6e0c057ff76de57ef1c52a5d2e75620c50385c8ef05a9f3ab33ac",
+        "apk_size": 30358068
+      },
+      "released": "2026-12-07",
+      "ios": {
+        "bundle": "com.yaaidgames.vineleap",
+        "url_scheme": "yaaid-vineleap"
+      },
+      "whats_new": {
+        "de": [
+          "Erste Testversion"
+        ],
+        "en": [
+          "First test build"
+        ]
+      },
+      "test_task": {
+        "de": "Spiel ein paar Läufe. Fühlt sich das Loslassen und Greifen gut an? Ab wann wird es zu schwer?",
+        "en": "Play a few runs. Do letting go and grabbing feel good? When does it get too hard?"
+      },
+      "known_issues": {
+        "de": [],
+        "en": []
+      },
+      "media": {
+        "poster": "media/vine_leap/poster.png",
+        "screenshots": [
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_07.jpg"
+        ],
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/trailer.ogv"
       }
     }
   ]

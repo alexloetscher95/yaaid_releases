@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T17:52:48Z",
+  "updated": "2026-12-07T17:59:32Z",
   "games": [
     {
       "id": "hub",
@@ -123,33 +123,33 @@
       },
       "android": {
         "package": "com.yaaidgames.paint_splash",
-        "version_name": "0.2.14",
-        "version_code": 14,
+        "version_name": "0.2.15",
+        "version_code": 15,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.14/paint_splash.apk",
-        "apk_sha256": "b3868d437ef35e1d418ba88ef03ceed87b13941ea3960a4d10064026e055acbf",
-        "apk_size": 30376163
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.15/paint_splash.apk",
+        "apk_sha256": "a59d0424a4c997fd2682d0e0f41f80c8f2459fec7318abce54c5536d1f8fc6d5",
+        "apk_size": 30380259
       },
       "ios": {
         "bundle": "com.yaaidgames.paintsplash",
         "url_scheme": "yaaid-paintsplash"
       },
-      "released": "2026-12-06",
+      "released": "2026-12-07",
       "media": {
         "poster": "media/paint_splash/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.14/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.14/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.14/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.14/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.14/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.14/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.14/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.14/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.14/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.14/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.15/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.15/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.15/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.15/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.15/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.15/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.15/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.15/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.15/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.15/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.14/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.15/trailer.ogv"
       },
       "feedback_key": "ps-91a6f3d07b"
     },

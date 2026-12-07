@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T11:03:12Z",
+  "updated": "2026-12-07T11:04:46Z",
   "games": [
     {
       "id": "hub",
@@ -239,7 +239,9 @@
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.26/shot_05.jpg",
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.26/shot_06.jpg",
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.26/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.26/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.26/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.26/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.26/shot_10.jpg"
         ],
         "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.26/trailer.ogv"
       },

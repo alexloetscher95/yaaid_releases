@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T11:08:50Z",
+  "updated": "2026-12-07T11:09:21Z",
   "games": [
     {
       "id": "hub",
@@ -609,7 +609,10 @@
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_04.jpg",
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_05.jpg",
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_07.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/shot_10.jpg"
         ],
         "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.2/trailer.ogv"
       }

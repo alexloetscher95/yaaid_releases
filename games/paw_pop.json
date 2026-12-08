@@ -3,6 +3,22 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.22",
+      "date": "2026-12-08",
+      "de": [
+        "Früh fertig = mehr Sterne: Wer ein Level mit mindestens der Hälfte der Züge übrig schafft, bekommt immer 3 Sterne, mit mindestens 30 % übrig 2 Sterne, egal wie viele Punkte es gab.",
+        "Seltener Absturz-Fehler im Level behoben (Feld ausserhalb des Bretts).",
+        "Level 251 bis 500 etwas schwerer: Viele Level hatten zu viele Züge oder zu kleine Ziele und waren zu schnell geschafft. Ziele angepasst, 47 sehr leichte Level neu gebaut, Züge und Sterne neu abgestimmt.",
+        "Wecker-Level: Der Wecker läuft jetzt in jedem Level vor dem letzten Zug ab, wenn du ihn nicht entschärfst – er ist also wirklich gefährlich."
+      ],
+      "en": [
+        "Finish early, earn more stars: clearing a level with at least half of the moves left always gives 3 stars, with at least 30 % left 2 stars, whatever the score.",
+        "Fixed a rare error in levels (a cell outside the board).",
+        "Levels 251 to 500 are a bit harder: many had too many moves or too small goals and were cleared too quickly. Goals adjusted, 47 very easy levels rebuilt, moves and stars re-tuned.",
+        "Alarm-clock levels: the clock now always runs out before your last move unless you defuse it, so it is a real threat."
+      ]
+    },
+    {
       "version": "0.4.21",
       "date": "2026-12-07",
       "de": [
@@ -17,13 +33,11 @@
   ],
   "roadmap": {
     "de": [
-      "Feinere Abstimmung der Level 251 bis 500",
       "Flüssigere Bildschirmwechsel"
     ],
     "en": [
-      "Fine-tuning of levels 251 to 500",
       "Smoother screen transitions"
     ]
   },
-  "updated": "2026-12-07T22:08:09Z"
+  "updated": "2026-12-08T16:23:05Z"
 }

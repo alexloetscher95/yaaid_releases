@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T21:18:55Z",
+  "updated": "2026-12-08T16:23:05Z",
   "games": [
     {
       "id": "hub",
@@ -56,47 +56,51 @@
       },
       "android": {
         "package": "com.yaaidgames.paw_pop",
-        "version_name": "0.4.21",
-        "version_code": 21,
+        "version_name": "0.4.22",
+        "version_code": 22,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/paw_pop.apk",
-        "apk_sha256": "45c1102cadbb61ced78064f9d8858aaa9a610edf6e1f4102ddde27be61e84603",
-        "apk_size": 57596818
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.22/paw_pop.apk",
+        "apk_sha256": "fc3b77619d32a656a2178bb3d5a7e1e59a61735545e4ee02147ba703843f1579",
+        "apk_size": 57601163
       },
       "ios": {
         "bundle": "com.yaaidgames.pawpop",
         "url_scheme": "yaaid-pawpop"
       },
-      "released": "2026-12-07",
+      "released": "2026-12-08",
       "media": {
         "poster": "media/paw_pop/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.22/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.22/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.22/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.22/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.22/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.22/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.22/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.22/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.22/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.22/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.21/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.22/trailer.ogv"
       },
       "whats_new": {
         "de": [
-          "Interaktives Tutorial in den ersten Leveln",
-          "Update direkt im Spiel"
+          "Früh fertig = mehr Sterne: Wer ein Level mit mindestens der Hälfte der Züge übrig schafft, bekommt immer 3 Sterne, mit mindestens 30 % übrig 2 Sterne, egal wie viele Punkte es gab.",
+          "Seltener Absturz-Fehler im Level behoben (Feld ausserhalb des Bretts).",
+          "Level 251 bis 500 etwas schwerer: Viele Level hatten zu viele Züge oder zu kleine Ziele und waren zu schnell geschafft. Ziele angepasst, 47 sehr leichte Level neu gebaut, Züge und Sterne neu abgestimmt.",
+          "Wecker-Level: Der Wecker läuft jetzt in jedem Level vor dem letzten Zug ab, wenn du ihn nicht entschärfst – er ist also wirklich gefährlich."
         ],
         "en": [
-          "Interactive tutorial in the first levels",
-          "Updates right inside the game"
+          "Finish early, earn more stars: clearing a level with at least half of the moves left always gives 3 stars, with at least 30 % left 2 stars, whatever the score.",
+          "Fixed a rare error in levels (a cell outside the board).",
+          "Levels 251 to 500 are a bit harder: many had too many moves or too small goals and were cleared too quickly. Goals adjusted, 47 very easy levels rebuilt, moves and stars re-tuned.",
+          "Alarm-clock levels: the clock now always runs out before your last move unless you defuse it, so it is a real threat."
         ]
       },
       "test_task": {
-        "de": "Spiel Level 1 bis 3 ohne Hilfe. War das Tutorial klar? Wo hast du gezögert?",
-        "en": "Play levels 1 to 3 without help. Was the tutorial clear? Where did you hesitate?"
+        "de": "Spiel ein paar Level zwischen 251 und 500: Fordernd, aber fair? Schaff eines mit vielen übrigen Zügen und schau, ob es 3 Sterne gibt.",
+        "en": "Play a few levels between 251 and 500: challenging but fair? Clear one with many moves left and check that you get 3 stars."
       },
       "known_issues": {
         "de": [],

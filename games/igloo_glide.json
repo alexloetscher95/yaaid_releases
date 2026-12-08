@@ -3,6 +3,22 @@
   "id": "igloo_glide",
   "changelog": [
     {
+      "version": "0.1.7",
+      "date": "2026-12-08",
+      "de": [
+        "Kapitel 5 «Dünnes Eis»: 12 neue Level",
+        "Neu: Eislöcher – wer hineinrutscht, fällt ins Wasser (Platsch), der Zug zählt nicht",
+        "Neu: rissiges Eis – hält einmal und bricht dann zum Loch",
+        "Beide Elemente werden beim ersten Mal kurz erklärt; die Vorschau zeigt, wo ein Pinguin ins Wasser fallen würde"
+      ],
+      "en": [
+        "Chapter 5 «Thin Ice»: 12 new levels",
+        "New: ice holes – slide in and you fall into the water (splash), the move does not count",
+        "New: cracked ice – holds once, then breaks into a hole",
+        "Both are explained the first time; the preview shows where a penguin would fall in"
+      ]
+    },
+    {
       "version": "0.1.6",
       "date": "2026-12-07",
       "de": [
@@ -17,13 +33,13 @@
   ],
   "roadmap": {
     "de": [
-      "Neue Elemente wie das Eisloch",
-      "Mehr Level mit vier Pinguinen"
+      "Mehr Level mit vier Pinguinen",
+      "Fisch zum Einsammeln und mitrutschende Eisblöcke"
     ],
     "en": [
-      "New elements like the ice hole",
-      "More levels with four penguins"
+      "More levels with four penguins",
+      "Fish to collect and sliding ice blocks"
     ]
   },
-  "updated": "2026-12-07T22:08:09Z"
+  "updated": "2026-12-08T22:20:14Z"
 }

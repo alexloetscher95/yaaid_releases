@@ -1,18 +1,41 @@
 {
   "schema": 1,
   "id": "hilltop_hamlet",
-  "changelog": [],
+  "changelog": [
+    {
+      "version": "0.7.30",
+      "date": "2026-12-08",
+      "de": [
+        "Neues Gebiet «Frostgipfel» südlich vom Eisenmoor: verschneite Berginsel, erreichbar über den Bergpass (ein Felssturz versperrt ihn, bis die Truhe des Moor-Häuptlings dir gehört)",
+        "Stufe 5: Silber (Spitzhacke 5) und Frostholz aus Frosttannen (Axt 5), Werkbank 5, Schmiede 5 und Schwert 6",
+        "Drei Lager mit Frostkriegern und der Frostjarl mit seiner Truhe",
+        "Gipfelwacht: drittes Leuchtfeuer am Eingang (heilen, aufstehen, Schnellreise ins Dorf)",
+        "11 neue Ziele; alte Spielstände laden weiter und machen nach dem Moor mit dem Bergpass weiter",
+        "«Willkommen zurück» und das Start-Geschenk zeigen die gesammelten Rohstoffe untereinander (mit Namen) statt nebeneinander; das Fenster ragt nicht mehr über den rechten Bildschirmrand",
+        "Alle Fenster bleiben ganz auf dem Bildschirm: wird ihr Inhalt zu gross (viele Rohstoffe, lange Texte), werden sie etwas verkleinert"
+      ],
+      "en": [
+        "New area «Frostpeaks» south of the iron moor: a snowy mountain island, reached over the mountain pass (a rockfall blocks it until the moor chief's chest is yours)",
+        "Tier 5: silver (pickaxe 5) and frost wood from frost firs (axe 5), workbench 5, smithy 5 and sword 6",
+        "Three camps of frost warriors and the frost jarl with his chest",
+        "Summit lookout: a third beacon at the entrance (heal, stand up, fast travel to the village)",
+        "11 new goals; older saves keep loading and continue at the mountain pass after the moor",
+        "«Welcome back» and the start gift list the gathered resources one below the other (with names) instead of side by side; the window no longer sticks out past the right screen edge",
+        "Every window stays fully on screen: if its content gets too big (many resources, long texts), it is scaled down a little"
+      ]
+    }
+  ],
   "roadmap": {
     "de": [
-      "Neues Gebiet «Eisenmoor» hinter der Brücke",
-      "Eisen-Stufe für Werkzeuge",
-      "Waffen für Nah-, Fern- und Magiekampf"
+      "Frostgipfel im Feinschliff: Balance und Gefühl am Handy nach Tester-Feedback",
+      "Weitere Helfer: ein befreiter Bewohner, der Silber oder Frostholz sammelt",
+      "Ruckler beim Laufen auf echten Geräten messen und beheben"
     ],
     "en": [
-      "New area «Ironmoor» beyond the bridge",
-      "Iron tier for tools",
-      "Weapons for melee, ranged and magic"
+      "Polishing Frostpeaks: balance and feel on the phone after tester feedback",
+      "More helpers: a freed villager who gathers silver or frost wood",
+      "Measure and fix stutters while walking on real devices"
     ]
   },
-  "updated": "2026-12-07T22:08:09Z"
+  "updated": "2026-12-08T22:04:52Z"
 }

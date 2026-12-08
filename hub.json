@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-08T21:41:26Z",
+  "updated": "2026-12-08T22:04:52Z",
   "games": [
     {
       "id": "hub",
@@ -186,35 +186,59 @@
       },
       "android": {
         "package": "com.yaaidgames.hilltop_hamlet",
-        "version_name": "0.7.29",
-        "version_code": 29,
+        "version_name": "0.7.30",
+        "version_code": 30,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.29/hilltop_hamlet.apk",
-        "apk_sha256": "95ac038fcbc31f285c6f4501a2299807ee6fb48f221e62eb62b90dfff4dfe554",
-        "apk_size": 34906976
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.30/hilltop_hamlet.apk",
+        "apk_sha256": "6310dbe456c84d4ae428d2690d2b973ba923f9518fc03f1dc662f86d2a36d74e",
+        "apk_size": 35107660
       },
       "ios": {
         "bundle": "com.yaaidgames.hilltophamlet",
         "url_scheme": "yaaid-hilltophamlet"
       },
-      "released": "2026-12-07",
+      "released": "2026-12-08",
       "media": {
         "poster": "media/hilltop_hamlet/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.29/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.29/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.29/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.29/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.29/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.29/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.29/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.29/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.29/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.29/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.30/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.30/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.30/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.30/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.30/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.30/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.30/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.30/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.30/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.30/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.29/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.30/trailer.ogv"
       },
-      "feedback_key": "hh-2e5c8b14fa"
+      "feedback_key": "hh-2e5c8b14fa",
+      "whats_new": {
+        "de": [
+          "Neues Gebiet «Frostgipfel» südlich vom Eisenmoor: verschneite Berginsel, erreichbar über den Bergpass (ein Felssturz versperrt ihn, bis die Truhe des Moor-Häuptlings dir gehört)",
+          "Stufe 5: Silber (Spitzhacke 5) und Frostholz aus Frosttannen (Axt 5), Werkbank 5, Schmiede 5 und Schwert 6",
+          "Drei Lager mit Frostkriegern und der Frostjarl mit seiner Truhe",
+          "Gipfelwacht: drittes Leuchtfeuer am Eingang (heilen, aufstehen, Schnellreise ins Dorf)",
+          "11 neue Ziele; alte Spielstände laden weiter und machen nach dem Moor mit dem Bergpass weiter",
+          "«Willkommen zurück» und das Start-Geschenk zeigen die gesammelten Rohstoffe untereinander (mit Namen) statt nebeneinander; das Fenster ragt nicht mehr über den rechten Bildschirmrand",
+          "Alle Fenster bleiben ganz auf dem Bildschirm: wird ihr Inhalt zu gross (viele Rohstoffe, lange Texte), werden sie etwas verkleinert"
+        ],
+        "en": [
+          "New area «Frostpeaks» south of the iron moor: a snowy mountain island, reached over the mountain pass (a rockfall blocks it until the moor chief's chest is yours)",
+          "Tier 5: silver (pickaxe 5) and frost wood from frost firs (axe 5), workbench 5, smithy 5 and sword 6",
+          "Three camps of frost warriors and the frost jarl with his chest",
+          "Summit lookout: a third beacon at the entrance (heal, stand up, fast travel to the village)",
+          "11 new goals; older saves keep loading and continue at the mountain pass after the moor",
+          "«Welcome back» and the start gift list the gathered resources one below the other (with names) instead of side by side; the window no longer sticks out past the right screen edge",
+          "Every window stays fully on screen: if its content gets too big (many resources, long texts), it is scaled down a little"
+        ]
+      },
+      "test_task": {
+        "de": "Spiel nach dem Moor-Häuptling weiter: Räum den Bergpass, geh in die Frostgipfel und bau die Gipfelwacht. Ist klar, wohin es geht, und wie fühlt sich der Kampf gegen die Frostkrieger an? Passt das «Willkommen zurück»-Fenster nach einer Pause ganz auf den Bildschirm?",
+        "en": "Play on after the moor chief: clear the mountain pass, walk into Frostpeaks and build the summit lookout. Is it clear where to go, and how do the fights against the frost warriors feel? After a break, does the «Welcome back» window fit fully on the screen?"
+      }
     },
     {
       "id": "reclaim_the_realm",

@@ -1,7 +1,30 @@
 {
   "schema": 1,
   "id": "hearthwood",
-  "changelog": [],
+  "changelog": [
+    {
+      "version": "0.2.17",
+      "date": "2026-12-08",
+      "de": [
+        "Mondsee wächst: Fischersteg mit dem Mini-Spiel «Angeln» und Perlenbucht mit «Perlen tauchen»",
+        "Laterne 2 braucht jetzt auch Fisch: Bau zuerst den Fischersteg",
+        "Neues ab Stufe 3, 5 und 8 in allen drei Mondsee-Spielen",
+        "Glühwürmchen-Hain (länger offline sammeln) und das Finale am Mondsee: den Seegeist wecken",
+        "Eigene Musik am Mondsee",
+        "«Willkommen zurück» und die Belohnung nach einem Mini-Spiel zeigen die Rohstoffe untereinander (mit Namen) statt nebeneinander; das Fenster ragt nicht mehr über den rechten Bildschirmrand",
+        "Alle Fenster bleiben ganz auf dem Bildschirm: wird ihr Inhalt zu gross, werden sie etwas verkleinert"
+      ],
+      "en": [
+        "Moon Lake grows: Fishing Pier with the mini-game «Fishing» and Pearl Bay with «Pearl diving»",
+        "Lantern 2 now also needs fish: build the Fishing Pier first",
+        "New surprises in all three Moon Lake games from level 3, 5 and 8",
+        "Firefly Grove (longer offline collecting) and the Moon Lake finale: wake the lake spirit",
+        "Moon Lake music",
+        "«Welcome back» and the reward after a mini-game list the resources one below the other (with names) instead of side by side; the window no longer sticks out past the right screen edge",
+        "Every window stays fully on screen: if its content gets too big, it is scaled down a little"
+      ]
+    }
+  ],
   "roadmap": {
     "de": [
       "Mondsee: Angeln und Perlentauchen",
@@ -14,5 +37,5 @@
       "New regions: desert, mountains, coast"
     ]
   },
-  "updated": "2026-12-07T22:08:09Z"
+  "updated": "2026-12-08T22:16:23Z"
 }

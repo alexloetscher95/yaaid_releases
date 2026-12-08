@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-08T22:04:52Z",
+  "updated": "2026-12-08T22:16:23Z",
   "games": [
     {
       "id": "hub",
@@ -379,35 +379,59 @@
       },
       "android": {
         "package": "com.yaaidgames.hearthwood",
-        "version_name": "0.2.16",
-        "version_code": 16,
+        "version_name": "0.2.17",
+        "version_code": 17,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/hearthwood.apk",
-        "apk_sha256": "9705804f9c8014d45b8d33f95f8bb5907a6d87a6e9b804a87349441fb33f46c3",
-        "apk_size": 32184254
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/hearthwood.apk",
+        "apk_sha256": "4e16f65e2e3b52fbb59135ba42c9033837a19ad961131a3bea4eeb6972b66421",
+        "apk_size": 32188668
       },
       "ios": {
         "bundle": "com.yaaidgames.hearthwood",
         "url_scheme": "yaaid-hearthwood"
       },
-      "released": "2026-12-07",
+      "released": "2026-12-08",
       "media": {
         "poster": "media/hearthwood/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.16/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/trailer.ogv"
       },
-      "feedback_key": "hw-4b8d20c6e1"
+      "feedback_key": "hw-4b8d20c6e1",
+      "whats_new": {
+        "de": [
+          "Mondsee wächst: Fischersteg mit dem Mini-Spiel «Angeln» und Perlenbucht mit «Perlen tauchen»",
+          "Laterne 2 braucht jetzt auch Fisch: Bau zuerst den Fischersteg",
+          "Neues ab Stufe 3, 5 und 8 in allen drei Mondsee-Spielen",
+          "Glühwürmchen-Hain (länger offline sammeln) und das Finale am Mondsee: den Seegeist wecken",
+          "Eigene Musik am Mondsee",
+          "«Willkommen zurück» und die Belohnung nach einem Mini-Spiel zeigen die Rohstoffe untereinander (mit Namen) statt nebeneinander; das Fenster ragt nicht mehr über den rechten Bildschirmrand",
+          "Alle Fenster bleiben ganz auf dem Bildschirm: wird ihr Inhalt zu gross, werden sie etwas verkleinert"
+        ],
+        "en": [
+          "Moon Lake grows: Fishing Pier with the mini-game «Fishing» and Pearl Bay with «Pearl diving»",
+          "Lantern 2 now also needs fish: build the Fishing Pier first",
+          "New surprises in all three Moon Lake games from level 3, 5 and 8",
+          "Firefly Grove (longer offline collecting) and the Moon Lake finale: wake the lake spirit",
+          "Moon Lake music",
+          "«Welcome back» and the reward after a mini-game list the resources one below the other (with names) instead of side by side; the window no longer sticks out past the right screen edge",
+          "Every window stays fully on screen: if its content gets too big, it is scaled down a little"
+        ]
+      },
+      "test_task": {
+        "de": "Bau am Mondsee den Fischersteg und spiel «Angeln» und «Perlen tauchen»: Ist klar, was zu tun ist, und macht es Spass? Passt das «Willkommen zurück»-Fenster nach einer Pause ganz auf den Bildschirm?",
+        "en": "Build the Fishing Pier at Moon Lake and play «Fishing» and «Pearl diving»: is it clear what to do, and is it fun? After a break, does the «Welcome back» window fit fully on the screen?"
+      }
     },
     {
       "id": "igloo_glide",

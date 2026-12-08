@@ -1,16 +1,31 @@
 {
   "schema": 1,
   "id": "shard_swipe",
-  "changelog": [],
+  "changelog": [
+    {
+      "version": "0.1.7",
+      "date": "2026-12-08",
+      "de": [
+        "Neu: Tagesrätsel! Oben auf der Karte wartet jeden Tag ein neues Level, für alle auf deiner Stufe gleich. Es nutzt nur, was du in der Kampagne schon kennst (Spezialkristalle erst ab Kapitel 5).",
+        "Dein Bestwert des Tages wird gespeichert, und mit mindestens einem Stern pro Tag wächst deine Serie. Der Knopf zeigt «heute neu» oder «erledigt · Serie n»."
+      ],
+      "en": [
+        "New: Daily! At the top of the map a new level waits every day, the same for everyone at your stage. It only uses what you already know from the campaign (special crystals from chapter 5 on).",
+        "Your best score of the day is saved, and one star a day grows your streak. The button shows «new today» or «done · streak n»."
+      ]
+    }
+  ],
   "roadmap": {
     "de": [
       "Mehr Level nach den Wunderkristallen",
+      "Zen-Modus ohne Ende",
       "Feinschliff an Tempo und Wischgefühl"
     ],
     "en": [
       "More levels after the wonder crystals",
+      "Zen mode without an end",
       "Polish for speed and swipe feel"
     ]
   },
-  "updated": "2026-12-07T22:08:09Z"
+  "updated": "2026-12-08T22:25:14Z"
 }

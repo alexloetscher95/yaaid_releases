@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-08T22:20:14Z",
+  "updated": "2026-12-08T22:25:14Z",
   "games": [
     {
       "id": "hub",
@@ -536,33 +536,47 @@
       "feedback_key": "ss-0a03518432",
       "android": {
         "package": "com.yaaidgames.shard_swipe",
-        "version_name": "0.1.6",
-        "version_code": 6,
+        "version_name": "0.1.7",
+        "version_code": 7,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.6/shard_swipe.apk",
-        "apk_sha256": "858a1867b3ea2f554f40e6db3e8afd8c7e6a389d8056198d7969de2505649bb7",
-        "apk_size": 30818864
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shard_swipe.apk",
+        "apk_sha256": "f037460f171c06f2e08a7b9f891c8a27ffef1fea7d64e9796f547462b8ec74a7",
+        "apk_size": 30831541
       },
       "ios": {
         "bundle": "com.yaaidgames.shardswipe",
         "url_scheme": "yaaid-shardswipe"
       },
-      "released": "2026-12-07",
+      "released": "2026-12-08",
       "media": {
         "poster": "media/shard_swipe/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.6/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.6/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.6/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.6/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.6/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.6/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.6/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.6/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.6/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.6/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.6/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/trailer.ogv"
+      },
+      "whats_new": {
+        "de": [
+          "Neu: Tagesrätsel! Oben auf der Karte wartet jeden Tag ein neues Level, für alle auf deiner Stufe gleich. Es nutzt nur, was du in der Kampagne schon kennst (Spezialkristalle erst ab Kapitel 5).",
+          "Dein Bestwert des Tages wird gespeichert, und mit mindestens einem Stern pro Tag wächst deine Serie. Der Knopf zeigt «heute neu» oder «erledigt · Serie n»."
+        ],
+        "en": [
+          "New: Daily! At the top of the map a new level waits every day, the same for everyone at your stage. It only uses what you already know from the campaign (special crystals from chapter 5 on).",
+          "Your best score of the day is saved, and one star a day grows your streak. The button shows «new today» or «done · streak n»."
+        ]
+      },
+      "test_task": {
+        "de": "Spiele das Tagesrätsel: Ist es fair und macht es Lust auf morgen? Spiel es nochmal und prüfe, ob der Tagesbestwert stimmt.",
+        "en": "Play the daily: does it feel fair and make you want to come back tomorrow? Play it again and check the best score of the day."
       }
     },
     {

@@ -1,7 +1,22 @@
 {
   "schema": 1,
   "id": "hub",
-  "changelog": [],
+  "changelog": [
+    {
+      "version": "0.2.6",
+      "date": "2026-12-08",
+      "de": [
+        "Detailseite: «Als Nächstes geplant» und Versionsverlauf",
+        "Knopf «Alle installieren / aktualisieren»",
+        "Feedback zum Hub über die lila Lasche am Rand"
+      ],
+      "en": [
+        "Detail page: «Coming next» and version history",
+        "«Install / update all» button",
+        "Feedback about the Hub via the purple tab on the edge"
+      ]
+    }
+  ],
   "roadmap": {
     "de": [
       "Längere Trailer für Igloo Glide und Lighthouse Logic"
@@ -10,5 +25,5 @@
       "Longer trailers for Igloo Glide and Lighthouse Logic"
     ]
   },
-  "updated": "2026-12-07T22:08:09Z"
+  "updated": "2026-12-08T22:37:55Z"
 }

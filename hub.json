@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-08T22:34:53Z",
+  "updated": "2026-12-08T22:37:55Z",
   "games": [
     {
       "id": "hub",
@@ -11,23 +11,23 @@
       },
       "android": {
         "package": "com.yaaidgames.hub",
-        "version_name": "0.2.5",
-        "version_code": 5,
+        "version_name": "0.2.6",
+        "version_code": 6,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.5/hub.apk",
-        "apk_sha256": "0ae7804428ea5f2783fec1ec9c18ab128862cfc3b076adde2e4d6dbed0e26982",
-        "apk_size": 30204783
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.6/hub.apk",
+        "apk_sha256": "f9a651fcc96497c25004b5947249b3a7ea1383b2f5ead98940a4c4db1edaf42c",
+        "apk_size": 30221619
       },
-      "released": "2026-12-07",
+      "released": "2026-12-08",
       "media": {
         "poster": "media/hub/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.5/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.5/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.5/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.5/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.5/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.5/shot_06.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.6/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.6/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.6/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.6/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.6/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.6/shot_06.jpg"
         ]
       },
       "description": {
@@ -37,6 +37,22 @@
       "ios": {
         "bundle": "com.yaaidgames.hub",
         "url_scheme": "yaaid-hub"
+      },
+      "whats_new": {
+        "de": [
+          "Detailseite: «Als Nächstes geplant» und Versionsverlauf",
+          "Knopf «Alle installieren / aktualisieren»",
+          "Feedback zum Hub über die lila Lasche am Rand"
+        ],
+        "en": [
+          "Detail page: «Coming next» and version history",
+          "«Install / update all» button",
+          "Feedback about the Hub via the purple tab on the edge"
+        ]
+      },
+      "test_task": {
+        "de": "Tippe «Alle installieren / aktualisieren» und geh alle Installationen durch. Öffne ein Spiel: siehst du Roadmap und Versionsverlauf?",
+        "en": "Tap «Install / update all» and go through every install. Open a game: do you see the roadmap and version history?"
       }
     },
     {

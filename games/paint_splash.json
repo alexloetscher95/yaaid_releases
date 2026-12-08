@@ -1,7 +1,20 @@
 {
   "schema": 1,
   "id": "paint_splash",
-  "changelog": [],
+  "changelog": [
+    {
+      "version": "0.2.17",
+      "date": "2026-12-08",
+      "de": [
+        "Spielfeld im Mosaik-Look: gemalte Felder sind erhabene, glänzende Steine, offene Felder liegen vertieft, dazwischen dunkle Fugen. So sieht man jedes einzelne Pixel.",
+        "Ist das Bild fertig, verschmilzt das Mosaik mit dem Glanz-Streifen zum flachen Pixelbild."
+      ],
+      "en": [
+        "Mosaic board: painted cells are raised, glossy tiles, open cells sit sunken, with dark grout in between, so every single pixel stands out.",
+        "When a picture is finished, the shine sweep melts the mosaic into the flat pixel picture."
+      ]
+    }
+  ],
   "roadmap": {
     "de": [
       "Hilfen, wenn ein Bild klemmt",
@@ -14,5 +27,5 @@
       "Big boss pictures"
     ]
   },
-  "updated": "2026-12-07T22:08:09Z"
+  "updated": "2026-12-08T21:41:26Z"
 }

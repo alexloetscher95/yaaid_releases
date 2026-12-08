@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-08T18:01:17Z",
+  "updated": "2026-12-08T21:41:26Z",
   "games": [
     {
       "id": "hub",
@@ -125,35 +125,49 @@
       },
       "android": {
         "package": "com.yaaidgames.paint_splash",
-        "version_name": "0.2.16",
-        "version_code": 16,
+        "version_name": "0.2.17",
+        "version_code": 17,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.16/paint_splash.apk",
-        "apk_sha256": "c8bf4ee341d858ec30b9567626e3c3e56cf5ddaf0888f535ef09b49bac8da936",
-        "apk_size": 30405332
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/paint_splash.apk",
+        "apk_sha256": "7ca9e3bf41a54791260849a9f4ce53479a00988d25072b554edcc58bcbf54c43",
+        "apk_size": 30413837
       },
       "ios": {
         "bundle": "com.yaaidgames.paintsplash",
         "url_scheme": "yaaid-paintsplash"
       },
-      "released": "2026-12-07",
+      "released": "2026-12-08",
       "media": {
         "poster": "media/paint_splash/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.16/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.16/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.16/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.16/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.16/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.16/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.16/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.16/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.16/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.16/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.16/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/trailer.ogv"
       },
-      "feedback_key": "ps-91a6f3d07b"
+      "feedback_key": "ps-91a6f3d07b",
+      "whats_new": {
+        "de": [
+          "Spielfeld im Mosaik-Look: gemalte Felder sind erhabene, glänzende Steine, offene Felder liegen vertieft, dazwischen dunkle Fugen. So sieht man jedes einzelne Pixel.",
+          "Ist das Bild fertig, verschmilzt das Mosaik mit dem Glanz-Streifen zum flachen Pixelbild."
+        ],
+        "en": [
+          "Mosaic board: painted cells are raised, glossy tiles, open cells sit sunken, with dark grout in between, so every single pixel stands out.",
+          "When a picture is finished, the shine sweep melts the mosaic into the flat pixel picture."
+        ]
+      },
+      "test_task": {
+        "de": "Spiele ein Level fertig: Sind gemalte und offene Felder gut zu unterscheiden, und gefällt dir der Übergang zum flachen Bild am Ende?",
+        "en": "Finish a level: can you tell painted and open cells apart easily, and do you like the change to the flat picture at the end?"
+      }
     },
     {
       "id": "hilltop_hamlet",

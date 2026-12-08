@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-08T22:30:09Z",
+  "updated": "2026-12-08T22:34:53Z",
   "games": [
     {
       "id": "hub",
@@ -753,29 +753,35 @@
       "feedback_key": "vl-22a773cdab",
       "android": {
         "package": "com.yaaidgames.vine_leap",
-        "version_name": "0.1.4",
-        "version_code": 4,
+        "version_name": "0.1.5",
+        "version_code": 5,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.4/vine_leap.apk",
-        "apk_sha256": "4dba93bf0e8c2485243fe7c37dd445d85c7e347f90d5df11e43474e32285c5d5",
-        "apk_size": 30358068
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/vine_leap.apk",
+        "apk_sha256": "fb82817f185bd425d9d5058e5df6d6308457e414e5fd7abc5cda79d3b1183dac",
+        "apk_size": 30396507
       },
-      "released": "2026-12-07",
+      "released": "2026-12-08",
       "ios": {
         "bundle": "com.yaaidgames.vineleap",
         "url_scheme": "yaaid-vineleap"
       },
       "whats_new": {
         "de": [
-          "Erste Testversion"
+          "Glühwürmchen: Auf manchen Sprüngen schwebt ein Glühwürmchen auf einem guten Flugbogen. Fliegst du hindurch, gibt es +5 Punkte (Funken, Ton, der Punkte-Zähler leuchtet kurz auf).",
+          "Reissende Lianen: Ab 300 m sind manche Lianen braun und brüchig. Sie knistern beim Greifen und reissen kurz danach, also rechtzeitig loslassen. Ein ganzer Vorwärtsschwung bleibt immer.",
+          "Der Anfang bis 300 m bleibt so leicht wie in 0.1.4.",
+          "Punkte heissen jetzt «Pkt.», weil sie Bonus enthalten; Game Over zeigt die Strecke in Metern. Die Hüte für 50/250/500 m zählen nur die geflogene Strecke."
         ],
         "en": [
-          "First test build"
+          "Fireflies: on some jumps a firefly hovers on a good flight arc. Fly through it for +5 points (sparkle, sound, the score counter lights up).",
+          "Snapping vines: from 300 m on, some vines are brown and brittle. They crackle when you grab them and snap soon after, so let go in time. You always get one full forward swing.",
+          "The first 300 m stay as easy as in 0.1.4.",
+          "Scores now read «pts» because they include bonus; game over shows the distance in metres. The 50/250/500 m hats count distance only."
         ]
       },
       "test_task": {
-        "de": "Spiel ein paar Läufe. Fühlt sich das Loslassen und Greifen gut an? Ab wann wird es zu schwer?",
-        "en": "Play a few runs. Do letting go and grabbing feel good? When does it get too hard?"
+        "de": "Spiele über 300 m: Sind die braunen Lianen früh genug zu erkennen und reicht die Zeit zum Loslassen? Fühlen sich die Glühwürmchen wie ein lohnender Bonus an?",
+        "en": "Play past 300 m: can you spot the brown vines early enough, and is there enough time to let go? Do the fireflies feel like a worthwhile bonus?"
       },
       "known_issues": {
         "de": [],
@@ -784,18 +790,18 @@
       "media": {
         "poster": "media/vine_leap/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.4/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.4/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.4/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.4/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.4/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.4/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.4/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.4/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.4/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.4/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.4/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/trailer.ogv"
       }
     }
   ]

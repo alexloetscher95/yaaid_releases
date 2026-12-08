@@ -3,6 +3,22 @@
   "id": "vine_leap",
   "changelog": [
     {
+      "version": "0.1.5",
+      "date": "2026-12-08",
+      "de": [
+        "Glühwürmchen: Auf manchen Sprüngen schwebt ein Glühwürmchen auf einem guten Flugbogen. Fliegst du hindurch, gibt es +5 Punkte (Funken, Ton, der Punkte-Zähler leuchtet kurz auf).",
+        "Reissende Lianen: Ab 300 m sind manche Lianen braun und brüchig. Sie knistern beim Greifen und reissen kurz danach, also rechtzeitig loslassen. Ein ganzer Vorwärtsschwung bleibt immer.",
+        "Der Anfang bis 300 m bleibt so leicht wie in 0.1.4.",
+        "Punkte heissen jetzt «Pkt.», weil sie Bonus enthalten; Game Over zeigt die Strecke in Metern. Die Hüte für 50/250/500 m zählen nur die geflogene Strecke."
+      ],
+      "en": [
+        "Fireflies: on some jumps a firefly hovers on a good flight arc. Fly through it for +5 points (sparkle, sound, the score counter lights up).",
+        "Snapping vines: from 300 m on, some vines are brown and brittle. They crackle when you grab them and snap soon after, so let go in time. You always get one full forward swing.",
+        "The first 300 m stay as easy as in 0.1.4.",
+        "Scores now read «pts» because they include bonus; game over shows the distance in metres. The 50/250/500 m hats count distance only."
+      ]
+    },
+    {
       "version": "0.1.4",
       "date": "2026-12-07",
       "de": [
@@ -15,13 +31,13 @@
   ],
   "roadmap": {
     "de": [
-      "Glühwürmchen als Bonus auf guten Bögen",
-      "Reissende Lianen für mehr Spannung"
+      "Eigene Töne für Vine Leap",
+      "Tagesstrecke: jeden Tag dieselbe Strecke für alle"
     ],
     "en": [
-      "Fireflies as a bonus on good swings",
-      "Snapping vines for extra tension"
+      "Vine Leap's own sounds",
+      "Daily course: the same course for everyone each day"
     ]
   },
-  "updated": "2026-12-07T22:08:09Z"
+  "updated": "2026-12-08T22:34:53Z"
 }

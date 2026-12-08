@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "igloo_glide",
+  "changelog": [
+    {
+      "version": "0.1.6",
+      "date": "2026-12-07",
+      "de": [
+        "Pinguine rutschen in grossen Levels flüssiger.",
+        "Seit 0.1.5: Tipp-Knopf (Glühbirne neben der Meldungszeile), 3 Tipps pro Level; Level 15 und einige Kapitel-Einstiege sind sanfter."
+      ],
+      "en": [
+        "Penguins slide more smoothly in big levels.",
+        "Since 0.1.5: hint button (light bulb next to the message line), 3 hints per level; level 15 and some chapter openers are gentler."
+      ]
+    }
+  ],
+  "roadmap": {
+    "de": [
+      "Neue Elemente wie das Eisloch",
+      "Mehr Level mit vier Pinguinen"
+    ],
+    "en": [
+      "New elements like the ice hole",
+      "More levels with four penguins"
+    ]
+  },
+  "updated": "2026-12-07T22:08:09Z"
+}

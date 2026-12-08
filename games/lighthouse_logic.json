@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "lighthouse_logic",
+  "changelog": [
+    {
+      "version": "0.1.4",
+      "date": "2026-12-07",
+      "de": [
+        "Erste Testversion: 48 Level in 4 Buchten und ein Tagesrätsel"
+      ],
+      "en": [
+        "First test build: 48 levels in 4 bays and a daily puzzle"
+      ]
+    }
+  ],
+  "roadmap": {
+    "de": [
+      "Feinschliff an Nebel und Bojen-Spiegeln",
+      "Mehr Level mit den neuen Elementen"
+    ],
+    "en": [
+      "Polish for fog and buoy mirrors",
+      "More levels with the new elements"
+    ]
+  },
+  "updated": "2026-12-07T22:08:09Z"
+}

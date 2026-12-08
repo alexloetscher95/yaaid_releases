@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "shard_swipe",
+  "changelog": [],
+  "roadmap": {
+    "de": [
+      "Mehr Level nach den Wunderkristallen",
+      "Feinschliff an Tempo und Wischgefühl"
+    ],
+    "en": [
+      "More levels after the wonder crystals",
+      "Polish for speed and swipe feel"
+    ]
+  },
+  "updated": "2026-12-07T22:08:09Z"
+}

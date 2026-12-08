@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "hilltop_hamlet",
+  "changelog": [],
+  "roadmap": {
+    "de": [
+      "Neues Gebiet «Eisenmoor» hinter der Brücke",
+      "Eisen-Stufe für Werkzeuge",
+      "Waffen für Nah-, Fern- und Magiekampf"
+    ],
+    "en": [
+      "New area «Ironmoor» beyond the bridge",
+      "Iron tier for tools",
+      "Weapons for melee, ranged and magic"
+    ]
+  },
+  "updated": "2026-12-07T22:08:09Z"
+}

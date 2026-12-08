@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "slice_simmer",
+  "changelog": [],
+  "roadmap": {
+    "de": [
+      "Neue Zutaten: Doppel-Gemüse und Gewürz-Glas",
+      "Sonderwünsche der Gäste",
+      "Eigene Schnitt-Töne je Gemüse"
+    ],
+    "en": [
+      "New ingredients: double veggies and spice jar",
+      "Special guest orders",
+      "Own cutting sounds per vegetable"
+    ]
+  },
+  "updated": "2026-12-07T22:08:09Z"
+}

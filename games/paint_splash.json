@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "paint_splash",
+  "changelog": [],
+  "roadmap": {
+    "de": [
+      "Hilfen, wenn ein Bild klemmt",
+      "Musik und ein Bild des Tages",
+      "Grosse Boss-Bilder"
+    ],
+    "en": [
+      "Helpers when a picture gets stuck",
+      "Music and a picture of the day",
+      "Big boss pictures"
+    ]
+  },
+  "updated": "2026-12-07T22:08:09Z"
+}

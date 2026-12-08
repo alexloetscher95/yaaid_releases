@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "vine_leap",
+  "changelog": [
+    {
+      "version": "0.1.4",
+      "date": "2026-12-07",
+      "de": [
+        "Erste Testversion"
+      ],
+      "en": [
+        "First test build"
+      ]
+    }
+  ],
+  "roadmap": {
+    "de": [
+      "Glühwürmchen als Bonus auf guten Bögen",
+      "Reissende Lianen für mehr Spannung"
+    ],
+    "en": [
+      "Fireflies as a bonus on good swings",
+      "Snapping vines for extra tension"
+    ]
+  },
+  "updated": "2026-12-07T22:08:09Z"
+}

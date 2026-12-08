@@ -7,6 +7,9 @@
       "date": "2026-12-08",
       "de": [
         "Auto-Modus für das Spiel mit einer Hand: Der grüne AUTO-Schalter über den Fähigkeiten lässt den Helden roten Flächen selbst ausweichen und seine Fähigkeiten selbst einsetzen. Du steuerst nur noch mit dem Daumen.",
+        "Verderbnisschacht im befreiten Herz: Ebene um Ebene Gegner, jede Ebene eine Albtraum-Stufe härter, alle 5 Ebenen ein Schatz mit legendärem Gegenstand, dein Bestwert bleibt",
+        "Grosser Riss: nach dem Herz ist jeder 4. Riss gross, mit zwei Elite-Wellen und doppelter Belohnung",
+        "Neue Haupt- und Nebenmissionen für Schacht und Grossen Riss",
         "Neues Gebiet Kristallgrotten hinter den Frostzinnen: Kristallgolems, Splitterlinge und die Kristallweberin Ysolde",
         "Lichtkristall, Schimmerholz und Leuchtmoos abbauen; Lichtkristall-Werkzeuge beim Schmied",
         "Runenschmiede im Kristalldorf: Edelsteine (Rubin, Topas, Smaragd, Saphir, Amethyst) in Gegenstände ab Selten fassen",
@@ -26,6 +29,11 @@
         "Tote Bäume, Dornen, Pilze, dunkle Felsen, Weiden, Schilf und das neue Silbererz im Nebelmoor sind jetzt abbaubar, mit dem passenden Werkzeug",
         "Neue Rohstoffe Schattenholz, Pilze und Silber; neue Rezepte Pilzpfanne und Pilzsud",
         "Abbauen dauert am Anfang länger; jede bessere Werkzeugstufe ist schneller und gibt auch bei alten Vorkommen mehr",
+        "Letztes Gebiet Herz der Verderbnis hinter den Kristallgrotten: Hüllen, Schemen und Endboss Morvath mit drei Phasen",
+        "Herzglut, Adernholz und Nachtschatten abbauen; Herzglut-Werkzeuge beim Schmied",
+        "Albtraum-Stufen I bis X nach Morvath: am Wegstein wählen, stärkere Gegner, mehr EP und bessere Beute",
+        "Sternpunkte ab Stufe 50: neuer Reiter «Sterne» im Talentfenster, gilt für jeden Kampfstil",
+        "Neue Rezepte Herzbraten und Nachttrank, neue Geheimnisse, Runen-Ruine, Risse und Missionen; Reisekarte mit kurzen Namen",
         "Verderbnisrisse: Nach der ersten Befreiung öffnet sich etwa alle 20 Minuten Spielzeit ein Riss (auf der Karte). Schlag drei Wellen zurück und hol dir den Schatz",
         "Seltene Tiere: Goldhirsch und Silbereber geben Goldfell, die Jägerhütte gerbt daraus ein legendäres Lederteil",
         "Schreine: 6 alte Schreine geben je +3 % Leben oder Schaden für immer, sie zählen zu den Geheimnissen",
@@ -43,6 +51,9 @@
       ],
       "en": [
         "Auto mode for one-hand play: the AUTO switch above the abilities makes the hero dodge red areas and use his abilities by himself. You only steer with your thumb.",
+        "Corruption shaft in the freed heart: floor after floor of enemies, each floor one nightmare tier harder, a treasure with a legendary item every 5 floors, your best floor is kept",
+        "Great rift: after the heart every 4th rift is a great one with two elite waves and a double reward",
+        "New main and side missions for the shaft and the great rift",
         "New area Crystal Grottoes behind the Frost Peaks: crystal golems, shardlings and Ysolde the crystal weaver",
         "Mine light crystal, shimmerwood and glow moss; light crystal tools at the smith",
         "Rune forge in the crystal village: set gems (ruby, topaz, emerald, sapphire, amethyst) into rare or better items",
@@ -62,6 +73,11 @@
         "Dead trees, thorns, mushrooms, dark rocks, willows, reeds and the new silver ore in the Mistmoor can now be gathered with the right tool",
         "New resources shadow wood, mushrooms and silver; new recipes mushroom pan and mushroom brew",
         "Gathering starts slower; every better tool tier is faster and gives more, also from the old resources",
+        "Final area Heart of Corruption behind the Crystal Grottoes: husks, wraiths and the final boss Morvath with three phases",
+        "Mine heart glow, vein wood and nightshade; heart glow tools at the smith",
+        "Nightmare tiers I to X after Morvath: choose at a waystone for stronger enemies, more xp and better loot",
+        "Star points from level 50: new tab «Stars» in the talent window, for every fighting style",
+        "New recipes heart roast and night draught, new secrets, a rune ruin, rifts and missions; travel map with short names",
         "Corruption rifts: after the first liberation a rift opens about every 20 minutes of play (see map). Beat three waves and take the treasure",
         "Rare animals: golden stags and silver boars give gold hide; the hunter's lodge tans it into a legendary leather piece",
         "Shrines: 6 old shrines each give +3 % life or damage for good; they count as secrets",
@@ -81,13 +97,11 @@
   ],
   "roadmap": {
     "de": [
-      "Das Herz der Verderbnis mit Endboss Morvath",
-      "Albtraum-Stufen und Verderbnisschacht"
+      "Kodex: Sammelbuch aller Gegner, Gegenstände und Geheimnisse"
     ],
     "en": [
-      "The Heart of Corruption with the final boss Morvath",
-      "Nightmare tiers and the corruption shaft"
+      "Codex: a collection book of all enemies, items and secrets"
     ]
   },
-  "updated": "2026-12-08T18:01:17Z"
+  "updated": "2026-12-08T22:48:11Z"
 }

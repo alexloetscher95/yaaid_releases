@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-08T22:25:14Z",
+  "updated": "2026-12-08T22:30:09Z",
   "games": [
     {
       "id": "hub",
@@ -605,33 +605,55 @@
       "feedback_key": "ss-8d41b7e2c9",
       "android": {
         "package": "com.yaaidgames.slice_simmer",
-        "version_name": "0.1.5",
-        "version_code": 5,
+        "version_name": "0.1.6",
+        "version_code": 6,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.5/slice_simmer.apk",
-        "apk_sha256": "9e729236e855ed39b92abd71327b34dbd727e5609960b3a89566abdc4d989399",
-        "apk_size": 30646883
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/slice_simmer.apk",
+        "apk_sha256": "fb102f9cf90da59f9949649fa51d64899cf0dce6927c285c4126bfae26866cd2",
+        "apk_size": 30825689
       },
       "ios": {
         "bundle": "com.yaaidgames.slicesimmer",
         "url_scheme": "yaaid-slicesimmer"
       },
-      "released": "2026-12-07",
+      "released": "2026-12-08",
       "media": {
         "poster": "media/slice_simmer/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.5/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.5/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.5/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.5/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.5/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.5/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.5/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.5/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.5/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.5/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.5/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/trailer.ogv"
+      },
+      "whats_new": {
+        "de": [
+          "Neues Restaurant 5 «Gewürzbasar» mit 12 Leveln (49–60).",
+          "Neu: Doppel-Gemüse – zwei gleiche, mit Garn zusammengebunden. Der erste Wisch schneidet nur das Garn, danach zählt jedes der zwei Stücke einzeln.",
+          "Braucht das Rezept nur noch ein Stück, ist das zweite Stück eines Paars «zu viel» und kostet keinen Fehler.",
+          "Neu: Gewürz-Glas – schneiden füllt ein Stück auf, das im Rezept noch fehlt.",
+          "Beide werden beim ersten Mal mit einer kurzen Anleitung (Spotlight) vorgestellt, mit eigenen Tönen.",
+          "Saft-Flecken an der Wand werden gebündelt gezeichnet (schont das Handy)."
+        ],
+        "en": [
+          "New restaurant 5 «Spice Bazaar» with 12 levels (49–60).",
+          "New: double veggies – two of a kind tied with string. Your first swipe only cuts the string, then each of the two pieces counts on its own.",
+          "If the recipe needs only one more, the second piece of a pair is «extra» and costs no mistake.",
+          "New: spice jar – cut it and it fills in a piece the recipe still needs.",
+          "Both are introduced with a short spotlight guide the first time, with their own sounds.",
+          "Juice stains on the wall are drawn in one batch (easier on the phone)."
+        ]
+      },
+      "test_task": {
+        "de": "Spiele Level 49 und 52: Verstehst du ohne Nachlesen, warum der erste Schnitt beim Doppel-Gemüse nichts zählt und was das Gewürz-Glas macht?",
+        "en": "Play levels 49 and 52: without reading up, do you understand why the first cut of a double veggie counts nothing, and what the spice jar does?"
       }
     },
     {

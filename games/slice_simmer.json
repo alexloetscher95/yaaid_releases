@@ -1,18 +1,39 @@
 {
   "schema": 1,
   "id": "slice_simmer",
-  "changelog": [],
+  "changelog": [
+    {
+      "version": "0.1.6",
+      "date": "2026-12-08",
+      "de": [
+        "Neues Restaurant 5 «Gewürzbasar» mit 12 Leveln (49–60).",
+        "Neu: Doppel-Gemüse – zwei gleiche, mit Garn zusammengebunden. Der erste Wisch schneidet nur das Garn, danach zählt jedes der zwei Stücke einzeln.",
+        "Braucht das Rezept nur noch ein Stück, ist das zweite Stück eines Paars «zu viel» und kostet keinen Fehler.",
+        "Neu: Gewürz-Glas – schneiden füllt ein Stück auf, das im Rezept noch fehlt.",
+        "Beide werden beim ersten Mal mit einer kurzen Anleitung (Spotlight) vorgestellt, mit eigenen Tönen.",
+        "Saft-Flecken an der Wand werden gebündelt gezeichnet (schont das Handy)."
+      ],
+      "en": [
+        "New restaurant 5 «Spice Bazaar» with 12 levels (49–60).",
+        "New: double veggies – two of a kind tied with string. Your first swipe only cuts the string, then each of the two pieces counts on its own.",
+        "If the recipe needs only one more, the second piece of a pair is «extra» and costs no mistake.",
+        "New: spice jar – cut it and it fills in a piece the recipe still needs.",
+        "Both are introduced with a short spotlight guide the first time, with their own sounds.",
+        "Juice stains on the wall are drawn in one batch (easier on the phone)."
+      ]
+    }
+  ],
   "roadmap": {
     "de": [
-      "Neue Zutaten: Doppel-Gemüse und Gewürz-Glas",
       "Sonderwünsche der Gäste",
-      "Eigene Schnitt-Töne je Gemüse"
+      "Tagesmenü: gleiche Bestellung für alle",
+      "Restaurant einrichten mit Trinkgeld"
     ],
     "en": [
-      "New ingredients: double veggies and spice jar",
       "Special guest orders",
-      "Own cutting sounds per vegetable"
+      "Daily menu: same order for everyone",
+      "Decorate your restaurant with tips"
     ]
   },
-  "updated": "2026-12-07T22:08:09Z"
+  "updated": "2026-12-08T22:30:09Z"
 }

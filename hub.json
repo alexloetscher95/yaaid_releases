@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-09T17:45:51Z",
+  "updated": "2026-12-09T17:51:14Z",
   "games": [
     {
       "id": "hub",
@@ -755,35 +755,47 @@
       "feedback_key": "vl-22a773cdab",
       "android": {
         "package": "com.yaaidgames.vine_leap",
-        "version_name": "0.1.5",
-        "version_code": 5,
+        "version_name": "0.1.6",
+        "version_code": 6,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/vine_leap.apk",
-        "apk_sha256": "fb82817f185bd425d9d5058e5df6d6308457e414e5fd7abc5cda79d3b1183dac",
-        "apk_size": 30396507
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.6/vine_leap.apk",
+        "apk_sha256": "8a342131cd820bf4fb4ba213211a3125260b38ebe54df1ca637e8a02f8b35c6f",
+        "apk_size": 30708695
       },
-      "released": "2026-12-08",
+      "released": "2026-12-09",
       "ios": {
         "bundle": "com.yaaidgames.vineleap",
         "url_scheme": "yaaid-vineleap"
       },
       "whats_new": {
         "de": [
-          "Glühwürmchen: Auf manchen Sprüngen schwebt ein Glühwürmchen auf einem guten Flugbogen. Fliegst du hindurch, gibt es +5 Punkte (Funken, Ton, der Punkte-Zähler leuchtet kurz auf).",
-          "Reissende Lianen: Ab 300 m sind manche Lianen braun und brüchig. Sie knistern beim Greifen und reissen kurz danach, also rechtzeitig loslassen. Ein ganzer Vorwärtsschwung bleibt immer.",
-          "Der Anfang bis 300 m bleibt so leicht wie in 0.1.4.",
-          "Punkte heissen jetzt «Pkt.», weil sie Bonus enthalten; Game Over zeigt die Strecke in Metern. Die Hüte für 50/250/500 m zählen nur die geflogene Strecke."
+          "Eigene Töne: Alle Geräusche sind neu und passen zum Dschungel: die Liane knarzt beim Greifen, ein Luft-Wusch beim Loslassen, ein Wasser-Plopp auf der Seerose, Marimba bei «Perfekt», ein Platsch mit Blasen im Wasser.",
+          "Neue Melodien für Game Over, neuen Rekord und neue Hüte; Glühwürmchen klingen wie kleine Glöckchen, brüchige Lianen knistern und reissen hörbar.",
+          "Musik: Eine leise Dschungel-Musik (Marimba, Kalimba, Vögel) läuft im Hintergrund. Sie lässt sich in den Einstellungen unter «Musik» abschalten, unabhängig vom Ton.",
+          "Flüssiger: Der Start eines Laufs (Spielen, Nochmal, Neu starten) ruckelt nicht mehr. Die ersten Meter der Strecke werden schon im Menü, in der Pause und beim Game Over im Hintergrund gebaut.",
+          "Flüssiger: Zurück ins Menü mitten im Lauf wartet nicht mehr auf die Strecke, die gerade im Hintergrund wächst.",
+          "Pause: Die Welt hinter dem Pausenfenster wird nicht mehr in jedem Bild neu gezeichnet.",
+          "Über: Die Lizenztexte erscheinen in kleineren Absätzen, das Öffnen ruckelt nicht mehr.",
+          "Die Strecke wird schneller erzeugt (rund ein Drittel weniger Rechenzeit), sie bleibt genau gleich.",
+          "Trailer: Der Probelauf tippt jetzt mit echten Fingertipps, darum sieht man im Trailer, wo und wann getippt wird. Am Spiel selbst ändert sich nichts.",
+          "Tutorial: Die Hand zeigt weiter das Tippen auf den Frosch (Vine Leap wird nur mit Tippen gesteuert)."
         ],
         "en": [
-          "Fireflies: on some jumps a firefly hovers on a good flight arc. Fly through it for +5 points (sparkle, sound, the score counter lights up).",
-          "Snapping vines: from 300 m on, some vines are brown and brittle. They crackle when you grab them and snap soon after, so let go in time. You always get one full forward swing.",
-          "The first 300 m stay as easy as in 0.1.4.",
-          "Scores now read «pts» because they include bonus; game over shows the distance in metres. The 50/250/500 m hats count distance only."
+          "Own sounds: every sound is new and fits the jungle: the vine creaks when grabbed, a whoosh when letting go, a water plop on the lily pad, marimba on «Perfect», a splash with bubbles in the water.",
+          "New jingles for game over, a new best and new hats; fireflies ring like little bells, brittle vines crackle and tear audibly.",
+          "Music: quiet jungle music (marimba, kalimba, birds) plays in the background. Turn it off in Settings under «Music», independent of the sound.",
+          "Smoother: starting a run (Play, Again, Restart) no longer stutters. The first metres of the course are built in the background while the menu, the pause or the game over panel shows.",
+          "Smoother: going back to the menu in the middle of a run no longer waits for the course that is still growing in the background.",
+          "Pause: the world behind the pause panel is no longer redrawn every frame.",
+          "About: the licence texts come in smaller paragraphs, opening it no longer stutters.",
+          "The course is generated faster (about a third less work), it stays exactly the same.",
+          "Trailer: the test run now taps with real touches, so the trailer shows where and when you tap. Nothing changes in the game itself.",
+          "Tutorial: the hand still shows a tap on the frog (Vine Leap is played with taps only)."
         ]
       },
       "test_task": {
-        "de": "Spiele über 300 m: Sind die braunen Lianen früh genug zu erkennen und reicht die Zeit zum Loslassen? Fühlen sich die Glühwürmchen wie ein lohnender Bonus an?",
-        "en": "Play past 300 m: can you spot the brown vines early enough, and is there enough time to let go? Do the fireflies feel like a worthwhile bonus?"
+        "de": "Spiele ein paar Läufe hintereinander (Nochmal, Pause › Neu starten, Menü › Spielen): Ruckelt es beim Start oder beim Zurück ins Menü?",
+        "en": "Play a few runs in a row (Again, Pause › Restart, Menu › Play): does it stutter at the start or when going back to the menu?"
       },
       "known_issues": {
         "de": [],
@@ -792,18 +804,18 @@
       "media": {
         "poster": "media/vine_leap/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.6/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.6/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.6/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.6/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.6/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.6/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.6/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.6/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.6/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.6/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.5/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.6/trailer.ogv"
       }
     }
   ]

@@ -3,6 +3,34 @@
   "id": "vine_leap",
   "changelog": [
     {
+      "version": "0.1.6",
+      "date": "2026-12-09",
+      "de": [
+        "Eigene Töne: Alle Geräusche sind neu und passen zum Dschungel: die Liane knarzt beim Greifen, ein Luft-Wusch beim Loslassen, ein Wasser-Plopp auf der Seerose, Marimba bei «Perfekt», ein Platsch mit Blasen im Wasser.",
+        "Neue Melodien für Game Over, neuen Rekord und neue Hüte; Glühwürmchen klingen wie kleine Glöckchen, brüchige Lianen knistern und reissen hörbar.",
+        "Musik: Eine leise Dschungel-Musik (Marimba, Kalimba, Vögel) läuft im Hintergrund. Sie lässt sich in den Einstellungen unter «Musik» abschalten, unabhängig vom Ton.",
+        "Flüssiger: Der Start eines Laufs (Spielen, Nochmal, Neu starten) ruckelt nicht mehr. Die ersten Meter der Strecke werden schon im Menü, in der Pause und beim Game Over im Hintergrund gebaut.",
+        "Flüssiger: Zurück ins Menü mitten im Lauf wartet nicht mehr auf die Strecke, die gerade im Hintergrund wächst.",
+        "Pause: Die Welt hinter dem Pausenfenster wird nicht mehr in jedem Bild neu gezeichnet.",
+        "Über: Die Lizenztexte erscheinen in kleineren Absätzen, das Öffnen ruckelt nicht mehr.",
+        "Die Strecke wird schneller erzeugt (rund ein Drittel weniger Rechenzeit), sie bleibt genau gleich.",
+        "Trailer: Der Probelauf tippt jetzt mit echten Fingertipps, darum sieht man im Trailer, wo und wann getippt wird. Am Spiel selbst ändert sich nichts.",
+        "Tutorial: Die Hand zeigt weiter das Tippen auf den Frosch (Vine Leap wird nur mit Tippen gesteuert)."
+      ],
+      "en": [
+        "Own sounds: every sound is new and fits the jungle: the vine creaks when grabbed, a whoosh when letting go, a water plop on the lily pad, marimba on «Perfect», a splash with bubbles in the water.",
+        "New jingles for game over, a new best and new hats; fireflies ring like little bells, brittle vines crackle and tear audibly.",
+        "Music: quiet jungle music (marimba, kalimba, birds) plays in the background. Turn it off in Settings under «Music», independent of the sound.",
+        "Smoother: starting a run (Play, Again, Restart) no longer stutters. The first metres of the course are built in the background while the menu, the pause or the game over panel shows.",
+        "Smoother: going back to the menu in the middle of a run no longer waits for the course that is still growing in the background.",
+        "Pause: the world behind the pause panel is no longer redrawn every frame.",
+        "About: the licence texts come in smaller paragraphs, opening it no longer stutters.",
+        "The course is generated faster (about a third less work), it stays exactly the same.",
+        "Trailer: the test run now taps with real touches, so the trailer shows where and when you tap. Nothing changes in the game itself.",
+        "Tutorial: the hand still shows a tap on the frog (Vine Leap is played with taps only)."
+      ]
+    },
+    {
       "version": "0.1.5",
       "date": "2026-12-08",
       "de": [
@@ -31,13 +59,11 @@
   ],
   "roadmap": {
     "de": [
-      "Eigene Töne für Vine Leap",
       "Tagesstrecke: jeden Tag dieselbe Strecke für alle"
     ],
     "en": [
-      "Vine Leap's own sounds",
       "Daily course: the same course for everyone each day"
     ]
   },
-  "updated": "2026-12-08T22:34:53Z"
+  "updated": "2026-12-09T17:51:14Z"
 }

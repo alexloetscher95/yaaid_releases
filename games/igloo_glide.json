@@ -3,6 +3,28 @@
   "id": "igloo_glide",
   "changelog": [
     {
+      "version": "0.1.8",
+      "date": "2026-12-09",
+      "de": [
+        "Tutorial: die wischende Hand ragt beim Pinguin am rechten Rand nicht mehr über den Bildschirm hinaus",
+        "Neu: Tagesrätsel – jeden Tag ein neues Rätsel, für alle gleich (öffnet nach Level 12)",
+        "Das Thema wechselt mit dem Wochentag: Teamwork, Schneehaufen, sonntags die grosse Scholle",
+        "Serie: Wer an Tagen in Folge löst, sieht «erledigt · Serie n» auf der Karte",
+        "Flüssiger: Pinguine, Iglus und Schneehaufen werden jetzt als fertige Bilder gezeichnet – gleiches Aussehen, weniger Ruckeln beim Rutschen",
+        "Einstellungen: Die Feedback-Lasche am Rand verdeckt «Anleitung ansehen» nicht mehr (dort gibt es den Knopf «Feedback senden»)",
+        "Anleitung: Eine Hand wischt jetzt vor, in welche Richtung du den Pinguin schicken sollst"
+      ],
+      "en": [
+        "Tutorial: the swiping hand no longer sticks out past the right screen edge when the penguin is in the right column",
+        "New: daily puzzle – a new puzzle every day, the same for everyone (opens after level 12)",
+        "The theme changes with the weekday: teamwork, snow piles, the big floe on Sundays",
+        "Streak: solve on days in a row and the map shows «done · streak n»",
+        "Smoother: penguins, igloos and snow piles are now drawn as ready-made images – same look, less stutter while sliding",
+        "Settings: the feedback tab on the edge no longer covers «Show the tutorial» (use the «Send feedback» button there)",
+        "Tutorial: a hand now shows the swipe and its direction for each move"
+      ]
+    },
+    {
       "version": "0.1.7",
       "date": "2026-12-08",
       "de": [
@@ -41,5 +63,5 @@
       "Fish to collect and sliding ice blocks"
     ]
   },
-  "updated": "2026-12-08T22:20:14Z"
+  "updated": "2026-12-09T17:28:06Z"
 }

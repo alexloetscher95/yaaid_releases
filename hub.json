@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-09T17:23:04Z",
+  "updated": "2026-12-09T17:28:06Z",
   "games": [
     {
       "id": "hub",
@@ -432,35 +432,41 @@
       "feedback_key": "ig-5c2e8a71d4",
       "android": {
         "package": "com.yaaidgames.igloo_glide",
-        "version_name": "0.1.7",
-        "version_code": 7,
+        "version_name": "0.1.8",
+        "version_code": 8,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.7/igloo_glide.apk",
-        "apk_sha256": "acd508d5753cbb71ed8cc74dca88b6be284cf7381c5a2d79b9489deac652b9cc",
-        "apk_size": 30224309
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.8/igloo_glide.apk",
+        "apk_sha256": "23a6af2e2a8622fe2b13cf84b53cc416f4c6cef706ad1a962b6af8e161584b7b",
+        "apk_size": 30291039
       },
       "ios": {
         "bundle": "com.yaaidgames.iglooglide",
         "url_scheme": "yaaid-iglooglide"
       },
-      "released": "2026-12-08",
+      "released": "2026-12-09",
       "whats_new": {
         "de": [
-          "Kapitel 5 «Dünnes Eis»: 12 neue Level",
-          "Neu: Eislöcher – wer hineinrutscht, fällt ins Wasser (Platsch), der Zug zählt nicht",
-          "Neu: rissiges Eis – hält einmal und bricht dann zum Loch",
-          "Beide Elemente werden beim ersten Mal kurz erklärt; die Vorschau zeigt, wo ein Pinguin ins Wasser fallen würde"
+          "Tutorial: die wischende Hand ragt beim Pinguin am rechten Rand nicht mehr über den Bildschirm hinaus",
+          "Neu: Tagesrätsel – jeden Tag ein neues Rätsel, für alle gleich (öffnet nach Level 12)",
+          "Das Thema wechselt mit dem Wochentag: Teamwork, Schneehaufen, sonntags die grosse Scholle",
+          "Serie: Wer an Tagen in Folge löst, sieht «erledigt · Serie n» auf der Karte",
+          "Flüssiger: Pinguine, Iglus und Schneehaufen werden jetzt als fertige Bilder gezeichnet – gleiches Aussehen, weniger Ruckeln beim Rutschen",
+          "Einstellungen: Die Feedback-Lasche am Rand verdeckt «Anleitung ansehen» nicht mehr (dort gibt es den Knopf «Feedback senden»)",
+          "Anleitung: Eine Hand wischt jetzt vor, in welche Richtung du den Pinguin schicken sollst"
         ],
         "en": [
-          "Chapter 5 «Thin Ice»: 12 new levels",
-          "New: ice holes – slide in and you fall into the water (splash), the move does not count",
-          "New: cracked ice – holds once, then breaks into a hole",
-          "Both are explained the first time; the preview shows where a penguin would fall in"
+          "Tutorial: the swiping hand no longer sticks out past the right screen edge when the penguin is in the right column",
+          "New: daily puzzle – a new puzzle every day, the same for everyone (opens after level 12)",
+          "The theme changes with the weekday: teamwork, snow piles, the big floe on Sundays",
+          "Streak: solve on days in a row and the map shows «done · streak n»",
+          "Smoother: penguins, igloos and snow piles are now drawn as ready-made images – same look, less stutter while sliding",
+          "Settings: the feedback tab on the edge no longer covers «Show the tutorial» (use the «Send feedback» button there)",
+          "Tutorial: a hand now shows the swipe and its direction for each move"
         ]
       },
       "test_task": {
-        "de": "Spiele Level 49 und 55: Ist klar, was Eisloch und rissiges Eis tun? Wische einmal absichtlich ins Wasser.",
-        "en": "Play levels 49 and 55: is it clear what ice holes and cracked ice do? Swipe into the water once on purpose."
+        "de": "Einstellungen › «Anleitung ansehen»: Ist sofort klar, wohin du wischen sollst?",
+        "en": "Settings › «Show tutorial»: is it clear right away which way to swipe?"
       },
       "known_issues": {
         "de": [],
@@ -469,18 +475,18 @@
       "media": {
         "poster": "media/igloo_glide/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.7/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.7/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.7/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.7/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.7/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.7/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.7/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.7/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.7/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.7/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.8/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.8/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.8/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.8/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.8/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.8/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.8/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.8/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.8/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.8/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.7/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.8/trailer.ogv"
       }
     },
     {

@@ -3,6 +3,32 @@
   "id": "slice_simmer",
   "changelog": [
     {
+      "version": "0.1.7",
+      "date": "2026-12-09",
+      "de": [
+        "Neu: Trinkgeld! Nach jedem Sieg geben die Gäste Trinkgeld – je mehr Sterne, desto mehr. Nochmal spielen ohne neue Sterne bringt ein kleines Trinkgeld (2× pro Level).",
+        "Neuer Reiter «Einrichten»: Mit dem Trinkgeld richtest du dein Restaurant ein – Wände, Licht, Deko, Herd und Tische in je 4 Stufen.",
+        "Was du kaufst, siehst du im Gastraum und hinter dem Gemüse an der Küchenwand. Rein zum Anschauen, das Spiel wird dadurch nicht leichter.",
+        "Hast du schon Sterne gesammelt, wartet dein Trinkgeld bereits auf dich.",
+        "Das Konfetti beim Sieg fällt jetzt hinter der Sieg-Karte durch: «Alle satt!», Sterne und Knöpfe bleiben frei.",
+        "Die Sprechblasen im Tutorial und bei neuen Zutaten sind nicht mehr unnötig hoch.",
+        "Anleitung: Die Hand zeigt jetzt das Wischen – sie zieht quer durch die Karotte bzw. in einem Strich durch Karotte und Tomate (Kombo), mit heller Spur.",
+        "Auch die Einführungen von Doppel-Gemüse und Gewürz-Glas zeigen die Wisch-Bewegung statt eines Tippens.",
+        "Trailer: Im Spielabschnitt wird mehr geschnitten, jeder Schnitt ist ein echter Wisch (sichtbar als Finger)."
+      ],
+      "en": [
+        "New: tips! After every win the guests leave a tip – more stars, more tips. A replay without new stars gives a small tip (twice per level).",
+        "New tab «Furnish»: spend your tips on the restaurant – walls, lights, decoration, stove and tables, 4 steps each.",
+        "What you buy shows in the dining room and on the kitchen wall behind the vegetables. Just for looks, the game does not get easier.",
+        "Already have stars? Your tips are waiting for you.",
+        "The win confetti now falls behind the win card: «All served!», stars and buttons stay clear.",
+        "The speech bubbles in the tutorial and for new ingredients are no longer needlessly tall.",
+        "Tutorial: the hand now shows the swipe – it slides across the carrot, or in one stroke through carrot and tomato (combo), with a light trail.",
+        "The intros of double veggies and the spice jar show the swipe too instead of a tap.",
+        "Trailer: more cutting during play, every cut is a real swipe (shown as a finger)."
+      ]
+    },
+    {
       "version": "0.1.6",
       "date": "2026-12-08",
       "de": [
@@ -26,14 +52,12 @@
   "roadmap": {
     "de": [
       "Sonderwünsche der Gäste",
-      "Tagesmenü: gleiche Bestellung für alle",
-      "Restaurant einrichten mit Trinkgeld"
+      "Tagesmenü: gleiche Bestellung für alle"
     ],
     "en": [
       "Special guest orders",
-      "Daily menu: same order for everyone",
-      "Decorate your restaurant with tips"
+      "Daily menu: same order for everyone"
     ]
   },
-  "updated": "2026-12-08T22:30:09Z"
+  "updated": "2026-12-09T17:40:29Z"
 }

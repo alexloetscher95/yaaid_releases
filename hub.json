@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-09T17:34:18Z",
+  "updated": "2026-12-09T17:40:29Z",
   "games": [
     {
       "id": "hub",
@@ -594,55 +594,61 @@
       "feedback_key": "ss-8d41b7e2c9",
       "android": {
         "package": "com.yaaidgames.slice_simmer",
-        "version_name": "0.1.6",
-        "version_code": 6,
+        "version_name": "0.1.7",
+        "version_code": 7,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/slice_simmer.apk",
-        "apk_sha256": "fb102f9cf90da59f9949649fa51d64899cf0dce6927c285c4126bfae26866cd2",
-        "apk_size": 30825689
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.7/slice_simmer.apk",
+        "apk_sha256": "c9eda73a34290dc3903a90d48b295732468691a1ef81deb22d52e5a8a1c95b48",
+        "apk_size": 31010387
       },
       "ios": {
         "bundle": "com.yaaidgames.slicesimmer",
         "url_scheme": "yaaid-slicesimmer"
       },
-      "released": "2026-12-08",
+      "released": "2026-12-09",
       "media": {
         "poster": "media/slice_simmer/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.7/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.7/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.7/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.7/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.7/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.7/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.7/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.7/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.7/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.7/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.6/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.7/trailer.ogv"
       },
       "whats_new": {
         "de": [
-          "Neues Restaurant 5 «Gewürzbasar» mit 12 Leveln (49–60).",
-          "Neu: Doppel-Gemüse – zwei gleiche, mit Garn zusammengebunden. Der erste Wisch schneidet nur das Garn, danach zählt jedes der zwei Stücke einzeln.",
-          "Braucht das Rezept nur noch ein Stück, ist das zweite Stück eines Paars «zu viel» und kostet keinen Fehler.",
-          "Neu: Gewürz-Glas – schneiden füllt ein Stück auf, das im Rezept noch fehlt.",
-          "Beide werden beim ersten Mal mit einer kurzen Anleitung (Spotlight) vorgestellt, mit eigenen Tönen.",
-          "Saft-Flecken an der Wand werden gebündelt gezeichnet (schont das Handy)."
+          "Neu: Trinkgeld! Nach jedem Sieg geben die Gäste Trinkgeld – je mehr Sterne, desto mehr. Nochmal spielen ohne neue Sterne bringt ein kleines Trinkgeld (2× pro Level).",
+          "Neuer Reiter «Einrichten»: Mit dem Trinkgeld richtest du dein Restaurant ein – Wände, Licht, Deko, Herd und Tische in je 4 Stufen.",
+          "Was du kaufst, siehst du im Gastraum und hinter dem Gemüse an der Küchenwand. Rein zum Anschauen, das Spiel wird dadurch nicht leichter.",
+          "Hast du schon Sterne gesammelt, wartet dein Trinkgeld bereits auf dich.",
+          "Das Konfetti beim Sieg fällt jetzt hinter der Sieg-Karte durch: «Alle satt!», Sterne und Knöpfe bleiben frei.",
+          "Die Sprechblasen im Tutorial und bei neuen Zutaten sind nicht mehr unnötig hoch.",
+          "Anleitung: Die Hand zeigt jetzt das Wischen – sie zieht quer durch die Karotte bzw. in einem Strich durch Karotte und Tomate (Kombo), mit heller Spur.",
+          "Auch die Einführungen von Doppel-Gemüse und Gewürz-Glas zeigen die Wisch-Bewegung statt eines Tippens.",
+          "Trailer: Im Spielabschnitt wird mehr geschnitten, jeder Schnitt ist ein echter Wisch (sichtbar als Finger)."
         ],
         "en": [
-          "New restaurant 5 «Spice Bazaar» with 12 levels (49–60).",
-          "New: double veggies – two of a kind tied with string. Your first swipe only cuts the string, then each of the two pieces counts on its own.",
-          "If the recipe needs only one more, the second piece of a pair is «extra» and costs no mistake.",
-          "New: spice jar – cut it and it fills in a piece the recipe still needs.",
-          "Both are introduced with a short spotlight guide the first time, with their own sounds.",
-          "Juice stains on the wall are drawn in one batch (easier on the phone)."
+          "New: tips! After every win the guests leave a tip – more stars, more tips. A replay without new stars gives a small tip (twice per level).",
+          "New tab «Furnish»: spend your tips on the restaurant – walls, lights, decoration, stove and tables, 4 steps each.",
+          "What you buy shows in the dining room and on the kitchen wall behind the vegetables. Just for looks, the game does not get easier.",
+          "Already have stars? Your tips are waiting for you.",
+          "The win confetti now falls behind the win card: «All served!», stars and buttons stay clear.",
+          "The speech bubbles in the tutorial and for new ingredients are no longer needlessly tall.",
+          "Tutorial: the hand now shows the swipe – it slides across the carrot, or in one stroke through carrot and tomato (combo), with a light trail.",
+          "The intros of double veggies and the spice jar show the swipe too instead of a tap.",
+          "Trailer: more cutting during play, every cut is a real swipe (shown as a finger)."
         ]
       },
       "test_task": {
-        "de": "Spiele Level 49 und 52: Verstehst du ohne Nachlesen, warum der erste Schnitt beim Doppel-Gemüse nichts zählt und was das Gewürz-Glas macht?",
-        "en": "Play levels 49 and 52: without reading up, do you understand why the first cut of a double veggie counts nothing, and what the spice jar does?"
+        "de": "Einstellungen › «Anleitung ansehen»: Verstehst du ohne Text, dass man wischen (nicht tippen) muss?",
+        "en": "Settings › «Show the tutorial»: without reading, can you tell you have to swipe (not tap)?"
       }
     },
     {

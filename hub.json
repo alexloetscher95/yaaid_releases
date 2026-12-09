@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-09T17:51:14Z",
+  "updated": "2026-12-09T17:54:42Z",
   "games": [
     {
       "id": "hub",
@@ -11,23 +11,23 @@
       },
       "android": {
         "package": "com.yaaidgames.hub",
-        "version_name": "0.2.6",
-        "version_code": 6,
+        "version_name": "0.2.7",
+        "version_code": 7,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.6/hub.apk",
-        "apk_sha256": "f9a651fcc96497c25004b5947249b3a7ea1383b2f5ead98940a4c4db1edaf42c",
-        "apk_size": 30221619
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.7/hub.apk",
+        "apk_sha256": "d16ace4aaeb0a196d135f965f6e8fbefbd4e7fec2aa4fef36a3bbe54ba115fc1",
+        "apk_size": 30225714
       },
-      "released": "2026-12-08",
+      "released": "2026-12-09",
       "media": {
         "poster": "media/hub/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.6/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.6/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.6/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.6/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.6/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.6/shot_06.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.7/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.7/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.7/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.7/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.7/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.7/shot_06.jpg"
         ]
       },
       "description": {
@@ -40,19 +40,19 @@
       },
       "whats_new": {
         "de": [
-          "Detailseite: «Als Nächstes geplant» und Versionsverlauf",
-          "Knopf «Alle installieren / aktualisieren»",
-          "Feedback zum Hub über die lila Lasche am Rand"
+          "Liste passt wieder auf den Bildschirm: der Knopf «Alle installieren / aktualisieren» schiebt Karten und Knöpfe nicht mehr über den rechten Rand",
+          "Aufzählungen auf der Detailseite: zweite Zeile sauber eingerückt",
+          "Update im Spiel: Lade-Leiste schmaler und ganz oben, Hinweis «Neue Version bereit» mit abgedunkeltem Hintergrund (Tippen daneben = Später)"
         ],
         "en": [
-          "Detail page: «Coming next» and version history",
-          "«Install / update all» button",
-          "Feedback about the Hub via the purple tab on the edge"
+          "The list fits the screen again: the «Install / update all» button no longer pushes cards and buttons past the right edge",
+          "Bullet lists on the detail page: wrapped lines are indented properly",
+          "In-game update: slimmer download bar at the very top, «New version ready» sheet with a dimmed backdrop (tap outside = Later)"
         ]
       },
       "test_task": {
-        "de": "Tippe «Alle installieren / aktualisieren» und geh alle Installationen durch. Öffne ein Spiel: siehst du Roadmap und Versionsverlauf?",
-        "en": "Tap «Install / update all» and go through every install. Open a game: do you see the roadmap and version history?"
+        "de": "Öffne die Liste und tippe «Alle installieren / aktualisieren»: Passen alle Karten und Knöpfe auf den Bildschirm? Öffne danach ein Spiel und lies die Neuigkeiten.",
+        "en": "Open the list and tap «Install / update all»: do all cards and buttons fit on the screen? Then open a game and read what's new."
       }
     },
     {

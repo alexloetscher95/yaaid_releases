@@ -3,6 +3,20 @@
   "id": "hub",
   "changelog": [
     {
+      "version": "0.2.7",
+      "date": "2026-12-09",
+      "de": [
+        "Liste passt wieder auf den Bildschirm: der Knopf «Alle installieren / aktualisieren» schiebt Karten und Knöpfe nicht mehr über den rechten Rand",
+        "Aufzählungen auf der Detailseite: zweite Zeile sauber eingerückt",
+        "Update im Spiel: Lade-Leiste schmaler und ganz oben, Hinweis «Neue Version bereit» mit abgedunkeltem Hintergrund (Tippen daneben = Später)"
+      ],
+      "en": [
+        "The list fits the screen again: the «Install / update all» button no longer pushes cards and buttons past the right edge",
+        "Bullet lists on the detail page: wrapped lines are indented properly",
+        "In-game update: slimmer download bar at the very top, «New version ready» sheet with a dimmed backdrop (tap outside = Later)"
+      ]
+    },
+    {
       "version": "0.2.6",
       "date": "2026-12-08",
       "de": [
@@ -25,5 +39,5 @@
       "Longer trailers for Igloo Glide and Lighthouse Logic"
     ]
   },
-  "updated": "2026-12-08T22:37:55Z"
+  "updated": "2026-12-09T17:54:42Z"
 }

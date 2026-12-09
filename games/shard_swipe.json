@@ -3,6 +3,28 @@
   "id": "shard_swipe",
   "changelog": [
     {
+      "version": "0.1.8",
+      "date": "2026-12-09",
+      "de": [
+        "Neu: Klingen! Mit deinen Sternen öffnen sich 7 neue Wisch-Spuren: Komet, Frost, Glut, Zwilling, Sternenstaub, Prisma und Blitz.",
+        "Unten in der Navigation gibt es dafür den Reiter «Klingen» mit einer Vorschau jeder Klinge. Die Kettenfarbe leuchtet auf jeder Klinge mit.",
+        "In der Zeitlupe beim ×4 klingt die Musik kurz gedämpft, wie unter Wasser, und wird danach wieder klar.",
+        "Konfetti und Kristallsplitter fliegen jetzt hinter der Ergebnis-Karte: Punkte, Sterne und Knöpfe bleiben gut lesbar.",
+        "Die Willkommensblase im Tutorial ist nicht mehr unnötig hoch.",
+        "Im Tutorial zeigt jetzt eine Hand, wie man quer durch den Kristall wischt.",
+        "Im Trailer im Yaaid Hub sieht man bei jedem Schnitt den Finger wischen."
+      ],
+      "en": [
+        "New: blades! Your stars open 7 new swipe trails: Comet, Frost, Ember, Twin, Stardust, Prism and Lightning.",
+        "The new Blades tab at the bottom shows a preview of each blade. The chain colour glows on every blade.",
+        "During the ×4 slow motion the music is briefly muffled, as if under water, then clears up again.",
+        "Confetti and crystal shards now fly behind the result card: score, stars and buttons stay easy to read.",
+        "The tutorial welcome bubble is no longer needlessly tall.",
+        "In the tutorial a hand now shows how to swipe across the crystal.",
+        "In the Yaaid Hub trailer you can see the finger swipe for every cut."
+      ]
+    },
+    {
       "version": "0.1.7",
       "date": "2026-12-08",
       "de": [
@@ -27,5 +49,5 @@
       "Polish for speed and swipe feel"
     ]
   },
-  "updated": "2026-12-08T22:25:14Z"
+  "updated": "2026-12-09T17:34:18Z"
 }

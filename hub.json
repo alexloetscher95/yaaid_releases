@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-09T17:28:06Z",
+  "updated": "2026-12-09T17:34:18Z",
   "games": [
     {
       "id": "hub",
@@ -515,47 +515,57 @@
       "feedback_key": "ss-0a03518432",
       "android": {
         "package": "com.yaaidgames.shard_swipe",
-        "version_name": "0.1.7",
-        "version_code": 7,
+        "version_name": "0.1.8",
+        "version_code": 8,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shard_swipe.apk",
-        "apk_sha256": "f037460f171c06f2e08a7b9f891c8a27ffef1fea7d64e9796f547462b8ec74a7",
-        "apk_size": 30831541
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shard_swipe.apk",
+        "apk_sha256": "54916f448e4e21ab3613455099452730f96cb31ed894d76977014b22d82870c3",
+        "apk_size": 30873417
       },
       "ios": {
         "bundle": "com.yaaidgames.shardswipe",
         "url_scheme": "yaaid-shardswipe"
       },
-      "released": "2026-12-08",
+      "released": "2026-12-09",
       "media": {
         "poster": "media/shard_swipe/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.7/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/trailer.ogv"
       },
       "whats_new": {
         "de": [
-          "Neu: Tagesrätsel! Oben auf der Karte wartet jeden Tag ein neues Level, für alle auf deiner Stufe gleich. Es nutzt nur, was du in der Kampagne schon kennst (Spezialkristalle erst ab Kapitel 5).",
-          "Dein Bestwert des Tages wird gespeichert, und mit mindestens einem Stern pro Tag wächst deine Serie. Der Knopf zeigt «heute neu» oder «erledigt · Serie n»."
+          "Neu: Klingen! Mit deinen Sternen öffnen sich 7 neue Wisch-Spuren: Komet, Frost, Glut, Zwilling, Sternenstaub, Prisma und Blitz.",
+          "Unten in der Navigation gibt es dafür den Reiter «Klingen» mit einer Vorschau jeder Klinge. Die Kettenfarbe leuchtet auf jeder Klinge mit.",
+          "In der Zeitlupe beim ×4 klingt die Musik kurz gedämpft, wie unter Wasser, und wird danach wieder klar.",
+          "Konfetti und Kristallsplitter fliegen jetzt hinter der Ergebnis-Karte: Punkte, Sterne und Knöpfe bleiben gut lesbar.",
+          "Die Willkommensblase im Tutorial ist nicht mehr unnötig hoch.",
+          "Im Tutorial zeigt jetzt eine Hand, wie man quer durch den Kristall wischt.",
+          "Im Trailer im Yaaid Hub sieht man bei jedem Schnitt den Finger wischen."
         ],
         "en": [
-          "New: Daily! At the top of the map a new level waits every day, the same for everyone at your stage. It only uses what you already know from the campaign (special crystals from chapter 5 on).",
-          "Your best score of the day is saved, and one star a day grows your streak. The button shows «new today» or «done · streak n»."
+          "New: blades! Your stars open 7 new swipe trails: Comet, Frost, Ember, Twin, Stardust, Prism and Lightning.",
+          "The new Blades tab at the bottom shows a preview of each blade. The chain colour glows on every blade.",
+          "During the ×4 slow motion the music is briefly muffled, as if under water, then clears up again.",
+          "Confetti and crystal shards now fly behind the result card: score, stars and buttons stay easy to read.",
+          "The tutorial welcome bubble is no longer needlessly tall.",
+          "In the tutorial a hand now shows how to swipe across the crystal.",
+          "In the Yaaid Hub trailer you can see the finger swipe for every cut."
         ]
       },
       "test_task": {
-        "de": "Spiele das Tagesrätsel: Ist es fair und macht es Lust auf morgen? Spiel es nochmal und prüfe, ob der Tagesbestwert stimmt.",
-        "en": "Play the daily: does it feel fair and make you want to come back tomorrow? Play it again and check the best score of the day."
+        "de": "Einstellungen › «Anleitung ansehen»: Versteht man durch die Hand sofort, wie man schneidet?",
+        "en": "Settings › «Show the tutorial»: does the hand make it clear right away how to cut?"
       }
     },
     {

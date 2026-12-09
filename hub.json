@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-09T16:59:07Z",
+  "updated": "2026-12-09T17:12:02Z",
   "games": [
     {
       "id": "hub",
@@ -407,58 +407,60 @@
       },
       "android": {
         "package": "com.yaaidgames.hearthwood",
-        "version_name": "0.2.17",
-        "version_code": 17,
+        "version_name": "0.2.18",
+        "version_code": 18,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/hearthwood.apk",
-        "apk_sha256": "4e16f65e2e3b52fbb59135ba42c9033837a19ad961131a3bea4eeb6972b66421",
-        "apk_size": 32188668
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/hearthwood.apk",
+        "apk_sha256": "5b4f374ffcbe07011e0dee7239db5a908712e7149cd0484625f05233a95b691f",
+        "apk_size": 32265304
       },
       "ios": {
         "bundle": "com.yaaidgames.hearthwood",
         "url_scheme": "yaaid-hearthwood"
       },
-      "released": "2026-12-08",
+      "released": "2026-12-09",
       "media": {
         "poster": "media/hearthwood/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.17/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/trailer.ogv"
       },
       "feedback_key": "hw-4b8d20c6e1",
       "whats_new": {
         "de": [
-          "Mondsee wächst: Fischersteg mit dem Mini-Spiel «Angeln» und Perlenbucht mit «Perlen tauchen»",
-          "Laterne 2 braucht jetzt auch Fisch: Bau zuerst den Fischersteg",
-          "Neues ab Stufe 3, 5 und 8 in allen drei Mondsee-Spielen",
-          "Glühwürmchen-Hain (länger offline sammeln) und das Finale am Mondsee: den Seegeist wecken",
-          "Eigene Musik am Mondsee",
-          "«Willkommen zurück» und die Belohnung nach einem Mini-Spiel zeigen die Rohstoffe untereinander (mit Namen) statt nebeneinander; das Fenster ragt nicht mehr über den rechten Bildschirmrand",
-          "Alle Fenster bleiben ganz auf dem Bildschirm: wird ihr Inhalt zu gross, werden sie etwas verkleinert"
+          "Erste Runde «Angeln»: die Erklärung steht jetzt oben, die Spannungsleiste und die Pose bleiben sichtbar",
+          "«Steine klopfen» bereitet seine Bilder beim Öffnen vor: kein kurzes Stocken mehr kurz nach dem ersten Start (bitte beobachten)",
+          "Karte: die Rohstoffzahlen werden sparsamer aktualisiert, das schont den Akku",
+          "Mehrere «Ziel erreicht»-Meldungen auf einmal stehen jetzt sauber untereinander statt sich zu überdecken, und die Karte scheint nicht mehr durch.",
+          "Ortsschilder am Kartenrand werden nicht mehr abgeschnitten.",
+          "Zahlen: Lager-Werte ohne Kommastelle, und im Deutschen steht ein Komma statt eines Punkts (13,2 /Min., 18,4k).",
+          "Angeln und Perlen tauchen klingen jetzt nach See: Platschen beim Biss, die Rolle klickt beim Einholen, die Schnur knarrt kurz vor dem Reissen, Muscheln klappern, Perlen klingen hell, Luftblasen beim Tauchen",
+          "Erste Runde «Gold waschen», «Schilf schneiden» und «Angeln»: eine Hand zeigt die Fingerbewegung (Pfanne ziehen, durch das Schilf wischen, gedrückt halten). Spiele, die man nur antippt, bleiben ohne Hand"
         ],
         "en": [
-          "Moon Lake grows: Fishing Pier with the mini-game «Fishing» and Pearl Bay with «Pearl diving»",
-          "Lantern 2 now also needs fish: build the Fishing Pier first",
-          "New surprises in all three Moon Lake games from level 3, 5 and 8",
-          "Firefly Grove (longer offline collecting) and the Moon Lake finale: wake the lake spirit",
-          "Moon Lake music",
-          "«Welcome back» and the reward after a mini-game list the resources one below the other (with names) instead of side by side; the window no longer sticks out past the right screen edge",
-          "Every window stays fully on screen: if its content gets too big, it is scaled down a little"
+          "First round of «Fishing»: the explanation now sits at the top, the tension bar and the float stay visible",
+          "«Knock stones» prepares its pictures when it opens: no short stutter shortly after the first start (please keep an eye on it)",
+          "Map: the resource numbers update more sparingly, which saves battery",
+          "Several «Goal reached» notes at once now stack neatly instead of overlapping, and the map no longer shows through them.",
+          "Place labels at the edge of the map are no longer cut off.",
+          "Numbers: storage values are whole numbers now.",
+          "Fishing and pearl diving now sound like the lake: a splash on the bite, the reel clicks while you reel in, the line creaks just before it snaps, shells clack, pearls chime, bubbles while diving",
+          "First round of «Pan for gold», «Cut reed» and «Fishing»: a hand shows the finger move (drag the pan, swipe through the reed, press and hold). Tap-only games show no hand"
         ]
       },
       "test_task": {
-        "de": "Bau am Mondsee den Fischersteg und spiel «Angeln» und «Perlen tauchen»: Ist klar, was zu tun ist, und macht es Spass? Passt das «Willkommen zurück»-Fenster nach einer Pause ganz auf den Bildschirm?",
-        "en": "Build the Fishing Pier at Moon Lake and play «Fishing» and «Pearl diving»: is it clear what to do, and is it fun? After a break, does the «Welcome back» window fit fully on the screen?"
+        "de": "Einstellungen › Fortschritt löschen, dann die erste Runde «Gold waschen» starten: Verstehst du dank der Hand sofort, dass du die Pfanne ziehst?",
+        "en": "Settings › reset progress, then start the first round of «Pan for gold»: does the hand make it clear right away that you drag the pan?"
       }
     },
     {

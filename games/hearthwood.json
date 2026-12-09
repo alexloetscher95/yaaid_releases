@@ -3,6 +3,30 @@
   "id": "hearthwood",
   "changelog": [
     {
+      "version": "0.2.18",
+      "date": "2026-12-09",
+      "de": [
+        "Erste Runde «Angeln»: die Erklärung steht jetzt oben, die Spannungsleiste und die Pose bleiben sichtbar",
+        "«Steine klopfen» bereitet seine Bilder beim Öffnen vor: kein kurzes Stocken mehr kurz nach dem ersten Start (bitte beobachten)",
+        "Karte: die Rohstoffzahlen werden sparsamer aktualisiert, das schont den Akku",
+        "Mehrere «Ziel erreicht»-Meldungen auf einmal stehen jetzt sauber untereinander statt sich zu überdecken, und die Karte scheint nicht mehr durch.",
+        "Ortsschilder am Kartenrand werden nicht mehr abgeschnitten.",
+        "Zahlen: Lager-Werte ohne Kommastelle, und im Deutschen steht ein Komma statt eines Punkts (13,2 /Min., 18,4k).",
+        "Angeln und Perlen tauchen klingen jetzt nach See: Platschen beim Biss, die Rolle klickt beim Einholen, die Schnur knarrt kurz vor dem Reissen, Muscheln klappern, Perlen klingen hell, Luftblasen beim Tauchen",
+        "Erste Runde «Gold waschen», «Schilf schneiden» und «Angeln»: eine Hand zeigt die Fingerbewegung (Pfanne ziehen, durch das Schilf wischen, gedrückt halten). Spiele, die man nur antippt, bleiben ohne Hand"
+      ],
+      "en": [
+        "First round of «Fishing»: the explanation now sits at the top, the tension bar and the float stay visible",
+        "«Knock stones» prepares its pictures when it opens: no short stutter shortly after the first start (please keep an eye on it)",
+        "Map: the resource numbers update more sparingly, which saves battery",
+        "Several «Goal reached» notes at once now stack neatly instead of overlapping, and the map no longer shows through them.",
+        "Place labels at the edge of the map are no longer cut off.",
+        "Numbers: storage values are whole numbers now.",
+        "Fishing and pearl diving now sound like the lake: a splash on the bite, the reel clicks while you reel in, the line creaks just before it snaps, shells clack, pearls chime, bubbles while diving",
+        "First round of «Pan for gold», «Cut reed» and «Fishing»: a hand shows the finger move (drag the pan, swipe through the reed, press and hold). Tap-only games show no hand"
+      ]
+    },
+    {
       "version": "0.2.17",
       "date": "2026-12-08",
       "de": [
@@ -28,14 +52,12 @@
   "roadmap": {
     "de": [
       "Mondsee: Angeln und Perlentauchen",
-      "Eigene Töne fürs Angeln und Tauchen",
       "Neue Regionen: Wüste, Berge, Küste"
     ],
     "en": [
       "Moon Lake: fishing and pearl diving",
-      "Own sounds for fishing and diving",
       "New regions: desert, mountains, coast"
     ]
   },
-  "updated": "2026-12-08T22:16:23Z"
+  "updated": "2026-12-09T17:12:02Z"
 }

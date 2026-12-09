@@ -3,6 +3,26 @@
   "id": "lighthouse_logic",
   "changelog": [
     {
+      "version": "0.1.5",
+      "date": "2026-12-09",
+      "de": [
+        "Tagesrätsel öffnet ohne Ruckler: es wird im Hintergrund vorbereitet, sobald die Karte offen ist",
+        "Flüssigeres Spielen in den neuen Buchten: der Hafen wird mit weniger als halb so vielen Zeichenschritten gemalt, der pulsierende Hinweis-Ring zeichnet den Hafen nicht mehr jedes Bild neu",
+        "Kalender der Tagesrätsel: Der Knopf «Tagesrätsel» zeigt jetzt den Monat mit allen gelösten Tagen und Sternen, deine Serie und deinen Rekord",
+        "Verpasst? Tage der letzten Woche lassen sich nachholen (zählen aber nicht für die Serie)",
+        "Am Wochenende ist das Tagesrätsel grösser (8×8)",
+        "Hub-Trailer ruhiger: zwischen den Zügen bleibt Zeit, damit man dem Licht folgen kann; Fingertipps sind als dezente Punkte sichtbar"
+      ],
+      "en": [
+        "Daily puzzle opens without a stutter: it is prepared in the background as soon as the map is open",
+        "Smoother play in the new bays: the harbour is drawn with less than half the draw steps, and the pulsing hint ring no longer redraws the whole harbour every frame",
+        "Daily puzzle calendar: the «Daily» button now shows the month with every solved day and its stars, your streak and your best streak",
+        "Missed one? Days of the last week can be caught up (they do not count for the streak)",
+        "On weekends the daily puzzle is bigger (8×8)",
+        "Calmer hub trailer: time between moves so you can follow the light; taps show as subtle dots"
+      ]
+    },
+    {
       "version": "0.1.4",
       "date": "2026-12-07",
       "de": [
@@ -23,5 +43,5 @@
       "More levels with the new elements"
     ]
   },
-  "updated": "2026-12-07T22:08:09Z"
+  "updated": "2026-12-09T17:45:51Z"
 }

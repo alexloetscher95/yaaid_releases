@@ -3,6 +3,24 @@
   "id": "hilltop_hamlet",
   "changelog": [
     {
+      "version": "0.7.31",
+      "date": "2026-12-09",
+      "de": [
+        "Einstellungen: Schalter zeigen auf Deutsch AN / AUS statt ON / OFF",
+        "Neuer Helfer in den Frostgipfeln: Beim Westlager sitzt ein Silberschürfer im Käfig. Besiegst du das Lager und gehst zu ihm, schürft er Silber rund um die Gipfelwacht – auch offline zu einem Viertel. Laufen und Sammeln lassen sich im Lager ausbauen.",
+        "Neues Ziel «Befreie den gefangenen Silberschürfer» nach Spitzhacke 5; laufende Spielstände machen dort weiter, wo sie waren.",
+        "Tutorial: Beim Laufen zeigt eine Hand, wie man den Daumen in die Joystick-Zone legt und Richtung Ziel schiebt; der Geister-Joystick folgt ihr",
+        "Yaaid-Hub-Trailer: Laufen per Joystick und Tipps auf Bauen, Schmieden, Ziel abholen und Reisen sind echte Eingaben; der Trailer zeigt die Finger dazu und lässt nach jedem Tipp kurz Zeit zum Mitschauen."
+      ],
+      "en": [
+        "Settings: German toggles say AN / AUS instead of ON / OFF",
+        "New helper in Frostpeaks: a silver miner sits in a cage at the west camp. Beat the camp and walk up to him, and he mines silver around the summit lookout – also at a quarter while you are away. Walk and work can be upgraded at the storehouse.",
+        "New goal \"Free the captive silver miner\" after pickaxe 5; saved games carry on where they were.",
+        "Tutorial: while walking, a hand shows how to put your thumb in the joystick zone and push towards the goal; the ghost joystick follows it",
+        "Yaaid Hub trailer: walking with the joystick and taps on build, forge, claim goal and travel are real input; the trailer shows the finger for each and pauses briefly after every tap so viewers can follow."
+      ]
+    },
+    {
       "version": "0.7.30",
       "date": "2026-12-08",
       "de": [
@@ -28,14 +46,12 @@
   "roadmap": {
     "de": [
       "Frostgipfel im Feinschliff: Balance und Gefühl am Handy nach Tester-Feedback",
-      "Weitere Helfer: ein befreiter Bewohner, der Silber oder Frostholz sammelt",
       "Ruckler beim Laufen auf echten Geräten messen und beheben"
     ],
     "en": [
       "Polishing Frostpeaks: balance and feel on the phone after tester feedback",
-      "More helpers: a freed villager who gathers silver or frost wood",
       "Measure and fix stutters while walking on real devices"
     ]
   },
-  "updated": "2026-12-08T22:04:52Z"
+  "updated": "2026-12-09T16:59:07Z"
 }

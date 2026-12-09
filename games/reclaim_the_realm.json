@@ -3,6 +3,38 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.32",
+      "date": "2026-12-09",
+      "de": [
+        "Neu im Menü: der Kodex. Ein Sammelbuch mit vier Reitern: Gegner, Gegenstände, Geheimnisse und Orte.",
+        "Gegner und Gegenstände bleiben dunkle Silhouetten, bis du ihnen begegnest bzw. sie findest; Gegner zeigen, wie oft du sie besiegt hast.",
+        "Geheimnisse zählt je Gebiet Truhen, Schreine, Runen-Ruine und Risse, dazu die seltenen Tiere; Orte zeigt, was du betreten und befreit hast.",
+        "Jeder Reiter gibt bei 25, 50, 75 und 100 % einmal Schmiedematerial. Was du schon gesammelt hast, ist bereits eingetragen.",
+        "Gegner geben nicht mehr auf, wenn ein Sturmangriff sie weit weg trägt. Sie kämpfen weiter, solange du in Sicht bist, und heilen sich beim Heimweg nicht mehr.",
+        "Bäume, Steine und Pflanzen kannst du jetzt aus grösserem Abstand abbauen.",
+        "Auto-Modus nutzt nur noch Fähigkeiten, die dich nicht bewegen: kein automatisches Ausweichen, Blinzeln, Teleport, Salto oder Sturmangriff mehr.",
+        "Der AUTO-Knopf hat mehr Abstand zu den Fähigkeiten.",
+        "Tutorial: Beim Laufen-Schritt schiebt eine Hand den Joystick in Richtung Missionsziel, statt nur darauf zu tippen",
+        "Die Reisekarte am Wegstein ist grösser: Man kann sie seitlich wischen, die Steine sind kleiner und die Namen überlappen sich nicht mehr.",
+        "Im Bosskampf stehen Meldungen unter der Boss-Leiste, statt von ihr verdeckt zu werden.",
+        "Kein Ruckler mehr, wenn ein Gebiet befreit wird: Die Welt wird hinter dem Licht in kleinen Schritten neu gezeichnet."
+      ],
+      "en": [
+        "New in the menu: the codex. A collection book with four tabs: enemies, items, secrets and places.",
+        "Enemies and items stay dark silhouettes until you meet or find them; enemies show how often you have beaten them.",
+        "Secrets counts chests, shrines, the rune ruin and rifts per area, plus the rare animals; places shows what you have entered and freed.",
+        "Every tab gives smith material once at 25, 50, 75 and 100%. What you have already collected is filled in.",
+        "Enemies no longer give up when a charge carries them far away. They keep fighting while you are in sight and no longer heal on their way home.",
+        "You can now gather trees, rocks and plants from further away.",
+        "Auto mode only uses abilities that do not move you: no more automatic dodge, blink, teleport, back flip or charge.",
+        "The AUTO button sits further from the abilities.",
+        "Tutorial: in the walking step a hand pushes the joystick towards the mission goal instead of just tapping it",
+        "The travel map at a waystone is bigger: swipe it sideways, the stones are smaller and the names no longer overlap.",
+        "During a boss fight, messages appear below the boss bar instead of hidden behind it.",
+        "No more stutter when an area is freed: the world is redrawn behind the light in small steps."
+      ]
+    },
+    {
       "version": "0.2.31",
       "date": "2026-12-08",
       "de": [
@@ -97,11 +129,15 @@
   ],
   "roadmap": {
     "de": [
-      "Kodex: Sammelbuch aller Gegner, Gegenstände und Geheimnisse"
+      "Sternwarte im Frostdorf: zeigt Geheimnisse und Risse auf der Karte",
+      "Neue Schmied-Rezepte mit Silber",
+      "Risse, die vor dem Kodex geschlossen wurden, auch je Ort nachtragen"
     ],
     "en": [
-      "Codex: a collection book of all enemies, items and secrets"
+      "Observatory in the frost village: shows secrets and rifts on the map",
+      "New smith recipes with silver",
+      "Fill in rifts closed before the codex per place, too"
     ]
   },
-  "updated": "2026-12-08T22:48:11Z"
+  "updated": "2026-12-09T17:23:04Z"
 }

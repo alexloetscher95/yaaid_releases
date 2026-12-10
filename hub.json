@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-09T17:54:42Z",
+  "updated": "2026-12-10T16:24:23Z",
   "games": [
     {
       "id": "hub",
@@ -141,49 +141,56 @@
       },
       "android": {
         "package": "com.yaaidgames.paint_splash",
-        "version_name": "0.2.17",
-        "version_code": 17,
+        "version_name": "0.2.18",
+        "version_code": 18,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/paint_splash.apk",
-        "apk_sha256": "7ca9e3bf41a54791260849a9f4ce53479a00988d25072b554edcc58bcbf54c43",
-        "apk_size": 30413837
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/paint_splash.apk",
+        "apk_sha256": "2d239f959f352e080f7df5d8c9a228bc19dad96ac07ff1be6bd4b671ff6dd76c",
+        "apk_size": 30443275
       },
       "ios": {
         "bundle": "com.yaaidgames.paintsplash",
         "url_scheme": "yaaid-paintsplash"
       },
-      "released": "2026-12-08",
+      "released": "2026-12-10",
       "media": {
         "poster": "media/paint_splash/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.17/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/trailer.ogv"
       },
       "feedback_key": "ps-91a6f3d07b",
       "whats_new": {
         "de": [
-          "Spielfeld im Mosaik-Look: gemalte Felder sind erhabene, glänzende Steine, offene Felder liegen vertieft, dazwischen dunkle Fugen. So sieht man jedes einzelne Pixel.",
-          "Ist das Bild fertig, verschmilzt das Mosaik mit dem Glanz-Streifen zum flachen Pixelbild."
+          "Die Bahn läuft jetzt gegen den Uhrzeigersinn: Start links unten, dann nach rechts, hoch, nach links und runter ins Ziel über dem Start.",
+          "Alle Level sind für die neue Richtung neu abgestimmt.",
+          "Neu: Bild des Tages. Jeden Tag ein neues Level, für alle gleich. Der Knopf oben auf der Karte zeigt «heute neu» oder «erledigt · Serie n».",
+          "Wer an mehreren Tagen hintereinander malt, baut eine Serie auf; ein ausgelassener Tag setzt sie zurück. Freigeschaltet mit Level 12.",
+          "Einstellungen öffnen ohne Ruckler: «Über» zeigt die Lizenztexte in kleinen Stücken, die Einstellungen werden nur einmal aufgebaut.",
+          "Levelstart, Neustart und «Zurück» ruckeln weniger: das Mosaikbild wird im Hintergrund vorbereitet (besonders kleine Bilder wie das eigene Level).",
+          "Die lila Feedback-Lasche am rechten Rand sitzt jetzt weiter oben neben dem Spielfeld und verdeckt im Level nicht mehr «BAND 0 / 5» und die Meldungszeile. Hast du sie selbst verschoben, bleibt sie, wo du sie hingezogen hast."
         ],
         "en": [
-          "Mosaic board: painted cells are raised, glossy tiles, open cells sit sunken, with dark grout in between, so every single pixel stands out.",
-          "When a picture is finished, the shine sweep melts the mosaic into the flat pixel picture."
+          "The belt now runs anticlockwise: start bottom left, then right, up, left and down to the finish above the start.",
+          "All levels are retuned for the new direction.",
+          "New: picture of the day. A new level every day, the same for everyone. The button at the top of the map shows «new today» or «done · streak n».",
+          "Paint on days in a row to build a streak; a missed day resets it. Unlocks with level 12.",
+          "Settings open without stutter: «About» shows the licence texts in small pieces, and the settings are built only once.",
+          "Starting a level, restarting and «Undo» stutter less: the mosaic picture is prepared in the background (especially small pictures like the custom level).",
+          "The purple feedback tab on the right edge now sits higher, next to the board, and no longer covers «BELT 0 / 5» and the message line in a level. If you moved it yourself, it stays where you dragged it."
         ]
       },
-      "test_task": {
-        "de": "Spiele ein Level fertig: Sind gemalte und offene Felder gut zu unterscheiden, und gefällt dir der Übergang zum flachen Bild am Ende?",
-        "en": "Finish a level: can you tell painted and open cells apart easily, and do you like the change to the flat picture at the end?"
-      }
+      "test_task": "Wechsle ein paar Mal zwischen Spiel, Karte und Einstellungen, öffne «Über» und starte Level neu: ruckelt etwas?"
     },
     {
       "id": "hilltop_hamlet",

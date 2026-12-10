@@ -3,6 +3,28 @@
   "id": "paint_splash",
   "changelog": [
     {
+      "version": "0.2.18",
+      "date": "2026-12-10",
+      "de": [
+        "Die Bahn läuft jetzt gegen den Uhrzeigersinn: Start links unten, dann nach rechts, hoch, nach links und runter ins Ziel über dem Start.",
+        "Alle Level sind für die neue Richtung neu abgestimmt.",
+        "Neu: Bild des Tages. Jeden Tag ein neues Level, für alle gleich. Der Knopf oben auf der Karte zeigt «heute neu» oder «erledigt · Serie n».",
+        "Wer an mehreren Tagen hintereinander malt, baut eine Serie auf; ein ausgelassener Tag setzt sie zurück. Freigeschaltet mit Level 12.",
+        "Einstellungen öffnen ohne Ruckler: «Über» zeigt die Lizenztexte in kleinen Stücken, die Einstellungen werden nur einmal aufgebaut.",
+        "Levelstart, Neustart und «Zurück» ruckeln weniger: das Mosaikbild wird im Hintergrund vorbereitet (besonders kleine Bilder wie das eigene Level).",
+        "Die lila Feedback-Lasche am rechten Rand sitzt jetzt weiter oben neben dem Spielfeld und verdeckt im Level nicht mehr «BAND 0 / 5» und die Meldungszeile. Hast du sie selbst verschoben, bleibt sie, wo du sie hingezogen hast."
+      ],
+      "en": [
+        "The belt now runs anticlockwise: start bottom left, then right, up, left and down to the finish above the start.",
+        "All levels are retuned for the new direction.",
+        "New: picture of the day. A new level every day, the same for everyone. The button at the top of the map shows «new today» or «done · streak n».",
+        "Paint on days in a row to build a streak; a missed day resets it. Unlocks with level 12.",
+        "Settings open without stutter: «About» shows the licence texts in small pieces, and the settings are built only once.",
+        "Starting a level, restarting and «Undo» stutter less: the mosaic picture is prepared in the background (especially small pictures like the custom level).",
+        "The purple feedback tab on the right edge now sits higher, next to the board, and no longer covers «BELT 0 / 5» and the message line in a level. If you moved it yourself, it stays where you dragged it."
+      ]
+    },
+    {
       "version": "0.2.17",
       "date": "2026-12-08",
       "de": [
@@ -18,14 +40,14 @@
   "roadmap": {
     "de": [
       "Hilfen, wenn ein Bild klemmt",
-      "Musik und ein Bild des Tages",
+      "Musik",
       "Grosse Boss-Bilder"
     ],
     "en": [
       "Helpers when a picture gets stuck",
-      "Music and a picture of the day",
+      "Music",
       "Big boss pictures"
     ]
   },
-  "updated": "2026-12-08T21:41:26Z"
+  "updated": "2026-12-10T16:24:23Z"
 }

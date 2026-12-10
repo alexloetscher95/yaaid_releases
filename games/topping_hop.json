@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "topping_hop",
+  "changelog": [
+    {
+      "version": "0.1.2",
+      "date": "2026-12-10",
+      "de": [
+        "Erste Version: Eine Pizza hüpft von selbst einen endlosen Turm aus Tellern hinauf. Du lenkst mit einem Finger nach links und rechts.",
+        "Ein grüner Ring zeigt, auf welchem Teller du landest.",
+        "Beläge sammeln gibt Punkte, der Reihe nach gesammelt wächst die Kombo.",
+        "Knäckebrot bricht nach einem Hüpfer, Tabletts fahren hin und her, Schneebesen schleudern dich hoch.",
+        "Sechs Figuren zum Freispielen: Pizza, Taco, Hamburger, Spaghetti, Cannelloni und Brezel.",
+        "Eigene Töne und eine fröhliche Küchenmusik.",
+        "Die Küchentheke am Start zeigt jetzt ihre Schranktüren, das Essen steht genau auf der Kante, und eine feine Linie darüber ist weg."
+      ],
+      "en": [
+        "First version: a pizza hops by itself up an endless tower of plates. You steer left and right with one finger.",
+        "A green ring shows the plate you will land on.",
+        "Toppings give points; taken one after the other they build a combo.",
+        "Crispbread breaks after one hop, trays slide left and right, whisks fling you way up.",
+        "Six figures to earn: pizza, taco, hamburger, spaghetti, cannelloni and pretzel.",
+        "Own sounds and a cheerful kitchen tune.",
+        "The kitchen counter at the start now shows its cupboard doors, the food stands right on the edge, and a fine line above it is gone."
+      ]
+    }
+  ],
+  "roadmap": {
+    "de": [
+      "Spielgefühl nach den ersten Rückmeldungen abstimmen",
+      "Mehr Figuren (Sushi, Hotdog, Donut)",
+      "Tagesturm: jeden Tag derselbe Turm für alle"
+    ],
+    "en": [
+      "Tune the feel after the first feedback",
+      "More figures (sushi, hot dog, donut)",
+      "Daily tower: the same tower for everyone each day"
+    ]
+  },
+  "updated": "2026-12-10T22:14:58Z"
+}

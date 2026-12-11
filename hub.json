@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T17:31:35Z",
+  "updated": "2026-12-11T17:36:36Z",
   "games": [
     {
       "id": "hub",
@@ -735,37 +735,36 @@
       "feedback_key": "ll-a0e9734e8f",
       "android": {
         "package": "com.yaaidgames.lighthouse_logic",
-        "version_name": "0.1.5",
-        "version_code": 5,
+        "version_name": "0.1.6",
+        "version_code": 6,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.5/lighthouse_logic.apk",
-        "apk_sha256": "4fef64a730201d061ec3ab9b063307af0c39e448e24bb5df162c9502ab809624",
-        "apk_size": 30674175
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.6/lighthouse_logic.apk",
+        "apk_sha256": "739c9e0c2a8f950410cc1a54c129f17ae6a8be07590011625ba01a2e1126404c",
+        "apk_size": 30715196
       },
-      "released": "2026-12-09",
+      "released": "2026-12-11",
       "ios": {
         "bundle": "com.yaaidgames.lighthouselogic",
         "url_scheme": "yaaid-lighthouselogic"
       },
       "whats_new": {
         "de": [
-          "Tagesrätsel öffnet ohne Ruckler: es wird im Hintergrund vorbereitet, sobald die Karte offen ist",
-          "Flüssigeres Spielen in den neuen Buchten: der Hafen wird mit weniger als halb so vielen Zeichenschritten gemalt, der pulsierende Hinweis-Ring zeichnet den Hafen nicht mehr jedes Bild neu",
-          "Kalender der Tagesrätsel: Der Knopf «Tagesrätsel» zeigt jetzt den Monat mit allen gelösten Tagen und Sternen, deine Serie und deinen Rekord",
-          "Verpasst? Tage der letzten Woche lassen sich nachholen (zählen aber nicht für die Serie)",
-          "Am Wochenende ist das Tagesrätsel grösser (8×8)",
-          "Hub-Trailer ruhiger: zwischen den Zügen bleibt Zeit, damit man dem Licht folgen kann; Fingertipps sind als dezente Punkte sichtbar"
+          "Neue Bucht 9 «Mischbucht»: 12 neue Level (97 bis 108), in denen Nebel, Sockel, Frachter und Spiegelbojen im selben Hafen zusammenkommen: erst zu zweit, am Ende alle vier",
+          "In der Mischbucht sagt die Zeile über dem Hafen, welche Elemente in diesem Hafen gelten",
+          "Neu: 3 Speicherplätze (Einstellungen » Speicherplätze). Platz 1 ist dein bisheriger Spielstand; in Platz 2 und 3 kannst du neu anfangen oder deinen Stand als Kopie ablegen.",
+          "Jeder Platz hat eigene Sterne und eigene Tagesrätsel mit Kalender und Serie. Ton, Musik und Sprache gelten für alle Plätze."
         ],
         "en": [
-          "Daily puzzle opens without a stutter: it is prepared in the background as soon as the map is open",
-          "Smoother play in the new bays: the harbour is drawn with less than half the draw steps, and the pulsing hint ring no longer redraws the whole harbour every frame",
-          "Daily puzzle calendar: the «Daily» button now shows the month with every solved day and its stars, your streak and your best streak",
-          "Missed one? Days of the last week can be caught up (they do not count for the streak)",
-          "On weekends the daily puzzle is bigger (8×8)",
-          "Calmer hub trailer: time between moves so you can follow the light; taps show as subtle dots"
+          "New bay 9 «Mixed Bay»: 12 new levels (97 to 108) where fog, plinths, cargo ships and mirror buoys meet in one harbour: two at first, all four at the end",
+          "In the Mixed Bay the line above the harbour says which elements apply in that harbour",
+          "New: 3 save slots (Settings » Save slots). Slot 1 is the game you had; in slots 2 and 3 you can start fresh or keep a copy of your game.",
+          "Each slot has its own stars and its own daily puzzles with calendar and streak. Sound, music and language apply to all slots."
         ]
       },
-      "test_task": "Tagesrätsel-Knopf antippen: Kalender ansehen, heute spielen, danach einen verpassten Tag der letzten Woche nachholen. Ist klar, was grün, blassgrün und rot umrandet heisst?",
+      "test_task": {
+        "de": "Öffne Einstellungen » Speicherplätze, starte Platz 2, spiele ein Level und wechsle zurück auf Platz 1: Ist dein alter Stand unverändert?",
+        "en": "Open Settings » Save slots, start slot 2, play a level and switch back to slot 1: is your old game unchanged?"
+      },
       "known_issues": {
         "de": [],
         "en": []
@@ -773,18 +772,18 @@
       "media": {
         "poster": "media/lighthouse_logic/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.5/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.5/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.5/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.5/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.5/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.5/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.5/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.5/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.5/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.5/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.6/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.6/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.6/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.6/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.6/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.6/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.6/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.6/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.6/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.6/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.5/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.6/trailer.ogv"
       }
     },
     {

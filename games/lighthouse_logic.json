@@ -3,6 +3,22 @@
   "id": "lighthouse_logic",
   "changelog": [
     {
+      "version": "0.1.6",
+      "date": "2026-12-11",
+      "de": [
+        "Neue Bucht 9 «Mischbucht»: 12 neue Level (97 bis 108), in denen Nebel, Sockel, Frachter und Spiegelbojen im selben Hafen zusammenkommen: erst zu zweit, am Ende alle vier",
+        "In der Mischbucht sagt die Zeile über dem Hafen, welche Elemente in diesem Hafen gelten",
+        "Neu: 3 Speicherplätze (Einstellungen » Speicherplätze). Platz 1 ist dein bisheriger Spielstand; in Platz 2 und 3 kannst du neu anfangen oder deinen Stand als Kopie ablegen.",
+        "Jeder Platz hat eigene Sterne und eigene Tagesrätsel mit Kalender und Serie. Ton, Musik und Sprache gelten für alle Plätze."
+      ],
+      "en": [
+        "New bay 9 «Mixed Bay»: 12 new levels (97 to 108) where fog, plinths, cargo ships and mirror buoys meet in one harbour: two at first, all four at the end",
+        "In the Mixed Bay the line above the harbour says which elements apply in that harbour",
+        "New: 3 save slots (Settings » Save slots). Slot 1 is the game you had; in slots 2 and 3 you can start fresh or keep a copy of your game.",
+        "Each slot has its own stars and its own daily puzzles with calendar and streak. Sound, music and language apply to all slots."
+      ]
+    },
+    {
       "version": "0.1.5",
       "date": "2026-12-09",
       "de": [
@@ -36,12 +52,12 @@
   "roadmap": {
     "de": [
       "Feinschliff an Nebel und Bojen-Spiegeln",
-      "Mehr Level mit den neuen Elementen"
+      "Neue Elemente auch im Wochenend-Tagesrätsel"
     ],
     "en": [
       "Polish for fog and buoy mirrors",
-      "More levels with the new elements"
+      "New elements in the weekend daily puzzle too"
     ]
   },
-  "updated": "2026-12-09T17:45:51Z"
+  "updated": "2026-12-11T17:36:36Z"
 }

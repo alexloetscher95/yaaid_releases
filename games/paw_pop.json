@@ -3,6 +3,56 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.23",
+      "date": "2026-12-11",
+      "de": [
+        "Bomben treffen jetzt alles auf ihren Feldern: Jede Explosion (Streifen, Bombe, Schmetterling, Kombis, Hammer, Pfoten-Party) lässt auch Ballons platzen und schmilzt Eis unter Felsen, Kisten, Ranken und Schlamm.",
+        "Regenbogen-Wolle zählt wie eine Reihe: Kisten, Felsen und Schlamm neben den eingesammelten Tieren bekommen einen Treffer, Ballons in dieser Farbe platzen.",
+        "Die Modi «Endlos» und «30 Züge» sind aus dem Menü entfernt. Das Menü zeigt jetzt nur noch das Abenteuer. Deine Bestwerte bleiben gespeichert.",
+        "40 Level mit Ballons oder Schlamm auf Eis sind neu abgestimmt (Züge und Sterne).",
+        "Neue Mechaniken werden jetzt im Level erklärt: Beim ersten Spielen eines Levels mit etwas Neuem (Eis, Kisten, Ranken, Felsen, Schlamm, Blumenwiese, Ballons, Wecker …) zeigt eine kurze geführte Lektion, was neu ist, einen Zug zum Ausprobieren und das Ziel.",
+        "Die Lektion kommt einmal je Mechanik. Unter «So geht's» » «Tutorial nochmal spielen» kannst du sie erneut ansehen.",
+        "Hauptmenü: Deine Sterne stehen jetzt oben neben den Münzen.",
+        "Pfoten-Party: Nach dem Überspringen zünden alle übrigen Spezialsteine, keiner bleibt mehr liegen.",
+        "Weniger Ruckler beim Tutorial-Start und im Missionen-Fenster (Tabs wechseln, Einlösen, Schliessen). Auch der erste Text mit «fi» oder «ffl» (z. B. «Shuffle» im englischen Tutorial) stockt nicht mehr.",
+        "Einstellungen: Schalter zeigen auf Deutsch AN / AUS statt ON / OFF",
+        "Karte: Titel «Abenteuer» wird nicht mehr abgeschnitten, die Schrift passt sich an",
+        "Adventskalender: der Hinweistext über den Türchen bleibt beim Öffnen ganz sichtbar",
+        "Sterne-Shop: Die Zahl am Knopf zeigt jetzt, wie viele Skins du neu kaufen kannst und noch nicht angeschaut hast. Im Shop zeigt jedes Tier, wie viele neue Skins es hat, neue Skins sind mit «Neu» markiert, und Skins, für die deine Sterne noch nicht reichen, sind ausgegraut.",
+        "Das Fenster vor einem Level wird nicht mehr verkleinert, die Start-Booster sind grösser.",
+        "Pfoten-Party überspringen: Nach geschafftem Level zeigt ein Knopf «Überspringen». Ein Tipp rechnet die restlichen Explosionen sofort aus und zeigt gleich das Ergebnis.",
+        "Speicherplätze: In den Einstellungen (im Hauptmenü) gibt es 3 Speicherplätze. Platz 1 ist dein bisheriges Spiel, Platz 2 und 3 sind eigene Spielstände, z. B. zum Ausprobieren.",
+        "Je Platz: Laden, den aktuellen Stand hierhin kopieren oder leeren (mit Rückfrage).",
+        "Tutorial: Die Hand zeigt den Tausch jetzt als Wisch mit heller Spur von Feld zu Feld (gleiche Hand wie in den anderen yaaid-Spielen).",
+        "Avatar-Auswahl öffnet flüssiger, auch mit vielen gekauften Skins.",
+        "Trailer im Yaaid Hub: Der Trailer zeigt jetzt bei jedem Tausch und jedem Knopf den Finger dazu.",
+        "Update im Spiel: Lade-Leiste schmaler und ganz oben, Hinweis «Neue Version bereit» mit abgedunkeltem Hintergrund (Tippen daneben = Später)"
+      ],
+      "en": [
+        "Bombs now hit everything on their cells: every blast (striped friend, bomb, butterfly, combos, hammer, paw party) also pops balloons and melts ice under rocks, crates, vines and mud.",
+        "Rainbow yarn counts like a match: crates, rocks and mud next to the collected animals take a hit, balloons of that colour pop.",
+        "The modes «Endless» and «30 Moves» are gone from the menu. The menu now shows the adventure only. Your best scores stay saved.",
+        "40 levels with balloons or mud on ice are tuned again (moves and stars).",
+        "New mechanics are now explained inside the level: the first time you play a level with something new (ice, crates, vines, rocks, mud, flower meadow, balloons, alarm clocks …) a short guided lesson shows what is new, a move to try and the goal.",
+        "Each lesson runs once per mechanic. «How to play» » «Replay tutorial» shows them again.",
+        "Main menu: your stars now sit at the top next to the coins.",
+        "Paw party: after skipping, all remaining special tiles fire, none are left on the board.",
+        "Fewer stutters at the tutorial start and in the missions window (switching tabs, claiming, closing). The first text with \"fi\" or \"ffl\" (e.g. \"Shuffle\" in the tutorial) no longer hitches either.",
+        "Settings: German toggles say AN / AUS instead of ON / OFF",
+        "Map: the «Adventure» title is no longer cut off, the font shrinks to fit",
+        "Advent calendar: the info text above the doors stays fully visible when the calendar opens",
+        "Star shop: the number on the button now shows how many skins you can newly buy and have not looked at yet. In the shop each animal shows how many new skins it has, new skins are marked «New», and skins you cannot afford yet are greyed out.",
+        "The window before a level is no longer shrunk, and the start boosters are bigger.",
+        "Skip the paw party: after you beat a level, a «Skip» button appears. One tap works out the remaining blasts at once and shows your result right away.",
+        "Save slots: the settings (in the main menu) now offer 3 save slots. Slot 1 is your game so far, slots 2 and 3 are separate games, e.g. to try something out.",
+        "Per slot: load it, copy your current game into it, or clear it (asks first).",
+        "Tutorial: the hand now shows the swap as a swipe with a bright trail from tile to tile (same hand as in the other yaaid games).",
+        "Avatar choice opens more smoothly, even with many bought skins.",
+        "Trailer in the Yaaid Hub: the trailer now shows the finger for every swap and every button.",
+        "In-game update: slimmer download bar at the very top, «New version ready» sheet with a dimmed backdrop (tap outside = Later)"
+      ]
+    },
+    {
       "version": "0.4.22",
       "date": "2026-12-08",
       "de": [
@@ -39,5 +89,5 @@
       "Smoother screen transitions"
     ]
   },
-  "updated": "2026-12-08T16:23:05Z"
+  "updated": "2026-12-11T16:23:49Z"
 }

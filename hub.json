@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T16:59:55Z",
+  "updated": "2026-12-11T17:14:00Z",
   "games": [
     {
       "id": "hub",
@@ -416,60 +416,58 @@
       },
       "android": {
         "package": "com.yaaidgames.hearthwood",
-        "version_name": "0.2.18",
-        "version_code": 18,
+        "version_name": "0.2.19",
+        "version_code": 19,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/hearthwood.apk",
-        "apk_sha256": "5b4f374ffcbe07011e0dee7239db5a908712e7149cd0484625f05233a95b691f",
-        "apk_size": 32265304
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/hearthwood.apk",
+        "apk_sha256": "4aa7103ab5df8075f28efcfb1a886fe8986bda02e70438021ef079a9dc122c85",
+        "apk_size": 33061852
       },
       "ios": {
         "bundle": "com.yaaidgames.hearthwood",
         "url_scheme": "yaaid-hearthwood"
       },
-      "released": "2026-12-09",
+      "released": "2026-12-11",
       "media": {
         "poster": "media/hearthwood/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.18/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/trailer.ogv"
       },
       "feedback_key": "hw-4b8d20c6e1",
       "whats_new": {
         "de": [
-          "Erste Runde «Angeln»: die Erklärung steht jetzt oben, die Spannungsleiste und die Pose bleiben sichtbar",
-          "«Steine klopfen» bereitet seine Bilder beim Öffnen vor: kein kurzes Stocken mehr kurz nach dem ersten Start (bitte beobachten)",
-          "Karte: die Rohstoffzahlen werden sparsamer aktualisiert, das schont den Akku",
-          "Mehrere «Ziel erreicht»-Meldungen auf einmal stehen jetzt sauber untereinander statt sich zu überdecken, und die Karte scheint nicht mehr durch.",
-          "Ortsschilder am Kartenrand werden nicht mehr abgeschnitten.",
-          "Zahlen: Lager-Werte ohne Kommastelle, und im Deutschen steht ein Komma statt eines Punkts (13,2 /Min., 18,4k).",
-          "Angeln und Perlen tauchen klingen jetzt nach See: Platschen beim Biss, die Rolle klickt beim Einholen, die Schnur knarrt kurz vor dem Reissen, Muscheln klappern, Perlen klingen hell, Luftblasen beim Tauchen",
-          "Erste Runde «Gold waschen», «Schilf schneiden» und «Angeln»: eine Hand zeigt die Fingerbewegung (Pfanne ziehen, durch das Schilf wischen, gedrückt halten). Spiele, die man nur antippt, bleiben ohne Hand"
+          "Kein Ruckler mehr beim ersten Wort mit «fi» oder «fl»: die Schrift bringt diese Buchstabenpaare jetzt fertig mit.",
+          "Neu: drei Speicherplätze im Menü unter «Speicherplätze». Platz 1 ist dein bisheriges Spiel, Platz 2 und 3 sind eigene Täler.",
+          "Du kannst einen Platz laden, deinen aktuellen Stand hineinkopieren (als Sicherung) oder ihn leeren.",
+          "Neue Region: die Wüste! Nach dem Seegeist trägt dich der Drache zu einer Oase im Sandsturm.",
+          "Neues Mini-Spiel «Sandstein sägen»: Fahre die Kreidelinie mit dem Finger nach. Je genauer, desto mehr Punkte.",
+          "Lege den Oasenbrunnen frei und baue die Sandsteinklippe aus. Dattelhain, Bernsteindünen und Sonnentempel folgen.",
+          "Auf jeder Karte führt jetzt je ein Drachenknopf in die anderen Regionen."
         ],
         "en": [
-          "First round of «Fishing»: the explanation now sits at the top, the tension bar and the float stay visible",
-          "«Knock stones» prepares its pictures when it opens: no short stutter shortly after the first start (please keep an eye on it)",
-          "Map: the resource numbers update more sparingly, which saves battery",
-          "Several «Goal reached» notes at once now stack neatly instead of overlapping, and the map no longer shows through them.",
-          "Place labels at the edge of the map are no longer cut off.",
-          "Numbers: storage values are whole numbers now.",
-          "Fishing and pearl diving now sound like the lake: a splash on the bite, the reel clicks while you reel in, the line creaks just before it snaps, shells clack, pearls chime, bubbles while diving",
-          "First round of «Pan for gold», «Cut reed» and «Fishing»: a hand shows the finger move (drag the pan, swipe through the reed, press and hold). Tap-only games show no hand"
+          "No more stutter the first time a word with “fi” or “fl” shows up: the font now ships those letter pairs ready-made.",
+          "New: three save slots in the menu under “Save slots”. Slot 1 is your current game, slots 2 and 3 are separate valleys.",
+          "You can load a slot, copy your current game into it (as a backup) or clear it.",
+          "New region: the desert! After the lake spirit, the dragon carries you to an oasis in a sandstorm.",
+          "New mini-game “Saw sandstone”: trace the chalk line with your finger. The closer, the more points.",
+          "Dig out the oasis well and upgrade the sandstone cliff. Date grove, amber dunes and sun temple will follow.",
+          "Every map now has one dragon button for each other region."
         ]
       },
       "test_task": {
-        "de": "Einstellungen › Fortschritt löschen, dann die erste Runde «Gold waschen» starten: Verstehst du dank der Hand sofort, dass du die Pfanne ziehst?",
-        "en": "Settings › reset progress, then start the first round of «Pan for gold»: does the hand make it clear right away that you drag the pan?"
+        "de": "Erreiche die Wüste und spiele «Sandstein sägen»: Lässt sich die Linie mit dem Daumen gut nachfahren?",
+        "en": "Reach the desert and play “Saw sandstone”: is the line easy to trace with your thumb?"
       }
     },
     {

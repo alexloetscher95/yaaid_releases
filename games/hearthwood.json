@@ -3,6 +3,28 @@
   "id": "hearthwood",
   "changelog": [
     {
+      "version": "0.2.19",
+      "date": "2026-12-11",
+      "de": [
+        "Kein Ruckler mehr beim ersten Wort mit «fi» oder «fl»: die Schrift bringt diese Buchstabenpaare jetzt fertig mit.",
+        "Neu: drei Speicherplätze im Menü unter «Speicherplätze». Platz 1 ist dein bisheriges Spiel, Platz 2 und 3 sind eigene Täler.",
+        "Du kannst einen Platz laden, deinen aktuellen Stand hineinkopieren (als Sicherung) oder ihn leeren.",
+        "Neue Region: die Wüste! Nach dem Seegeist trägt dich der Drache zu einer Oase im Sandsturm.",
+        "Neues Mini-Spiel «Sandstein sägen»: Fahre die Kreidelinie mit dem Finger nach. Je genauer, desto mehr Punkte.",
+        "Lege den Oasenbrunnen frei und baue die Sandsteinklippe aus. Dattelhain, Bernsteindünen und Sonnentempel folgen.",
+        "Auf jeder Karte führt jetzt je ein Drachenknopf in die anderen Regionen."
+      ],
+      "en": [
+        "No more stutter the first time a word with “fi” or “fl” shows up: the font now ships those letter pairs ready-made.",
+        "New: three save slots in the menu under “Save slots”. Slot 1 is your current game, slots 2 and 3 are separate valleys.",
+        "You can load a slot, copy your current game into it (as a backup) or clear it.",
+        "New region: the desert! After the lake spirit, the dragon carries you to an oasis in a sandstorm.",
+        "New mini-game “Saw sandstone”: trace the chalk line with your finger. The closer, the more points.",
+        "Dig out the oasis well and upgrade the sandstone cliff. Date grove, amber dunes and sun temple will follow.",
+        "Every map now has one dragon button for each other region."
+      ]
+    },
+    {
       "version": "0.2.18",
       "date": "2026-12-09",
       "de": [
@@ -52,12 +74,14 @@
   "roadmap": {
     "de": [
       "Mondsee: Angeln und Perlentauchen",
-      "Neue Regionen: Wüste, Berge, Küste"
+      "Wüste: Datteln schleudern, Bernstein freilegen, Sonnentempel",
+      "Weitere Regionen: Berge, Küste"
     ],
     "en": [
       "Moon Lake: fishing and pearl diving",
-      "New regions: desert, mountains, coast"
+      "Desert: date slinging, uncovering amber, the sun temple",
+      "More regions: mountains, coast"
     ]
   },
-  "updated": "2026-12-09T17:12:02Z"
+  "updated": "2026-12-11T17:14:00Z"
 }

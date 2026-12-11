@@ -6,3 +6,6 @@ und die Versionsdatei `hub.json`. Kein Quellcode. Format: siehe `docs/GDD_DE.md`
 
 `games/<spiel>.json`: Changelog aller Versionen und Roadmap je Spiel. Lädt der Hub erst, wenn die Detailseite
 geöffnet wird; geschrieben von `publish_release.py` bei jedem Release.
+
+`news.json`: Nachrichten «Neues von Alex» oben im Hub. Der Hub lädt sie bei jedem Start; eine Änderung auf `main`
+ist nach wenigen Minuten bei allen Testern, ohne neuen Build. Format: `docs/GDD_DE.md` («News») im Repo `yaaid_hub`.

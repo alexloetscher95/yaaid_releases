@@ -3,6 +3,28 @@
   "id": "igloo_glide",
   "changelog": [
     {
+      "version": "0.1.9",
+      "date": "2026-12-11",
+      "de": [
+        "Neu: eigene Töne im Stil «klares, kaltes Eis» – Rutschen, Plumps, Schneehaufen, Iglu, Platsch ins Eisloch, Eisbruch, Rückgängig, Tipp, Sterne und Sieg",
+        "Neu: leise, ruhige Musik im Hintergrund; in den Einstellungen getrennt vom Ton ausschaltbar (Schalter «Musik»)",
+        "Das Tagesrätsel hat eine eigene Sieg-Melodie",
+        "Schneehaufen sind jetzt deutlich zu sehen: blauer Rand und Schatten statt Weiss auf Weiss.",
+        "Neu: 3 Speicherplätze (Einstellungen » Speicherplätze). Platz 1 ist dein bisheriger Spielstand; in Platz 2 und 3 kannst du neu anfangen oder deinen Stand als Kopie ablegen.",
+        "Jeder Platz hat eigene Sterne, Tipps und ein eigenes Tagesrätsel mit Serie. Ton, Musik und Sprache gelten für alle Plätze.",
+        "Tipps füllen sich wieder auf, wenn du ein Level neu startest (weiterhin 3 pro Versuch)."
+      ],
+      "en": [
+        "New: the game's own sounds, clear and cold like ice – sliding, bumps, snow piles, igloo, splash into the ice hole, breaking ice, undo, hint, stars and win",
+        "New: quiet, calm background music; it has its own switch «Music» in the settings, separate from the sound",
+        "The daily puzzle has its own win jingle",
+        "Snow piles are clearly visible now: a blue outline and a shadow instead of white on white.",
+        "New: 3 save slots (Settings » Save slots). Slot 1 is the game you had; in slots 2 and 3 you can start fresh or keep a copy of your game.",
+        "Each slot has its own stars, hints and daily puzzle with streak. Sound, music and language apply to all slots.",
+        "Hints refill when you restart a level (still 3 per attempt)."
+      ]
+    },
+    {
       "version": "0.1.8",
       "date": "2026-12-09",
       "de": [
@@ -63,5 +85,5 @@
       "Fish to collect and sliding ice blocks"
     ]
   },
-  "updated": "2026-12-09T17:28:06Z"
+  "updated": "2026-12-11T17:19:29Z"
 }

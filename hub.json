@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T17:19:29Z",
+  "updated": "2026-12-11T17:25:21Z",
   "games": [
     {
       "id": "hub",
@@ -579,57 +579,53 @@
       "feedback_key": "ss-0a03518432",
       "android": {
         "package": "com.yaaidgames.shard_swipe",
-        "version_name": "0.1.8",
-        "version_code": 8,
+        "version_name": "0.1.9",
+        "version_code": 9,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shard_swipe.apk",
-        "apk_sha256": "54916f448e4e21ab3613455099452730f96cb31ed894d76977014b22d82870c3",
-        "apk_size": 30873417
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.9/shard_swipe.apk",
+        "apk_sha256": "4a1f9cd5bdcbc3cacb6f5f61ed7c1a436c267c647481030d592219ce51f5b615",
+        "apk_size": 30930903
       },
       "ios": {
         "bundle": "com.yaaidgames.shardswipe",
         "url_scheme": "yaaid-shardswipe"
       },
-      "released": "2026-12-09",
+      "released": "2026-12-11",
       "media": {
         "poster": "media/shard_swipe/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.9/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.9/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.9/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.9/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.9/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.9/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.9/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.9/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.9/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.9/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.8/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/shard_swipe-v0.1.9/trailer.ogv"
       },
       "whats_new": {
         "de": [
-          "Neu: Klingen! Mit deinen Sternen öffnen sich 7 neue Wisch-Spuren: Komet, Frost, Glut, Zwilling, Sternenstaub, Prisma und Blitz.",
-          "Unten in der Navigation gibt es dafür den Reiter «Klingen» mit einer Vorschau jeder Klinge. Die Kettenfarbe leuchtet auf jeder Klinge mit.",
-          "In der Zeitlupe beim ×4 klingt die Musik kurz gedämpft, wie unter Wasser, und wird danach wieder klar.",
-          "Konfetti und Kristallsplitter fliegen jetzt hinter der Ergebnis-Karte: Punkte, Sterne und Knöpfe bleiben gut lesbar.",
-          "Die Willkommensblase im Tutorial ist nicht mehr unnötig hoch.",
-          "Im Tutorial zeigt jetzt eine Hand, wie man quer durch den Kristall wischt.",
-          "Im Trailer im Yaaid Hub sieht man bei jedem Schnitt den Finger wischen."
+          "Neu: 3 Speicherplätze (Einstellungen » Speicherplätze). Platz 1 ist dein bisheriger Spielstand; in Platz 2 und 3 kannst du neu anfangen oder deinen Stand als Kopie ablegen.",
+          "Jeder Platz hat eigene Sterne, Klingen, Zen-Bestwerte und ein eigenes Tagesrätsel mit Serie. Ton, Musik und Sprache gelten für alle Plätze.",
+          "Neu: Zen-Modus! Auf der Karte gibt es neben dem Tagesrätsel den Knopf «Zen» (offen, sobald Kapitel 1 geschafft ist): endlos Kristalle schneiden, ganz ohne Zeitdruck, Sterne und graue Steine.",
+          "Im Zen-Modus kostet ein verpasster Kristall nichts, und deine Kette wartet geduldig auf die nächste Salve. Die Farben wechseln sanft, die Musik klingt etwas weicher.",
+          "Ein Lauf endet nur über den Pause-Knopf oben links und «Beenden». Danach siehst du deine Punkte, deine längste Kette und deinen Bestwert."
         ],
         "en": [
-          "New: blades! Your stars open 7 new swipe trails: Comet, Frost, Ember, Twin, Stardust, Prism and Lightning.",
-          "The new Blades tab at the bottom shows a preview of each blade. The chain colour glows on every blade.",
-          "During the ×4 slow motion the music is briefly muffled, as if under water, then clears up again.",
-          "Confetti and crystal shards now fly behind the result card: score, stars and buttons stay easy to read.",
-          "The tutorial welcome bubble is no longer needlessly tall.",
-          "In the tutorial a hand now shows how to swipe across the crystal.",
-          "In the Yaaid Hub trailer you can see the finger swipe for every cut."
+          "New: 3 save slots (Settings » Save slots). Slot 1 is the game you had; in slots 2 and 3 you can start fresh or keep a copy of your game.",
+          "Each slot has its own stars, blades, zen bests and daily level with streak. Sound, music and language apply to all slots.",
+          "New: zen mode! Next to the daily level the map now has a Zen button (open once chapter 1 is done): cut crystals without an end, with no clock, no stars and no grey stones.",
+          "In zen mode a missed crystal costs nothing, and your chain waits patiently for the next volley. The colours change softly, the music sounds a little softer.",
+          "A run only ends over the pause button at the top left and «End run». Then you see your points, your longest chain and your best."
         ]
       },
       "test_task": {
-        "de": "Einstellungen › «Anleitung ansehen»: Versteht man durch die Hand sofort, wie man schneidet?",
-        "en": "Settings › «Show the tutorial»: does the hand make it clear right away how to cut?"
+        "de": "Spiel einen Zen-Lauf von ein paar Minuten: Ist das Tempo angenehm ruhig oder zu langsam? Beende ihn über Pause und «Beenden» und schau, ob der Bestwert danach auf der Karte steht.",
+        "en": "Play a zen run for a few minutes: is the pace pleasantly calm or too slow? End it over pause and «End run» and check that your best shows on the map afterwards."
       }
     },
     {

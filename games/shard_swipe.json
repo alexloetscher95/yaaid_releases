@@ -3,6 +3,24 @@
   "id": "shard_swipe",
   "changelog": [
     {
+      "version": "0.1.9",
+      "date": "2026-12-11",
+      "de": [
+        "Neu: 3 Speicherplätze (Einstellungen » Speicherplätze). Platz 1 ist dein bisheriger Spielstand; in Platz 2 und 3 kannst du neu anfangen oder deinen Stand als Kopie ablegen.",
+        "Jeder Platz hat eigene Sterne, Klingen, Zen-Bestwerte und ein eigenes Tagesrätsel mit Serie. Ton, Musik und Sprache gelten für alle Plätze.",
+        "Neu: Zen-Modus! Auf der Karte gibt es neben dem Tagesrätsel den Knopf «Zen» (offen, sobald Kapitel 1 geschafft ist): endlos Kristalle schneiden, ganz ohne Zeitdruck, Sterne und graue Steine.",
+        "Im Zen-Modus kostet ein verpasster Kristall nichts, und deine Kette wartet geduldig auf die nächste Salve. Die Farben wechseln sanft, die Musik klingt etwas weicher.",
+        "Ein Lauf endet nur über den Pause-Knopf oben links und «Beenden». Danach siehst du deine Punkte, deine längste Kette und deinen Bestwert."
+      ],
+      "en": [
+        "New: 3 save slots (Settings » Save slots). Slot 1 is the game you had; in slots 2 and 3 you can start fresh or keep a copy of your game.",
+        "Each slot has its own stars, blades, zen bests and daily level with streak. Sound, music and language apply to all slots.",
+        "New: zen mode! Next to the daily level the map now has a Zen button (open once chapter 1 is done): cut crystals without an end, with no clock, no stars and no grey stones.",
+        "In zen mode a missed crystal costs nothing, and your chain waits patiently for the next volley. The colours change softly, the music sounds a little softer.",
+        "A run only ends over the pause button at the top left and «End run». Then you see your points, your longest chain and your best."
+      ]
+    },
+    {
       "version": "0.1.8",
       "date": "2026-12-09",
       "de": [
@@ -40,14 +58,12 @@
   "roadmap": {
     "de": [
       "Mehr Level nach den Wunderkristallen",
-      "Zen-Modus ohne Ende",
       "Feinschliff an Tempo und Wischgefühl"
     ],
     "en": [
       "More levels after the wonder crystals",
-      "Zen mode without an end",
       "Polish for speed and swipe feel"
     ]
   },
-  "updated": "2026-12-09T17:34:18Z"
+  "updated": "2026-12-11T17:25:21Z"
 }

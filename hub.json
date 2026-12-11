@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T17:42:45Z",
+  "updated": "2026-12-11T17:46:00Z",
   "games": [
     {
       "id": "hub",
@@ -11,23 +11,23 @@
       },
       "android": {
         "package": "com.yaaidgames.hub",
-        "version_name": "0.2.7",
-        "version_code": 7,
+        "version_name": "0.2.8",
+        "version_code": 8,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.7/hub.apk",
-        "apk_sha256": "d16ace4aaeb0a196d135f965f6e8fbefbd4e7fec2aa4fef36a3bbe54ba115fc1",
-        "apk_size": 30225714
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.8/hub.apk",
+        "apk_sha256": "932019f2a23407ce813304168aab1d8fe42df44cfb58256a76befc7c0d252762",
+        "apk_size": 30225711
       },
-      "released": "2026-12-09",
+      "released": "2026-12-11",
       "media": {
         "poster": "media/hub/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.7/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.7/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.7/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.7/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.7/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.7/shot_06.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.8/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.8/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.8/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.8/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.8/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.8/shot_06.jpg"
         ]
       },
       "description": {
@@ -40,19 +40,15 @@
       },
       "whats_new": {
         "de": [
-          "Liste passt wieder auf den Bildschirm: der Knopf «Alle installieren / aktualisieren» schiebt Karten und Knöpfe nicht mehr über den rechten Rand",
-          "Aufzählungen auf der Detailseite: zweite Zeile sauber eingerückt",
-          "Update im Spiel: Lade-Leiste schmaler und ganz oben, Hinweis «Neue Version bereit» mit abgedunkeltem Hintergrund (Tippen daneben = Später)"
+          "Trailer der Spiele haben jetzt immer die volle Länge (rund 18 Sekunden), auch bei ruhigen Spielen. Das gilt ab der nächsten Version jedes Spiels."
         ],
         "en": [
-          "The list fits the screen again: the «Install / update all» button no longer pushes cards and buttons past the right edge",
-          "Bullet lists on the detail page: wrapped lines are indented properly",
-          "In-game update: slimmer download bar at the very top, «New version ready» sheet with a dimmed backdrop (tap outside = Later)"
+          "Game trailers now always run the full length (about 18 seconds), also for calm games. This applies from each game's next version on."
         ]
       },
       "test_task": {
-        "de": "Öffne die Liste und tippe «Alle installieren / aktualisieren»: Passen alle Karten und Knöpfe auf den Bildschirm? Öffne danach ein Spiel und lies die Neuigkeiten.",
-        "en": "Open the list and tap «Install / update all»: do all cards and buttons fit on the screen? Then open a game and read what's new."
+        "de": "Öffne ein Spiel mit neuer Version und schau dir den Trailer an: Läuft er bis zum Ende durch, und zeigt er genug vom Spiel?",
+        "en": "Open a game with a new version and watch its trailer: does it play to the end, and does it show enough of the game?"
       }
     },
     {

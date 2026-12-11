@@ -3,6 +3,16 @@
   "id": "hub",
   "changelog": [
     {
+      "version": "0.2.8",
+      "date": "2026-12-11",
+      "de": [
+        "Trailer der Spiele haben jetzt immer die volle Länge (rund 18 Sekunden), auch bei ruhigen Spielen. Das gilt ab der nächsten Version jedes Spiels."
+      ],
+      "en": [
+        "Game trailers now always run the full length (about 18 seconds), also for calm games. This applies from each game's next version on."
+      ]
+    },
+    {
       "version": "0.2.7",
       "date": "2026-12-09",
       "de": [
@@ -39,5 +49,5 @@
       "Longer trailers for Igloo Glide and Lighthouse Logic"
     ]
   },
-  "updated": "2026-12-09T17:54:42Z"
+  "updated": "2026-12-11T17:46:00Z"
 }

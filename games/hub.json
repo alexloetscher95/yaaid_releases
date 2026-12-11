@@ -3,6 +3,20 @@
   "id": "hub",
   "changelog": [
     {
+      "version": "0.2.9",
+      "date": "2026-12-11",
+      "de": [
+        "Oben in der Liste begrüsst dich jetzt Alex, der die yaaid-Spiele baut.",
+        "Keine E-Mail mehr bei jeder neuen Version: Updates für alle Spiele und den Hub bekommst du direkt hier im Hub.",
+        "Neu im Hub: «Neues von Alex». Dort stehen ab jetzt Infos und Neuigkeiten zu den Spielen."
+      ],
+      "en": [
+        "At the top of the list Alex, who makes the yaaid games, now says hello.",
+        "No more e-mail for every new version: you get updates for all games and the Hub right here in the Hub.",
+        "New in the Hub: «News from Alex». Info and news about the games now show up there."
+      ]
+    },
+    {
       "version": "0.2.8",
       "date": "2026-12-11",
       "de": [
@@ -49,5 +63,5 @@
       "Longer trailers for Igloo Glide and Lighthouse Logic"
     ]
   },
-  "updated": "2026-12-11T17:46:00Z"
+  "updated": "2026-12-11T20:22:16Z"
 }

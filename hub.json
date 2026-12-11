@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T17:46:00Z",
+  "updated": "2026-12-11T20:22:16Z",
   "games": [
     {
       "id": "hub",
@@ -11,23 +11,27 @@
       },
       "android": {
         "package": "com.yaaidgames.hub",
-        "version_name": "0.2.8",
-        "version_code": 8,
+        "version_name": "0.2.9",
+        "version_code": 9,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.8/hub.apk",
-        "apk_sha256": "932019f2a23407ce813304168aab1d8fe42df44cfb58256a76befc7c0d252762",
-        "apk_size": 30225711
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/hub.apk",
+        "apk_sha256": "363ff627a14d7edcda4af67c95cbfb9ea0dc9b01e0c0073da8aa0bccf84bfc0e",
+        "apk_size": 30320195
       },
       "released": "2026-12-11",
       "media": {
         "poster": "media/hub/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.8/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.8/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.8/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.8/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.8/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.8/shot_06.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/shot_10.jpg"
         ]
       },
       "description": {
@@ -40,15 +44,19 @@
       },
       "whats_new": {
         "de": [
-          "Trailer der Spiele haben jetzt immer die volle Länge (rund 18 Sekunden), auch bei ruhigen Spielen. Das gilt ab der nächsten Version jedes Spiels."
+          "Oben in der Liste begrüsst dich jetzt Alex, der die yaaid-Spiele baut.",
+          "Keine E-Mail mehr bei jeder neuen Version: Updates für alle Spiele und den Hub bekommst du direkt hier im Hub.",
+          "Neu im Hub: «Neues von Alex». Dort stehen ab jetzt Infos und Neuigkeiten zu den Spielen."
         ],
         "en": [
-          "Game trailers now always run the full length (about 18 seconds), also for calm games. This applies from each game's next version on."
+          "At the top of the list Alex, who makes the yaaid games, now says hello.",
+          "No more e-mail for every new version: you get updates for all games and the Hub right here in the Hub.",
+          "New in the Hub: «News from Alex». Info and news about the games now show up there."
         ]
       },
       "test_task": {
-        "de": "Öffne ein Spiel mit neuer Version und schau dir den Trailer an: Läuft er bis zum Ende durch, und zeigt er genug vom Spiel?",
-        "en": "Open a game with a new version and watch its trailer: does it play to the end, and does it show enough of the game?"
+        "de": "Schau dir oben im Hub «Neues von Alex» an: Ist die Nachricht gut lesbar, und stört die Karte beim Weg zu den Spielen?",
+        "en": "Look at «News from Alex» at the top of the Hub: is the message easy to read, and does the card get in the way of reaching the games?"
       }
     },
     {

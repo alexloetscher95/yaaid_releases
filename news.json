@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "news": [
+    {
+      "id": "2026-12-11-news",
+      "date": "2026-12-11",
+      "title": {
+        "de": "Neuigkeiten gibt es jetzt hier",
+        "en": "News now shows up here"
+      },
+      "body": {
+        "de": [
+          "Du bekommst keine E-Mail mehr bei jeder neuen Version. Updates für alle Spiele und den Hub findest du direkt hier im Hub.",
+          "An dieser Stelle melde ich mich, wenn es etwas Neues gibt. Danke fürs Testen!"
+        ],
+        "en": [
+          "You no longer get an e-mail for every new version. Updates for all games and the Hub are right here in the Hub.",
+          "This is where I will post when there is something new. Thanks for testing!"
+        ]
+      }
+    }
+  ]
+}

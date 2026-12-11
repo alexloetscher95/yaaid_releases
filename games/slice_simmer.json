@@ -3,6 +3,30 @@
   "id": "slice_simmer",
   "changelog": [
     {
+      "version": "0.1.8",
+      "date": "2026-12-11",
+      "de": [
+        "Die Küche läuft etwas ruhiger, vor allem mit viel Einrichtung an der Wand.",
+        "Neu: 3 Speicherplätze (Einstellungen » Speicherplätze). Platz 1 ist dein bisheriger Spielstand; in Platz 2 und 3 kannst du neu anfangen oder deinen Stand als Kopie ablegen.",
+        "Jeder Platz hat eigene Sterne, eigenes Trinkgeld, eine eigene Einrichtung und ein eigenes Tagesmenü mit Serie. Ton, Vibration und Sprache gelten für alle Plätze.",
+        "Neu: das Tagesmenü! Jeden Tag ein neues Level, für alle gleich. Der Knopf «Tagesmenü» oben auf der Karte öffnet sich, sobald du Level 2 geschafft hast.",
+        "Jeder Wochentag hat sein Thema: Suppentag, Kräutertag, Bunter Teller, Schnelle Küche, Volles Haus, Markttag (viele Doppel-Gemüse) und Sonntagsbrunch (viele Gewürz-Gläser).",
+        "Es fliegt nur, was du schon kennst: Doppel-Gemüse und Gewürz-Glas kommen im Tagesmenü erst, wenn du sie im Gewürzbasar kennengelernt hast.",
+        "Wer jeden Tag gewinnt, baut eine Serie auf. Der Knopf zeigt, ob heute noch offen ist, deine Sterne von heute und die Serie; die Sieg-Karte zeigt Serie und Rekord.",
+        "Das Tagesmenü gibt Trinkgeld wie ein erster Sieg. Nochmal am selben Tag bringt nur ein kleines Trinkgeld (2×)."
+      ],
+      "en": [
+        "The kitchen runs a little smoother, especially with lots of furniture on the wall.",
+        "New: 3 save slots (Settings » Save slots). Slot 1 is the game you had; in slots 2 and 3 you can start fresh or keep a copy of your game.",
+        "Each slot has its own stars, tips, furniture and daily menu with streak. Sound, vibration and language apply to all slots.",
+        "New: the daily menu! A new level every day, the same for everyone. The «Daily» button at the top of the map opens once you have won level 2.",
+        "Every weekday has its theme: soup day, herb day, mixed platter, quick kitchen, full house, market day (many double veggies) and Sunday brunch (many spice jars).",
+        "Only things you already know fly: double veggies and the spice jar show up in the daily menu once you have met them in the Spice Bazaar.",
+        "Win every day to build a streak. The button shows whether today is still open, today's stars and your streak; the win card shows streak and best.",
+        "The daily menu tips like a first win. Playing it again the same day only pays a small tip (twice)."
+      ]
+    },
+    {
       "version": "0.1.7",
       "date": "2026-12-09",
       "de": [
@@ -51,13 +75,11 @@
   ],
   "roadmap": {
     "de": [
-      "Sonderwünsche der Gäste",
-      "Tagesmenü: gleiche Bestellung für alle"
+      "Sonderwünsche der Gäste"
     ],
     "en": [
-      "Special guest orders",
-      "Daily menu: same order for everyone"
+      "Special guest orders"
     ]
   },
-  "updated": "2026-12-09T17:40:29Z"
+  "updated": "2026-12-11T17:31:35Z"
 }

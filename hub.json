@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T16:23:49Z",
+  "updated": "2026-12-11T16:33:24Z",
   "games": [
     {
       "id": "hub",
@@ -175,56 +175,49 @@
       },
       "android": {
         "package": "com.yaaidgames.paint_splash",
-        "version_name": "0.2.18",
-        "version_code": 18,
+        "version_name": "0.2.19",
+        "version_code": 19,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/paint_splash.apk",
-        "apk_sha256": "2d239f959f352e080f7df5d8c9a228bc19dad96ac07ff1be6bd4b671ff6dd76c",
-        "apk_size": 30443275
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/paint_splash.apk",
+        "apk_sha256": "2c84e4f24544af977579e132922c46ca31f64d81764e2ae330d3d9a8a95821a9",
+        "apk_size": 30496727
       },
       "ios": {
         "bundle": "com.yaaidgames.paintsplash",
         "url_scheme": "yaaid-paintsplash"
       },
-      "released": "2026-12-10",
+      "released": "2026-12-11",
       "media": {
         "poster": "media/paint_splash/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.18/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/trailer.ogv"
       },
       "feedback_key": "ps-91a6f3d07b",
       "whats_new": {
         "de": [
-          "Die Bahn läuft jetzt gegen den Uhrzeigersinn: Start links unten, dann nach rechts, hoch, nach links und runter ins Ziel über dem Start.",
-          "Alle Level sind für die neue Richtung neu abgestimmt.",
-          "Neu: Bild des Tages. Jeden Tag ein neues Level, für alle gleich. Der Knopf oben auf der Karte zeigt «heute neu» oder «erledigt · Serie n».",
-          "Wer an mehreren Tagen hintereinander malt, baut eine Serie auf; ein ausgelassener Tag setzt sie zurück. Freigeschaltet mit Level 12.",
-          "Einstellungen öffnen ohne Ruckler: «Über» zeigt die Lizenztexte in kleinen Stücken, die Einstellungen werden nur einmal aufgebaut.",
-          "Levelstart, Neustart und «Zurück» ruckeln weniger: das Mosaikbild wird im Hintergrund vorbereitet (besonders kleine Bilder wie das eigene Level).",
-          "Die lila Feedback-Lasche am rechten Rand sitzt jetzt weiter oben neben dem Spielfeld und verdeckt im Level nicht mehr «BAND 0 / 5» und die Meldungszeile. Hast du sie selbst verschoben, bleibt sie, wo du sie hingezogen hast."
+          "Neu: Boss-Bilder! Am Ende jedes Kapitels wartet ein grosses Bild mit 24×24 Feldern – freiwillig, mit goldenem Rahmen auf der Karte und eigener Karte im Album.",
+          "Neu: 3 Speicherplätze in den Einstellungen. Platz 1 ist dein bisheriger Spielstand, die anderen sind eigene Spielstände zum Ausprobieren (laden, kopieren, leeren)."
         ],
         "en": [
-          "The belt now runs anticlockwise: start bottom left, then right, up, left and down to the finish above the start.",
-          "All levels are retuned for the new direction.",
-          "New: picture of the day. A new level every day, the same for everyone. The button at the top of the map shows «new today» or «done · streak n».",
-          "Paint on days in a row to build a streak; a missed day resets it. Unlocks with level 12.",
-          "Settings open without stutter: «About» shows the licence texts in small pieces, and the settings are built only once.",
-          "Starting a level, restarting and «Undo» stutter less: the mosaic picture is prepared in the background (especially small pictures like the custom level).",
-          "The purple feedback tab on the right edge now sits higher, next to the board, and no longer covers «BELT 0 / 5» and the message line in a level. If you moved it yourself, it stays where you dragged it."
+          "New: boss pictures! A big 24×24 picture waits at the end of every chapter – optional, with a golden frame on the map and its own card in the album.",
+          "New: 3 save slots in the settings. Slot 1 is your current game, the others are separate games for trying things out (load, copy, clear)."
         ]
       },
-      "test_task": "Wechsle ein paar Mal zwischen Spiel, Karte und Einstellungen, öffne «Über» und starte Level neu: ruckelt etwas?"
+      "test_task": {
+        "de": "Kopiere deinen Stand auf Platz 2, spiele dort weiter und wechsle zurück auf Platz 1. Ist alles noch da?",
+        "en": "Copy your game to slot 2, play on there and switch back to slot 1. Is everything still there?"
+      }
     },
     {
       "id": "hilltop_hamlet",

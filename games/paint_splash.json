@@ -3,6 +3,18 @@
   "id": "paint_splash",
   "changelog": [
     {
+      "version": "0.2.19",
+      "date": "2026-12-11",
+      "de": [
+        "Neu: Boss-Bilder! Am Ende jedes Kapitels wartet ein grosses Bild mit 24×24 Feldern – freiwillig, mit goldenem Rahmen auf der Karte und eigener Karte im Album.",
+        "Neu: 3 Speicherplätze in den Einstellungen. Platz 1 ist dein bisheriger Spielstand, die anderen sind eigene Spielstände zum Ausprobieren (laden, kopieren, leeren)."
+      ],
+      "en": [
+        "New: boss pictures! A big 24×24 picture waits at the end of every chapter – optional, with a golden frame on the map and its own card in the album.",
+        "New: 3 save slots in the settings. Slot 1 is your current game, the others are separate games for trying things out (load, copy, clear)."
+      ]
+    },
+    {
       "version": "0.2.18",
       "date": "2026-12-10",
       "de": [
@@ -40,14 +52,12 @@
   "roadmap": {
     "de": [
       "Hilfen, wenn ein Bild klemmt",
-      "Musik",
-      "Grosse Boss-Bilder"
+      "Musik"
     ],
     "en": [
       "Helpers when a picture gets stuck",
-      "Music",
-      "Big boss pictures"
+      "Music"
     ]
   },
-  "updated": "2026-12-10T16:24:23Z"
+  "updated": "2026-12-11T16:33:24Z"
 }

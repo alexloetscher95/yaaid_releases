@@ -3,6 +3,26 @@
   "id": "vine_leap",
   "changelog": [
     {
+      "version": "0.1.7",
+      "date": "2026-12-11",
+      "de": [
+        "Game Over: Nach dem Platscher schaut dein Frosch (mit Hut) aus dem Fluss, statt einfach zu verschwinden.",
+        "Speicherplätze: In den Einstellungen gibt es jetzt 3 Speicherplätze. Platz 1 ist dein bisheriger Spielstand, Platz 2 und 3 sind eigene Spielstände (Rekord, Hüte, Tagesstrecke und Statistik je Platz).",
+        "Du kannst einen Platz laden, deinen aktuellen Stand dorthin kopieren oder einen Platz leeren (mit Rückfrage). Ton, Musik und Sprache gelten für alle Plätze.",
+        "Tagesstrecke: Neuer Knopf auf dem Startbildschirm. Jeden Tag gibt es eine Strecke, die für alle gleich ist. Du kannst sie so oft spielen, wie du willst; dein bester Versuch des Tages zählt.",
+        "Serie: Jeder Tag, an dem du auf der Tagesstrecke mindestens 50 m schaffst, verlängert deine Serie. Lässt du einen Tag aus, beginnt sie neu. Game Over zeigt «Heute: …» und die Serie.",
+        "Tagesläufe zählen für die Froschhüte (Strecke, Läufe, perfekte Landungen). Der normale Rekord bleibt den normalen Läufen vorbehalten."
+      ],
+      "en": [
+        "Game over: after the splash your frog (hat and all) pops up in the river instead of just vanishing.",
+        "Save slots: the settings now have 3 save slots. Slot 1 is your game so far, slots 2 and 3 are separate games (best, hats, daily course and stats per slot).",
+        "You can load a slot, copy your current game into it or clear it (asks first). Sound, music and language apply to all slots.",
+        "Daily course: a new button on the start screen. Every day there is one course that is the same for everyone. Play it as often as you like; your best try of the day counts.",
+        "Streak: every day you get at least 50 m far on the daily course adds to your streak. Skip a day and it starts over. Game over shows “Today: …” and the streak.",
+        "Daily runs count for the frog hats (distance, runs, perfect landings). The normal best stays with the normal runs."
+      ]
+    },
+    {
       "version": "0.1.6",
       "date": "2026-12-09",
       "de": [
@@ -58,12 +78,8 @@
     }
   ],
   "roadmap": {
-    "de": [
-      "Tagesstrecke: jeden Tag dieselbe Strecke für alle"
-    ],
-    "en": [
-      "Daily course: the same course for everyone each day"
-    ]
+    "de": [],
+    "en": []
   },
-  "updated": "2026-12-09T17:51:14Z"
+  "updated": "2026-12-11T17:42:45Z"
 }

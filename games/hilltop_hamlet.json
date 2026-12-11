@@ -3,6 +3,24 @@
   "id": "hilltop_hamlet",
   "changelog": [
     {
+      "version": "0.7.32",
+      "date": "2026-12-11",
+      "de": [
+        "Kein Ruckler mehr beim ersten Wort mit «fi» oder «fl»: die Schrift bringt diese Buchstabenpaare jetzt fertig mit.",
+        "Nachts trägt der Held eine Laterne mit warmem Lichtschein um sich herum.",
+        "Kleine Schadenzahlen steigen bei jedem Treffer auf und verblassen (weiss bei Banditen, rot am Helden).",
+        "Neu in den Einstellungen: 3 Speicherplätze. Platz 1 ist dein bisheriger Spielstand, Platz 2 und 3 sind eigene Spielstände zum Ausprobieren.",
+        "Je Platz: Laden oder neu starten, den aktuellen Stand hineinkopieren oder leeren (mit Rückfrage)."
+      ],
+      "en": [
+        "No more stutter the first time a word with “fi” or “fl” shows up: the font now ships those letter pairs ready-made.",
+        "At night the hero carries a lantern with a warm glow around him.",
+        "Small damage numbers rise and fade on every hit (white on bandits, red on the hero).",
+        "New in the settings: 3 save slots. Slot 1 is your existing game, slots 2 and 3 are separate games to try things out.",
+        "Per slot: load or start fresh, copy your current game into it, or clear it (asks first)."
+      ]
+    },
+    {
       "version": "0.7.31",
       "date": "2026-12-09",
       "de": [
@@ -53,5 +71,5 @@
       "Measure and fix stutters while walking on real devices"
     ]
   },
-  "updated": "2026-12-09T16:59:07Z"
+  "updated": "2026-12-11T16:59:55Z"
 }

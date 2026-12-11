@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T16:33:24Z",
+  "updated": "2026-12-11T16:59:55Z",
   "games": [
     {
       "id": "hub",
@@ -236,54 +236,54 @@
       },
       "android": {
         "package": "com.yaaidgames.hilltop_hamlet",
-        "version_name": "0.7.31",
-        "version_code": 31,
+        "version_name": "0.7.32",
+        "version_code": 32,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.31/hilltop_hamlet.apk",
-        "apk_sha256": "b398568af85704dd30e1ce0ed65916c53ec1c9998897ebe3de39a1f15ab5ada1",
-        "apk_size": 35145136
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/hilltop_hamlet.apk",
+        "apk_sha256": "bfc4d0d14a9e52da300a10ed4a3b9039d8a899f534864268d730382eb4d488d3",
+        "apk_size": 35207354
       },
       "ios": {
         "bundle": "com.yaaidgames.hilltophamlet",
         "url_scheme": "yaaid-hilltophamlet"
       },
-      "released": "2026-12-09",
+      "released": "2026-12-11",
       "media": {
         "poster": "media/hilltop_hamlet/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.31/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.31/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.31/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.31/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.31/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.31/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.31/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.31/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.31/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.31/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.31/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/trailer.ogv"
       },
       "feedback_key": "hh-2e5c8b14fa",
       "whats_new": {
         "de": [
-          "Einstellungen: Schalter zeigen auf Deutsch AN / AUS statt ON / OFF",
-          "Neuer Helfer in den Frostgipfeln: Beim Westlager sitzt ein Silberschürfer im Käfig. Besiegst du das Lager und gehst zu ihm, schürft er Silber rund um die Gipfelwacht – auch offline zu einem Viertel. Laufen und Sammeln lassen sich im Lager ausbauen.",
-          "Neues Ziel «Befreie den gefangenen Silberschürfer» nach Spitzhacke 5; laufende Spielstände machen dort weiter, wo sie waren.",
-          "Tutorial: Beim Laufen zeigt eine Hand, wie man den Daumen in die Joystick-Zone legt und Richtung Ziel schiebt; der Geister-Joystick folgt ihr",
-          "Yaaid-Hub-Trailer: Laufen per Joystick und Tipps auf Bauen, Schmieden, Ziel abholen und Reisen sind echte Eingaben; der Trailer zeigt die Finger dazu und lässt nach jedem Tipp kurz Zeit zum Mitschauen."
+          "Kein Ruckler mehr beim ersten Wort mit «fi» oder «fl»: die Schrift bringt diese Buchstabenpaare jetzt fertig mit.",
+          "Nachts trägt der Held eine Laterne mit warmem Lichtschein um sich herum.",
+          "Kleine Schadenzahlen steigen bei jedem Treffer auf und verblassen (weiss bei Banditen, rot am Helden).",
+          "Neu in den Einstellungen: 3 Speicherplätze. Platz 1 ist dein bisheriger Spielstand, Platz 2 und 3 sind eigene Spielstände zum Ausprobieren.",
+          "Je Platz: Laden oder neu starten, den aktuellen Stand hineinkopieren oder leeren (mit Rückfrage)."
         ],
         "en": [
-          "Settings: German toggles say AN / AUS instead of ON / OFF",
-          "New helper in Frostpeaks: a silver miner sits in a cage at the west camp. Beat the camp and walk up to him, and he mines silver around the summit lookout – also at a quarter while you are away. Walk and work can be upgraded at the storehouse.",
-          "New goal \"Free the captive silver miner\" after pickaxe 5; saved games carry on where they were.",
-          "Tutorial: while walking, a hand shows how to put your thumb in the joystick zone and push towards the goal; the ghost joystick follows it",
-          "Yaaid Hub trailer: walking with the joystick and taps on build, forge, claim goal and travel are real input; the trailer shows the finger for each and pauses briefly after every tap so viewers can follow."
+          "No more stutter the first time a word with “fi” or “fl” shows up: the font now ships those letter pairs ready-made.",
+          "At night the hero carries a lantern with a warm glow around him.",
+          "Small damage numbers rise and fade on every hit (white on bandits, red on the hero).",
+          "New in the settings: 3 save slots. Slot 1 is your existing game, slots 2 and 3 are separate games to try things out.",
+          "Per slot: load or start fresh, copy your current game into it, or clear it (asks first)."
         ]
       },
       "test_task": {
-        "de": "Neues Spiel starten (Einstellungen » Zurücksetzen) und prüfen, ob die Joystick-Hand beim ersten Laufen verständlich ist.",
-        "en": "Start a new game (Settings » Reset) and check that the joystick hand is clear on the first walk."
+        "de": "Einstellungen » Speicherplätze: Platz 2 starten, kurz spielen, zurück auf Platz 1 wechseln. Ist dein Hauptspiel unverändert?",
+        "en": "Settings » Save slots: start slot 2, play a little, switch back to slot 1. Is your main game unchanged?"
       }
     },
     {

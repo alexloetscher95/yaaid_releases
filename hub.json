@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-12T16:35:51Z",
+  "updated": "2026-12-12T16:40:00Z",
   "games": [
     {
       "id": "hub",
@@ -874,6 +874,77 @@
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.2/shot_10.jpg"
         ],
         "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.2/trailer.ogv"
+      }
+    },
+    {
+      "id": "river_market",
+      "status": "live",
+      "name": {
+        "de": "River Market",
+        "en": "River Market"
+      },
+      "tagline": {
+        "de": "Verschmelzen, liefern, bauen",
+        "en": "Merge, deliver, build"
+      },
+      "description": {
+        "de": "Dein Marktstand am Fluss: Tippe Obstbaum, Fischernetz und Webstuhl an, verschmelze gleiche Waren zu besseren und liefere den Händlerbooten, was sie wünschen. Die Geduld der Boote zählt deine Handgriffe, nicht die Sekunden. Mit den Sternen baust du das Flussdorf aus. Ohne Energie, ohne Käufe, ohne Werbung.",
+        "en": "Your market stall by the river: tap the fruit tree, the fishing net and the loom, merge equal goods into better ones and hand the merchant boats what they ask for. A boat's patience counts your taps, not seconds. Stars build the river village. No energy, no purchases, no ads."
+      },
+      "colors": {
+        "bg": "#FFF1D6",
+        "heading": "#3A2416",
+        "on_bg": "#5A3E2A",
+        "primary": "#E5482F",
+        "primary_dark": "#B93320",
+        "tint": "#DFF3E4"
+      },
+      "feedback_key": "rm-7c41d9e3a6",
+      "android": {
+        "package": "com.yaaidgames.river_market",
+        "version_name": "0.1.2",
+        "version_code": 2,
+        "min_version_code": 0,
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.2/river_market.apk",
+        "apk_sha256": "3083dfce545db6785c88df32f32372dc9e5f817f997f5739c35a6c8fe49d9318",
+        "apk_size": 30943837
+      },
+      "released": "2026-12-12",
+      "ios": {
+        "bundle": "com.yaaidgames.rivermarket",
+        "url_scheme": "yaaid-rivermarket"
+      },
+      "whats_new": {
+        "de": [
+          "Erste Version: Tippe den Obstbaum an, ziehe zwei gleiche Waren aufeinander und liefere den Booten, was sie wünschen.",
+          "Die Geduld der Boote zählt, wie oft du Obstbaum, Fischernetz oder Webstuhl antippst, nicht die Sekunden. Nachdenken und Verschmelzen kosten nichts.",
+          "Wer früh liefert, bekommt einen Trinkgeld-Stern. Der Stern auf dem Balken zeigt die Grenze.",
+          "Mit Sternen baust du das Flussdorf: Fischerhütte, Weberei, neue Stege, Lagerhaus und mehr (10 Gebäude).",
+          "6 Warenketten mit je 4 Stufen, von Apfel bis Mostfass und von Garn bis Mantel.",
+          "Mit Münzen räumst du Treibgut vom Brett und kaufst in der Werkstatt den Glücksgriff.",
+          "Drei Spielstände, zum Beispiel für die Familie."
+        ],
+        "en": [
+          "First version: tap the fruit tree, drag two equal goods together and hand the boats what they ask for.",
+          "A boat's patience counts your taps on the fruit tree, fishing net and loom, not seconds. Thinking and merging cost nothing.",
+          "Deliver early for a tip star. The star on the bar shows the limit.",
+          "Stars build the river village: fisher's hut, weaving mill, new docks, storehouse and more (10 buildings).",
+          "6 chains of goods with 4 levels each, from apple to cider barrel and from yarn to coat.",
+          "Coins clear driftwood from the board and buy the lucky hand in the workshop.",
+          "Three save slots, for the family for example."
+        ]
+      },
+      "test_task": {
+        "de": "Spiel die ersten drei Markttage. Ist klar, was die Boote wollen und wie die Geduld zählt? Sind die Felder gross genug zum Ziehen? Wo war es zu leicht oder zu knapp?",
+        "en": "Play the first three market days. Is it clear what the boats want and how patience counts? Are the cells big enough to drag? Where was it too easy or too tight?"
+      },
+      "media": {
+        "screenshots": [
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.2/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.2/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.2/shot_03.jpg"
+        ],
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.2/trailer.ogv"
       }
     }
   ]

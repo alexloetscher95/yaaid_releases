@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "river_market",
+  "changelog": [
+    {
+      "version": "0.1.2",
+      "date": "2026-12-12",
+      "de": [
+        "Erste Version: Tippe den Obstbaum an, ziehe zwei gleiche Waren aufeinander und liefere den Booten, was sie wünschen.",
+        "Die Geduld der Boote zählt, wie oft du Obstbaum, Fischernetz oder Webstuhl antippst, nicht die Sekunden. Nachdenken und Verschmelzen kosten nichts.",
+        "Wer früh liefert, bekommt einen Trinkgeld-Stern. Der Stern auf dem Balken zeigt die Grenze.",
+        "Mit Sternen baust du das Flussdorf: Fischerhütte, Weberei, neue Stege, Lagerhaus und mehr (10 Gebäude).",
+        "6 Warenketten mit je 4 Stufen, von Apfel bis Mostfass und von Garn bis Mantel.",
+        "Mit Münzen räumst du Treibgut vom Brett und kaufst in der Werkstatt den Glücksgriff.",
+        "Drei Spielstände, zum Beispiel für die Familie."
+      ],
+      "en": [
+        "First version: tap the fruit tree, drag two equal goods together and hand the boats what they ask for.",
+        "A boat's patience counts your taps on the fruit tree, fishing net and loom, not seconds. Thinking and merging cost nothing.",
+        "Deliver early for a tip star. The star on the bar shows the limit.",
+        "Stars build the river village: fisher's hut, weaving mill, new docks, storehouse and more (10 buildings).",
+        "6 chains of goods with 4 levels each, from apple to cider barrel and from yarn to coat.",
+        "Coins clear driftwood from the board and buy the lucky hand in the workshop.",
+        "Three save slots, for the family for example."
+      ]
+    }
+  ],
+  "roadmap": {
+    "de": [
+      "Schwierigkeit und Kosten nach den ersten Rückmeldungen abstimmen",
+      "Eigene Töne und Musik für den Flusshafen",
+      "Neue Ziele für Münzen und Sterne im späten Spiel",
+      "Kombi-Waren aus zwei Ketten"
+    ],
+    "en": [
+      "Tune difficulty and prices after the first feedback",
+      "Own sounds and music for the river harbour",
+      "New goals for coins and stars late in the game",
+      "Combined goods from two chains"
+    ]
+  },
+  "updated": "2026-12-12T16:40:00Z"
+}

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T23:57:12Z",
+  "updated": "2026-12-12T08:49:16Z",
   "games": [
     {
       "id": "hub",
@@ -307,12 +307,12 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.34",
-        "version_code": 34,
+        "version_name": "0.2.35",
+        "version_code": 35,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.34/reclaim_the_realm.apk",
-        "apk_sha256": "a982002d0e7f139a76a97979ef6c519ba24895affc9f58c0648b846eb321ab16",
-        "apk_size": 41221264
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/reclaim_the_realm.apk",
+        "apk_sha256": "bc9ed07e97227f3aaa2c98c4065d2454b2d16bf473b16271d3d3e9fd02405595",
+        "apk_size": 41216907
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
@@ -322,101 +322,35 @@
       "media": {
         "poster": "media/reclaim_the_realm/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.34/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.34/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.34/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.34/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.34/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.34/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.34/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.34/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.34/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.34/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.34/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/trailer.ogv"
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Die Karte (Tipp auf die Minimap) füllt jetzt fast den ganzen Bildschirm.",
-          "Karte verschieben: mit einem Finger ziehen. Zoomen: zwei Finger auseinander/zusammen oder die Knöpfe «+» und «−». Der Knopf mit dem blauen Punkt springt zurück zu dir.",
-          "Auf der grossen Karte gibt es keine roten Gegner-Punkte und keine Erz-Rauten mehr – die zeigt nur noch die Minimap. Lagerfeuer, Wegsteine, Lager, Bosse, Mission, «?» und Sternwarten-Marker bleiben.",
-          "Gebietsnamen stehen jetzt auch auf der grossen Karte neben Heimatfeuer und Wegsteinen.",
-          "Die Reisekarte am Wegstein ist dieselbe grosse Karte: ziehen und zoomen, ein kurzer Tipp auf einen Wegstein reist dorthin.",
-          "Neu: Jagdwerte. Jeder besiegte Gegner gibt einen kleinen Dauerwert: Beisser geben Leben, Schützen, Schläger und Zauberer Abwehr gegen ihre Trefferart, Heiler Leben je Sieg.",
-          "Jeder Kill zählt ausserdem für den Angriff der Waffenklasse, die du gerade trägst (Nahkampf, Bogen oder Stab).",
-          "Spätere Gebiete geben mehr je Rang. Jede Seite hat drei Blöcke mit sinkendem Ertrag, danach ist sie gemeistert.",
-          "Das Jagdbuch hat drei Reiter: Jagdwerte (je Gebiet), Arten und Summe.",
-          "Bosse haben jetzt einen Verderbnis-Schild: er schluckt 65 % deines Schadens (graue Zahlen). Jede Jagdbuch-Seite des Gebiets mit vollem ersten Block bricht einen Teil davon, für immer.",
-          "Zorn: Dauert ein Boss-Kampf länger als 90 Sekunden, verlierst du laufend Leben. Unter der Boss-Leiste steht, wie viel Schild noch steht und wann der Zorn beginnt.",
-          "Gegner und Bosse ab dem Nebelmoor sind etwas stärker, weil dich die Jagdwerte stärker machen. Im Düsterwald stehen mehr Heiler und Beschwörer.",
-          "In befreiten Gebieten bleiben vier Nester mit Gegnern (violette Marke auf der Karte), damit du Seiten später fertig jagen kannst. Sie kommen nach 90 Sekunden zurück.",
-          "Alte Spielstände bekommen den ersten Block aller befreiten Gebiete geschenkt.",
-          "Neu: Hinweise statt Hauptmissionen. Es gibt keine feste Reihenfolge mehr: im Menü unter «Hinweise» stehen mehrere gleichzeitig, und keiner ist Pflicht.",
-          "Jede Hinweis-Karte sagt, warum es sich lohnt, was es kostet und was es bringt. «Weg zeigen» pinnt einen Hinweis an: nur er hat die Zeile oben links und den Pfeil.",
-          "Eine Zahl am Menüknopf zeigt, wie viele Hinweise neu sind. Alle offenen Hinweise zählen gleichzeitig mit, auch ohne Anpinnen.",
-          "Gebäude werden nach der Bauzeit nicht mehr von selbst fertig: Über dem Gerüst steht «bereit», und sobald du hingehst, steht das Gebäude.",
-          "Jedes Gebäude erklärt sich beim ersten Mal in seinem Fenster mit ein bis zwei Sätzen.",
-          "Alte Spielstände behalten alles: Erledigte Missionen bleiben erledigt, deine aktive Mission ist der angepinnte Hinweis.",
-          "Der runde Topf-Knopf unter der Minimap ist weg. Gekocht wird über den Leuchtkreis neben jedem Lagerfeuer.",
-          "Gebäude haben ihren gelben Leuchtkreis nur noch, wenn es dort etwas zu tun gibt: ausbauen oder eine Funktion (Schmied, Schmelzhütte, Jägerhütte, Goldschmied, Trainingsplatz, Runenschmiede, Alchemist, Sternwarte).",
-          "Voll ausgebaut ohne Kreis: Holzfäller, Steinbruch, Küche, Kräuterhaus und Lagerhaus.",
-          "Holzfäller und Steinbruch: Du musst nichts abholen, der Ertrag kommt von selbst in den Vorrat. Das Gebäudefenster zeigt jetzt «+N je Minute».",
-          "Nur bei geschlossenem Spiel ist das Lager begrenzt. War es bei der Rückkehr voll, sagt dir das die Meldung.",
-          "Neu: Sonderwerte. Elite-Gegner geben je nach Eigenschaft einen eigenen Dauerwert: Brand, Angriffstempo, schnelleres Ausweichen, kürzere Abklingzeit, kritische Chance, kritischer Schaden, Dornen oder Regeneration.",
-          "Neu im Spiel: kritische Treffer (1,5-facher Schaden, orange Zahl mit Ausrufezeichen) und Brand (getroffene Gegner brennen 3 Sekunden).",
-          "Wild zählt jetzt auch: Hirsche geben Lauftempo, Wildschweine Leben, der Goldhirsch Beuteglück und der Silbereber Sammelglück.",
-          "Jeder erneut besiegte Boss gibt +2 % Schaden gegen Bosse und Eliten, je Boss bis zu fünfmal.",
-          "Das Jagdbuch hat dafür den neuen Reiter «Extras».",
-          "Elite-Gegner kommen erst nach 4 Minuten wieder statt nach 45 Sekunden.",
-          "Neu: Trophäen. Verderbte Gegner lassen manchmal eine Trophäe ihres Gebiets fallen, Elite-Gegner immer zwei.",
-          "Neu in der Jägerhütte: der Knopf «Jagd». Dort gibst du Trophäen aus.",
-          "Köder: Du wählst eine Elite-Eigenschaft, und am nächsten Nest des Gebiets wartet genau diese Elite.",
-          "Herausforderung: Der Boss eines befreiten Gebiets kommt sofort zurück statt erst nach einer Stunde.",
-          "Vier Jagdtechniken, die für immer gelten: schnellere Nester, mehr Trophäen, jeder 10. Kill zählt doppelt, und der letzte Block jeder Jagdseite geht schneller."
+          "Die grosse Karte zeigt Unentdecktes jetzt als ruhige, weiche Wolkendecke statt als kariertes Muster mit harten Kanten; der Rand des Entdeckten ist weich.",
+          "Ist die Karte kleiner als das Fenster, geht der Nebel bis zum Rand weiter (keine leeren Balken mehr).",
+          "«Werkzeuge» steht nicht mehr im Menü. Du findest sie als eigene Karte unter «Hinweise»; kannst du ein Werkzeug verbessern, steht die Karte ganz oben und die Zahl an «Hinweise» zählt mit."
         ],
         "en": [
-          "The map (tap the minimap) now fills almost the whole screen.",
-          "Move the map by dragging with one finger. Zoom with two fingers or the “+” and “−” buttons. The button with the blue dot jumps back to you.",
-          "The big map no longer shows red enemy dots or ore diamonds – only the minimap does. Campfires, waystones, camps, bosses, the mission, “?” and observatory marks stay.",
-          "Area names are now on the big map too, next to the home fire and the waystones.",
-          "The travel map at a waystone is the same big map: drag and zoom, a short tap on a waystone travels there.",
-          "New: hunt values. Every enemy you defeat gives a small permanent value: biters give life, shooters, bruisers and casters give defence against their kind of hit, healers give life per kill.",
-          "Every kill also counts for the attack of the weapon class in your hand (melee, bow or staff).",
-          "Later areas give more per rank. Every page has three blocks with falling yield, then it is mastered.",
-          "The hunting book has three tabs: hunt values (per area), kinds and total.",
-          "Bosses now have a corruption shield: it swallows 65 % of your damage (grey numbers). Every hunting book page of the area with a full first block breaks a part of it, for good.",
-          "Wrath: if a boss fight lasts longer than 90 seconds, you keep losing life. The line under the boss bar shows how much shield is left and when the wrath starts.",
-          "Enemies and bosses from the Mistmoor on are a little stronger, because the hunt values make you stronger. More healers and summoners stand in the Gloomwood.",
-          "Freed areas keep four nests of enemies (violet mark on the map), so you can finish pages later. They come back after 90 seconds.",
-          "Old saves get the first block of every freed area for free.",
-          "New: hints instead of main missions. There is no fixed order any more: the menu lists several under “Hints”, and none is a must.",
-          "Every hint card says why it is worth it, what it costs and what it gives. “Show the way” pins a hint: only that one has the line at the top left and the arrow.",
-          "A number on the menu button shows how many hints are new. All open hints count at the same time, pinned or not.",
-          "Buildings no longer finish by themselves after the build time: the scaffold says “ready”, and the building stands as soon as you walk up to it.",
-          "Every building explains itself in its window the first time, in one or two sentences.",
-          "Old saves keep everything: finished missions stay finished, your active mission is the pinned hint.",
-          "The round pot button under the minimap is gone. You cook on the glowing circle next to every campfire.",
-          "Buildings keep their yellow glowing circle only while there is something to do: an upgrade or a function (smith, smelter, hunter's lodge, goldsmith, training ground, rune forge, alchemist, observatory).",
-          "Fully built without a circle: woodcutter, quarry, kitchen, herb house and storehouse.",
-          "Woodcutter and quarry: nothing to fetch, the yield goes to your supplies by itself. The building window now shows “+N per minute”.",
-          "The store is limited only while the game is closed. If it was full when you return, the message tells you.",
-          "New: special values. Elite enemies give a lasting value of their own by their trait: burn, attack speed, a faster dodge, shorter cooldowns, critical chance, critical damage, thorns or regeneration.",
-          "New in the game: critical hits (1.5 times the damage, orange number with an exclamation mark) and burn (enemies you hit burn for 3 seconds).",
-          "Wildlife counts now, too: deer give walking speed, boars give life, the golden stag loot luck and the silver boar gathering luck.",
-          "Every boss you beat again gives +2% damage against bosses and elites, up to five times per boss.",
-          "The hunting book has the new tab “Special” for it.",
-          "Elite enemies come back after 4 minutes instead of 45 seconds.",
-          "New: trophies. Corrupted enemies sometimes drop a trophy of their area, elite enemies always two.",
-          "New in the hunter's lodge: the “Hunt” button. That is where you spend trophies.",
-          "Lure: you pick an elite trait, and exactly that elite waits at the next nest of the area.",
-          "Challenge: the boss of a freed area comes back at once instead of after an hour.",
-          "Four hunting techniques that last for good: faster nests, more trophies, every 10th kill counts twice, and the last block of every hunting page goes faster."
+          "The big map now shows unexplored land as a calm, soft sheet of clouds instead of a checked pattern with hard edges; the edge of the explored land is soft.",
+          "When the map is smaller than the window, the mist goes on to the rim (no more empty bars).",
+          "\"Tools\" is no longer in the menu. You find them as a card of their own under \"Hints\"; when a tool can be improved, the card comes first and the number at \"Hints\" counts it."
         ]
       },
       "test_task": {
-        "de": "Baue die Jägerhütte, sammle Trophäen im Düsterwald und lege unter «Jagd» einen Köder. Kommt die Elite am Nest?",
-        "en": "Build the hunter's lodge, collect trophies in the Gloomwood and lay a lure under “Hunt”. Does the elite show up at the nest?"
+        "de": "Neues Spiel beginnen, die Karte öffnen und ganz herauszoomen: Sieht das Unentdeckte ruhig aus? Dann Menü » Hinweise: Findest du die Werkzeuge?",
+        "en": "Start a new game, open the map and zoom all the way out: does the unexplored land look calm? Then Menu » Hints: can you find the tools?"
       }
     },
     {

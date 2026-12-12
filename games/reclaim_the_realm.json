@@ -3,6 +3,20 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.35",
+      "date": "2026-12-12",
+      "de": [
+        "Die grosse Karte zeigt Unentdecktes jetzt als ruhige, weiche Wolkendecke statt als kariertes Muster mit harten Kanten; der Rand des Entdeckten ist weich.",
+        "Ist die Karte kleiner als das Fenster, geht der Nebel bis zum Rand weiter (keine leeren Balken mehr).",
+        "«Werkzeuge» steht nicht mehr im Menü. Du findest sie als eigene Karte unter «Hinweise»; kannst du ein Werkzeug verbessern, steht die Karte ganz oben und die Zahl an «Hinweise» zählt mit."
+      ],
+      "en": [
+        "The big map now shows unexplored land as a calm, soft sheet of clouds instead of a checked pattern with hard edges; the edge of the explored land is soft.",
+        "When the map is smaller than the window, the mist goes on to the rim (no more empty bars).",
+        "\"Tools\" is no longer in the menu. You find them as a card of their own under \"Hints\"; when a tool can be improved, the card comes first and the number at \"Hints\" counts it."
+      ]
+    },
+    {
       "version": "0.2.34",
       "date": "2026-12-12",
       "de": [
@@ -281,5 +295,5 @@
       "Fill in rifts closed before the codex per place, too"
     ]
   },
-  "updated": "2026-12-11T23:57:12Z"
+  "updated": "2026-12-12T08:49:16Z"
 }

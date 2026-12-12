@@ -3,6 +3,30 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.36",
+      "date": "2026-12-12",
+      "de": [
+        "Tor ins nächste Gebiet: Mit «Rohstoffe verfolgen» zeigt die Hinweiszeile oben links ständig, wie viel du von jedem Rohstoff hast und brauchst. Du musst dir die Zahlen nicht mehr merken.",
+        "Behoben: Das Fenster «Hinweise» war beim Spielstart breiter als der Bildschirm.",
+        "Im Bosskampf verdeckt die Boss-Leiste die Sammel-Anzeige nicht mehr.",
+        "Ausrüstung: Neuer Knopf «Schwächere zerlegen». Ein Tipp zerlegt alles in der Tasche, was nicht besser ist als das, was du im selben Platz trägst. Der Knopf zeigt vorher, wie viele Teile das sind.",
+        "«Auto-Zerlegen» öffnet jetzt ein Menü, statt durchzuschalten: Du wählst Aus, Gewöhnlich, Magisch oder Selten und siehst alle Optionen auf einen Blick.",
+        "Neu im Menü: «Besseres als Getragenes behalten». Auto-Zerlegen verschont dann jedes Teil, das besser ist als dein getragenes oder einen leeren Platz füllt. Die Option ist von Anfang an eingeschaltet, auch wenn du Auto-Zerlegen schon benutzt.",
+        "Beim Aufräumen bleiben Legendäre, uralte und Set-Teile, Teile mit Edelstein und Waffen eines anderen Kampfstils in der Tasche (Legendäre, uralte und Set-Teile lassen sich im Menü freigeben).",
+        "Ist der Ausbau eines Gebäudes fertig, sagt sein Fenster beim Betreten des Leuchtkreises einmal, welche Stufe es jetzt hat und was sie bringt (zum Beispiel «+9 Holz je Minute statt +5»)."
+      ],
+      "en": [
+        "Gate to the next area: with \"Track resources\" the hint line at the top left always shows how much of each resource you have and need. No more memorising the numbers.",
+        "Fixed: the \"Hints\" window was wider than the screen at the start of the game.",
+        "In a boss fight the boss bar no longer covers the pick-up line.",
+        "Equipment: new button \"Salvage weaker\". One tap salvages everything in the bag that is not better than what you wear in the same slot. The button shows how many pieces that is.",
+        "\"Auto salvage\" now opens a menu instead of cycling: choose Off, Common, Magic or Rare and see every option at a glance.",
+        "New in the menu: \"Keep what beats your gear\". Auto salvage then spares every piece that is better than the one you wear or fills an empty slot. The option starts switched on, also if you already use auto salvage.",
+        "The clean-up leaves legendary, ancient and set pieces, pieces with a gem and weapons of another fighting style in the bag (legendary, ancient and set pieces can be released in the menu).",
+        "When a building's upgrade is finished, its window says once, as you step onto the glowing circle, which level it has now and what that brings (for example \"+9 wood per minute instead of +5\")."
+      ]
+    },
+    {
       "version": "0.2.35",
       "date": "2026-12-12",
       "de": [
@@ -295,5 +319,5 @@
       "Fill in rifts closed before the codex per place, too"
     ]
   },
-  "updated": "2026-12-12T08:49:16Z"
+  "updated": "2026-12-12T16:35:51Z"
 }

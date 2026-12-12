@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-12T16:22:50Z",
+  "updated": "2026-12-12T16:35:51Z",
   "games": [
     {
       "id": "hub",
@@ -269,12 +269,12 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.35",
-        "version_code": 35,
+        "version_name": "0.2.36",
+        "version_code": 36,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/reclaim_the_realm.apk",
-        "apk_sha256": "bc9ed07e97227f3aaa2c98c4065d2454b2d16bf473b16271d3d3e9fd02405595",
-        "apk_size": 41216907
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.36/reclaim_the_realm.apk",
+        "apk_sha256": "00dda269203e206e05a5cdec9d2cced7e15bf0bfab599bcfc333c90c7ad0018a",
+        "apk_size": 41237804
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
@@ -284,35 +284,45 @@
       "media": {
         "poster": "media/reclaim_the_realm/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.36/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.36/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.36/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.36/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.36/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.36/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.36/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.36/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.36/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.36/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.35/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.36/trailer.ogv"
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Die grosse Karte zeigt Unentdecktes jetzt als ruhige, weiche Wolkendecke statt als kariertes Muster mit harten Kanten; der Rand des Entdeckten ist weich.",
-          "Ist die Karte kleiner als das Fenster, geht der Nebel bis zum Rand weiter (keine leeren Balken mehr).",
-          "«Werkzeuge» steht nicht mehr im Menü. Du findest sie als eigene Karte unter «Hinweise»; kannst du ein Werkzeug verbessern, steht die Karte ganz oben und die Zahl an «Hinweise» zählt mit."
+          "Tor ins nächste Gebiet: Mit «Rohstoffe verfolgen» zeigt die Hinweiszeile oben links ständig, wie viel du von jedem Rohstoff hast und brauchst. Du musst dir die Zahlen nicht mehr merken.",
+          "Behoben: Das Fenster «Hinweise» war beim Spielstart breiter als der Bildschirm.",
+          "Im Bosskampf verdeckt die Boss-Leiste die Sammel-Anzeige nicht mehr.",
+          "Ausrüstung: Neuer Knopf «Schwächere zerlegen». Ein Tipp zerlegt alles in der Tasche, was nicht besser ist als das, was du im selben Platz trägst. Der Knopf zeigt vorher, wie viele Teile das sind.",
+          "«Auto-Zerlegen» öffnet jetzt ein Menü, statt durchzuschalten: Du wählst Aus, Gewöhnlich, Magisch oder Selten und siehst alle Optionen auf einen Blick.",
+          "Neu im Menü: «Besseres als Getragenes behalten». Auto-Zerlegen verschont dann jedes Teil, das besser ist als dein getragenes oder einen leeren Platz füllt. Die Option ist von Anfang an eingeschaltet, auch wenn du Auto-Zerlegen schon benutzt.",
+          "Beim Aufräumen bleiben Legendäre, uralte und Set-Teile, Teile mit Edelstein und Waffen eines anderen Kampfstils in der Tasche (Legendäre, uralte und Set-Teile lassen sich im Menü freigeben).",
+          "Ist der Ausbau eines Gebäudes fertig, sagt sein Fenster beim Betreten des Leuchtkreises einmal, welche Stufe es jetzt hat und was sie bringt (zum Beispiel «+9 Holz je Minute statt +5»)."
         ],
         "en": [
-          "The big map now shows unexplored land as a calm, soft sheet of clouds instead of a checked pattern with hard edges; the edge of the explored land is soft.",
-          "When the map is smaller than the window, the mist goes on to the rim (no more empty bars).",
-          "\"Tools\" is no longer in the menu. You find them as a card of their own under \"Hints\"; when a tool can be improved, the card comes first and the number at \"Hints\" counts it."
+          "Gate to the next area: with \"Track resources\" the hint line at the top left always shows how much of each resource you have and need. No more memorising the numbers.",
+          "Fixed: the \"Hints\" window was wider than the screen at the start of the game.",
+          "In a boss fight the boss bar no longer covers the pick-up line.",
+          "Equipment: new button \"Salvage weaker\". One tap salvages everything in the bag that is not better than what you wear in the same slot. The button shows how many pieces that is.",
+          "\"Auto salvage\" now opens a menu instead of cycling: choose Off, Common, Magic or Rare and see every option at a glance.",
+          "New in the menu: \"Keep what beats your gear\". Auto salvage then spares every piece that is better than the one you wear or fills an empty slot. The option starts switched on, also if you already use auto salvage.",
+          "The clean-up leaves legendary, ancient and set pieces, pieces with a gem and weapons of another fighting style in the bag (legendary, ancient and set pieces can be released in the menu).",
+          "When a building's upgrade is finished, its window says once, as you step onto the glowing circle, which level it has now and what that brings (for example \"+9 wood per minute instead of +5\")."
         ]
       },
       "test_task": {
-        "de": "Neues Spiel beginnen, die Karte öffnen und ganz herauszoomen: Sieht das Unentdeckte ruhig aus? Dann Menü » Hinweise: Findest du die Werkzeuge?",
-        "en": "Start a new game, open the map and zoom all the way out: does the unexplored land look calm? Then Menu » Hints: can you find the tools?"
+        "de": "Baue den Holzfäller auf Stufe 2 aus und hol ihn am Leuchtkreis ab: Kommt die Info, und ist klar, was besser wurde?",
+        "en": "Upgrade the woodcutter to level 2 and step onto its glowing circle: does the note appear, and is it clear what got better?"
       }
     },
     {

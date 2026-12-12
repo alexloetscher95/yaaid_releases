@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-12T16:40:00Z",
+  "updated": "2026-12-12T16:43:05Z",
   "games": [
     {
       "id": "hub",
@@ -11,27 +11,27 @@
       },
       "android": {
         "package": "com.yaaidgames.hub",
-        "version_name": "0.2.9",
-        "version_code": 9,
+        "version_name": "0.2.10",
+        "version_code": 10,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/hub.apk",
-        "apk_sha256": "363ff627a14d7edcda4af67c95cbfb9ea0dc9b01e0c0073da8aa0bccf84bfc0e",
-        "apk_size": 30320195
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/hub.apk",
+        "apk_sha256": "f5deb0b94a015e505f29a1a43c2e12923c76986d1ddcc6d0dd7f828908706538",
+        "apk_size": 30320122
       },
-      "released": "2026-12-11",
+      "released": "2026-12-12",
       "media": {
         "poster": "media/hub/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.9/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/shot_10.jpg"
         ]
       },
       "description": {
@@ -44,19 +44,15 @@
       },
       "whats_new": {
         "de": [
-          "Oben in der Liste begrüsst dich jetzt Alex, der die yaaid-Spiele baut.",
-          "Keine E-Mail mehr bei jeder neuen Version: Updates für alle Spiele und den Hub bekommst du direkt hier im Hub.",
-          "Neu im Hub: «Neues von Alex». Dort stehen ab jetzt Infos und Neuigkeiten zu den Spielen."
+          "Kleine Aufräumarbeit beim Start des Hubs, ohne sichtbare Änderung."
         ],
         "en": [
-          "At the top of the list Alex, who makes the yaaid games, now says hello.",
-          "No more e-mail for every new version: you get updates for all games and the Hub right here in the Hub.",
-          "New in the Hub: «News from Alex». Info and news about the games now show up there."
+          "Small clean-up at Hub start, with no visible change."
         ]
       },
       "test_task": {
-        "de": "Schau dir oben im Hub «Neues von Alex» an: Ist die Nachricht gut lesbar, und stört die Karte beim Weg zu den Spielen?",
-        "en": "Look at «News from Alex» at the top of the Hub: is the message easy to read, and does the card get in the way of reaching the games?"
+        "de": "Neu im Hub: River Market. Installiere es über den Hub und starte es: Klappen Laden, Installieren und Öffnen ohne Umweg?",
+        "en": "New in the Hub: River Market. Install it through the Hub and start it: do download, install and opening work without a detour?"
       }
     },
     {

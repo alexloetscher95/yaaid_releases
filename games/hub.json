@@ -3,6 +3,16 @@
   "id": "hub",
   "changelog": [
     {
+      "version": "0.2.10",
+      "date": "2026-12-12",
+      "de": [
+        "Kleine Aufräumarbeit beim Start des Hubs, ohne sichtbare Änderung."
+      ],
+      "en": [
+        "Small clean-up at Hub start, with no visible change."
+      ]
+    },
+    {
       "version": "0.2.9",
       "date": "2026-12-11",
       "de": [
@@ -63,5 +73,5 @@
       "Longer trailers for Igloo Glide and Lighthouse Logic"
     ]
   },
-  "updated": "2026-12-11T20:22:16Z"
+  "updated": "2026-12-12T16:43:05Z"
 }

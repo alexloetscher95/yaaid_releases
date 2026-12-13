@@ -3,6 +3,22 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.39",
+      "date": "2026-12-13",
+      "de": [
+        "Die Zeile mit den Bauzeiten oben links zeigt jetzt auch, wie lange Schmelzhütte («Ofen») und Kochen noch brauchen, bis alles fertig ist.",
+        "Schmelzhütte: Ein Balken zeigt den Fortschritt des Stücks im Ofen.",
+        "Die Zahl an «Hinweise» verschwindet jetzt, sobald du die Hinweise geöffnet hast. Bisher blieb sie stehen, solange ein Werkzeug baubar war.",
+        "Schmelzhütte: «Werkzeuge herstellen» erscheint nur noch, solange dort ein Stein-Werkzeug zu bauen ist. Danach geht es beim Schmied weiter."
+      ],
+      "en": [
+        "The build time line at the top left now also shows how long the smelter (\"Furnace\") and cooking still need until everything is done.",
+        "Smelter: a bar shows the progress of the piece in the furnace.",
+        "The number on \"Hints\" now goes away completely once you have opened the hints. Before, it stayed as long as a tool could be made.",
+        "Smelter: \"Make tools\" only shows while a stone tool can still be made there. After that the smith takes over."
+      ]
+    },
+    {
       "version": "0.2.38",
       "date": "2026-12-13",
       "de": [
@@ -383,5 +399,5 @@
       "Fill in rifts closed before the codex per place, too"
     ]
   },
-  "updated": "2026-12-13T03:16:03Z"
+  "updated": "2026-12-13T08:22:43Z"
 }

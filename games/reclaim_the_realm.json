@@ -3,6 +3,20 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.40",
+      "date": "2026-12-13",
+      "de": [
+        "Gegner zucken jetzt sichtbar zusammen, wenn du sie triffst, und fallen um, wenn du sie besiegst, statt einfach zu verschwinden.",
+        "Behoben: kurzer Ruckler, wenn eine Gegnerart zum ersten Mal auftaucht oder du ins Dorf springst. Die Figuren werden jetzt im Hintergrund geladen.",
+        "Die App ist wieder kleiner: Die Bilder der Figuren brauchen deutlich weniger Platz."
+      ],
+      "en": [
+        "Enemies now visibly flinch when you hit them and fall over when you beat them instead of just vanishing.",
+        "Fixed: a short hitch when an enemy kind shows up for the first time or when you jump to the village. The figures now load in the background.",
+        "The app is smaller again: the pictures of the figures need much less space."
+      ]
+    },
+    {
       "version": "0.2.39",
       "date": "2026-12-13",
       "de": [
@@ -399,5 +413,5 @@
       "Fill in rifts closed before the codex per place, too"
     ]
   },
-  "updated": "2026-12-13T08:22:43Z"
+  "updated": "2026-12-13T08:42:22Z"
 }

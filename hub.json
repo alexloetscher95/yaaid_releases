@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T08:22:43Z",
+  "updated": "2026-12-13T08:42:22Z",
   "games": [
     {
       "id": "hub",
@@ -265,12 +265,12 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.39",
-        "version_code": 39,
+        "version_name": "0.2.40",
+        "version_code": 40,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.39/reclaim_the_realm.apk",
-        "apk_sha256": "b117282d039d0e8a7b7e315570bf15a233fce66928383225c8f23e466441fa73",
-        "apk_size": 73857140
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/reclaim_the_realm.apk",
+        "apk_sha256": "1a865fb6d2fbf73ee3518ba4b2726201ba70df84d32e8afa0275930d39e62564",
+        "apk_size": 56432760
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
@@ -280,37 +280,35 @@
       "media": {
         "poster": "media/reclaim_the_realm/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.39/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.39/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.39/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.39/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.39/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.39/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.39/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.39/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.39/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.39/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.39/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/trailer.ogv"
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Die Zeile mit den Bauzeiten oben links zeigt jetzt auch, wie lange Schmelzhütte («Ofen») und Kochen noch brauchen, bis alles fertig ist.",
-          "Schmelzhütte: Ein Balken zeigt den Fortschritt des Stücks im Ofen.",
-          "Die Zahl an «Hinweise» verschwindet jetzt, sobald du die Hinweise geöffnet hast. Bisher blieb sie stehen, solange ein Werkzeug baubar war.",
-          "Schmelzhütte: «Werkzeuge herstellen» erscheint nur noch, solange dort ein Stein-Werkzeug zu bauen ist. Danach geht es beim Schmied weiter."
+          "Gegner zucken jetzt sichtbar zusammen, wenn du sie triffst, und fallen um, wenn du sie besiegst, statt einfach zu verschwinden.",
+          "Behoben: kurzer Ruckler, wenn eine Gegnerart zum ersten Mal auftaucht oder du ins Dorf springst. Die Figuren werden jetzt im Hintergrund geladen.",
+          "Die App ist wieder kleiner: Die Bilder der Figuren brauchen deutlich weniger Platz."
         ],
         "en": [
-          "The build time line at the top left now also shows how long the smelter (\"Furnace\") and cooking still need until everything is done.",
-          "Smelter: a bar shows the progress of the piece in the furnace.",
-          "The number on \"Hints\" now goes away completely once you have opened the hints. Before, it stayed as long as a tool could be made.",
-          "Smelter: \"Make tools\" only shows while a stone tool can still be made there. After that the smith takes over."
+          "Enemies now visibly flinch when you hit them and fall over when you beat them instead of just vanishing.",
+          "Fixed: a short hitch when an enemy kind shows up for the first time or when you jump to the village. The figures now load in the background.",
+          "The app is smaller again: the pictures of the figures need much less space."
         ]
       },
       "test_task": {
-        "de": "Suche im Nebelmoor einen Käfig (neben einer Truhe oder einem Schrein) und befreie den Gefangenen. Findest du die Käfige gut, und ist klar, was der neue Bewohner am besten kann?",
-        "en": "Find a cage in the Mistmoor (next to a chest or a shrine) and free the prisoner. Are the cages easy to find, and is it clear what the new resident does best?"
+        "de": "Kämpfe im Düsterwald gegen ein paar Gegner: Sehen Treffer und Umfallen gut aus, und ruckelt es, wenn neue Gegner auftauchen?",
+        "en": "Fight a few enemies in the Gloomwood: do the flinch and the fall look good, and does it stutter when new enemies show up?"
       }
     },
     {

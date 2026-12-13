@@ -3,6 +3,52 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.37",
+      "date": "2026-12-13",
+      "de": [
+        "Neu: Bewohner. Befreite Gefangene (Mira, Jorek, Tilda) wohnen jetzt im Dorf, und du teilst sie selbst zur Arbeit ein.",
+        "Zwei neue Gebäude im Heimatdorf: das Wohnhaus (2 Betten je Stufe) und der Bauernhof (ein Bauer ernährt 7 Bewohner). Ein Bewohner arbeitet nur mit Bett und Essen.",
+        "Neues Fenster «Dorf» (Karte unter «Hinweise» oder Knopf «Bewohner einteilen» im Gebäude): mit «+» und «-» schickst du Bewohner zum Bauernhof, Holzfäller, Steinbruch, zur Schmelzhütte, Küche oder Jägerhütte. Jede Gebäudestufe hat einen Arbeitsplatz.",
+        "Was ein Arbeiter bringt: +50 % Ertrag bei Holzfäller und Steinbruch, 25 % schnelleres Schmelzen, 20 % längere Mahlzeiten, mehr Fleisch und Fell von Tieren. Im gelernten Beruf zählt ein Bewohner anderthalbfach (Jorek als Holzfäller, Mira in der Küche, Tilda in der Jägerhütte).",
+        "Bestehende Spielstände: Wohnhaus und Bauernhof für deine schon befreiten Bewohner sind geschenkt, und sie sind bereits eingeteilt.",
+        "Die Bewohner leben jetzt sichtbar im Dorf: Wer eingeteilt ist, läuft zu seinem Gebäude, arbeitet dort eine Weile und kommt zurück auf den Dorfplatz.",
+        "Über jedem Bewohner steht sein Name. Ab und zu sagt einer etwas in einer Sprechblase, passend zu seiner Arbeit, oder dass ihm Bett, Essen oder Arbeit fehlt.",
+        "Neu: Münzen. Humanoide Verderbte (Beisser, Schildträger, Heiler, Beschwörer, Schamanen, Eisrufer, Hüllen) und Bosse lassen Münzen fallen, in späteren Gebieten mehr, Eliten fünfmal so viel. Münzen liegen im Vorrat und gehen beim Tod nie verloren.",
+        "Neues Gebäude: der Markt am Westrand des Heimatdorfs (Bauplatz erscheint, sobald der Düsterwald befreit ist). Unter «Handeln» verkaufst du Rohstoffe für Münzen und kaufst Rohstoffe befreiter Gebiete zum dreifachen Preis, einzeln, zu 10 oder zu 100.",
+        "Wegzoll: Die Tore zu Glutklippen, Frostzinnen, Kristallgrotten und zum Herz der Verderbnis kosten zusätzlich Münzen (400, 900, 1 800, 3 500). Das Tor zum Nebelmoor bleibt ohne Zoll, offene Tore bleiben offen.",
+        "Grössere Wohnhäuser (ab Stufe 3), das zweite Wohnhaus und der Bauernhof Stufe 3 kosten jetzt auch Münzen.",
+        "Bauzeit lässt sich nicht mit Münzen verkürzen.",
+        "Markt: Tagesangebote. Jeden Tag bringt ein Rohstoff beim Verkaufen die Hälfte mehr, und ein anderer kostet nur das Doppelte statt das Dreifache (Erz und Barren ausgenommen). Das Markt-Fenster nennt beide oben in Grün.",
+        "Der Markt ist ein Arbeitsort: Ein eingeteilter Bewohner bringt bei jedem Verkauf 10 % mehr Münzen (nicht für Erz und Barren).",
+        "17 neue Bewohner: In Nebelmoor, Glutklippen, Frostzinnen, Kristallgrotten und im Herz der Verderbnis stehen Käfige neben Truhen und Schreinen. Geh hin, wenn kein Gegner in der Nähe ist, und der Gefangene zieht in dein Dorf. Mit den drei aus dem Düsterwald sind es 20.",
+        "Jeder Bewohner hat einen Namen und einen gelernten Beruf; dort zählt er anderthalbfach. Das Fenster «Dorf» zeigt, wie viele du schon befreit hast.",
+        "Neu: das zweite Wohnhaus. Sind beide Häuser voll ausgebaut, haben alle 20 ein Bett.",
+        "Zwei weitere Arbeitsorte: Im Kräuterhaus halten Tränke je Arbeiter 20 % länger, beim Schmied kostet alles je Arbeiter 8 % weniger.",
+        "Steht noch kein Bauernhof, sagt das Fenster «Dorf» klar, dass er zuerst gebaut werden muss."
+      ],
+      "en": [
+        "New: residents. Freed prisoners (Mira, Jorek, Tilda) now live in the village, and you put them to work yourself.",
+        "Two new buildings in the home village: the house (2 beds per level) and the farm (one farmer feeds 7 residents). A resident only works with a bed and food.",
+        "New window \"Village\" (card under \"Hints\" or the button \"Assign residents\" in a building): \"+\" and \"-\" send residents to the farm, woodcutter, quarry, smelter, kitchen or hunter's lodge. Every building level has one work place.",
+        "What a worker brings: +50% yield at the woodcutter and quarry, 25% faster smelting, meals that last 20% longer, more meat and hide from animals. At their own trade a resident counts one and a half times (Jorek as woodcutter, Mira in the kitchen, Tilda at the hunter's lodge).",
+        "Existing saves: the house and farm for the residents you already freed are a gift, and they are already at work.",
+        "The residents now visibly live in the village: whoever has a job walks to their building, works there for a while and comes back to the square.",
+        "Every resident has their name overhead. Now and then one of them says something in a speech bubble, about their work or about a missing bed, food or job.",
+        "New: coins. Humanoid corrupted (swarmers, shield bearers, healers, summoners, shamans, ice callers, husks) and bosses drop coins, more in later areas, elites five times as many. Coins sit in your stock and are never lost when you fall.",
+        "New building: the market at the west edge of the home village (its plot appears once the Gloomwood is free). Under \"Trade\" you sell resources for coins and buy resources of freed areas at three times the price, one, 10 or 100 at a time.",
+        "Way toll: the gates to the Ember Cliffs, Frost Peaks, Crystal Grottoes and the Heart of Corruption now also cost coins (400, 900, 1,800, 3,500). The gate to the Mistmoor stays free of toll, open gates stay open.",
+        "Bigger houses (from level 3), the second house and the farm at level 3 now cost coins as well.",
+        "Build time cannot be shortened with coins.",
+        "Market: daily offers. Every day one resource sells for half as much again, and another costs only twice instead of three times its price (ore and bars excepted). The market window names both at the top in green.",
+        "The market is a place to work: a resident assigned there gets you 10% more coins on every sale (not for ore and bars).",
+        "17 new residents: in the Mistmoor, Ember Cliffs, Frost Peaks, Crystal Grottoes and the Heart of Corruption there are cages next to chests and shrines. Walk up while no enemy is near and the prisoner moves to your village. With the three from the Gloomwood that makes 20.",
+        "Every resident has a name and a trade; at that building they count one and a half times. The \"Village\" window shows how many you have freed.",
+        "New: the second house. With both houses fully built all 20 have a bed.",
+        "Two more places to work: at the herb house potions last 20% longer per worker, at the smith everything costs 8% less per worker.",
+        "If there is no farm yet, the \"Village\" window says clearly that it has to be built first."
+      ]
+    },
+    {
       "version": "0.2.36",
       "date": "2026-12-12",
       "de": [
@@ -319,5 +365,5 @@
       "Fill in rifts closed before the codex per place, too"
     ]
   },
-  "updated": "2026-12-12T16:35:51Z"
+  "updated": "2026-12-13T02:45:17Z"
 }

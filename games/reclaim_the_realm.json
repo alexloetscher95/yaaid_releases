@@ -3,6 +3,24 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.38",
+      "date": "2026-12-13",
+      "de": [
+        "Neu: Alle 26 Gegner und Bosse sind jetzt aus 3D-Modellen gerenderte Figuren statt selbst gezeichneter Bilder, mit dunklem Rand wie Bäume und Pflanzen.",
+        "Gegner haben eine Lauf- und eine Angriffsanimation und schauen in sechs Richtungen (auch nach vorne und hinten, nicht nur links und rechts).",
+        "Der Held ist jetzt je nach Waffe ein Ritter (Keule), eine Schützin (Bogen) oder ein Magier (Stab) und schwingt beim Angriff sichtbar die Waffe.",
+        "Kodex und Jagdbuch zeigen die neuen Figuren.",
+        "Auch die 20 Dorfbewohner sind neue Figuren: Jeder sieht anders aus, läuft mit echten Schritten zu seiner Arbeit und bückt sich dort."
+      ],
+      "en": [
+        "New: all 26 enemies and bosses are now figures rendered from 3D models instead of hand-drawn pictures, with a dark rim like the trees and plants.",
+        "Enemies have a walk and an attack animation and look in six directions (also to the front and back, not only left and right).",
+        "The hero is now a knight (club), an archer (bow) or a mage (staff), depending on the weapon, and visibly swings it when attacking.",
+        "The codex and the hunting book show the new figures.",
+        "The 20 villagers are new figures too: each looks different, walks to work with real steps and bends down there."
+      ]
+    },
+    {
       "version": "0.2.37",
       "date": "2026-12-13",
       "de": [
@@ -365,5 +383,5 @@
       "Fill in rifts closed before the codex per place, too"
     ]
   },
-  "updated": "2026-12-13T02:45:17Z"
+  "updated": "2026-12-13T03:16:03Z"
 }

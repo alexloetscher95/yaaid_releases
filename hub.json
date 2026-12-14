@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T08:42:22Z",
+  "updated": "2026-12-14T21:38:04Z",
   "games": [
     {
       "id": "hub",
@@ -265,50 +265,98 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.40",
-        "version_code": 40,
+        "version_name": "0.2.41",
+        "version_code": 41,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/reclaim_the_realm.apk",
-        "apk_sha256": "1a865fb6d2fbf73ee3518ba4b2726201ba70df84d32e8afa0275930d39e62564",
-        "apk_size": 56432760
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.41/reclaim_the_realm.apk",
+        "apk_sha256": "c989dbda38c5e5e87fb22f6f592757d2275325d5b44f832cf72001b2c26bb553",
+        "apk_size": 73387823
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
         "url_scheme": "yaaid-reclaimtherealm"
       },
-      "released": "2026-12-13",
+      "released": "2026-12-14",
       "media": {
         "poster": "media/reclaim_the_realm/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.41/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.41/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.41/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.41/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.41/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.41/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.41/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.41/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.41/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.41/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.40/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.41/trailer.ogv"
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Gegner zucken jetzt sichtbar zusammen, wenn du sie triffst, und fallen um, wenn du sie besiegst, statt einfach zu verschwinden.",
-          "Behoben: kurzer Ruckler, wenn eine Gegnerart zum ersten Mal auftaucht oder du ins Dorf springst. Die Figuren werden jetzt im Hintergrund geladen.",
-          "Die App ist wieder kleiner: Die Bilder der Figuren brauchen deutlich weniger Platz."
+          "Neue Musik: Jedes Gebiet hat jetzt eigene Stücke, vom Nebelmoor bis ins Herz der Verderbnis. Im Dorf laufen zwei neue Stücke.",
+          "Bosskämpfe haben eigene Kampfmusik, Morvath sein eigenes Stück. Danach kommt die Musik des Gebiets zurück.",
+          "Neue Sounds im Kampf: Schwünge, Pfeile, Zauber, Treffer je Waffe, kritische Treffer, Treffer am Helden, Ausweichen und jede Fähigkeit mit eigenem Ton. Eliten knurren, bevor sie zuschlagen, Bosse brüllen.",
+          "Kurze Melodien beim Tod, bei der Rast am Lagerfeuer, bei Geheimnissen und Runenrätseln und für den Sieg über Morvath.",
+          "Schritte: Den Helden hört man auf Gras, Erde, Matsch, Stein und Schnee. In den Einstellungen lassen sie sich mit «Schritte» abschalten.",
+          "Fenster und Dorf klingen: Tasche, Buchseiten, Anlegen von Ausrüstung, Münzen am Markt, Hammer beim Schmied, Blubbern in der Küche, Truhen und Tore.",
+          "Neu: Ausgeruht. Während das Spiel zu ist, ruht dein Held. Nach einem Tag zählen die nächsten 150 Kills doppelt: doppelte Jagdwerte und doppelte Erfahrung (die Erfahrung nur, solange du höchstens 2 Stufen über der empfohlenen Stufe des Gebiets bist).",
+          "Ein blauer Streifen unter der Erfahrungsleiste zeigt, wie viel Ausgeruht noch übrig ist.",
+          "Neu: Werkstätten. In den befreiten Dörfern von Düsterwald bis Kristallgrotten steht rechts oben am Platz ein Bauplatz. Die Werkstatt stellt Holz und Pflanzen des Gebiets her (zum Beispiel Schattenholz und Pilze), auch während du weg bist. Erz und Metall baust du weiter selbst ab.",
+          "Jedes Dorf hat dazu eine neue Bitte «Baue die Werkstatt».",
+          "Holzfäller, Steinbruch und Werkstätten lagern bei geschlossenem Spiel jetzt 2 Stunden Ertrag statt etwa 10 Minuten, mit dem Lagerhaus bis 12 Stunden.",
+          "Held, Gegner und Dorfbewohner haben einen deutlicheren Schatten unter den Füssen. Auch im dunklen Düsterwald stehen sie jetzt sichtbar auf dem Boden.",
+          "Der Held hüpft beim Laufen nicht mehr zusätzlich auf und ab. Er wirkte dadurch, als würde er schweben.",
+          "Dorfbewohner gehen ruhiger statt zu trippeln und bücken sich bei der Arbeit nur ab und zu, statt die ganze Zeit am Boden zu kauern.",
+          "Alle Ausrüstungsteile und Waffen haben jetzt gemalte Bilder statt einfacher Symbole, mit dem gleichen dunklen Rand wie die Welt.",
+          "Der Held schaut jetzt auch gerade nach vorne und gerade nach hinten, wenn du nach unten oder oben läufst, nicht mehr nur schräg.",
+          "Neue Weltkarte: Das Reich ist jetzt eine Insel. Das Heimatdorf liegt im Süden, der Düsterwald gleich dahinter, und Gebirge trennen die Gebiete. Ins nächste Gebiet führt immer ein Pass.",
+          "Auf jedem Pass steht ein Wächter, eine starke Elite. Erst wenn du ihn besiegst, kannst du am Leuchtkreis die Rohstoffe abgeben und den Weg öffnen. Anfangs zeigt er einen Totenkopf: dann bist du noch zu schwach.",
+          "Jedes Gebiet hat drei Zonen: Am Eingang sind die Gegner schwächer, tief drinnen beim Boss stärker und geben mehr Erfahrung. Die Stufe über jeder Gruppe zeigt es.",
+          "Mehr Wild auf den Wiesen und etwas mehr Gegnergruppen im Nebelmoor und in den Glutklippen.",
+          "Bestehende Spielstände: Du startest an deinem letzten Lagerfeuer, und die Karte ist wieder unerkundet. Befreite Gebiete, offene Tore, Truhen, Dorf und Ausrüstung bleiben.",
+          "Jeder besiegte Gegner gibt jetzt spürbar mehr: Ein Beisser im Düsterwald bringt +3 Leben statt +1, und alle 5 Siege gibt es +1 Angriff für deine Waffe. Dafür geben Stufenaufstiege weniger Leben und Schaden.",
+          "Über jeder Gegnergruppe steht ihre Stufe im Farbkreis (grün leicht, gelb ebenbürtig, rot stark, Totenkopf noch zu stark für dich). Über jedem einzelnen Gegner steht, was ein Sieg dauerhaft bringt, als Zahl und Symbol, zum Beispiel «+3» mit Herz. Ein graues Symbol heisst: diese Jagdseite ist gemeistert.",
+          "Stufe und Symbole verschwinden, sobald der Kampf beginnt. Die grüne Jagd-Zahl steigt jetzt höher über dem Gegner auf und wird nicht mehr von Münzen verdeckt.",
+          "Morgrim, der Boss des Düsterwalds, hat etwas mehr Leben.",
+          "Behoben: Im Fenster «Hinweise» waren die drei Reiter direkt nach dem Öffnen grau und kaum lesbar.",
+          "Behoben: Das Fenster «Talente» war breiter als der Bildschirm (der Reiter «Magie» war rechts abgeschnitten)."
         ],
         "en": [
-          "Enemies now visibly flinch when you hit them and fall over when you beat them instead of just vanishing.",
-          "Fixed: a short hitch when an enemy kind shows up for the first time or when you jump to the village. The figures now load in the background.",
-          "The app is smaller again: the pictures of the figures need much less space."
+          "New music: every area now has songs of its own, from the Mistmoor to the Heart of Corruption. The village plays two new songs.",
+          "Boss fights have their own battle music, Morvath his own song. Afterwards the area's music returns.",
+          "New combat sounds: swings, arrows, spells, hits per weapon, critical hits, hits on the hero, dodges and a sound for every ability. Elites growl before they strike, bosses roar.",
+          "Short tunes on death, when resting at a campfire, for secrets and rune puzzles and for the victory over Morvath.",
+          "Footsteps: you hear the hero on grass, earth, mud, stone and snow. Turn them off with \"Footsteps\" in the settings.",
+          "Windows and village have sounds: bag, book pages, equipping gear, coins at the market, the smith's hammer, the kitchen's bubbling, chests and gates.",
+          "New: Rested. While the game is closed your hero rests. After a day the next 150 kills count twice: double hunt values and double xp (the xp only while you are at most 2 levels above the area's recommended level).",
+          "A blue strip under the xp bar shows how much rest is left.",
+          "New: workshops. The freed villages from the Gloomwood to the Crystal Grottoes have a plot at the upper right of their square. The workshop makes wood and plants of its area (for example shadow wood and mushrooms), also while you are away. Ore and metal you still mine yourself.",
+          "Every village has a new request «Build the workshop».",
+          "Woodcutter, quarry and workshops now store 2 hours of yield while the game is closed instead of about 10 minutes, up to 12 hours with the storehouse.",
+          "Hero, enemies and villagers have a clearer shadow under their feet. They now stand visibly on the ground, even in the dark Gloomwood.",
+          "The hero no longer bobs up and down on top of his walk, which made him look like he was floating.",
+          "Villagers walk calmly instead of scurrying, and at work they bend down now and then instead of crouching on the ground all the time.",
+          "All gear and weapons now have painted pictures instead of simple symbols, with the same dark rim as the world.",
+          "The hero now also faces straight towards you and straight away when you walk down or up, not only diagonally.",
+          "New world map: the realm is now an island. The home village lies in the south, the Gloomwood right behind it, and mountains split the areas. A pass always leads into the next area.",
+          "A guardian, a strong elite, stands on every pass. Only once you beat him can you hand in the resources at the glowing circle and open the way. At first he shows a skull: you are still too weak.",
+          "Every area has three zones: enemies near the entrance are weaker, deep inside near the boss they are stronger and give more experience. The level over each group shows it.",
+          "More wildlife in the meadows and a few more enemy groups in the Mistmoor and the Ember Cliffs.",
+          "Existing saves: you start at your last campfire and the map is unexplored again. Freed areas, open gates, chests, village and gear stay.",
+          "Every enemy you beat now gives noticeably more: a biter in the Gloomwood brings +3 life instead of +1, and every 5 wins give +1 attack for your weapon. Levelling up gives less life and damage in return.",
+          "Over every enemy group its level in a coloured circle (green easy, yellow even, red strong, skull still too strong for you). Over every single enemy what a win gives for good, as a number and an icon, such as «+3» with a heart. A grey icon means that hunting page is mastered.",
+          "Level and icons go as soon as the fight starts. The green hunt number now rises higher over the enemy and is no longer hidden by coins.",
+          "Morgrim, the Gloomwood boss, has a little more life.",
+          "Fixed: in the Hints window the three tabs were grey and hard to read right after opening.",
+          "Fixed: the Talents window was wider than the screen (the Magic tab was cut off on the right)."
         ]
       },
       "test_task": {
-        "de": "Kämpfe im Düsterwald gegen ein paar Gegner: Sehen Treffer und Umfallen gut aus, und ruckelt es, wenn neue Gegner auftauchen?",
-        "en": "Fight a few enemies in the Gloomwood: do the flinch and the fall look good, and does it stutter when new enemies show up?"
+        "de": "Starte einen neuen Spielstand und spiel mit Ton bis zum Wächter am ersten Pass: Siehst du, wo es weitergeht, zeigen die Farben über den Gegnern richtig, was du schaffst, und spürst du nach jedem Sieg Fortschritt? Passen Musik und Kampf-Sounds, ist etwas zu laut? Öffne danach Ausrüstung und Kodex (erkennst du jeden Gegenstand?), bau im Dorf die Werkstatt und schau, ob Hinweise und Talente gut lesbar sind.",
+        "en": "Start a new save and play with sound up to the guardian at the first pass: can you see where to go next, do the colours over the enemies show what you can beat, and do you feel progress after every win? Do music and combat sounds fit, is anything too loud? Then open your gear and the codex (can you tell every item?), build the workshop in the village and check that the Hints and Talents windows are easy to read."
       }
     },
     {

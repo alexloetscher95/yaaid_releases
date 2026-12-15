@@ -3,6 +3,20 @@
   "id": "topping_hop",
   "changelog": [
     {
+      "version": "0.1.3",
+      "date": "2026-12-15",
+      "de": [
+        "Neu: Rangliste! Vergleiche deine Punkte mit allen Spielern, in der Woche und aller Zeiten.",
+        "Wähle unter «Rangliste» › «Name ändern» deinen eigenen Spitznamen.",
+        "Nach jedem Lauf siehst du deinen Platz der Woche. Deine Daten kannst du in den Einstellungen jederzeit löschen."
+      ],
+      "en": [
+        "New: leaderboard! Compare your points with all players, this week and all time.",
+        "Pick your own nickname under «Ranks» › «Change name».",
+        "After every run you see your place this week. You can delete your data in the settings at any time."
+      ]
+    },
+    {
       "version": "0.1.2",
       "date": "2026-12-10",
       "de": [
@@ -29,13 +43,15 @@
     "de": [
       "Spielgefühl nach den ersten Rückmeldungen abstimmen",
       "Mehr Figuren (Sushi, Hotdog, Donut)",
-      "Tagesturm: jeden Tag derselbe Turm für alle"
+      "Tagesturm: jeden Tag derselbe Turm für alle",
+      "Teilen-Karte: dein Ergebnis als Bild an Freunde schicken"
     ],
     "en": [
       "Tune the feel after the first feedback",
       "More figures (sushi, hot dog, donut)",
-      "Daily tower: the same tower for everyone each day"
+      "Daily tower: the same tower for everyone each day",
+      "Share card: send your result as a picture to friends"
     ]
   },
-  "updated": "2026-12-10T22:14:58Z"
+  "updated": "2026-12-15T17:41:33Z"
 }

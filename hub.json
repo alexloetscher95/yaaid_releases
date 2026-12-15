@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T16:58:44Z",
+  "updated": "2026-12-15T17:08:41Z",
   "games": [
     {
       "id": "hub",
@@ -439,42 +439,31 @@
       "feedback_key": "ig-5c2e8a71d4",
       "android": {
         "package": "com.yaaidgames.igloo_glide",
-        "version_name": "0.1.9",
-        "version_code": 9,
+        "version_name": "0.1.10",
+        "version_code": 10,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.9/igloo_glide.apk",
-        "apk_sha256": "b72ead5f6305667c76511a89a2573fe816d4816ae8cae5fe6f6503dd6d3068f1",
-        "apk_size": 30873785
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/igloo_glide.apk",
+        "apk_sha256": "45a90bc811ee37bb7230d44969e66ff0248502f213517a22fbb5b0993ae1dd99",
+        "apk_size": 30898600
       },
       "ios": {
         "bundle": "com.yaaidgames.iglooglide",
         "url_scheme": "yaaid-iglooglide"
       },
-      "released": "2026-12-11",
+      "released": "2026-12-15",
       "whats_new": {
         "de": [
-          "Neu: eigene Töne im Stil «klares, kaltes Eis» – Rutschen, Plumps, Schneehaufen, Iglu, Platsch ins Eisloch, Eisbruch, Rückgängig, Tipp, Sterne und Sieg",
-          "Neu: leise, ruhige Musik im Hintergrund; in den Einstellungen getrennt vom Ton ausschaltbar (Schalter «Musik»)",
-          "Das Tagesrätsel hat eine eigene Sieg-Melodie",
-          "Schneehaufen sind jetzt deutlich zu sehen: blauer Rand und Schatten statt Weiss auf Weiss.",
-          "Neu: 3 Speicherplätze (Einstellungen » Speicherplätze). Platz 1 ist dein bisheriger Spielstand; in Platz 2 und 3 kannst du neu anfangen oder deinen Stand als Kopie ablegen.",
-          "Jeder Platz hat eigene Sterne, Tipps und ein eigenes Tagesrätsel mit Serie. Ton, Musik und Sprache gelten für alle Plätze.",
-          "Tipps füllen sich wieder auf, wenn du ein Level neu startest (weiterhin 3 pro Versuch)."
+          "Neu: Vergleich. Nach einem gewonnenen Level (1 bis 60) zeigt das Sieg-Fenster, mit weniger Zügen als wie viel Prozent der Spieler du es geschafft hast.",
+          "Tagesrätsel: Beim ersten Lösen des heutigen Rätsels ohne Tipp steht im Sieg-Fenster «Weniger Züge als … % der Spieler heute». Mit Tipp zählt es nicht für den Vergleich.",
+          "Einstellungen: «Meine Ranglisten-Daten löschen» entfernt deine Züge vom Server."
         ],
         "en": [
-          "New: the game's own sounds, clear and cold like ice – sliding, bumps, snow piles, igloo, splash into the ice hole, breaking ice, undo, hint, stars and win",
-          "New: quiet, calm background music; it has its own switch «Music» in the settings, separate from the sound",
-          "The daily puzzle has its own win jingle",
-          "Snow piles are clearly visible now: a blue outline and a shadow instead of white on white.",
-          "New: 3 save slots (Settings » Save slots). Slot 1 is the game you had; in slots 2 and 3 you can start fresh or keep a copy of your game.",
-          "Each slot has its own stars, hints and daily puzzle with streak. Sound, music and language apply to all slots.",
-          "Hints refill when you restart a level (still 3 per attempt)."
+          "New: comparison. After winning a level (1 to 60), the win window shows how many percent of players you beat with fewer moves.",
+          "Daily puzzle: the first time you solve today's puzzle without a tip, the win window says «Fewer moves than … % of players today». With a tip it does not count for the comparison.",
+          "Settings: «Delete my leaderboard data» removes your moves from the server."
         ]
       },
-      "test_task": {
-        "de": "Verbrauche in einem Level alle 3 Tipps und starte neu: Der Zähler an der Glühbirne steht wieder auf 3.",
-        "en": "Use all 3 hints in a level, then restart: the bulb counter is back at 3."
-      },
+      "test_task": "Löse mit Internet das Tagesrätsel von heute ohne Tipp und ein Level. Steht im Sieg-Fenster «Weniger Züge als … % der Spieler (heute)», «Niemand brauchte weniger Züge» oder «Du bist die Nummer 1»?",
       "known_issues": {
         "de": [],
         "en": []
@@ -482,18 +471,18 @@
       "media": {
         "poster": "media/igloo_glide/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.9/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.9/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.9/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.9/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.9/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.9/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.9/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.9/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.9/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.9/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.9/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/trailer.ogv"
       }
     },
     {

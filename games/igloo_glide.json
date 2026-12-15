@@ -3,6 +3,20 @@
   "id": "igloo_glide",
   "changelog": [
     {
+      "version": "0.1.10",
+      "date": "2026-12-15",
+      "de": [
+        "Neu: Vergleich. Nach einem gewonnenen Level (1 bis 60) zeigt das Sieg-Fenster, mit weniger Zügen als wie viel Prozent der Spieler du es geschafft hast.",
+        "Tagesrätsel: Beim ersten Lösen des heutigen Rätsels ohne Tipp steht im Sieg-Fenster «Weniger Züge als … % der Spieler heute». Mit Tipp zählt es nicht für den Vergleich.",
+        "Einstellungen: «Meine Ranglisten-Daten löschen» entfernt deine Züge vom Server."
+      ],
+      "en": [
+        "New: comparison. After winning a level (1 to 60), the win window shows how many percent of players you beat with fewer moves.",
+        "Daily puzzle: the first time you solve today's puzzle without a tip, the win window says «Fewer moves than … % of players today». With a tip it does not count for the comparison.",
+        "Settings: «Delete my leaderboard data» removes your moves from the server."
+      ]
+    },
+    {
       "version": "0.1.9",
       "date": "2026-12-11",
       "de": [
@@ -78,12 +92,14 @@
   "roadmap": {
     "de": [
       "Mehr Level mit vier Pinguinen",
-      "Fisch zum Einsammeln und mitrutschende Eisblöcke"
+      "Fisch zum Einsammeln und mitrutschende Eisblöcke",
+      "Teilen-Karte: Ergebnis von Tagesrätsel und Level mit Freunden teilen"
     ],
     "en": [
       "More levels with four penguins",
-      "Fish to collect and sliding ice blocks"
+      "Fish to collect and sliding ice blocks",
+      "Share card: share your daily puzzle and level results with friends"
     ]
   },
-  "updated": "2026-12-11T17:19:29Z"
+  "updated": "2026-12-15T17:08:41Z"
 }

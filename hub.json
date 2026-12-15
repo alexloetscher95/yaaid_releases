@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T18:00:22Z",
+  "updated": "2026-12-15T18:21:05Z",
   "games": [
     {
       "id": "hub",
@@ -742,40 +742,33 @@
       "feedback_key": "vl-22a773cdab",
       "android": {
         "package": "com.yaaidgames.vine_leap",
-        "version_name": "0.1.7",
-        "version_code": 7,
+        "version_name": "0.1.8",
+        "version_code": 8,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.7/vine_leap.apk",
-        "apk_sha256": "cd30c1a4015fd7eed16122e75dc3d2cf670f1d1e484979759aa8ab5268ff1c87",
-        "apk_size": 30774759
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/vine_leap.apk",
+        "apk_sha256": "c802533b4e23d4ece6e6747dd5ae972f86f9c4ee730ce65ba8b3118ebb95e65c",
+        "apk_size": 34274199
       },
-      "released": "2026-12-11",
+      "released": "2026-12-15",
       "ios": {
         "bundle": "com.yaaidgames.vineleap",
         "url_scheme": "yaaid-vineleap"
       },
       "whats_new": {
         "de": [
-          "Game Over: Nach dem Platscher schaut dein Frosch (mit Hut) aus dem Fluss, statt einfach zu verschwinden.",
-          "Speicherplätze: In den Einstellungen gibt es jetzt 3 Speicherplätze. Platz 1 ist dein bisheriger Spielstand, Platz 2 und 3 sind eigene Spielstände (Rekord, Hüte, Tagesstrecke und Statistik je Platz).",
-          "Du kannst einen Platz laden, deinen aktuellen Stand dorthin kopieren oder einen Platz leeren (mit Rückfrage). Ton, Musik und Sprache gelten für alle Plätze.",
-          "Tagesstrecke: Neuer Knopf auf dem Startbildschirm. Jeden Tag gibt es eine Strecke, die für alle gleich ist. Du kannst sie so oft spielen, wie du willst; dein bester Versuch des Tages zählt.",
-          "Serie: Jeder Tag, an dem du auf der Tagesstrecke mindestens 50 m schaffst, verlängert deine Serie. Lässt du einen Tag aus, beginnt sie neu. Game Over zeigt «Heute: …» und die Serie.",
-          "Tagesläufe zählen für die Froschhüte (Strecke, Läufe, perfekte Landungen). Der normale Rekord bleibt den normalen Läufen vorbehalten."
+          "Neu: Rangliste! Vergleiche dich mit allen Spielern, in der Woche, aller Zeiten und auf der heutigen Tagesstrecke.",
+          "Wähle unter «Rangliste» › «Name ändern» deinen eigenen Spitznamen.",
+          "Nach jedem Lauf siehst du deinen Platz. Deine Daten kannst du in den Einstellungen jederzeit löschen.",
+          "Neu: «Teilen» nach dem Lauf. Schick deine Punkte mit einem Bild der Ergebniskarte an Freunde."
         ],
         "en": [
-          "Game over: after the splash your frog (hat and all) pops up in the river instead of just vanishing.",
-          "Save slots: the settings now have 3 save slots. Slot 1 is your game so far, slots 2 and 3 are separate games (best, hats, daily course and stats per slot).",
-          "You can load a slot, copy your current game into it or clear it (asks first). Sound, music and language apply to all slots.",
-          "Daily course: a new button on the start screen. Every day there is one course that is the same for everyone. Play it as often as you like; your best try of the day counts.",
-          "Streak: every day you get at least 50 m far on the daily course adds to your streak. Skip a day and it starts over. Game over shows “Today: …” and the streak.",
-          "Daily runs count for the frog hats (distance, runs, perfect landings). The normal best stays with the normal runs."
+          "New: leaderboard! Compare yourself with all players, this week, all time and on today's daily course.",
+          "Pick your own nickname under «Ranks» › «Change name».",
+          "After every run you see your place. You can delete your data in the settings at any time.",
+          "New: «Share» after a run. Send your score with a picture of the result card to your friends."
         ]
       },
-      "test_task": {
-        "de": "Spiel die Tagesstrecke zwei-, dreimal: Ist klar, was «Heute» und «Serie» bedeuten? Schau morgen nochmal rein: steht die Serie noch da?",
-        "en": "Play the daily course two or three times: is it clear what “Today” and “Streak” mean? Come back tomorrow: is the streak still there?"
-      },
+      "test_task": "Spiele einen Lauf, tippe auf «Platsch!» auf «Teilen» und schick das Bild z. B. an dich selbst. Sind Bild und Text richtig?",
       "known_issues": {
         "de": [],
         "en": []
@@ -783,18 +776,18 @@
       "media": {
         "poster": "media/vine_leap/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.7/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.7/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.7/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.7/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.7/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.7/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.7/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.7/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.7/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.7/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.7/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/trailer.ogv"
       }
     },
     {

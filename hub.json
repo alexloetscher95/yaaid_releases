@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-14T21:38:04Z",
+  "updated": "2026-12-15T16:45:11Z",
   "games": [
     {
       "id": "hub",
@@ -198,55 +198,46 @@
       },
       "android": {
         "package": "com.yaaidgames.hilltop_hamlet",
-        "version_name": "0.7.32",
-        "version_code": 32,
+        "version_name": "0.7.33",
+        "version_code": 33,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/hilltop_hamlet.apk",
-        "apk_sha256": "bfc4d0d14a9e52da300a10ed4a3b9039d8a899f534864268d730382eb4d488d3",
-        "apk_size": 35207354
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/hilltop_hamlet.apk",
+        "apk_sha256": "1a0e2bf8f2eda87006b5bacefd539614b877d4ca9e4cdfc65b2b811f17e770d4",
+        "apk_size": 35240993
       },
       "ios": {
         "bundle": "com.yaaidgames.hilltophamlet",
         "url_scheme": "yaaid-hilltophamlet"
       },
-      "released": "2026-12-11",
+      "released": "2026-12-15",
       "media": {
         "poster": "media/hilltop_hamlet/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.32/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/trailer.ogv"
       },
       "feedback_key": "hh-2e5c8b14fa",
       "whats_new": {
         "de": [
-          "Kein Ruckler mehr beim ersten Wort mit «fi» oder «fl»: die Schrift bringt diese Buchstabenpaare jetzt fertig mit.",
-          "Nachts trägt der Held eine Laterne mit warmem Lichtschein um sich herum.",
-          "Kleine Schadenzahlen steigen bei jedem Treffer auf und verblassen (weiss bei Banditen, rot am Helden).",
-          "Neu in den Einstellungen: 3 Speicherplätze. Platz 1 ist dein bisheriger Spielstand, Platz 2 und 3 sind eigene Spielstände zum Ausprobieren.",
-          "Je Platz: Laden oder neu starten, den aktuellen Stand hineinkopieren oder leeren (mit Rückfrage)."
+          "Neu in den Einstellungen: «Spielstand-Code». Damit nimmst du dein Dorf auf ein anderes Handy mit: Auf dem alten Handy «Code erstellen», auf dem neuen «Code eingeben». Der Code gilt 24 Stunden und nur einmal.",
+          "Vor dem Ersetzen fragt das Spiel nach und zeigt deinen jetzigen und den neuen Stand. Ersetzt wird nur der aktive Speicherplatz."
         ],
         "en": [
-          "No more stutter the first time a word with “fi” or “fl” shows up: the font now ships those letter pairs ready-made.",
-          "At night the hero carries a lantern with a warm glow around him.",
-          "Small damage numbers rise and fade on every hit (white on bandits, red on the hero).",
-          "New in the settings: 3 save slots. Slot 1 is your existing game, slots 2 and 3 are separate games to try things out.",
-          "Per slot: load or start fresh, copy your current game into it, or clear it (asks first)."
+          "New in the settings: «Save code». Take your hamlet to another phone: «Create code» on the old phone, «Enter code» on the new one. The code is valid for 24 hours and works only once.",
+          "Before replacing anything the game asks and shows your current and the new game. Only the active save slot is replaced."
         ]
       },
-      "test_task": {
-        "de": "Einstellungen » Speicherplätze: Platz 2 starten, kurz spielen, zurück auf Platz 1 wechseln. Ist dein Hauptspiel unverändert?",
-        "en": "Settings » Save slots: start slot 2, play a little, switch back to slot 1. Is your main game unchanged?"
-      }
+      "test_task": "Falls du zwei Handys hast: auf dem einen Einstellungen » Spielstand-Code » Code erstellen, auf dem anderen den Code eingeben und ersetzen. Stimmen Ziel, Tag und Rohstoffe?"
     },
     {
       "id": "reclaim_the_realm",

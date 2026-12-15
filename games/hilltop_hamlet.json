@@ -3,6 +3,18 @@
   "id": "hilltop_hamlet",
   "changelog": [
     {
+      "version": "0.7.33",
+      "date": "2026-12-15",
+      "de": [
+        "Neu in den Einstellungen: «Spielstand-Code». Damit nimmst du dein Dorf auf ein anderes Handy mit: Auf dem alten Handy «Code erstellen», auf dem neuen «Code eingeben». Der Code gilt 24 Stunden und nur einmal.",
+        "Vor dem Ersetzen fragt das Spiel nach und zeigt deinen jetzigen und den neuen Stand. Ersetzt wird nur der aktive Speicherplatz."
+      ],
+      "en": [
+        "New in the settings: «Save code». Take your hamlet to another phone: «Create code» on the old phone, «Enter code» on the new one. The code is valid for 24 hours and works only once.",
+        "Before replacing anything the game asks and shows your current and the new game. Only the active save slot is replaced."
+      ]
+    },
+    {
       "version": "0.7.32",
       "date": "2026-12-11",
       "de": [
@@ -71,5 +83,5 @@
       "Measure and fix stutters while walking on real devices"
     ]
   },
-  "updated": "2026-12-11T16:59:55Z"
+  "updated": "2026-12-15T16:45:11Z"
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T17:46:11Z",
+  "updated": "2026-12-15T18:00:22Z",
   "games": [
     {
       "id": "hub",
@@ -59,8 +59,8 @@
       "id": "paw_pop",
       "status": "live",
       "name": {
-        "de": "Paw Pop",
-        "en": "Paw Pop"
+        "de": "Snug Hollow",
+        "en": "Snug Hollow"
       },
       "tagline": {
         "de": "Tiere tauschen, Kombos knallen lassen",
@@ -72,47 +72,59 @@
       },
       "android": {
         "package": "com.yaaidgames.paw_pop",
-        "version_name": "0.4.24",
-        "version_code": 24,
+        "version_name": "0.4.25",
+        "version_code": 25,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.24/paw_pop.apk",
-        "apk_sha256": "bafa92fa0cd411fb6c09e36062051b41bf7bd94ae55fe92db2f64cfa226e8165",
-        "apk_size": 57700007
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/paw_pop.apk",
+        "apk_sha256": "fd38fb5b2134936376571c5167d0e7ecb62ed2e615b40495dc6fe3d2a29f5314",
+        "apk_size": 57712635
       },
       "ios": {
         "bundle": "com.yaaidgames.pawpop",
         "url_scheme": "yaaid-pawpop"
       },
-      "released": "2026-12-12",
+      "released": "2026-12-15",
       "media": {
         "poster": "media/paw_pop/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.24/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.24/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.24/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.24/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.24/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.24/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.24/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.24/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.24/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.24/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.24/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/trailer.ogv"
       },
       "whats_new": {
         "de": [
-          "Einstellungen passen wieder ganz auf den Bildschirm: Der Knopf «Zurück» lag auf hohen Handys halb unter dem Rand",
-          "Blumenwiese: Die letzten Felder ohne Wiese leuchten jetzt mit einem hellen Rahmen, damit du sie sofort findest"
+          "Level-Vergleich: Nach einem gewonnenen Abenteuer-Level steht im Sieg-Fenster «Besser als x % der Spieler» (nach Punkten, ab 2 Spielern, nur mit Internet)",
+          "Einstellungen: neuer Knopf «Meine Ranglisten-Daten löschen»",
+          "Neuer Name: Paw Pop heisst jetzt «Snug Hollow». Dein Spielstand bleibt.",
+          "Tagesgeschenk: Einmal am Tag wartet im Menü ein Geschenk. Kommst du mehrere Tage in Folge, wird es grösser, bis Tag 7 (mit Regenbogen-Start). Fehlt ein Tag, beginnt die Serie von vorn.",
+          "Ziel-Hilfe: Tippe im Level oben auf ein besonderes Ziel (kleines «i»). Ein Fenster erklärt es kurz, danach blinken die passenden Felder auf dem Brett, z. B. alle Ballons.",
+          "Schlamm-Ziel: Breitet sich Schlamm aus, steigt jetzt auch der Zähler. Gewonnen ist erst, wenn kein Schlamm mehr liegt. Schlamm wächst höchstens auf die doppelte Startmenge.",
+          "Ballons zeigen jetzt das Tier, das sie platzen lässt, im Look deiner Skins (Farbe und Gesicht).",
+          "«So geht's» erklärt jetzt auch die Ballons."
         ],
         "en": [
-          "Settings fit the screen again: on tall phones the «Back» button was half below the edge",
-          "Flower meadow: the last cells without meadow now glow with a bright frame, so you find them at once"
+          "Level comparison: after a won adventure level the win panel shows «Better than x% of players» (by points, from 2 players on, online only)",
+          "Settings: new button «Delete my leaderboard data»",
+          "New name: Paw Pop is now called \"Snug Hollow\". Your progress stays.",
+          "Daily gift: once a day a gift waits on the menu. Come back several days in a row and it grows, up to day 7 (with a rainbow start). Miss a day and the series starts over.",
+          "Goal help: tap a special goal at the top of a level (small «i»). A short help opens, and after closing it the matching fields blink on the board, e.g. every balloon.",
+          "Mud goal: when mud spreads, the counter now goes up too. The level is won only when no mud is left. Mud never grows past twice its start.",
+          "Balloons now show the animal that pops them, in the look of your skins (colour and face).",
+          "«How to play» now explains balloons too."
         ]
       },
       "test_task": {
-        "de": "Spiele ein Wiesen-Level (z. B. 151) fast fertig: Siehst du die letzten offenen Felder sofort?",
-        "en": "Play a meadow level (e.g. 151) almost to the end: do you spot the last open cells at once?"
+        "de": "Spiele ein Level mit Ballons oder Schlamm, tippe oben auf das Ziel und prüfe, ob Erklärung und blinkende Felder helfen.",
+        "en": "Play a level with balloons or mud, tap the goal at the top and check whether the help and the blinking fields help."
       },
       "known_issues": {
         "de": [],

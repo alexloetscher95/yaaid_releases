@@ -3,6 +3,30 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.25",
+      "date": "2026-12-15",
+      "de": [
+        "Level-Vergleich: Nach einem gewonnenen Abenteuer-Level steht im Sieg-Fenster «Besser als x % der Spieler» (nach Punkten, ab 2 Spielern, nur mit Internet)",
+        "Einstellungen: neuer Knopf «Meine Ranglisten-Daten löschen»",
+        "Neuer Name: Paw Pop heisst jetzt «Snug Hollow». Dein Spielstand bleibt.",
+        "Tagesgeschenk: Einmal am Tag wartet im Menü ein Geschenk. Kommst du mehrere Tage in Folge, wird es grösser, bis Tag 7 (mit Regenbogen-Start). Fehlt ein Tag, beginnt die Serie von vorn.",
+        "Ziel-Hilfe: Tippe im Level oben auf ein besonderes Ziel (kleines «i»). Ein Fenster erklärt es kurz, danach blinken die passenden Felder auf dem Brett, z. B. alle Ballons.",
+        "Schlamm-Ziel: Breitet sich Schlamm aus, steigt jetzt auch der Zähler. Gewonnen ist erst, wenn kein Schlamm mehr liegt. Schlamm wächst höchstens auf die doppelte Startmenge.",
+        "Ballons zeigen jetzt das Tier, das sie platzen lässt, im Look deiner Skins (Farbe und Gesicht).",
+        "«So geht's» erklärt jetzt auch die Ballons."
+      ],
+      "en": [
+        "Level comparison: after a won adventure level the win panel shows «Better than x% of players» (by points, from 2 players on, online only)",
+        "Settings: new button «Delete my leaderboard data»",
+        "New name: Paw Pop is now called \"Snug Hollow\". Your progress stays.",
+        "Daily gift: once a day a gift waits on the menu. Come back several days in a row and it grows, up to day 7 (with a rainbow start). Miss a day and the series starts over.",
+        "Goal help: tap a special goal at the top of a level (small «i»). A short help opens, and after closing it the matching fields blink on the board, e.g. every balloon.",
+        "Mud goal: when mud spreads, the counter now goes up too. The level is won only when no mud is left. Mud never grows past twice its start.",
+        "Balloons now show the animal that pops them, in the look of your skins (colour and face).",
+        "«How to play» now explains balloons too."
+      ]
+    },
+    {
       "version": "0.4.24",
       "date": "2026-12-12",
       "de": [
@@ -95,11 +119,13 @@
   ],
   "roadmap": {
     "de": [
-      "Flüssigere Bildschirmwechsel"
+      "Flüssigere Bildschirmwechsel",
+      "Snug Hollow im Google Play Store, mit Erweiterungspaketen (neue Tiere und Level) und Trinkgeld"
     ],
     "en": [
-      "Smoother screen transitions"
+      "Smoother screen transitions",
+      "Snug Hollow on Google Play, with expansion packs (new animals and levels) and a tip jar"
     ]
   },
-  "updated": "2026-12-12T16:22:50Z"
+  "updated": "2026-12-15T18:00:22Z"
 }

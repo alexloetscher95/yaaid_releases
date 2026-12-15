@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T16:45:11Z",
+  "updated": "2026-12-15T16:58:44Z",
   "games": [
     {
       "id": "hub",
@@ -367,58 +367,50 @@
       },
       "android": {
         "package": "com.yaaidgames.hearthwood",
-        "version_name": "0.2.19",
-        "version_code": 19,
+        "version_name": "0.2.20",
+        "version_code": 20,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/hearthwood.apk",
-        "apk_sha256": "4aa7103ab5df8075f28efcfb1a886fe8986bda02e70438021ef079a9dc122c85",
-        "apk_size": 33061852
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/hearthwood.apk",
+        "apk_sha256": "87a61356f0553bffff49eb0cb4a8522322c0389127f055fd67751302e8aec557",
+        "apk_size": 33116151
       },
       "ios": {
         "bundle": "com.yaaidgames.hearthwood",
         "url_scheme": "yaaid-hearthwood"
       },
-      "released": "2026-12-11",
+      "released": "2026-12-15",
       "media": {
         "poster": "media/hearthwood/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.19/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/trailer.ogv"
       },
       "feedback_key": "hw-4b8d20c6e1",
       "whats_new": {
         "de": [
-          "Kein Ruckler mehr beim ersten Wort mit «fi» oder «fl»: die Schrift bringt diese Buchstabenpaare jetzt fertig mit.",
-          "Neu: drei Speicherplätze im Menü unter «Speicherplätze». Platz 1 ist dein bisheriges Spiel, Platz 2 und 3 sind eigene Täler.",
-          "Du kannst einen Platz laden, deinen aktuellen Stand hineinkopieren (als Sicherung) oder ihn leeren.",
-          "Neue Region: die Wüste! Nach dem Seegeist trägt dich der Drache zu einer Oase im Sandsturm.",
-          "Neues Mini-Spiel «Sandstein sägen»: Fahre die Kreidelinie mit dem Finger nach. Je genauer, desto mehr Punkte.",
-          "Lege den Oasenbrunnen frei und baue die Sandsteinklippe aus. Dattelhain, Bernsteindünen und Sonnentempel folgen.",
-          "Auf jeder Karte führt jetzt je ein Drachenknopf in die anderen Regionen."
+          "Neu: Spielstand-Code. Im Menü einen Code erstellen und auf einem anderen Handy eingeben, dann ist dein Tal dort (gilt 24 Stunden, nur einmal; vor dem Ersetzen wird gefragt).",
+          "Neu: Wochen-Rangliste für jedes Mini-Spiel. Nach jeder Runde siehst du deinen Platz der Woche, «Rangliste» zeigt die Top 10 und lässt dich deinen Namen ändern.",
+          "Im Menü: «Meine Ranglisten-Daten löschen»; Musik und Geräusche stehen jetzt nebeneinander."
         ],
         "en": [
-          "No more stutter the first time a word with “fi” or “fl” shows up: the font now ships those letter pairs ready-made.",
-          "New: three save slots in the menu under “Save slots”. Slot 1 is your current game, slots 2 and 3 are separate valleys.",
-          "You can load a slot, copy your current game into it (as a backup) or clear it.",
-          "New region: the desert! After the lake spirit, the dragon carries you to an oasis in a sandstorm.",
-          "New mini-game “Saw sandstone”: trace the chalk line with your finger. The closer, the more points.",
-          "Dig out the oasis well and upgrade the sandstone cliff. Date grove, amber dunes and sun temple will follow.",
-          "Every map now has one dragon button for each other region."
+          "New: save code. Create a code in the menu and enter it on another phone to take your valley there (valid for 24 hours, only once; you are asked before anything is replaced).",
+          "New: weekly leaderboard for every mini-game. After each round you see your place of the week, «Leaderboard» shows the top 10 and lets you change your name.",
+          "In the menu: «Delete my leaderboard data»; music and sounds now sit side by side."
         ]
       },
       "test_task": {
-        "de": "Erreiche die Wüste und spiele «Sandstein sägen»: Lässt sich die Linie mit dem Daumen gut nachfahren?",
-        "en": "Reach the desert and play “Saw sandstone”: is the line easy to trace with your thumb?"
+        "de": "Spiel ein paar Runden und schau in die Rangliste. Wenn du zwei Handys hast: Code auf dem einen erstellen, auf dem anderen eingeben.",
+        "en": "Play a few rounds and check the leaderboard. If you have two phones: create a code on one and enter it on the other."
       }
     },
     {

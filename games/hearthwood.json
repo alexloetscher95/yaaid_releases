@@ -3,6 +3,20 @@
   "id": "hearthwood",
   "changelog": [
     {
+      "version": "0.2.20",
+      "date": "2026-12-15",
+      "de": [
+        "Neu: Spielstand-Code. Im Menü einen Code erstellen und auf einem anderen Handy eingeben, dann ist dein Tal dort (gilt 24 Stunden, nur einmal; vor dem Ersetzen wird gefragt).",
+        "Neu: Wochen-Rangliste für jedes Mini-Spiel. Nach jeder Runde siehst du deinen Platz der Woche, «Rangliste» zeigt die Top 10 und lässt dich deinen Namen ändern.",
+        "Im Menü: «Meine Ranglisten-Daten löschen»; Musik und Geräusche stehen jetzt nebeneinander."
+      ],
+      "en": [
+        "New: save code. Create a code in the menu and enter it on another phone to take your valley there (valid for 24 hours, only once; you are asked before anything is replaced).",
+        "New: weekly leaderboard for every mini-game. After each round you see your place of the week, «Leaderboard» shows the top 10 and lets you change your name.",
+        "In the menu: «Delete my leaderboard data»; music and sounds now sit side by side."
+      ]
+    },
+    {
       "version": "0.2.19",
       "date": "2026-12-11",
       "de": [
@@ -83,5 +97,5 @@
       "More regions: mountains, coast"
     ]
   },
-  "updated": "2026-12-11T17:14:00Z"
+  "updated": "2026-12-15T16:58:44Z"
 }

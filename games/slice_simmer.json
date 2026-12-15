@@ -3,6 +3,20 @@
   "id": "slice_simmer",
   "changelog": [
     {
+      "version": "0.1.9",
+      "date": "2026-12-15",
+      "de": [
+        "Neu: Rangliste fürs Tagesmenü! Jeder Sieg bringt Punkte: 1000 pro Stern und bis 1000 für die übrige Geduld. Dein bester Sieg des Tages zählt.",
+        "Nach dem Sieg siehst du deinen Platz («Heute: Platz 4 von 57»). Die Liste öffnest du mit «Rangliste» auf der Karte oder auf der Sieg-Karte.",
+        "Wähle unter «Rangliste» › «Name ändern» deinen eigenen Spitznamen. Deine Daten kannst du in den Einstellungen jederzeit löschen."
+      ],
+      "en": [
+        "New: a leaderboard for the daily menu! Every win scores points: 1000 per star and up to 1000 for the patience left. Your best win of the day counts.",
+        "After a win you see your place («Today: place 4 of 57»). Open the list with «Ranks» on the map or «Leaderboard» on the win card.",
+        "Pick your own nickname under «Ranks» › «Change name». You can delete your data in the settings at any time."
+      ]
+    },
+    {
       "version": "0.1.8",
       "date": "2026-12-11",
       "de": [
@@ -75,11 +89,13 @@
   ],
   "roadmap": {
     "de": [
-      "Sonderwünsche der Gäste"
+      "Sonderwünsche der Gäste",
+      "Teilen-Karte: dein Tagesmenü-Ergebnis als Bild an Freunde schicken"
     ],
     "en": [
-      "Special guest orders"
+      "Special guest orders",
+      "Share card: send your daily menu result as a picture to friends"
     ]
   },
-  "updated": "2026-12-11T17:31:35Z"
+  "updated": "2026-12-15T17:14:37Z"
 }

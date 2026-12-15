@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T17:08:41Z",
+  "updated": "2026-12-15T17:14:37Z",
   "games": [
     {
       "id": "hub",
@@ -586,60 +586,47 @@
       "feedback_key": "ss-8d41b7e2c9",
       "android": {
         "package": "com.yaaidgames.slice_simmer",
-        "version_name": "0.1.8",
-        "version_code": 8,
+        "version_name": "0.1.9",
+        "version_code": 9,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.8/slice_simmer.apk",
-        "apk_sha256": "15f0dc3161694530feb54c59b626d00abc32be4ea732f5142d294c816d1962be",
-        "apk_size": 31063954
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/slice_simmer.apk",
+        "apk_sha256": "b6c14039983b1d0d6becd61d213cd093624449a1979006313c1e91ef4638df9b",
+        "apk_size": 31092989
       },
       "ios": {
         "bundle": "com.yaaidgames.slicesimmer",
         "url_scheme": "yaaid-slicesimmer"
       },
-      "released": "2026-12-11",
+      "released": "2026-12-15",
       "media": {
         "poster": "media/slice_simmer/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.8/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.8/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.8/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.8/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.8/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.8/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.8/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.8/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.8/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.8/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.8/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/trailer.ogv"
       },
       "whats_new": {
         "de": [
-          "Die Küche läuft etwas ruhiger, vor allem mit viel Einrichtung an der Wand.",
-          "Neu: 3 Speicherplätze (Einstellungen » Speicherplätze). Platz 1 ist dein bisheriger Spielstand; in Platz 2 und 3 kannst du neu anfangen oder deinen Stand als Kopie ablegen.",
-          "Jeder Platz hat eigene Sterne, eigenes Trinkgeld, eine eigene Einrichtung und ein eigenes Tagesmenü mit Serie. Ton, Vibration und Sprache gelten für alle Plätze.",
-          "Neu: das Tagesmenü! Jeden Tag ein neues Level, für alle gleich. Der Knopf «Tagesmenü» oben auf der Karte öffnet sich, sobald du Level 2 geschafft hast.",
-          "Jeder Wochentag hat sein Thema: Suppentag, Kräutertag, Bunter Teller, Schnelle Küche, Volles Haus, Markttag (viele Doppel-Gemüse) und Sonntagsbrunch (viele Gewürz-Gläser).",
-          "Es fliegt nur, was du schon kennst: Doppel-Gemüse und Gewürz-Glas kommen im Tagesmenü erst, wenn du sie im Gewürzbasar kennengelernt hast.",
-          "Wer jeden Tag gewinnt, baut eine Serie auf. Der Knopf zeigt, ob heute noch offen ist, deine Sterne von heute und die Serie; die Sieg-Karte zeigt Serie und Rekord.",
-          "Das Tagesmenü gibt Trinkgeld wie ein erster Sieg. Nochmal am selben Tag bringt nur ein kleines Trinkgeld (2×)."
+          "Neu: Rangliste fürs Tagesmenü! Jeder Sieg bringt Punkte: 1000 pro Stern und bis 1000 für die übrige Geduld. Dein bester Sieg des Tages zählt.",
+          "Nach dem Sieg siehst du deinen Platz («Heute: Platz 4 von 57»). Die Liste öffnest du mit «Rangliste» auf der Karte oder auf der Sieg-Karte.",
+          "Wähle unter «Rangliste» › «Name ändern» deinen eigenen Spitznamen. Deine Daten kannst du in den Einstellungen jederzeit löschen."
         ],
         "en": [
-          "The kitchen runs a little smoother, especially with lots of furniture on the wall.",
-          "New: 3 save slots (Settings » Save slots). Slot 1 is the game you had; in slots 2 and 3 you can start fresh or keep a copy of your game.",
-          "Each slot has its own stars, tips, furniture and daily menu with streak. Sound, vibration and language apply to all slots.",
-          "New: the daily menu! A new level every day, the same for everyone. The «Daily» button at the top of the map opens once you have won level 2.",
-          "Every weekday has its theme: soup day, herb day, mixed platter, quick kitchen, full house, market day (many double veggies) and Sunday brunch (many spice jars).",
-          "Only things you already know fly: double veggies and the spice jar show up in the daily menu once you have met them in the Spice Bazaar.",
-          "Win every day to build a streak. The button shows whether today is still open, today's stars and your streak; the win card shows streak and best.",
-          "The daily menu tips like a first win. Playing it again the same day only pays a small tip (twice)."
+          "New: a leaderboard for the daily menu! Every win scores points: 1000 per star and up to 1000 for the patience left. Your best win of the day counts.",
+          "After a win you see your place («Today: place 4 of 57»). Open the list with «Ranks» on the map or «Leaderboard» on the win card.",
+          "Pick your own nickname under «Ranks» › «Change name». You can delete your data in the settings at any time."
         ]
       },
-      "test_task": {
-        "de": "Spiel das Tagesmenü an zwei Tagen hintereinander: Stimmt die Serie auf dem Knopf und auf der Sieg-Karte? Wie fühlt sich das Thema des Tages an?",
-        "en": "Play the daily menu on two days in a row: is the streak right on the button and on the win card? How does the day's theme feel?"
-      }
+      "test_task": "Gewinne das Tagesmenü (gerne zweimal), schau auf der Sieg-Karte nach deinem Platz und gib dir unter «Rangliste» einen Namen."
     },
     {
       "id": "lighthouse_logic",

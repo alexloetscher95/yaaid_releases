@@ -3,6 +3,36 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.42",
+      "date": "2026-12-15",
+      "de": [
+        "Die ersten Gegner beim Dorf sind jetzt schwächer: einzeln oder zu zweit, alle Stufe 1, ohne Elite.",
+        "Über jedem Gegner stehen jetzt immer seine Stufe und sein Lebensbalken mit der Zahl. Darüber, bis der Kampf beginnt, was er dir gibt. Wild zeigt Fleisch und Fell.",
+        "Stürmer, Schildträger, Glutkäfer und Golems schlagen jetzt auch ohne Warnung zu, wenn du direkt bei ihnen stehst. Nur Ausweichen reicht nicht mehr.",
+        "Der Wächter am Pass tötet dich mit einem Schlag, solange du 5 oder mehr Stufen unter ihm bist.",
+        "Wild (Hirsch, Wildschwein, Goldhirsch, Silbereber) gibt nur noch Fleisch und Fell und weniger Erfahrung, keine Dauerwerte mehr. Was du schon hast, bleibt.",
+        "Du steigst langsamer auf: Jede Stufe braucht etwa zwei Drittel mehr Erfahrung.",
+        "Gegner im Düsterwald lassen nur gewöhnliche Ausrüstung fallen, Morgrim höchstens seltene. Blaue Ausrüstung von Gegnern gibt es ab dem Nebelmoor, Legendäres vom Boss ab den Glutklippen. Truhen, Risse und Ruinen bleiben besondere Funde. Die Gegenstandsstufe hängt an der Zone des Gegners.",
+        "Die Figuren brauchen auf dem Handy nur noch rund ein Drittel des Grafikspeichers. Das hilft vor allem auf älteren Geräten.",
+        "Der Held arbeitet jetzt sichtbar: Er fällt Bäume mit der Axt, schlägt Steine und Erze mit der Spitzhacke und schneidet Kräuter mit dem Messer.",
+        "Neu: Stufenboni. Jede Stufe gibt eine Wahl: Lauftempo, Beuteglück oder Sammelglück. Du wählst unter «Hinweise», die Zahl am Menü zeigt offene Wahlen. Auf Stufe 50 sind alle drei voll.",
+        "Bestehende Spielstände: Für jede schon erreichte Stufe wartet eine Wahl."
+      ],
+      "en": [
+        "The first enemies near the village are weaker now: alone or in pairs, all level 1, no elite.",
+        "Every enemy now always shows its level and its life bar with the number. Above it, until the fight starts, what it gives you. Wildlife shows meat and hide.",
+        "Chargers, shield bearers, ember beetles and golems now also strike without warning when you stand right at them. Dodging alone is no longer enough.",
+        "The pass guardian kills you with one hit while you are 5 or more levels below him.",
+        "Wildlife (deer, boar, golden stag, silver boar) now only gives meat and hide and less experience, no lasting values. What you already have stays.",
+        "You level up more slowly: every level needs about two thirds more experience.",
+        "Gloomwood enemies only drop common gear, Morgrim rare at best. Blue gear from enemies starts in the Mistmoor, legendary boss loot from the Ember Cliffs. Chests, rifts and ruins stay special finds. The item level follows the enemy's zone.",
+        "The figures now need only about a third of the graphics memory on your phone. This helps most on older devices.",
+        "Your hero now visibly works: he fells trees with an axe, breaks rocks and ores with a pickaxe and cuts herbs with a knife.",
+        "New: level boons. Every level gives a pick: walking speed, loot luck or gather luck. Pick under «Hints», the number on the menu shows open picks. At level 50 all three are full.",
+        "Existing saves: every level you already reached waits as a pick."
+      ]
+    },
+    {
       "version": "0.2.41",
       "date": "2026-12-14",
       "de": [
@@ -475,5 +505,5 @@
       "Fill in rifts closed before the codex per place, too"
     ]
   },
-  "updated": "2026-12-14T21:38:04Z"
+  "updated": "2026-12-15T18:55:01Z"
 }

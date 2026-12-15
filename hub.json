@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T17:41:33Z",
+  "updated": "2026-12-15T17:46:11Z",
   "games": [
     {
       "id": "hub",
@@ -881,49 +881,44 @@
       "feedback_key": "rm-7c41d9e3a6",
       "android": {
         "package": "com.yaaidgames.river_market",
-        "version_name": "0.1.2",
-        "version_code": 2,
+        "version_name": "0.1.3",
+        "version_code": 3,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.2/river_market.apk",
-        "apk_sha256": "3083dfce545db6785c88df32f32372dc9e5f817f997f5739c35a6c8fe49d9318",
-        "apk_size": 30943837
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.3/river_market.apk",
+        "apk_sha256": "e2186a78eb17983097df12acd8daed6df30a86d9962fdca6b524da967d15954e",
+        "apk_size": 30947922
       },
-      "released": "2026-12-12",
+      "released": "2026-12-15",
       "ios": {
         "bundle": "com.yaaidgames.rivermarket",
         "url_scheme": "yaaid-rivermarket"
       },
       "whats_new": {
         "de": [
-          "Erste Version: Tippe den Obstbaum an, ziehe zwei gleiche Waren aufeinander und liefere den Booten, was sie wünschen.",
-          "Die Geduld der Boote zählt, wie oft du Obstbaum, Fischernetz oder Webstuhl antippst, nicht die Sekunden. Nachdenken und Verschmelzen kosten nichts.",
-          "Wer früh liefert, bekommt einen Trinkgeld-Stern. Der Stern auf dem Balken zeigt die Grenze.",
-          "Mit Sternen baust du das Flussdorf: Fischerhütte, Weberei, neue Stege, Lagerhaus und mehr (10 Gebäude).",
-          "6 Warenketten mit je 4 Stufen, von Apfel bis Mostfass und von Garn bis Mantel.",
-          "Mit Münzen räumst du Treibgut vom Brett und kaufst in der Werkstatt den Glücksgriff.",
-          "Drei Spielstände, zum Beispiel für die Familie."
+          "Es legt jetzt immer genau ein Boot an. Der zweite Steg kostete dich Trinkgeld, darum gibt es keine Stege mehr.",
+          "Grössere Boote kommen mit den Tagen: Lastkähne ab Tag 3, Handelsschiffe ab Tag 12.",
+          "Neu im Flussdorf: Hafenschenke (jedes Boot wartet 3 Handgriffe länger) und Markthalle (7 statt 6 Boote pro Markttag). Wer schon Stege gebaut hat, bekommt diese Gebäude dafür.",
+          "Kleiner Fehler im Hintergrund beim Wechsel vom Flussdorf zum Markt behoben."
         ],
         "en": [
-          "First version: tap the fruit tree, drag two equal goods together and hand the boats what they ask for.",
-          "A boat's patience counts your taps on the fruit tree, fishing net and loom, not seconds. Thinking and merging cost nothing.",
-          "Deliver early for a tip star. The star on the bar shows the limit.",
-          "Stars build the river village: fisher's hut, weaving mill, new docks, storehouse and more (10 buildings).",
-          "6 chains of goods with 4 levels each, from apple to cider barrel and from yarn to coat.",
-          "Coins clear driftwood from the board and buy the lucky hand in the workshop.",
-          "Three save slots, for the family for example."
+          "Exactly one boat docks now. The second dock cost you tips, so docks are gone.",
+          "Bigger boats come with the days: barges from day 3, trade ships from day 12.",
+          "New in the river village: harbour inn (every boat waits 3 taps longer) and market hall (7 instead of 6 boats per market day). If you already built docks, you get these buildings instead.",
+          "Fixed a small background error when going from the village to the market."
         ]
       },
       "test_task": {
-        "de": "Spiel die ersten drei Markttage. Ist klar, was die Boote wollen und wie die Geduld zählt? Sind die Felder gross genug zum Ziehen? Wo war es zu leicht oder zu knapp?",
-        "en": "Play the first three market days. Is it clear what the boats want and how patience counts? Are the cells big enough to drag? Where was it too easy or too tight?"
+        "de": "Spiel ein paar Markttage nach dem Bau der Hafenschenke: Fühlt sich das Trinkgeld jetzt erreichbar an?",
+        "en": "Play a few market days after building the harbour inn: do tips feel reachable now?"
       },
       "media": {
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.2/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.2/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.2/shot_03.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.3/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.3/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.3/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.3/shot_04.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.2/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.3/trailer.ogv"
       }
     }
   ]

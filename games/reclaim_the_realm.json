@@ -3,6 +3,18 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.43",
+      "date": "2026-12-16",
+      "de": [
+        "Fernkampf ausgeglichen: Nach jedem Bogen- oder Stabschuss läufst du kurz langsamer, und Gegner weit über deiner Stufe nehmen von Pfeilen und Zaubern deutlich weniger Schaden. Nahkampf bleibt wie bisher.",
+        "Die Runen-Ruine auf den Sonnwiesen gibt jetzt einen magischen Gegenstand statt eines legendären. Düsterwald und Nebelmoor geben einen seltenen, ab den Glutklippen bleibt er legendär."
+      ],
+      "en": [
+        "Ranged combat balanced: after each bow or staff shot you walk slower for a moment, and enemies far above your level take much less damage from arrows and spells. Melee stays as it was.",
+        "The rune ruin on the Sunmeadows now pays a magic item instead of a legendary one. Gloomwood and Mistmoor pay a rare one; from the Ember Cliffs on it stays legendary."
+      ]
+    },
+    {
       "version": "0.2.42",
       "date": "2026-12-15",
       "de": [
@@ -505,5 +517,5 @@
       "Fill in rifts closed before the codex per place, too"
     ]
   },
-  "updated": "2026-12-15T18:55:01Z"
+  "updated": "2026-12-16T08:04:24Z"
 }

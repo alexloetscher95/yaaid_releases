@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T18:55:01Z",
+  "updated": "2026-12-16T08:04:24Z",
   "games": [
     {
       "id": "hub",
@@ -268,64 +268,49 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.42",
-        "version_code": 42,
+        "version_name": "0.2.43",
+        "version_code": 43,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.42/reclaim_the_realm.apk",
-        "apk_sha256": "6096bf3359cbb692f57e92c5b3e91d40c4f40573d1f8d7aeac15e0e3ad2431c8",
-        "apk_size": 80859097
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/reclaim_the_realm.apk",
+        "apk_sha256": "66651f4140b0e2bda113dbef402f35db52d0a40fac8fcb723c66d9a2ef102ca9",
+        "apk_size": 80854849
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
         "url_scheme": "yaaid-reclaimtherealm"
       },
-      "released": "2026-12-15",
+      "released": "2026-12-16",
       "media": {
         "poster": "media/reclaim_the_realm/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.42/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.42/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.42/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.42/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.42/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.42/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.42/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.42/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.42/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.42/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.42/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/trailer.ogv"
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Die ersten Gegner beim Dorf sind jetzt schwächer: einzeln oder zu zweit, alle Stufe 1, ohne Elite.",
-          "Über jedem Gegner stehen jetzt immer seine Stufe und sein Lebensbalken mit der Zahl. Darüber, bis der Kampf beginnt, was er dir gibt. Wild zeigt Fleisch und Fell.",
-          "Stürmer, Schildträger, Glutkäfer und Golems schlagen jetzt auch ohne Warnung zu, wenn du direkt bei ihnen stehst. Nur Ausweichen reicht nicht mehr.",
-          "Der Wächter am Pass tötet dich mit einem Schlag, solange du 5 oder mehr Stufen unter ihm bist.",
-          "Wild (Hirsch, Wildschwein, Goldhirsch, Silbereber) gibt nur noch Fleisch und Fell und weniger Erfahrung, keine Dauerwerte mehr. Was du schon hast, bleibt.",
-          "Du steigst langsamer auf: Jede Stufe braucht etwa zwei Drittel mehr Erfahrung.",
-          "Gegner im Düsterwald lassen nur gewöhnliche Ausrüstung fallen, Morgrim höchstens seltene. Blaue Ausrüstung von Gegnern gibt es ab dem Nebelmoor, Legendäres vom Boss ab den Glutklippen. Truhen, Risse und Ruinen bleiben besondere Funde. Die Gegenstandsstufe hängt an der Zone des Gegners.",
-          "Die Figuren brauchen auf dem Handy nur noch rund ein Drittel des Grafikspeichers. Das hilft vor allem auf älteren Geräten.",
-          "Der Held arbeitet jetzt sichtbar: Er fällt Bäume mit der Axt, schlägt Steine und Erze mit der Spitzhacke und schneidet Kräuter mit dem Messer.",
-          "Neu: Stufenboni. Jede Stufe gibt eine Wahl: Lauftempo, Beuteglück oder Sammelglück. Du wählst unter «Hinweise», die Zahl am Menü zeigt offene Wahlen. Auf Stufe 50 sind alle drei voll.",
-          "Bestehende Spielstände: Für jede schon erreichte Stufe wartet eine Wahl."
+          "Fernkampf ausgeglichen: Nach jedem Bogen- oder Stabschuss läufst du kurz langsamer, und Gegner weit über deiner Stufe nehmen von Pfeilen und Zaubern deutlich weniger Schaden. Nahkampf bleibt wie bisher.",
+          "Die Runen-Ruine auf den Sonnwiesen gibt jetzt einen magischen Gegenstand statt eines legendären. Düsterwald und Nebelmoor geben einen seltenen, ab den Glutklippen bleibt er legendär."
         ],
         "en": [
-          "The first enemies near the village are weaker now: alone or in pairs, all level 1, no elite.",
-          "Every enemy now always shows its level and its life bar with the number. Above it, until the fight starts, what it gives you. Wildlife shows meat and hide.",
-          "Chargers, shield bearers, ember beetles and golems now also strike without warning when you stand right at them. Dodging alone is no longer enough.",
-          "The pass guardian kills you with one hit while you are 5 or more levels below him.",
-          "Wildlife (deer, boar, golden stag, silver boar) now only gives meat and hide and less experience, no lasting values. What you already have stays.",
-          "You level up more slowly: every level needs about two thirds more experience.",
-          "Gloomwood enemies only drop common gear, Morgrim rare at best. Blue gear from enemies starts in the Mistmoor, legendary boss loot from the Ember Cliffs. Chests, rifts and ruins stay special finds. The item level follows the enemy's zone.",
-          "The figures now need only about a third of the graphics memory on your phone. This helps most on older devices.",
-          "Your hero now visibly works: he fells trees with an axe, breaks rocks and ores with a pickaxe and cuts herbs with a knife.",
-          "New: level boons. Every level gives a pick: walking speed, loot luck or gather luck. Pick under «Hints», the number on the menu shows open picks. At level 50 all three are full.",
-          "Existing saves: every level you already reached waits as a pick."
+          "Ranged combat balanced: after each bow or staff shot you walk slower for a moment, and enemies far above your level take much less damage from arrows and spells. Melee stays as it was.",
+          "The rune ruin on the Sunmeadows now pays a magic item instead of a legendary one. Gloomwood and Mistmoor pay a rare one; from the Ember Cliffs on it stays legendary."
         ]
       },
-      "test_task": "Steig eine Stufe auf und wähle unter «Hinweise» einen Stufenbonus: Ist klar, was er bringt?"
+      "test_task": {
+        "de": "Kämpf mit Bogen oder Stab gegen einen Wächter oder eine Elite weit über deiner Stufe: Lässt er sich noch aus der Ferne besiegen, und fühlt sich die kurze Bremse nach dem Schuss fair an?",
+        "en": "Fight a guardian or elite far above your level with bow or staff: can you still beat it from range, and does the short slowdown after each shot feel fair?"
+      }
     },
     {
       "id": "hearthwood",

@@ -3,6 +3,24 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.26",
+      "date": "2026-12-16",
+      "de": [
+        "Brett-Team: Du wählst selbst, welche sechs Tiere auf dem Brett spielen (Einstellungen › Tier-Skins, oben). Neu in der Waldlichtung: Fuchs, Eule, Igel, Eichhörnchen, Waschbär und Reh. Sie öffnen sich mit verdienten Sternen, das erste ab 60.",
+        "Nach einem verlorenen Level gibt es höchstens dreimal +5 Züge: zuerst für 90, dann 150, dann 250 Münzen. Danach heisst es «Nochmal». +5 Züge aus dem Vorrat sind weiter gratis.",
+        "Snug Hollow spricht jetzt 11 Sprachen: neu Spanisch, Portugiesisch, Französisch, Italienisch, Japanisch, Koreanisch, Chinesisch, Türkisch und Indonesisch.",
+        "Einstellungen: «Auto» folgt der Sprache des Handys, der Knopf daneben öffnet die Liste aller Sprachen.",
+        "Ab Level 201 öffnet sich jede Welt mit genug Sternen: 2 pro Level davor (Welt 11 ab 400 Sternen). Fehlen Sterne, zeigt die Karte, wie viele, und frühere Level geben sie mit dem dritten Stern. Welten, die du schon erreicht hast, bleiben offen."
+      ],
+      "en": [
+        "Board team: you choose which six animals play on the board (Settings › Animal skins, at the top). New in the Forest Glade: fox, owl, hedgehog, squirrel, raccoon and deer. They open with earned stars, the first at 60.",
+        "After a lost level you can add +5 moves at most three times: 90, then 150, then 250 coins. After that it's «Try again». +5 moves from your stock stay free.",
+        "Snug Hollow now speaks 11 languages: new are Spanish, Portuguese, French, Italian, Japanese, Korean, Chinese, Turkish and Indonesian.",
+        "Settings: «Auto» follows your phone's language, the button next to it opens the list of all languages.",
+        "From level 201 on, each world opens with enough stars: 2 per level before it (world 11 at 400 stars). If stars are missing, the map shows how many; earlier levels give them with their third star. Worlds you already reached stay open."
+      ]
+    },
+    {
       "version": "0.4.25",
       "date": "2026-12-15",
       "de": [
@@ -127,5 +145,5 @@
       "Snug Hollow on Google Play, with expansion packs (new animals and levels) and a tip jar"
     ]
   },
-  "updated": "2026-12-15T18:00:22Z"
+  "updated": "2026-12-16T08:18:55Z"
 }

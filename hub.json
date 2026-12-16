@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-16T08:07:50Z",
+  "updated": "2026-12-16T08:18:55Z",
   "games": [
     {
       "id": "hub",
@@ -72,59 +72,53 @@
       },
       "android": {
         "package": "com.yaaidgames.paw_pop",
-        "version_name": "0.4.25",
-        "version_code": 25,
+        "version_name": "0.4.26",
+        "version_code": 26,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/paw_pop.apk",
-        "apk_sha256": "fd38fb5b2134936376571c5167d0e7ecb62ed2e615b40495dc6fe3d2a29f5314",
-        "apk_size": 57712635
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/paw_pop.apk",
+        "apk_sha256": "c41ff9effa53923614d43114f5ac5b2c55cd418b1dc10adac079b203a48c51d4",
+        "apk_size": 61136361
       },
       "ios": {
         "bundle": "com.yaaidgames.pawpop",
         "url_scheme": "yaaid-pawpop"
       },
-      "released": "2026-12-15",
+      "released": "2026-12-16",
       "media": {
         "poster": "media/paw_pop/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.25/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/trailer.ogv"
       },
       "whats_new": {
         "de": [
-          "Level-Vergleich: Nach einem gewonnenen Abenteuer-Level steht im Sieg-Fenster «Besser als x % der Spieler» (nach Punkten, ab 2 Spielern, nur mit Internet)",
-          "Einstellungen: neuer Knopf «Meine Ranglisten-Daten löschen»",
-          "Neuer Name: Paw Pop heisst jetzt «Snug Hollow». Dein Spielstand bleibt.",
-          "Tagesgeschenk: Einmal am Tag wartet im Menü ein Geschenk. Kommst du mehrere Tage in Folge, wird es grösser, bis Tag 7 (mit Regenbogen-Start). Fehlt ein Tag, beginnt die Serie von vorn.",
-          "Ziel-Hilfe: Tippe im Level oben auf ein besonderes Ziel (kleines «i»). Ein Fenster erklärt es kurz, danach blinken die passenden Felder auf dem Brett, z. B. alle Ballons.",
-          "Schlamm-Ziel: Breitet sich Schlamm aus, steigt jetzt auch der Zähler. Gewonnen ist erst, wenn kein Schlamm mehr liegt. Schlamm wächst höchstens auf die doppelte Startmenge.",
-          "Ballons zeigen jetzt das Tier, das sie platzen lässt, im Look deiner Skins (Farbe und Gesicht).",
-          "«So geht's» erklärt jetzt auch die Ballons."
+          "Brett-Team: Du wählst selbst, welche sechs Tiere auf dem Brett spielen (Einstellungen › Tier-Skins, oben). Neu in der Waldlichtung: Fuchs, Eule, Igel, Eichhörnchen, Waschbär und Reh. Sie öffnen sich mit verdienten Sternen, das erste ab 60.",
+          "Nach einem verlorenen Level gibt es höchstens dreimal +5 Züge: zuerst für 90, dann 150, dann 250 Münzen. Danach heisst es «Nochmal». +5 Züge aus dem Vorrat sind weiter gratis.",
+          "Snug Hollow spricht jetzt 11 Sprachen: neu Spanisch, Portugiesisch, Französisch, Italienisch, Japanisch, Koreanisch, Chinesisch, Türkisch und Indonesisch.",
+          "Einstellungen: «Auto» folgt der Sprache des Handys, der Knopf daneben öffnet die Liste aller Sprachen.",
+          "Ab Level 201 öffnet sich jede Welt mit genug Sternen: 2 pro Level davor (Welt 11 ab 400 Sternen). Fehlen Sterne, zeigt die Karte, wie viele, und frühere Level geben sie mit dem dritten Stern. Welten, die du schon erreicht hast, bleiben offen."
         ],
         "en": [
-          "Level comparison: after a won adventure level the win panel shows «Better than x% of players» (by points, from 2 players on, online only)",
-          "Settings: new button «Delete my leaderboard data»",
-          "New name: Paw Pop is now called \"Snug Hollow\". Your progress stays.",
-          "Daily gift: once a day a gift waits on the menu. Come back several days in a row and it grows, up to day 7 (with a rainbow start). Miss a day and the series starts over.",
-          "Goal help: tap a special goal at the top of a level (small «i»). A short help opens, and after closing it the matching fields blink on the board, e.g. every balloon.",
-          "Mud goal: when mud spreads, the counter now goes up too. The level is won only when no mud is left. Mud never grows past twice its start.",
-          "Balloons now show the animal that pops them, in the look of your skins (colour and face).",
-          "«How to play» now explains balloons too."
+          "Board team: you choose which six animals play on the board (Settings › Animal skins, at the top). New in the Forest Glade: fox, owl, hedgehog, squirrel, raccoon and deer. They open with earned stars, the first at 60.",
+          "After a lost level you can add +5 moves at most three times: 90, then 150, then 250 coins. After that it's «Try again». +5 moves from your stock stay free.",
+          "Snug Hollow now speaks 11 languages: new are Spanish, Portuguese, French, Italian, Japanese, Korean, Chinese, Turkish and Indonesian.",
+          "Settings: «Auto» follows your phone's language, the button next to it opens the list of all languages.",
+          "From level 201 on, each world opens with enough stars: 2 per level before it (world 11 at 400 stars). If stars are missing, the map shows how many; earlier levels give them with their third star. Worlds you already reached stay open."
         ]
       },
       "test_task": {
-        "de": "Spiele ein Level mit Ballons oder Schlamm, tippe oben auf das Ziel und prüfe, ob Erklärung und blinkende Felder helfen.",
-        "en": "Play a level with balloons or mud, tap the goal at the top and check whether the help and the blinking fields help."
+        "de": "Schau auf der Karte, ob deine erreichten Welten offen sind und eine spätere Welt den Stern-Chip mit der Zahl zeigt. Tipp auf ein gesperrtes Level dort.",
+        "en": "Check on the map that the worlds you reached are open and a later world shows the star chip with its number. Tap a locked level there."
       },
       "known_issues": {
         "de": [],

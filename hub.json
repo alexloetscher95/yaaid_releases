@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-16T08:04:24Z",
+  "updated": "2026-12-16T08:07:50Z",
   "games": [
     {
       "id": "hub",
@@ -11,27 +11,27 @@
       },
       "android": {
         "package": "com.yaaidgames.hub",
-        "version_name": "0.2.10",
-        "version_code": 10,
+        "version_name": "0.2.11",
+        "version_code": 11,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/hub.apk",
-        "apk_sha256": "f5deb0b94a015e505f29a1a43c2e12923c76986d1ddcc6d0dd7f828908706538",
-        "apk_size": 30320122
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/hub.apk",
+        "apk_sha256": "63e793c738b0d249b2e8f557e833a9ef7acca8e052010dc943cd9cbebc1c8b60",
+        "apk_size": 30320112
       },
-      "released": "2026-12-12",
+      "released": "2026-12-16",
       "media": {
         "poster": "media/hub/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.10/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/shot_10.jpg"
         ]
       },
       "description": {
@@ -44,15 +44,15 @@
       },
       "whats_new": {
         "de": [
-          "Kleine Aufräumarbeit beim Start des Hubs, ohne sichtbare Änderung."
+          "Paw Pop heisst im Hub jetzt Snug Hollow."
         ],
         "en": [
-          "Small clean-up at Hub start, with no visible change."
+          "Paw Pop is now called Snug Hollow in the Hub."
         ]
       },
       "test_task": {
-        "de": "Neu im Hub: River Market. Installiere es über den Hub und starte es: Klappen Laden, Installieren und Öffnen ohne Umweg?",
-        "en": "New in the Hub: River Market. Install it through the Hub and start it: do download, install and opening work without a detour?"
+        "de": "Öffne den Hub: Steht dort Snug Hollow statt Paw Pop, mit dem richtigen Bild, und lässt es sich aktualisieren?",
+        "en": "Open the Hub: does it show Snug Hollow instead of Paw Pop, with the right picture, and can you update it?"
       }
     },
     {

@@ -3,6 +3,16 @@
   "id": "hub",
   "changelog": [
     {
+      "version": "0.2.11",
+      "date": "2026-12-16",
+      "de": [
+        "Paw Pop heisst im Hub jetzt Snug Hollow."
+      ],
+      "en": [
+        "Paw Pop is now called Snug Hollow in the Hub."
+      ]
+    },
+    {
       "version": "0.2.10",
       "date": "2026-12-12",
       "de": [
@@ -73,5 +83,5 @@
       "Longer trailers for Igloo Glide and Lighthouse Logic"
     ]
   },
-  "updated": "2026-12-12T16:43:05Z"
+  "updated": "2026-12-16T08:07:50Z"
 }

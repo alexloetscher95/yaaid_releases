@@ -3,6 +3,24 @@
   "id": "igloo_glide",
   "changelog": [
     {
+      "version": "0.1.11",
+      "date": "2026-12-16",
+      "de": [
+        "Neu: Kapitel 6 «Eisschrägen» mit 12 neuen Leveln (61 bis 72)",
+        "Neu: Eisschrägen lenken einen rutschenden Pinguin um die Ecke; die Vorschau zeigt die Kurve",
+        "Neu: Kies bremst: Wer darauf rutscht, bleibt genau dort stehen",
+        "Felsen sehen jetzt unterschiedlich aus (drei Formen mit Schneekappe)",
+        "Neue Musik: ein ruhiger Winter-Walzer. Die alte Musik war am Handy kaum zu hören; die neue ist für Handy-Lautsprecher gemischt (Schalter «Musik» in den Einstellungen)"
+      ],
+      "en": [
+        "New: chapter 6 «Ice Slants» with 12 new levels (61 to 72)",
+        "New: ice slants turn a sliding penguin round the corner; the preview shows the bend",
+        "New: gravel brakes: a penguin that slides onto it stops right there",
+        "Rocks now look different (three shapes with a snow cap)",
+        "New music: a calm winter waltz. The old music was barely audible on phones; the new one is mixed for phone speakers (switch «Music» in the settings)"
+      ]
+    },
+    {
       "version": "0.1.10",
       "date": "2026-12-15",
       "de": [
@@ -101,5 +119,5 @@
       "Share card: share your daily puzzle and level results with friends"
     ]
   },
-  "updated": "2026-12-15T17:08:41Z"
+  "updated": "2026-12-16T19:25:25Z"
 }

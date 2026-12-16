@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-16T08:18:55Z",
+  "updated": "2026-12-16T19:25:25Z",
   "games": [
     {
       "id": "hub",
@@ -395,31 +395,38 @@
       "feedback_key": "ig-5c2e8a71d4",
       "android": {
         "package": "com.yaaidgames.igloo_glide",
-        "version_name": "0.1.10",
-        "version_code": 10,
+        "version_name": "0.1.11",
+        "version_code": 11,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/igloo_glide.apk",
-        "apk_sha256": "45a90bc811ee37bb7230d44969e66ff0248502f213517a22fbb5b0993ae1dd99",
-        "apk_size": 30898600
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.11/igloo_glide.apk",
+        "apk_sha256": "bf7a3758cfd77a780ba1417c424fe705841e421a0b33c7b555365198d9c93257",
+        "apk_size": 31280131
       },
       "ios": {
         "bundle": "com.yaaidgames.iglooglide",
         "url_scheme": "yaaid-iglooglide"
       },
-      "released": "2026-12-15",
+      "released": "2026-12-16",
       "whats_new": {
         "de": [
-          "Neu: Vergleich. Nach einem gewonnenen Level (1 bis 60) zeigt das Sieg-Fenster, mit weniger Zügen als wie viel Prozent der Spieler du es geschafft hast.",
-          "Tagesrätsel: Beim ersten Lösen des heutigen Rätsels ohne Tipp steht im Sieg-Fenster «Weniger Züge als … % der Spieler heute». Mit Tipp zählt es nicht für den Vergleich.",
-          "Einstellungen: «Meine Ranglisten-Daten löschen» entfernt deine Züge vom Server."
+          "Neu: Kapitel 6 «Eisschrägen» mit 12 neuen Leveln (61 bis 72)",
+          "Neu: Eisschrägen lenken einen rutschenden Pinguin um die Ecke; die Vorschau zeigt die Kurve",
+          "Neu: Kies bremst: Wer darauf rutscht, bleibt genau dort stehen",
+          "Felsen sehen jetzt unterschiedlich aus (drei Formen mit Schneekappe)",
+          "Neue Musik: ein ruhiger Winter-Walzer. Die alte Musik war am Handy kaum zu hören; die neue ist für Handy-Lautsprecher gemischt (Schalter «Musik» in den Einstellungen)"
         ],
         "en": [
-          "New: comparison. After winning a level (1 to 60), the win window shows how many percent of players you beat with fewer moves.",
-          "Daily puzzle: the first time you solve today's puzzle without a tip, the win window says «Fewer moves than … % of players today». With a tip it does not count for the comparison.",
-          "Settings: «Delete my leaderboard data» removes your moves from the server."
+          "New: chapter 6 «Ice Slants» with 12 new levels (61 to 72)",
+          "New: ice slants turn a sliding penguin round the corner; the preview shows the bend",
+          "New: gravel brakes: a penguin that slides onto it stops right there",
+          "Rocks now look different (three shapes with a snow cap)",
+          "New music: a calm winter waltz. The old music was barely audible on phones; the new one is mixed for phone speakers (switch «Music» in the settings)"
         ]
       },
-      "test_task": "Löse mit Internet das Tagesrätsel von heute ohne Tipp und ein Level. Steht im Sieg-Fenster «Weniger Züge als … % der Spieler (heute)», «Niemand brauchte weniger Züge» oder «Du bist die Nummer 1»?",
+      "test_task": {
+        "de": "Spiel mit Ton an: Hörst du die Musik gut, ohne dass sie stört? Spiele Level 61 und 67: Verstehst du Eisschräge und Kies sofort?",
+        "en": "Play with sound on: can you hear the music well without it getting in the way? Play levels 61 and 67: do you get ice slants and gravel right away?"
+      },
       "known_issues": {
         "de": [],
         "en": []
@@ -427,18 +434,18 @@
       "media": {
         "poster": "media/igloo_glide/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.11/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.11/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.11/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.11/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.11/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.11/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.11/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.11/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.11/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.11/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.10/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.11/trailer.ogv"
       }
     },
     {

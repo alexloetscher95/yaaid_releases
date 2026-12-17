@@ -3,6 +3,16 @@
   "id": "slice_simmer",
   "changelog": [
     {
+      "version": "0.1.10",
+      "date": "2026-12-17",
+      "de": [
+        "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat."
+      ],
+      "en": [
+        "Android now recognises the app as a game, so it stays in portrait on tablets."
+      ]
+    },
+    {
       "version": "0.1.9",
       "date": "2026-12-15",
       "de": [
@@ -97,5 +107,5 @@
       "Share card: send your daily menu result as a picture to friends"
     ]
   },
-  "updated": "2026-12-15T17:14:37Z"
+  "updated": "2026-12-17T16:16:05Z"
 }

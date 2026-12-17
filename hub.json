@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T16:10:11Z",
+  "updated": "2026-12-17T16:16:05Z",
   "games": [
     {
       "id": "hub",
@@ -546,44 +546,40 @@
       "feedback_key": "ss-8d41b7e2c9",
       "android": {
         "package": "com.yaaidgames.slice_simmer",
-        "version_name": "0.1.9",
-        "version_code": 9,
+        "version_name": "0.1.10",
+        "version_code": 10,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/slice_simmer.apk",
-        "apk_sha256": "b6c14039983b1d0d6becd61d213cd093624449a1979006313c1e91ef4638df9b",
-        "apk_size": 31092989
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.10/slice_simmer.apk",
+        "apk_sha256": "7690a25092cd82fd48f0abc8aaf21e2fe6f43b2c28d5b29ce0f243aabb0a70f4",
+        "apk_size": 31092992
       },
       "ios": {
         "bundle": "com.yaaidgames.slicesimmer",
         "url_scheme": "yaaid-slicesimmer"
       },
-      "released": "2026-12-15",
+      "released": "2026-12-17",
       "media": {
         "poster": "media/slice_simmer/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.10/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.10/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.10/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.10/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.10/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.10/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.10/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.10/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.10/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.10/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.9/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/slice_simmer-v0.1.10/trailer.ogv"
       },
       "whats_new": {
         "de": [
-          "Neu: Rangliste fürs Tagesmenü! Jeder Sieg bringt Punkte: 1000 pro Stern und bis 1000 für die übrige Geduld. Dein bester Sieg des Tages zählt.",
-          "Nach dem Sieg siehst du deinen Platz («Heute: Platz 4 von 57»). Die Liste öffnest du mit «Rangliste» auf der Karte oder auf der Sieg-Karte.",
-          "Wähle unter «Rangliste» › «Name ändern» deinen eigenen Spitznamen. Deine Daten kannst du in den Einstellungen jederzeit löschen."
+          "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat."
         ],
         "en": [
-          "New: a leaderboard for the daily menu! Every win scores points: 1000 per star and up to 1000 for the patience left. Your best win of the day counts.",
-          "After a win you see your place («Today: place 4 of 57»). Open the list with «Ranks» on the map or «Leaderboard» on the win card.",
-          "Pick your own nickname under «Ranks» › «Change name». You can delete your data in the settings at any time."
+          "Android now recognises the app as a game, so it stays in portrait on tablets."
         ]
       },
       "test_task": "Gewinne das Tagesmenü (gerne zweimal), schau auf der Sieg-Karte nach deinem Platz und gib dir unter «Rangliste» einen Namen."

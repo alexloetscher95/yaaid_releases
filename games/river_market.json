@@ -3,6 +3,16 @@
   "id": "river_market",
   "changelog": [
     {
+      "version": "0.1.4",
+      "date": "2026-12-17",
+      "de": [
+        "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat."
+      ],
+      "en": [
+        "Android now recognises the app as a game, so it stays in portrait on tablets."
+      ]
+    },
+    {
       "version": "0.1.3",
       "date": "2026-12-15",
       "de": [
@@ -55,5 +65,5 @@
       "Combined goods from two chains"
     ]
   },
-  "updated": "2026-12-15T17:46:11Z"
+  "updated": "2026-12-17T16:27:24Z"
 }

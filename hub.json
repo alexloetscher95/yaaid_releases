@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T15:52:33Z",
+  "updated": "2026-12-17T15:57:32Z",
   "games": [
     {
       "id": "hub",
@@ -616,32 +616,24 @@
       "feedback_key": "ll-a0e9734e8f",
       "android": {
         "package": "com.yaaidgames.lighthouse_logic",
-        "version_name": "0.1.7",
-        "version_code": 7,
+        "version_name": "0.1.8",
+        "version_code": 8,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.7/lighthouse_logic.apk",
-        "apk_sha256": "0c219fc71221d06547c9b64254b5caf5c3475804fbb2e3ab552b3690a78037ea",
-        "apk_size": 30740298
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/lighthouse_logic.apk",
+        "apk_sha256": "f68f5e7ef8db4ed6a9183dce319e42104c85215a4fb2abdd944b30fe8c0def0a",
+        "apk_size": 30740222
       },
-      "released": "2026-12-15",
+      "released": "2026-12-17",
       "ios": {
         "bundle": "com.yaaidgames.lighthouselogic",
         "url_scheme": "yaaid-lighthouselogic"
       },
       "whats_new": {
         "de": [
-          "Haben alle Boote Licht, aber das Rätsel ist noch nicht gelöst, sagt die Meldung jetzt, welche Regel fehlt (Turm ohne Boot, Türme im fremden Licht oder falsche Zahl), und die Felder dazu werden rot.",
-          "Die Regelzeile nennt jetzt alle Regeln: Jeder Turm muss ein Boot beleuchten und darf in keinem fremden Licht stehen.",
-          "Neu: Tagesrätsel-Vergleich. Löst du das Tagesrätsel von heute ohne Tipp, siehst du im Sieg-Fenster, wie viel Prozent der Spieler du heute an Zeit geschlagen hast.",
-          "Mit Tipp gelöst zählt nicht für den Vergleich; das Fenster sagt es dir.",
-          "Einstellungen: «Meine Ranglisten-Daten löschen» entfernt deine Zeiten vom Server."
+          "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat."
         ],
         "en": [
-          "When every boat has light but the puzzle is not solved yet, the message now says which rule is missing (lighthouse without a boat, lighthouses in each other's light or a wrong number), and those cells turn red.",
-          "The rule line now names every rule: each lighthouse must light a boat and may not stand in another one's light.",
-          "New: daily comparison. Solve today's daily puzzle without a hint and the win window shows how many percent of players you were faster than today.",
-          "Solves with a hint do not count for the comparison; the window tells you.",
-          "Settings: «Delete my leaderboard data» removes your times from the server."
+          "Android now recognises the app as a game, so it stays in portrait on tablets."
         ]
       },
       "test_task": "Löse das Tagesrätsel von heute ohne Tipp (mit Internet). Steht im Sieg-Fenster «Schneller als … % der Spieler heute» oder «Heute bist du die Nummer 1»?",
@@ -652,18 +644,18 @@
       "media": {
         "poster": "media/lighthouse_logic/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.7/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.7/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.7/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.7/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.7/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.7/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.7/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.7/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.7/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.7/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.7/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/trailer.ogv"
       }
     },
     {

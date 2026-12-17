@@ -3,6 +3,16 @@
   "id": "lighthouse_logic",
   "changelog": [
     {
+      "version": "0.1.8",
+      "date": "2026-12-17",
+      "de": [
+        "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat."
+      ],
+      "en": [
+        "Android now recognises the app as a game, so it stays in portrait on tablets."
+      ]
+    },
+    {
       "version": "0.1.7",
       "date": "2026-12-15",
       "de": [
@@ -79,5 +89,5 @@
       "Share card: share your daily puzzle result with friends"
     ]
   },
-  "updated": "2026-12-15T17:19:52Z"
+  "updated": "2026-12-17T15:57:32Z"
 }

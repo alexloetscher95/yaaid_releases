@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T15:57:32Z",
+  "updated": "2026-12-17T16:06:59Z",
   "games": [
     {
       "id": "hub",
@@ -143,43 +143,41 @@
       },
       "android": {
         "package": "com.yaaidgames.paint_splash",
-        "version_name": "0.2.19",
-        "version_code": 19,
+        "version_name": "0.2.20",
+        "version_code": 20,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/paint_splash.apk",
-        "apk_sha256": "2c84e4f24544af977579e132922c46ca31f64d81764e2ae330d3d9a8a95821a9",
-        "apk_size": 30496727
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/paint_splash.apk",
+        "apk_sha256": "7855f07f85a50bae0bf7de0a81238e23bb725abd7ef1ad0df68923688dec76e2",
+        "apk_size": 30496653
       },
       "ios": {
         "bundle": "com.yaaidgames.paintsplash",
         "url_scheme": "yaaid-paintsplash"
       },
-      "released": "2026-12-11",
+      "released": "2026-12-17",
       "media": {
         "poster": "media/paint_splash/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.19/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/trailer.ogv"
       },
       "feedback_key": "ps-91a6f3d07b",
       "whats_new": {
         "de": [
-          "Neu: Boss-Bilder! Am Ende jedes Kapitels wartet ein grosses Bild mit 24×24 Feldern – freiwillig, mit goldenem Rahmen auf der Karte und eigener Karte im Album.",
-          "Neu: 3 Speicherplätze in den Einstellungen. Platz 1 ist dein bisheriger Spielstand, die anderen sind eigene Spielstände zum Ausprobieren (laden, kopieren, leeren)."
+          "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat."
         ],
         "en": [
-          "New: boss pictures! A big 24×24 picture waits at the end of every chapter – optional, with a golden frame on the map and its own card in the album.",
-          "New: 3 save slots in the settings. Slot 1 is your current game, the others are separate games for trying things out (load, copy, clear)."
+          "Android now recognises the app as a game, so it stays in portrait on tablets."
         ]
       },
       "test_task": {

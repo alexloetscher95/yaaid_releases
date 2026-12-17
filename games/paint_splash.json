@@ -3,6 +3,16 @@
   "id": "paint_splash",
   "changelog": [
     {
+      "version": "0.2.20",
+      "date": "2026-12-17",
+      "de": [
+        "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat."
+      ],
+      "en": [
+        "Android now recognises the app as a game, so it stays in portrait on tablets."
+      ]
+    },
+    {
       "version": "0.2.19",
       "date": "2026-12-11",
       "de": [
@@ -59,5 +69,5 @@
       "Music"
     ]
   },
-  "updated": "2026-12-11T16:33:24Z"
+  "updated": "2026-12-17T16:06:59Z"
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T16:27:24Z",
+  "updated": "2026-12-17T16:40:01Z",
   "games": [
     {
       "id": "hub",
@@ -72,53 +72,57 @@
       },
       "android": {
         "package": "com.yaaidgames.paw_pop",
-        "version_name": "0.4.26",
-        "version_code": 26,
+        "version_name": "0.4.27",
+        "version_code": 27,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/paw_pop.apk",
-        "apk_sha256": "c41ff9effa53923614d43114f5ac5b2c55cd418b1dc10adac079b203a48c51d4",
-        "apk_size": 61136361
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/paw_pop.apk",
+        "apk_sha256": "d511b84b48b6d6825a11669c3d87df74839ff0e3922b20c37c526b97e87c9b95",
+        "apk_size": 64271052
       },
       "ios": {
         "bundle": "com.yaaidgames.pawpop",
         "url_scheme": "yaaid-pawpop"
       },
-      "released": "2026-12-16",
+      "released": "2026-12-17",
       "media": {
         "poster": "media/paw_pop/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.26/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/trailer.ogv"
       },
       "whats_new": {
         "de": [
-          "Brett-Team: Du wählst selbst, welche sechs Tiere auf dem Brett spielen (Einstellungen › Tier-Skins, oben). Neu in der Waldlichtung: Fuchs, Eule, Igel, Eichhörnchen, Waschbär und Reh. Sie öffnen sich mit verdienten Sternen, das erste ab 60.",
-          "Nach einem verlorenen Level gibt es höchstens dreimal +5 Züge: zuerst für 90, dann 150, dann 250 Münzen. Danach heisst es «Nochmal». +5 Züge aus dem Vorrat sind weiter gratis.",
-          "Snug Hollow spricht jetzt 11 Sprachen: neu Spanisch, Portugiesisch, Französisch, Italienisch, Japanisch, Koreanisch, Chinesisch, Türkisch und Indonesisch.",
-          "Einstellungen: «Auto» folgt der Sprache des Handys, der Knopf daneben öffnet die Liste aller Sprachen.",
-          "Ab Level 201 öffnet sich jede Welt mit genug Sternen: 2 pro Level davor (Welt 11 ab 400 Sternen). Fehlen Sterne, zeigt die Karte, wie viele, und frühere Level geben sie mit dem dritten Stern. Welten, die du schon erreicht hast, bleiben offen."
+          "Neues App-Icon: Katze, Hund und Hase kuscheln zusammen auf warmem Pfirsich-Hintergrund.",
+          "Pfoten-Party: Ein übriger Regenbogen macht jetzt alle Tiere der häufigsten Sorte zu Linien-Freunden, die zünden. Mehrere Regenbogen nehmen je eine eigene Sorte.",
+          "Stärkere Kombis: Bombe + Bombe sprengt 7×7, ein Schmetterling mit Streifen zündet am Ziel Zeile und Spalte, mit Bombe 5×5, zwei Schmetterlinge schicken drei Kreuz-Schmetterlinge los.",
+          "Vorbereitet: Cloud-Spielstand und Ranglisten über Google Play Games. Alle Speicherplätze landen in der Cloud, ein neues Handy holt den Stand von selbst, bei zwei verschiedenen Spielständen fragt das Spiel einmal, welcher bleibt. Erst aktiv, wenn das Spiel in der Play Console eingerichtet ist; bis dahin ändert sich nichts.",
+          "Einstellungen › Über hat einen Knopf «Datenschutz», der die Datenschutz-Erklärung öffnet.",
+          "Der Hinweis zu verschlossenen Welten auf der Karte deckt den Truhen-Knopf nicht mehr zu.",
+          "Android erkennt Snug Hollow jetzt als Spiel: auf Tablets bleibt es hochkant."
         ],
         "en": [
-          "Board team: you choose which six animals play on the board (Settings › Animal skins, at the top). New in the Forest Glade: fox, owl, hedgehog, squirrel, raccoon and deer. They open with earned stars, the first at 60.",
-          "After a lost level you can add +5 moves at most three times: 90, then 150, then 250 coins. After that it's «Try again». +5 moves from your stock stay free.",
-          "Snug Hollow now speaks 11 languages: new are Spanish, Portuguese, French, Italian, Japanese, Korean, Chinese, Turkish and Indonesian.",
-          "Settings: «Auto» follows your phone's language, the button next to it opens the list of all languages.",
-          "From level 201 on, each world opens with enough stars: 2 per level before it (world 11 at 400 stars). If stars are missing, the map shows how many; earlier levels give them with their third star. Worlds you already reached stay open."
+          "New app icon: cat, dog and bunny snuggled together on a warm peach background.",
+          "Paw party: a leftover rainbow now turns every animal of the most common kind into line friends that fire. Several rainbows each take their own kind.",
+          "Stronger combos: bomb + bomb blasts 7×7, a butterfly with a stripe fires row and column at its target, with a bomb 5×5, two butterflies send out three cross butterflies.",
+          "Prepared: cloud save and leaderboards through Google Play Games. Every save slot goes to the cloud, a new phone picks up your game on its own, and if two different games exist the game asks once which one to keep. Only active once the game is set up in the Play Console; until then nothing changes.",
+          "Settings › About has a «Privacy policy» button that opens the privacy policy.",
+          "The locked-world hint on the map no longer covers the chest button.",
+          "Android now recognises Snug Hollow as a game, so it stays upright on tablets."
         ]
       },
       "test_task": {
-        "de": "Schau auf der Karte, ob deine erreichten Welten offen sind und eine spätere Welt den Stern-Chip mit der Zahl zeigt. Tipp auf ein gesperrtes Level dort.",
-        "en": "Check on the map that the worlds you reached are open and a later world shows the star chip with its number. Tap a locked level there."
+        "de": "Einstellungen › Über › Datenschutz antippen: öffnet sich die Seite im Browser?",
+        "en": "Tap Settings › About › Privacy policy: does the page open in your browser?"
       },
       "known_issues": {
         "de": [],

@@ -3,6 +3,28 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.27",
+      "date": "2026-12-17",
+      "de": [
+        "Neues App-Icon: Katze, Hund und Hase kuscheln zusammen auf warmem Pfirsich-Hintergrund.",
+        "Pfoten-Party: Ein übriger Regenbogen macht jetzt alle Tiere der häufigsten Sorte zu Linien-Freunden, die zünden. Mehrere Regenbogen nehmen je eine eigene Sorte.",
+        "Stärkere Kombis: Bombe + Bombe sprengt 7×7, ein Schmetterling mit Streifen zündet am Ziel Zeile und Spalte, mit Bombe 5×5, zwei Schmetterlinge schicken drei Kreuz-Schmetterlinge los.",
+        "Vorbereitet: Cloud-Spielstand und Ranglisten über Google Play Games. Alle Speicherplätze landen in der Cloud, ein neues Handy holt den Stand von selbst, bei zwei verschiedenen Spielständen fragt das Spiel einmal, welcher bleibt. Erst aktiv, wenn das Spiel in der Play Console eingerichtet ist; bis dahin ändert sich nichts.",
+        "Einstellungen › Über hat einen Knopf «Datenschutz», der die Datenschutz-Erklärung öffnet.",
+        "Der Hinweis zu verschlossenen Welten auf der Karte deckt den Truhen-Knopf nicht mehr zu.",
+        "Android erkennt Snug Hollow jetzt als Spiel: auf Tablets bleibt es hochkant."
+      ],
+      "en": [
+        "New app icon: cat, dog and bunny snuggled together on a warm peach background.",
+        "Paw party: a leftover rainbow now turns every animal of the most common kind into line friends that fire. Several rainbows each take their own kind.",
+        "Stronger combos: bomb + bomb blasts 7×7, a butterfly with a stripe fires row and column at its target, with a bomb 5×5, two butterflies send out three cross butterflies.",
+        "Prepared: cloud save and leaderboards through Google Play Games. Every save slot goes to the cloud, a new phone picks up your game on its own, and if two different games exist the game asks once which one to keep. Only active once the game is set up in the Play Console; until then nothing changes.",
+        "Settings › About has a «Privacy policy» button that opens the privacy policy.",
+        "The locked-world hint on the map no longer covers the chest button.",
+        "Android now recognises Snug Hollow as a game, so it stays upright on tablets."
+      ]
+    },
+    {
       "version": "0.4.26",
       "date": "2026-12-16",
       "de": [
@@ -138,12 +160,14 @@
   "roadmap": {
     "de": [
       "Flüssigere Bildschirmwechsel",
-      "Snug Hollow im Google Play Store, mit Erweiterungspaketen (neue Tiere und Level) und Trinkgeld"
+      "Snug Hollow im Google Play Store, mit Erweiterungspaketen (neue Tiere und Level) und Trinkgeld",
+      "Spielstand in der Cloud und Ranglisten über Google Play Games (später auch Game Center)"
     ],
     "en": [
       "Smoother screen transitions",
-      "Snug Hollow on Google Play, with expansion packs (new animals and levels) and a tip jar"
+      "Snug Hollow on Google Play, with expansion packs (new animals and levels) and a tip jar",
+      "Cloud save and leaderboards through Google Play Games (Game Center later)"
     ]
   },
-  "updated": "2026-12-16T08:18:55Z"
+  "updated": "2026-12-17T16:40:01Z"
 }

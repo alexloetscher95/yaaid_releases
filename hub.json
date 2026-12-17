@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T16:16:05Z",
+  "updated": "2026-12-17T16:23:18Z",
   "games": [
     {
       "id": "hub",
@@ -678,33 +678,32 @@
       "feedback_key": "vl-22a773cdab",
       "android": {
         "package": "com.yaaidgames.vine_leap",
-        "version_name": "0.1.8",
-        "version_code": 8,
+        "version_name": "0.1.9",
+        "version_code": 9,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/vine_leap.apk",
-        "apk_sha256": "c802533b4e23d4ece6e6747dd5ae972f86f9c4ee730ce65ba8b3118ebb95e65c",
-        "apk_size": 34274199
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.9/vine_leap.apk",
+        "apk_sha256": "0afeec90c985ad9d666b5e9127afaf3545324a3f6a7ebe6ab45bf8b0928c539e",
+        "apk_size": 34342864
       },
-      "released": "2026-12-15",
+      "released": "2026-12-17",
       "ios": {
         "bundle": "com.yaaidgames.vineleap",
         "url_scheme": "yaaid-vineleap"
       },
       "whats_new": {
         "de": [
-          "Neu: Rangliste! Vergleiche dich mit allen Spielern, in der Woche, aller Zeiten und auf der heutigen Tagesstrecke.",
-          "Wähle unter «Rangliste» › «Name ändern» deinen eigenen Spitznamen.",
-          "Nach jedem Lauf siehst du deinen Platz. Deine Daten kannst du in den Einstellungen jederzeit löschen.",
-          "Neu: «Teilen» nach dem Lauf. Schick deine Punkte mit einem Bild der Ergebniskarte an Freunde."
+          "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat.",
+          "Musik: Die Hintergrundmusik war am Handy kaum zu hören. Neu läuft eine eigene Dschungel-Melodie (Kalimba, Flöte, Marimba, Vögel), die auch aus dem Handy-Lautsprecher gut klingt und trotzdem leiser bleibt als die Geräusche."
         ],
         "en": [
-          "New: leaderboard! Compare yourself with all players, this week, all time and on today's daily course.",
-          "Pick your own nickname under «Ranks» › «Change name».",
-          "After every run you see your place. You can delete your data in the settings at any time.",
-          "New: «Share» after a run. Send your score with a picture of the result card to your friends."
+          "Android now recognises the app as a game, so it stays in portrait on tablets.",
+          "Music: the background music was hardly audible on phones. There is now a new jungle tune (kalimba, flute, marimba, birds) that sounds good through a phone speaker and still stays below the sound effects."
         ]
       },
-      "test_task": "Spiele einen Lauf, tippe auf «Platsch!» auf «Teilen» und schick das Bild z. B. an dich selbst. Sind Bild und Text richtig?",
+      "test_task": {
+        "de": "Spiele mit dem Handy-Lautsprecher (ohne Kopfhörer) ein paar Läufe: Hörst du die Musik, und sind die Geräusche trotzdem klar lauter?",
+        "en": "Play a few runs on the phone speaker (no headphones): can you hear the music, and are the sound effects still clearly louder?"
+      },
       "known_issues": {
         "de": [],
         "en": []
@@ -712,18 +711,18 @@
       "media": {
         "poster": "media/vine_leap/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.9/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.9/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.9/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.9/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.9/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.9/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.9/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.9/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.9/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.9/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.8/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/vine_leap-v0.1.9/trailer.ogv"
       }
     },
     {

@@ -3,6 +3,16 @@
   "id": "igloo_glide",
   "changelog": [
     {
+      "version": "0.1.12",
+      "date": "2026-12-17",
+      "de": [
+        "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat."
+      ],
+      "en": [
+        "Android now recognises the app as a game, so it stays in portrait on tablets."
+      ]
+    },
+    {
       "version": "0.1.11",
       "date": "2026-12-16",
       "de": [
@@ -119,5 +129,5 @@
       "Share card: share your daily puzzle and level results with friends"
     ]
   },
-  "updated": "2026-12-16T19:25:25Z"
+  "updated": "2026-12-17T15:52:33Z"
 }

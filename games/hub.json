@@ -3,6 +3,16 @@
   "id": "hub",
   "changelog": [
     {
+      "version": "0.2.12",
+      "date": "2026-12-17",
+      "de": [
+        "Der Hub meldet sich bei Android nicht mehr fälschlich als Bedienungshilfe-App."
+      ],
+      "en": [
+        "The hub no longer reports itself to Android as an accessibility app."
+      ]
+    },
+    {
       "version": "0.2.11",
       "date": "2026-12-16",
       "de": [
@@ -83,5 +93,5 @@
       "Longer trailers for Igloo Glide and Lighthouse Logic"
     ]
   },
-  "updated": "2026-12-16T08:07:50Z"
+  "updated": "2026-12-17T16:10:11Z"
 }

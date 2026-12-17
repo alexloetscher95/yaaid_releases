@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T16:06:59Z",
+  "updated": "2026-12-17T16:10:11Z",
   "games": [
     {
       "id": "hub",
@@ -11,27 +11,27 @@
       },
       "android": {
         "package": "com.yaaidgames.hub",
-        "version_name": "0.2.11",
-        "version_code": 11,
+        "version_name": "0.2.12",
+        "version_code": 12,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/hub.apk",
-        "apk_sha256": "63e793c738b0d249b2e8f557e833a9ef7acca8e052010dc943cd9cbebc1c8b60",
-        "apk_size": 30320112
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/hub.apk",
+        "apk_sha256": "65735fe6a8dffc27b4aaadf7ab3a61cf462b3889ec208f981e514a907c035996",
+        "apk_size": 30320113
       },
-      "released": "2026-12-16",
+      "released": "2026-12-17",
       "media": {
         "poster": "media/hub/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.11/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/shot_10.jpg"
         ]
       },
       "description": {
@@ -44,10 +44,10 @@
       },
       "whats_new": {
         "de": [
-          "Paw Pop heisst im Hub jetzt Snug Hollow."
+          "Der Hub meldet sich bei Android nicht mehr fälschlich als Bedienungshilfe-App."
         ],
         "en": [
-          "Paw Pop is now called Snug Hollow in the Hub."
+          "The hub no longer reports itself to Android as an accessibility app."
         ]
       },
       "test_task": {

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-16T19:25:25Z",
+  "updated": "2026-12-17T15:17:58Z",
   "games": [
     {
       "id": "hub",
@@ -204,43 +204,41 @@
       },
       "android": {
         "package": "com.yaaidgames.hilltop_hamlet",
-        "version_name": "0.7.33",
-        "version_code": 33,
+        "version_name": "0.7.34",
+        "version_code": 34,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/hilltop_hamlet.apk",
-        "apk_sha256": "1a0e2bf8f2eda87006b5bacefd539614b877d4ca9e4cdfc65b2b811f17e770d4",
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/hilltop_hamlet.apk",
+        "apk_sha256": "0d348f5d2cf4631538e1682a2251ee570773c30d110d2f97ec9e952c5e9d7dd7",
         "apk_size": 35240993
       },
       "ios": {
         "bundle": "com.yaaidgames.hilltophamlet",
         "url_scheme": "yaaid-hilltophamlet"
       },
-      "released": "2026-12-15",
+      "released": "2026-12-17",
       "media": {
         "poster": "media/hilltop_hamlet/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.33/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/trailer.ogv"
       },
       "feedback_key": "hh-2e5c8b14fa",
       "whats_new": {
         "de": [
-          "Neu in den Einstellungen: «Spielstand-Code». Damit nimmst du dein Dorf auf ein anderes Handy mit: Auf dem alten Handy «Code erstellen», auf dem neuen «Code eingeben». Der Code gilt 24 Stunden und nur einmal.",
-          "Vor dem Ersetzen fragt das Spiel nach und zeigt deinen jetzigen und den neuen Stand. Ersetzt wird nur der aktive Speicherplatz."
+          "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat."
         ],
         "en": [
-          "New in the settings: «Save code». Take your hamlet to another phone: «Create code» on the old phone, «Enter code» on the new one. The code is valid for 24 hours and works only once.",
-          "Before replacing anything the game asks and shows your current and the new game. Only the active save slot is replaced."
+          "Android now recognises the app as a game, so it stays in portrait on tablets."
         ]
       },
       "test_task": "Falls du zwei Handys hast: auf dem einen Einstellungen » Spielstand-Code » Code erstellen, auf dem anderen den Code eingeben und ersetzen. Stimmen Ziel, Tag und Rohstoffe?"

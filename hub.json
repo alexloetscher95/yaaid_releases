@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T15:31:30Z",
+  "updated": "2026-12-17T15:47:27Z",
   "games": [
     {
       "id": "hub",
@@ -260,49 +260,62 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.43",
-        "version_code": 43,
+        "version_name": "0.2.44",
+        "version_code": 44,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/reclaim_the_realm.apk",
-        "apk_sha256": "66651f4140b0e2bda113dbef402f35db52d0a40fac8fcb723c66d9a2ef102ca9",
-        "apk_size": 80854849
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/reclaim_the_realm.apk",
+        "apk_sha256": "1f0b67c2c02e20d1cfaec22ee7ffc18f232c29e65d3b511a51b9e2d8c0154dd4",
+        "apk_size": 81017255
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
         "url_scheme": "yaaid-reclaimtherealm"
       },
-      "released": "2026-12-16",
+      "released": "2026-12-17",
       "media": {
         "poster": "media/reclaim_the_realm/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.43/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/trailer.ogv"
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Fernkampf ausgeglichen: Nach jedem Bogen- oder Stabschuss läufst du kurz langsamer, und Gegner weit über deiner Stufe nehmen von Pfeilen und Zaubern deutlich weniger Schaden. Nahkampf bleibt wie bisher.",
-          "Die Runen-Ruine auf den Sonnwiesen gibt jetzt einen magischen Gegenstand statt eines legendären. Düsterwald und Nebelmoor geben einen seltenen, ab den Glutklippen bleibt er legendär."
+          "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat.",
+          "Neu im Menü: die «Anleitung». Sie erklärt das Spiel in Seiten je Thema (Steuerung, Kampfstile, Sammeln, Dorf, Kochen, Stufen, Gegner, Ausrüstung, Bewohner, Bosse und Tore). Neue Seiten kommen dazu, sobald du das Thema im Spiel erreichst.",
+          "Neues Spiel: Statt vieler Hinweise auf einmal führen dich jetzt 10 Grundlagen nacheinander durch den Start, jeder automatisch mit Zeile und Pfeil verfolgt. Danach öffnen sich die übrigen Hinweise. Wer das Spiel kennt, tippt im Fenster «Hinweise» auf «Grundlagen überspringen».",
+          "Im Dorf steht am Anfang nur der Bauplatz des Holzfällers. Die anderen Bauplätze erscheinen nach und nach, sobald ihre Voraussetzung erfüllt ist (z. B. Küche nach dem ersten Fleisch, Wohnhaus nach dem ersten befreiten Gefangenen).",
+          "Die Gebirge zwischen den Gebieten sehen jetzt aus wie Berge: eine Kette aus Gipfeln mit Schneekappen statt einer flachen Felsfläche. In verderbtem Land sind sie dunkel, in den Glutklippen aschgrau, in den Frostzinnen vereist.",
+          "Das Meer sieht jetzt aus wie Wasser: Sandstrand, eine Schaumlinie an der Küste, helles Flachwasser und tiefes Blau mit Glanzpunkten. Über dem Meer liegt kein Nebel mehr.",
+          "Die Bauplätze im Dorf stehen auf dem Boden: Erdfläche, Pflöcke mit Seil und das Schild werfen Schatten, nichts schwebt mehr.",
+          "Behoben: Nach dem Runenrätsel im Düsterwald kam der Wächter der Ruine nicht heraus, wenn viele Gegner in der Nähe waren.",
+          "Nach den Grundlagen bleibt der Weg durch den Düsterwald verfolgt: Ausrüstung anlegen, die beiden Lager, Stufe 6 und Morgrim. Eigene Wahl bleibt.",
+          "Sind Gegner viel schwächer als du, sagt ein Hinweis einmal, dass tiefer im Gebiet stärkere warten."
         ],
         "en": [
-          "Ranged combat balanced: after each bow or staff shot you walk slower for a moment, and enemies far above your level take much less damage from arrows and spells. Melee stays as it was.",
-          "The rune ruin on the Sunmeadows now pays a magic item instead of a legendary one. Gloomwood and Mistmoor pay a rare one; from the Ember Cliffs on it stays legendary."
+          "Android now recognises the app as a game, so it stays in portrait on tablets.",
+          "New in the menu: the «Manual». It explains the game in one page per topic (controls, fighting styles, gathering, village, cooking, levels, enemies, equipment, residents, bosses and gates). New pages appear once you reach the topic in the game.",
+          "New game: instead of many hints at once, 10 basics now guide you through the start one after the other, each tracked with line and arrow. Then the other hints open. If you know the game, tap «Skip the basics» in the hints window.",
+          "At the start the village shows only the woodcutter's plot. The other plots appear one by one once their prerequisite is met (for example the kitchen after the first meat, the house after the first freed prisoner).",
+          "The mountains between the areas now look like mountains: a range of snow-capped peaks instead of a flat rock area. They are dark in corrupted land, ash grey on the Ember Cliffs and icy on the Frost Peaks.",
+          "The sea now looks like water: a sandy beach, a line of foam at the coast, bright shallows and deep blue with glints. No more mist over the sea.",
+          "The building plots in the village stand on the ground: the patch of earth, the stakes with their rope and the sign cast shadows, nothing floats any more.",
+          "Fixed: after the rune puzzle in the Gloomwood the ruin's guardian did not come out when many enemies were near.",
+          "After the basics the way through the Gloomwood stays pinned: put on gear, the two camps, level 6 and Morgrim. Your own pin stays.",
+          "When enemies are far weaker than you, a note says once that stronger ones wait deeper in the area."
         ]
       },
-      "test_task": {
-        "de": "Kämpf mit Bogen oder Stab gegen einen Wächter oder eine Elite weit über deiner Stufe: Lässt er sich noch aus der Ferne besiegen, und fühlt sich die kurze Bremse nach dem Schuss fair an?",
-        "en": "Fight a guardian or elite far above your level with bow or staff: can you still beat it from range, and does the short slowdown after each shot feel fair?"
-      }
+      "test_task": "Am Strand südlich des Dorfs: Sieht das Meer wie Wasser aus? Im Düsterwald das Runenrätsel lösen: kommt der Wächter heraus?"
     },
     {
       "id": "hearthwood",

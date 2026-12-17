@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T15:17:58Z",
+  "updated": "2026-12-17T15:31:30Z",
   "games": [
     {
       "id": "hub",
@@ -321,45 +321,41 @@
       },
       "android": {
         "package": "com.yaaidgames.hearthwood",
-        "version_name": "0.2.20",
-        "version_code": 20,
+        "version_name": "0.2.21",
+        "version_code": 21,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/hearthwood.apk",
-        "apk_sha256": "87a61356f0553bffff49eb0cb4a8522322c0389127f055fd67751302e8aec557",
-        "apk_size": 33116151
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/hearthwood.apk",
+        "apk_sha256": "53bc58b96ab2847a732e50056e22bbc9a0bee0181cc1dd3631ce211b99ee2e90",
+        "apk_size": 33116154
       },
       "ios": {
         "bundle": "com.yaaidgames.hearthwood",
         "url_scheme": "yaaid-hearthwood"
       },
-      "released": "2026-12-15",
+      "released": "2026-12-17",
       "media": {
         "poster": "media/hearthwood/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.20/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/trailer.ogv"
       },
       "feedback_key": "hw-4b8d20c6e1",
       "whats_new": {
         "de": [
-          "Neu: Spielstand-Code. Im Menü einen Code erstellen und auf einem anderen Handy eingeben, dann ist dein Tal dort (gilt 24 Stunden, nur einmal; vor dem Ersetzen wird gefragt).",
-          "Neu: Wochen-Rangliste für jedes Mini-Spiel. Nach jeder Runde siehst du deinen Platz der Woche, «Rangliste» zeigt die Top 10 und lässt dich deinen Namen ändern.",
-          "Im Menü: «Meine Ranglisten-Daten löschen»; Musik und Geräusche stehen jetzt nebeneinander."
+          "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat."
         ],
         "en": [
-          "New: save code. Create a code in the menu and enter it on another phone to take your valley there (valid for 24 hours, only once; you are asked before anything is replaced).",
-          "New: weekly leaderboard for every mini-game. After each round you see your place of the week, «Leaderboard» shows the top 10 and lets you change your name.",
-          "In the menu: «Delete my leaderboard data»; music and sounds now sit side by side."
+          "Android now recognises the app as a game, so it stays in portrait on tablets."
         ]
       },
       "test_task": {

@@ -3,6 +3,16 @@
   "id": "hearthwood",
   "changelog": [
     {
+      "version": "0.2.21",
+      "date": "2026-12-17",
+      "de": [
+        "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat."
+      ],
+      "en": [
+        "Android now recognises the app as a game, so it stays in portrait on tablets."
+      ]
+    },
+    {
       "version": "0.2.20",
       "date": "2026-12-15",
       "de": [
@@ -97,5 +107,5 @@
       "More regions: mountains, coast"
     ]
   },
-  "updated": "2026-12-15T16:58:44Z"
+  "updated": "2026-12-17T15:31:30Z"
 }

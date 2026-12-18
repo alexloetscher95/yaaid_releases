@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T17:17:18Z",
+  "updated": "2026-12-18T17:20:22Z",
   "games": [
     {
       "id": "hub",
@@ -11,27 +11,27 @@
       },
       "android": {
         "package": "com.yaaidgames.hub",
-        "version_name": "0.2.12",
-        "version_code": 12,
+        "version_name": "0.2.13",
+        "version_code": 13,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/hub.apk",
-        "apk_sha256": "65735fe6a8dffc27b4aaadf7ab3a61cf462b3889ec208f981e514a907c035996",
-        "apk_size": 30320113
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.13/hub.apk",
+        "apk_sha256": "1963dceb735cb110e1c80300580e3e933a147f40a28fcd5de23c818f8007a69d",
+        "apk_size": 30283338
       },
-      "released": "2026-12-17",
+      "released": "2026-12-18",
       "media": {
         "poster": "media/hub/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.12/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.13/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.13/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.13/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.13/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.13/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.13/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.13/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.13/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.13/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.13/shot_10.jpg"
         ]
       },
       "description": {
@@ -44,15 +44,17 @@
       },
       "whats_new": {
         "de": [
-          "Der Hub meldet sich bei Android nicht mehr fälschlich als Bedienungshilfe-App."
+          "Feedback-Formular: Ein Fingerzug im Textfeld markiert und verschiebt keinen Text mehr, er blättert nur noch.",
+          "Die Bilder des Hubs zeigen jetzt Snug Hollow (früher Paw Pop) im aktuellen Look."
         ],
         "en": [
-          "The hub no longer reports itself to Android as an accessibility app."
+          "Feedback form: a finger drag in the text field no longer selects and moves text, it only scrolls.",
+          "The Hub's own pictures now show Snug Hollow (formerly Paw Pop) in its current look."
         ]
       },
       "test_task": {
-        "de": "Öffne den Hub: Steht dort Snug Hollow statt Paw Pop, mit dem richtigen Bild, und lässt es sich aktualisieren?",
-        "en": "Open the Hub: does it show Snug Hollow instead of Paw Pop, with the right picture, and can you update it?"
+        "de": "Feedback öffnen, einen längeren Text tippen und mit dem Finger im Textfeld ziehen: Der Text bleibt, wie er ist.",
+        "en": "Open feedback, type a longer text and drag a finger in the text field: the text stays as it is."
       }
     },
     {

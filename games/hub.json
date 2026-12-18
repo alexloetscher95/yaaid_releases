@@ -3,6 +3,18 @@
   "id": "hub",
   "changelog": [
     {
+      "version": "0.2.13",
+      "date": "2026-12-18",
+      "de": [
+        "Feedback-Formular: Ein Fingerzug im Textfeld markiert und verschiebt keinen Text mehr, er blättert nur noch.",
+        "Die Bilder des Hubs zeigen jetzt Snug Hollow (früher Paw Pop) im aktuellen Look."
+      ],
+      "en": [
+        "Feedback form: a finger drag in the text field no longer selects and moves text, it only scrolls.",
+        "The Hub's own pictures now show Snug Hollow (formerly Paw Pop) in its current look."
+      ]
+    },
+    {
       "version": "0.2.12",
       "date": "2026-12-17",
       "de": [
@@ -93,5 +105,5 @@
       "Longer trailers for Igloo Glide and Lighthouse Logic"
     ]
   },
-  "updated": "2026-12-17T16:10:11Z"
+  "updated": "2026-12-18T17:20:22Z"
 }

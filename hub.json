@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T13:49:27Z",
+  "updated": "2026-12-18T17:17:18Z",
   "games": [
     {
       "id": "hub",
@@ -658,27 +658,40 @@
       "feedback_key": "ll-a0e9734e8f",
       "android": {
         "package": "com.yaaidgames.lighthouse_logic",
-        "version_name": "0.1.8",
-        "version_code": 8,
+        "version_name": "0.1.9",
+        "version_code": 9,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/lighthouse_logic.apk",
-        "apk_sha256": "f68f5e7ef8db4ed6a9183dce319e42104c85215a4fb2abdd944b30fe8c0def0a",
-        "apk_size": 30740222
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/lighthouse_logic.apk",
+        "apk_sha256": "71371a3f9e55f71b77b887464af8f178c15ed8d8101cc07e5305bb1337474f7e",
+        "apk_size": 34258794
       },
-      "released": "2026-12-17",
+      "released": "2026-12-18",
       "ios": {
         "bundle": "com.yaaidgames.lighthouselogic",
         "url_scheme": "yaaid-lighthouselogic"
       },
       "whats_new": {
         "de": [
-          "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat."
+          "Einstellungen in Reitern: Ton, Anzeige, Spiel und Hilfe – wie in allen yaaid-Spielen. Jeder Reiter hat nur wenige Zeilen, die Navigation unten bleibt sichtbar.",
+          "Feedback-Formular: Ein Fingerzug im Textfeld markiert und verschiebt keinen Text mehr, er blättert nur noch.",
+          "Rangliste: Die schnellsten Zeiten des heutigen Tagesrätsels als Liste – die besten 10, deine Zeile grün und dein Platz darunter. Nur ohne Tipp gelöst zählt.",
+          "Eigener Name für die Rangliste: Bis du einen wählst, heisst du «Spieler» mit einem Kürzel. «Name ändern» in der Rangliste oder in Einstellungen › Spiel.",
+          "Die Rangliste öffnest du im Sieg-Fenster des Tagesrätsels oder im Kalender (Kachel «Rangliste»).",
+          "Neu: «Teilen» nach dem Tagesrätsel. Schick deine Zeit mit einer Karte an Freunde: Datum, Zeit, ohne Tipp und der Hafen als farbiges Raster, ganz ohne die Lösung zu verraten."
         ],
         "en": [
-          "Android now recognises the app as a game, so it stays in portrait on tablets."
+          "Settings in tabs: Sound, Display, Game and Help – the same in every yaaid game. Each tab has only a few rows, the navigation below stays visible.",
+          "Feedback form: a finger drag in the text field no longer selects and moves text, it only scrolls.",
+          "Leaderboard: today's fastest daily puzzle times as a list – the top 10, your row in green and your place below. Only solves without a hint count.",
+          "Your own leaderboard name: until you pick one you are «Player» with a short code. «Change name» on the leaderboard or in Settings › Game.",
+          "Open the leaderboard from the daily puzzle's win window or from the calendar (tile «Ranking»).",
+          "New: «Share» after the daily puzzle. Send your time with a card to your friends: date, time, no hint and the harbour as a coloured grid, without giving away the solution."
         ]
       },
-      "test_task": "Löse das Tagesrätsel von heute ohne Tipp (mit Internet). Steht im Sieg-Fenster «Schneller als … % der Spieler heute» oder «Heute bist du die Nummer 1»?",
+      "test_task": {
+        "de": "Löse das Tagesrätsel, tippe im Sieg-Fenster auf «Teilen» und schick das Bild z. B. an dich selbst. Stimmen Datum und Zeit, und verrät die Karte keine Türme?",
+        "en": "Solve the daily puzzle, tap «Share» in the win window and send the picture, e.g. to yourself. Are date and time right, and does the card give away no towers?"
+      },
       "known_issues": {
         "de": [],
         "en": []
@@ -686,18 +699,18 @@
       "media": {
         "poster": "media/lighthouse_logic/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.8/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/trailer.ogv"
       }
     },
     {

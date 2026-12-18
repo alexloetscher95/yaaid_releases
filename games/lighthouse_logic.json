@@ -3,6 +3,26 @@
   "id": "lighthouse_logic",
   "changelog": [
     {
+      "version": "0.1.9",
+      "date": "2026-12-18",
+      "de": [
+        "Einstellungen in Reitern: Ton, Anzeige, Spiel und Hilfe – wie in allen yaaid-Spielen. Jeder Reiter hat nur wenige Zeilen, die Navigation unten bleibt sichtbar.",
+        "Feedback-Formular: Ein Fingerzug im Textfeld markiert und verschiebt keinen Text mehr, er blättert nur noch.",
+        "Rangliste: Die schnellsten Zeiten des heutigen Tagesrätsels als Liste – die besten 10, deine Zeile grün und dein Platz darunter. Nur ohne Tipp gelöst zählt.",
+        "Eigener Name für die Rangliste: Bis du einen wählst, heisst du «Spieler» mit einem Kürzel. «Name ändern» in der Rangliste oder in Einstellungen › Spiel.",
+        "Die Rangliste öffnest du im Sieg-Fenster des Tagesrätsels oder im Kalender (Kachel «Rangliste»).",
+        "Neu: «Teilen» nach dem Tagesrätsel. Schick deine Zeit mit einer Karte an Freunde: Datum, Zeit, ohne Tipp und der Hafen als farbiges Raster, ganz ohne die Lösung zu verraten."
+      ],
+      "en": [
+        "Settings in tabs: Sound, Display, Game and Help – the same in every yaaid game. Each tab has only a few rows, the navigation below stays visible.",
+        "Feedback form: a finger drag in the text field no longer selects and moves text, it only scrolls.",
+        "Leaderboard: today's fastest daily puzzle times as a list – the top 10, your row in green and your place below. Only solves without a hint count.",
+        "Your own leaderboard name: until you pick one you are «Player» with a short code. «Change name» on the leaderboard or in Settings › Game.",
+        "Open the leaderboard from the daily puzzle's win window or from the calendar (tile «Ranking»).",
+        "New: «Share» after the daily puzzle. Send your time with a card to your friends: date, time, no hint and the harbour as a coloured grid, without giving away the solution."
+      ]
+    },
+    {
       "version": "0.1.8",
       "date": "2026-12-17",
       "de": [
@@ -80,14 +100,12 @@
   "roadmap": {
     "de": [
       "Feinschliff an Nebel und Bojen-Spiegeln",
-      "Neue Elemente auch im Wochenend-Tagesrätsel",
-      "Teilen-Karte: Tagesrätsel-Ergebnis mit Freunden teilen"
+      "Neue Elemente auch im Wochenend-Tagesrätsel"
     ],
     "en": [
       "Polish for fog and buoy mirrors",
-      "New elements in the weekend daily puzzle too",
-      "Share card: share your daily puzzle result with friends"
+      "New elements in the weekend daily puzzle too"
     ]
   },
-  "updated": "2026-12-17T15:57:32Z"
+  "updated": "2026-12-18T17:17:18Z"
 }

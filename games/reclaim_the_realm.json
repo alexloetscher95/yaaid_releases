@@ -3,6 +3,16 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.47",
+      "date": "2026-12-18",
+      "de": [
+        "Der Ranger steht jetzt auf seinem Schatten und schwebt nicht mehr."
+      ],
+      "en": [
+        "The ranger now stands on his shadow instead of floating above it."
+      ]
+    },
+    {
       "version": "0.2.46",
       "date": "2026-12-18",
       "de": [
@@ -600,5 +610,5 @@
       "Fill in rifts closed before the codex per place, too"
     ]
   },
-  "updated": "2026-12-18T20:57:02Z"
+  "updated": "2026-12-18T21:13:33Z"
 }

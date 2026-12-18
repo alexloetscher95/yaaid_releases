@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T21:22:16Z",
+  "updated": "2026-12-18T21:23:06Z",
   "games": [
     {
       "id": "hub",
@@ -32,7 +32,14 @@
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.13/shot_08.jpg",
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.13/shot_09.jpg",
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.13/shot_10.jpg"
-        ]
+        ],
+        "slideshow": [
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.13/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.13/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.13/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.13/shot_08.jpg"
+        ],
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.13/trailer.ogv"
       },
       "description": {
         "de": "Every yaaid game to test: install, update, open.",
@@ -55,6 +62,10 @@
       "test_task": {
         "de": "Feedback öffnen, einen längeren Text tippen und mit dem Finger im Textfeld ziehen: Der Text bleibt, wie er ist.",
         "en": "Open feedback, type a longer text and drag a finger in the text field: the text stays as it is."
+      },
+      "tagline": {
+        "de": "Alle Testspiele an einem Ort",
+        "en": "All test games in one place"
       }
     },
     {

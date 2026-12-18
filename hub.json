@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T21:20:10Z",
+  "updated": "2026-12-18T21:20:53Z",
   "games": [
     {
       "id": "hub",
@@ -185,7 +185,13 @@
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_09.jpg",
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/trailer.ogv",
+        "slideshow": [
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_08.jpg"
+        ]
       },
       "feedback_key": "ps-91a6f3d07b",
       "whats_new": {

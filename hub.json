@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T09:50:32Z",
+  "updated": "2026-12-18T09:59:49Z",
   "games": [
     {
       "id": "hub",
@@ -151,46 +151,52 @@
       },
       "android": {
         "package": "com.yaaidgames.paint_splash",
-        "version_name": "0.2.20",
-        "version_code": 20,
+        "version_name": "0.2.21",
+        "version_code": 21,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/paint_splash.apk",
-        "apk_sha256": "7855f07f85a50bae0bf7de0a81238e23bb725abd7ef1ad0df68923688dec76e2",
-        "apk_size": 30496653
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/paint_splash.apk",
+        "apk_sha256": "df8c5c67640fd9d95c7ab8dfed326519defae489cf90a43a1c0b6504a34a68e4",
+        "apk_size": 30509294
       },
       "ios": {
         "bundle": "com.yaaidgames.paintsplash",
         "url_scheme": "yaaid-paintsplash"
       },
-      "released": "2026-12-17",
+      "released": "2026-12-18",
       "media": {
         "poster": "media/paint_splash/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.20/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/trailer.ogv"
       },
       "feedback_key": "ps-91a6f3d07b",
       "whats_new": {
         "de": [
-          "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat."
+          "Einstellungen in Reitern: Ton · Anzeige · Spiel · Hilfe – gleich aufgebaut wie in allen yaaid-Spielen, ohne langes Scrollen.",
+          "Feedback-Formular: Ein Fingerzug im Textfeld markiert und verschiebt keinen Text mehr, er blättert nur noch.",
+          "Keine Sterne mehr: Nur das Schaffen zählt. Für je drei neu gemalte Bilder gibt es eine Hilfe.",
+          "Im Fenster «Bild fertig!» gibt es jetzt «Karte» neben «Nochmal»."
         ],
         "en": [
-          "Android now recognises the app as a game, so it stays in portrait on tablets."
+          "Settings in tabs: Sound · Display · Game · Help – laid out the same as in every yaaid game, no more long scrolling.",
+          "Feedback form: a finger drag in the text field no longer selects and moves text, it only scrolls.",
+          "No more stars: only finishing counts. Every three newly painted pictures earn a helper.",
+          "The «Picture done!» window now has «Map» next to «Again»."
         ]
       },
       "test_task": {
-        "de": "Kopiere deinen Stand auf Platz 2, spiele dort weiter und wechsle zurück auf Platz 1. Ist alles noch da?",
-        "en": "Copy your game to slot 2, play on there and switch back to slot 1. Is everything still there?"
+        "de": "Male ein neues Bild fertig: keine Sterne, unten «Nochmal» und «Karte». Nach drei neuen Bildern kommt eine Hilfe.",
+        "en": "Finish a new picture: no stars, «Again» and «Map» below. After three new pictures you get a helper."
       }
     },
     {

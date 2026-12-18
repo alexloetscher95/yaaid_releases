@@ -3,6 +3,22 @@
   "id": "paint_splash",
   "changelog": [
     {
+      "version": "0.2.21",
+      "date": "2026-12-18",
+      "de": [
+        "Einstellungen in Reitern: Ton · Anzeige · Spiel · Hilfe – gleich aufgebaut wie in allen yaaid-Spielen, ohne langes Scrollen.",
+        "Feedback-Formular: Ein Fingerzug im Textfeld markiert und verschiebt keinen Text mehr, er blättert nur noch.",
+        "Keine Sterne mehr: Nur das Schaffen zählt. Für je drei neu gemalte Bilder gibt es eine Hilfe.",
+        "Im Fenster «Bild fertig!» gibt es jetzt «Karte» neben «Nochmal»."
+      ],
+      "en": [
+        "Settings in tabs: Sound · Display · Game · Help – laid out the same as in every yaaid game, no more long scrolling.",
+        "Feedback form: a finger drag in the text field no longer selects and moves text, it only scrolls.",
+        "No more stars: only finishing counts. Every three newly painted pictures earn a helper.",
+        "The «Picture done!» window now has «Map» next to «Again»."
+      ]
+    },
+    {
       "version": "0.2.20",
       "date": "2026-12-17",
       "de": [
@@ -69,5 +85,5 @@
       "Music"
     ]
   },
-  "updated": "2026-12-17T16:06:59Z"
+  "updated": "2026-12-18T09:59:49Z"
 }

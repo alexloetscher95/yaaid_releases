@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T13:40:23Z",
+  "updated": "2026-12-18T13:49:27Z",
   "games": [
     {
       "id": "hub",
@@ -443,30 +443,35 @@
       "feedback_key": "ig-5c2e8a71d4",
       "android": {
         "package": "com.yaaidgames.igloo_glide",
-        "version_name": "0.1.12",
-        "version_code": 12,
+        "version_name": "0.1.13",
+        "version_code": 13,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.12/igloo_glide.apk",
-        "apk_sha256": "4d40c24987d1752338dbdac88f44a926eeae3345366b15bbc3f694190f65c9f1",
-        "apk_size": 31280140
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.13/igloo_glide.apk",
+        "apk_sha256": "901eb05100abce93161f9c60b24af4b47250db05d7c2e02dd0658d76bad2d8b3",
+        "apk_size": 34800612
       },
       "ios": {
         "bundle": "com.yaaidgames.iglooglide",
         "url_scheme": "yaaid-iglooglide"
       },
-      "released": "2026-12-17",
+      "released": "2026-12-18",
       "whats_new": {
         "de": [
-          "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat."
+          "Einstellungen in Reitern: Ton · Anzeige · Spiel · Hilfe – gleich aufgebaut wie in allen yaaid-Spielen, ohne langes Scrollen.",
+          "Feedback-Formular: Ein Fingerzug im Textfeld markiert und verschiebt keinen Text mehr, er blättert nur noch.",
+          "Neu: Rangliste! Unten in der Leiste oder nach einem Sieg: Tagesrätsel von heute und jedes gewonnene Level (mit den Pfeilen blättern), die besten 10 und dein Platz. Gleich viele Züge, gleicher Platz.",
+          "Wähle deinen Namen für die Rangliste («Name ändern», auch in den Einstellungen unter Spiel). Bis dahin heisst du «Spieler …».",
+          "Neu: «Teilen» nach dem Tagesrätsel. Schick deine Züge mit einer Karte an Freunde: Datum, Sterne, Züge, ohne Tipp und die Scholle ganz ohne Pinguine, damit die Lösung nicht verraten wird."
         ],
         "en": [
-          "Android now recognises the app as a game, so it stays in portrait on tablets."
+          "Settings in tabs: Sound · Display · Game · Help – laid out the same as in every yaaid game, no more long scrolling.",
+          "Feedback form: a finger drag in the text field no longer selects and moves text, it only scrolls.",
+          "New: leaderboard! From the bottom bar or after a win: today's daily puzzle and every level you have won (browse with the arrows), the top 10 and your place. Same moves, same place.",
+          "Pick your leaderboard name («Change name», also in the settings under Game). Until then you are «Player …».",
+          "New: «Share» after the daily puzzle. Send your moves with a card to your friends: date, stars, moves, no hint and the floe without any penguins, so the solution stays a secret."
         ]
       },
-      "test_task": {
-        "de": "Spiel mit Ton an: Hörst du die Musik gut, ohne dass sie stört? Spiele Level 61 und 67: Verstehst du Eisschräge und Kies sofort?",
-        "en": "Play with sound on: can you hear the music well without it getting in the way? Play levels 61 and 67: do you get ice slants and gravel right away?"
-      },
+      "test_task": "Löse das Tagesrätsel, tippe im Sieg-Fenster auf «Teilen» und schick das Bild z. B. an dich selbst. Stimmen Datum und Züge, und verrät die Karte keinen Pinguin und keinen Zug?",
       "known_issues": {
         "de": [],
         "en": []
@@ -474,18 +479,18 @@
       "media": {
         "poster": "media/igloo_glide/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.12/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.12/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.12/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.12/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.12/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.12/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.12/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.12/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.12/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.12/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.13/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.13/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.13/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.13/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.13/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.13/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.13/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.13/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.13/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.13/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.12/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.13/trailer.ogv"
       }
     },
     {

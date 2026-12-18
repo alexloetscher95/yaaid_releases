@@ -3,6 +3,24 @@
   "id": "igloo_glide",
   "changelog": [
     {
+      "version": "0.1.13",
+      "date": "2026-12-18",
+      "de": [
+        "Einstellungen in Reitern: Ton · Anzeige · Spiel · Hilfe – gleich aufgebaut wie in allen yaaid-Spielen, ohne langes Scrollen.",
+        "Feedback-Formular: Ein Fingerzug im Textfeld markiert und verschiebt keinen Text mehr, er blättert nur noch.",
+        "Neu: Rangliste! Unten in der Leiste oder nach einem Sieg: Tagesrätsel von heute und jedes gewonnene Level (mit den Pfeilen blättern), die besten 10 und dein Platz. Gleich viele Züge, gleicher Platz.",
+        "Wähle deinen Namen für die Rangliste («Name ändern», auch in den Einstellungen unter Spiel). Bis dahin heisst du «Spieler …».",
+        "Neu: «Teilen» nach dem Tagesrätsel. Schick deine Züge mit einer Karte an Freunde: Datum, Sterne, Züge, ohne Tipp und die Scholle ganz ohne Pinguine, damit die Lösung nicht verraten wird."
+      ],
+      "en": [
+        "Settings in tabs: Sound · Display · Game · Help – laid out the same as in every yaaid game, no more long scrolling.",
+        "Feedback form: a finger drag in the text field no longer selects and moves text, it only scrolls.",
+        "New: leaderboard! From the bottom bar or after a win: today's daily puzzle and every level you have won (browse with the arrows), the top 10 and your place. Same moves, same place.",
+        "Pick your leaderboard name («Change name», also in the settings under Game). Until then you are «Player …».",
+        "New: «Share» after the daily puzzle. Send your moves with a card to your friends: date, stars, moves, no hint and the floe without any penguins, so the solution stays a secret."
+      ]
+    },
+    {
       "version": "0.1.12",
       "date": "2026-12-17",
       "de": [
@@ -120,14 +138,12 @@
   "roadmap": {
     "de": [
       "Mehr Level mit vier Pinguinen",
-      "Fisch zum Einsammeln und mitrutschende Eisblöcke",
-      "Teilen-Karte: Ergebnis von Tagesrätsel und Level mit Freunden teilen"
+      "Fisch zum Einsammeln und mitrutschende Eisblöcke"
     ],
     "en": [
       "More levels with four penguins",
-      "Fish to collect and sliding ice blocks",
-      "Share card: share your daily puzzle and level results with friends"
+      "Fish to collect and sliding ice blocks"
     ]
   },
-  "updated": "2026-12-17T15:52:33Z"
+  "updated": "2026-12-18T13:49:27Z"
 }

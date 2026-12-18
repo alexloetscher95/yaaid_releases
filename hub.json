@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T09:24:40Z",
+  "updated": "2026-12-18T09:50:32Z",
   "games": [
     {
       "id": "hub",
@@ -210,44 +210,53 @@
       },
       "android": {
         "package": "com.yaaidgames.hilltop_hamlet",
-        "version_name": "0.7.34",
-        "version_code": 34,
+        "version_name": "0.7.35",
+        "version_code": 35,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/hilltop_hamlet.apk",
-        "apk_sha256": "0d348f5d2cf4631538e1682a2251ee570773c30d110d2f97ec9e952c5e9d7dd7",
-        "apk_size": 35240993
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/hilltop_hamlet.apk",
+        "apk_sha256": "534d66f742b164230973db33c9d34a89cee3f8b40010cd7dd519fd0dc93889e1",
+        "apk_size": 35249360
       },
       "ios": {
         "bundle": "com.yaaidgames.hilltophamlet",
         "url_scheme": "yaaid-hilltophamlet"
       },
-      "released": "2026-12-17",
+      "released": "2026-12-18",
       "media": {
         "poster": "media/hilltop_hamlet/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.34/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/trailer.ogv"
       },
       "feedback_key": "hh-2e5c8b14fa",
       "whats_new": {
         "de": [
-          "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat."
+          "Einstellungen sind jetzt in vier Reiter aufgeteilt: Ton, Anzeige, Spiel und Hilfe.",
+          "Musik und Geräusche haben je einen eigenen Schalter.",
+          "«So geht's» findest du jetzt auch unter Einstellungen › Hilfe.",
+          "Feedback-Formular: Ein Fingerzug im Textfeld markiert und verschiebt keinen Text mehr, er blättert nur noch."
         ],
         "en": [
-          "Android now recognises the app as a game, so it stays in portrait on tablets."
+          "Settings are now split into four tabs: Sound, Display, Game and Help.",
+          "Music and sounds each have their own switch.",
+          "«How to play» is now also under Settings › Help.",
+          "Feedback form: a finger drag in the text field no longer selects and moves text, it only scrolls."
         ]
       },
-      "test_task": "Falls du zwei Handys hast: auf dem einen Einstellungen » Spielstand-Code » Code erstellen, auf dem anderen den Code eingeben und ersetzen. Stimmen Ziel, Tag und Rohstoffe?"
+      "test_task": {
+        "de": "Feedback öffnen, einen längeren Text tippen und mit dem Finger im Textfeld ziehen: Der Text bleibt, wie er ist.",
+        "en": "Open feedback, type a longer text and drag a finger in the text field: the text stays as it is."
+      }
     },
     {
       "id": "reclaim_the_realm",

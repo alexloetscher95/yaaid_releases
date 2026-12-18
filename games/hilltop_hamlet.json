@@ -3,6 +3,22 @@
   "id": "hilltop_hamlet",
   "changelog": [
     {
+      "version": "0.7.35",
+      "date": "2026-12-18",
+      "de": [
+        "Einstellungen sind jetzt in vier Reiter aufgeteilt: Ton, Anzeige, Spiel und Hilfe.",
+        "Musik und Geräusche haben je einen eigenen Schalter.",
+        "«So geht's» findest du jetzt auch unter Einstellungen › Hilfe.",
+        "Feedback-Formular: Ein Fingerzug im Textfeld markiert und verschiebt keinen Text mehr, er blättert nur noch."
+      ],
+      "en": [
+        "Settings are now split into four tabs: Sound, Display, Game and Help.",
+        "Music and sounds each have their own switch.",
+        "«How to play» is now also under Settings › Help.",
+        "Feedback form: a finger drag in the text field no longer selects and moves text, it only scrolls."
+      ]
+    },
+    {
       "version": "0.7.34",
       "date": "2026-12-17",
       "de": [
@@ -93,5 +109,5 @@
       "Measure and fix stutters while walking on real devices"
     ]
   },
-  "updated": "2026-12-17T15:17:58Z"
+  "updated": "2026-12-18T09:50:32Z"
 }

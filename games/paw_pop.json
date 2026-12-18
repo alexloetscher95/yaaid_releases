@@ -3,6 +3,32 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.29",
+      "date": "2026-12-18",
+      "de": [
+        "Neue Tiere: Bauernhof (Schwein, Schaf, Kuh, Pony, Ente, Ziege), Ferne Länder (Panda, Koala, Faultier, Löwe, Elefant, Papagei) und das Einhorn.",
+        "200 neue Level (521–720) in 10 neuen Welten.",
+        "In der Tester-Version sind alle neuen Tiere und Welten gratis offen; im Store kommen sie später als Pakete.",
+        "Der Wechsel auf Japanisch, Koreanisch oder Chinesisch hängt nicht mehr.",
+        "6 zu leichte Ballon-Level sind neu gebaut.",
+        "Neu: «Teilen» im Sieg-Fenster. Schick ein Bild mit Level, Sternen und Punkten an Freunde.",
+        "Neu unter Einstellungen › Hilfe: «Snug Hollow unterstützen». Wer mag, kann über Google Play ein Trinkgeld geben. Es schaltet nichts frei, das Spiel bleibt gratis und ohne Werbung. Der Knopf erscheint nur in der Version aus dem Play Store.",
+        "Blumenwiese: Jede Explosion (auch der 5er-Regenbogen), die ein Wiesenfeld trifft, macht alles Getroffene zu Wiese.",
+        "Japanisch, Koreanisch und Chinesisch: fehlende Schriftzeichen bei Teilen und Rangliste ergänzt."
+      ],
+      "en": [
+        "New animals: Farm (pig, sheep, cow, pony, duck, goat), Far Lands (panda, koala, sloth, lion, elephant, parrot) and the unicorn.",
+        "200 new levels (521–720) in 10 new worlds.",
+        "In the tester build all new animals and worlds are open for free; in the store they will come later as packs.",
+        "Switching to Japanese, Korean or Chinese no longer freezes.",
+        "6 balloon levels that were too easy are rebuilt.",
+        "New: «Share» on the win panel. Send a picture with level, stars and points to your friends.",
+        "New in Settings › Help: «Support Snug Hollow». If you like, you can leave a tip through Google Play. It unlocks nothing; the game stays free and ad-free. The button only shows in the version from the Play Store.",
+        "Flower meadow: every blast (the 5-match rainbow too) that reaches a meadow cell turns everything it hits into meadow.",
+        "Japanese, Korean and Chinese: missing characters in sharing and leaderboards added."
+      ]
+    },
+    {
       "version": "0.4.28",
       "date": "2026-12-18",
       "de": [
@@ -195,5 +221,5 @@
       "Cloud save and leaderboards through Google Play Games (Game Center later)"
     ]
   },
-  "updated": "2026-12-18T09:24:40Z"
+  "updated": "2026-12-18T19:58:41Z"
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T13:24:09Z",
+  "updated": "2026-12-18T13:40:23Z",
   "games": [
     {
       "id": "hub",
@@ -281,62 +281,78 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.44",
-        "version_code": 44,
+        "version_name": "0.2.45",
+        "version_code": 45,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/reclaim_the_realm.apk",
-        "apk_sha256": "1f0b67c2c02e20d1cfaec22ee7ffc18f232c29e65d3b511a51b9e2d8c0154dd4",
-        "apk_size": 81017255
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.45/reclaim_the_realm.apk",
+        "apk_sha256": "9f97ba74e1d5b0561e41a8cb1464b6e9cee75b89d6a5c4b87b8b10b740e1ca49",
+        "apk_size": 81054643
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
         "url_scheme": "yaaid-reclaimtherealm"
       },
-      "released": "2026-12-17",
+      "released": "2026-12-18",
       "media": {
         "poster": "media/reclaim_the_realm/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.45/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.45/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.45/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.45/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.45/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.45/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.45/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.45/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.45/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.45/shot_10.jpg"
         ],
         "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.44/trailer.ogv"
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat.",
-          "Neu im Menü: die «Anleitung». Sie erklärt das Spiel in Seiten je Thema (Steuerung, Kampfstile, Sammeln, Dorf, Kochen, Stufen, Gegner, Ausrüstung, Bewohner, Bosse und Tore). Neue Seiten kommen dazu, sobald du das Thema im Spiel erreichst.",
-          "Neues Spiel: Statt vieler Hinweise auf einmal führen dich jetzt 10 Grundlagen nacheinander durch den Start, jeder automatisch mit Zeile und Pfeil verfolgt. Danach öffnen sich die übrigen Hinweise. Wer das Spiel kennt, tippt im Fenster «Hinweise» auf «Grundlagen überspringen».",
-          "Im Dorf steht am Anfang nur der Bauplatz des Holzfällers. Die anderen Bauplätze erscheinen nach und nach, sobald ihre Voraussetzung erfüllt ist (z. B. Küche nach dem ersten Fleisch, Wohnhaus nach dem ersten befreiten Gefangenen).",
-          "Die Gebirge zwischen den Gebieten sehen jetzt aus wie Berge: eine Kette aus Gipfeln mit Schneekappen statt einer flachen Felsfläche. In verderbtem Land sind sie dunkel, in den Glutklippen aschgrau, in den Frostzinnen vereist.",
-          "Das Meer sieht jetzt aus wie Wasser: Sandstrand, eine Schaumlinie an der Küste, helles Flachwasser und tiefes Blau mit Glanzpunkten. Über dem Meer liegt kein Nebel mehr.",
-          "Die Bauplätze im Dorf stehen auf dem Boden: Erdfläche, Pflöcke mit Seil und das Schild werfen Schatten, nichts schwebt mehr.",
-          "Behoben: Nach dem Runenrätsel im Düsterwald kam der Wächter der Ruine nicht heraus, wenn viele Gegner in der Nähe waren.",
-          "Nach den Grundlagen bleibt der Weg durch den Düsterwald verfolgt: Ausrüstung anlegen, die beiden Lager, Stufe 6 und Morgrim. Eigene Wahl bleibt.",
-          "Sind Gegner viel schwächer als du, sagt ein Hinweis einmal, dass tiefer im Gebiet stärkere warten."
+          "Talente: Hast du keine Talentpunkte mehr frei, aber Sternpunkte, öffnet das Fenster direkt bei den Sternen.",
+          "Die grosse Karte öffnet jetzt nah bei dir, etwa so wie die Minimap. Mit «−» oder zwei Fingern zoomst du hinaus.",
+          "Bauzeiten oben links stehen in einer Zeile: wie viele Bauten bereit sind und welcher als Nächstes fertig wird. Ein Tipp klappt alle auf, ein zweiter wieder zu.",
+          "AUTO merkt sich beim Einschalten einen Anker (blauer Ring am Boden). Ohne Gegner in der Nähe läuft der Held dorthin zurück. Läufst du selbst ein Stück, wandert der Anker mit.",
+          "Gebirge versperren den Kampf: Über einen Berg hinweg greift weder der Held noch ein Gegner an. Pfeile, Zauber und Fähigkeiten zersplittern am Fels.",
+          "Die Tümpel im Nebelmoor sehen jetzt aus wie Wasser, mit Ufer, Schilf und Seerosenblatt.",
+          "Neu in den Einstellungen: Minimap ein- oder ausblenden und für jedes Metall wählen, ob seine Erzadern darauf stehen. Die Marken auf der Minimap sind kleiner.",
+          "Neue Seite in der Anleitung: «Minimap und Erze», sobald du die erste Erzader findest.",
+          "Schalter zeigen auf Deutsch «AN» und «AUS».",
+          "Neu in den Einstellungen: Markierungen auf der Minimap je Art ein- oder ausblenden (Feuer und Wegsteine, Lager, Bosse, Gegner, Geheimnisse, Hinweis-Ziel).",
+          "Talente: Der neue Knopf «Alle lernen (n)» steckt alle freien Punkte ins gewählte Talent. Jeder Reiter zeigt seine freien Punkte als Zahl.",
+          "Risse ab Stufe 50: Die Wellen stehen 2 bis 6 Stufen über dir, und jede Welle hat eine Elite.",
+          "Feedback-Formular: Ein Fingerzug im Textfeld markiert und verschiebt keinen Text mehr, er blättert nur noch.",
+          "Neues Menü: Fünf Bereiche statt neun Zeilen: Held, Abenteuer, Dorf, Hilfe und Einstellungen. Jeder öffnet als Vollbild mit Reitern oben, das Spiel pausiert solange.",
+          "Held: Tasche, Talente und Werkzeuge. Abenteuer: Hinweise, Karte, Jagdbuch und Kodex. Dorf: Lager und Bewohner. Hilfe: Anleitung, Feedback und Über.",
+          "Neu direkt im Menü: die Karte, die Werkzeuge und die Bewohner (Einteilen geht jetzt von überall).",
+          "Einstellungen in drei Reitern: Ton, Anzeige (Minimap, neu: Schadenszahlen ein/aus) und Spiel (Sprache, Speicherplätze, Neues Spiel)."
         ],
         "en": [
-          "Android now recognises the app as a game, so it stays in portrait on tablets.",
-          "New in the menu: the «Manual». It explains the game in one page per topic (controls, fighting styles, gathering, village, cooking, levels, enemies, equipment, residents, bosses and gates). New pages appear once you reach the topic in the game.",
-          "New game: instead of many hints at once, 10 basics now guide you through the start one after the other, each tracked with line and arrow. Then the other hints open. If you know the game, tap «Skip the basics» in the hints window.",
-          "At the start the village shows only the woodcutter's plot. The other plots appear one by one once their prerequisite is met (for example the kitchen after the first meat, the house after the first freed prisoner).",
-          "The mountains between the areas now look like mountains: a range of snow-capped peaks instead of a flat rock area. They are dark in corrupted land, ash grey on the Ember Cliffs and icy on the Frost Peaks.",
-          "The sea now looks like water: a sandy beach, a line of foam at the coast, bright shallows and deep blue with glints. No more mist over the sea.",
-          "The building plots in the village stand on the ground: the patch of earth, the stakes with their rope and the sign cast shadows, nothing floats any more.",
-          "Fixed: after the rune puzzle in the Gloomwood the ruin's guardian did not come out when many enemies were near.",
-          "After the basics the way through the Gloomwood stays pinned: put on gear, the two camps, level 6 and Morgrim. Your own pin stays.",
-          "When enemies are far weaker than you, a note says once that stronger ones wait deeper in the area."
+          "Talents: with no talent points left but star points free, the window opens on the stars.",
+          "The big map now opens close to you, about like the minimap. Zoom out with «−» or two fingers.",
+          "Build times at the top left fit in one line: how many builds are ready and which one finishes next. Tap to see all, tap again to fold.",
+          "AUTO remembers an anchor when switched on (blue ring on the ground). With no enemies near, the hero walks back to it. Walk somewhere yourself and the anchor moves along.",
+          "Mountains block fights: nobody attacks across a mountain. Arrows, spells and abilities shatter on the rock.",
+          "The ponds in the Mistmoor now look like water, with a bank, reeds and a lily pad.",
+          "New in the settings: show or hide the minimap and choose per metal whether its ore veins are marked. Minimap marks are smaller.",
+          "New manual page «Minimap and ores» once you find your first ore vein.",
+          "New in the settings: show or hide minimap marks by kind (fires and waystones, camps, bosses, enemies, secrets, hint goal).",
+          "Talents: the new button «Learn all (n)» puts every free point into the chosen talent. Each tab shows its free points.",
+          "Rifts from level 50: waves stand 2 to 6 levels above you, each with an elite.",
+          "Feedback form: a finger drag in the text field no longer selects and moves text, it only scrolls.",
+          "New menu: five areas instead of nine rows: Hero, Adventure, Village, Help and Settings. Each opens full screen with tabs on top; the game pauses meanwhile.",
+          "Hero: bag, talents and tools. Adventure: hints, map, hunting book and codex. Village: supplies and residents. Help: manual, feedback and about.",
+          "New right in the menu: the map, the tools and the residents (assigning them now works from anywhere).",
+          "Settings in three tabs: Sound, Display (minimap, new: damage numbers on/off) and Game (language, save slots, new game)."
         ]
       },
-      "test_task": "Am Strand südlich des Dorfs: Sieht das Meer wie Wasser aus? Im Düsterwald das Runenrätsel lösen: kommt der Wächter heraus?"
+      "test_task": {
+        "de": "Öffne jeden Bereich im Menü: Findest du alles, was du suchst? Fehlt etwas?",
+        "en": "Open every area of the menu: can you find everything you look for? Is something missing?"
+      }
     },
     {
       "id": "hearthwood",

@@ -3,6 +3,47 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.45",
+      "date": "2026-12-18",
+      "de": [
+        "Talente: Hast du keine Talentpunkte mehr frei, aber Sternpunkte, öffnet das Fenster direkt bei den Sternen.",
+        "Die grosse Karte öffnet jetzt nah bei dir, etwa so wie die Minimap. Mit «−» oder zwei Fingern zoomst du hinaus.",
+        "Bauzeiten oben links stehen in einer Zeile: wie viele Bauten bereit sind und welcher als Nächstes fertig wird. Ein Tipp klappt alle auf, ein zweiter wieder zu.",
+        "AUTO merkt sich beim Einschalten einen Anker (blauer Ring am Boden). Ohne Gegner in der Nähe läuft der Held dorthin zurück. Läufst du selbst ein Stück, wandert der Anker mit.",
+        "Gebirge versperren den Kampf: Über einen Berg hinweg greift weder der Held noch ein Gegner an. Pfeile, Zauber und Fähigkeiten zersplittern am Fels.",
+        "Die Tümpel im Nebelmoor sehen jetzt aus wie Wasser, mit Ufer, Schilf und Seerosenblatt.",
+        "Neu in den Einstellungen: Minimap ein- oder ausblenden und für jedes Metall wählen, ob seine Erzadern darauf stehen. Die Marken auf der Minimap sind kleiner.",
+        "Neue Seite in der Anleitung: «Minimap und Erze», sobald du die erste Erzader findest.",
+        "Schalter zeigen auf Deutsch «AN» und «AUS».",
+        "Neu in den Einstellungen: Markierungen auf der Minimap je Art ein- oder ausblenden (Feuer und Wegsteine, Lager, Bosse, Gegner, Geheimnisse, Hinweis-Ziel).",
+        "Talente: Der neue Knopf «Alle lernen (n)» steckt alle freien Punkte ins gewählte Talent. Jeder Reiter zeigt seine freien Punkte als Zahl.",
+        "Risse ab Stufe 50: Die Wellen stehen 2 bis 6 Stufen über dir, und jede Welle hat eine Elite.",
+        "Feedback-Formular: Ein Fingerzug im Textfeld markiert und verschiebt keinen Text mehr, er blättert nur noch.",
+        "Neues Menü: Fünf Bereiche statt neun Zeilen: Held, Abenteuer, Dorf, Hilfe und Einstellungen. Jeder öffnet als Vollbild mit Reitern oben, das Spiel pausiert solange.",
+        "Held: Tasche, Talente und Werkzeuge. Abenteuer: Hinweise, Karte, Jagdbuch und Kodex. Dorf: Lager und Bewohner. Hilfe: Anleitung, Feedback und Über.",
+        "Neu direkt im Menü: die Karte, die Werkzeuge und die Bewohner (Einteilen geht jetzt von überall).",
+        "Einstellungen in drei Reitern: Ton, Anzeige (Minimap, neu: Schadenszahlen ein/aus) und Spiel (Sprache, Speicherplätze, Neues Spiel)."
+      ],
+      "en": [
+        "Talents: with no talent points left but star points free, the window opens on the stars.",
+        "The big map now opens close to you, about like the minimap. Zoom out with «−» or two fingers.",
+        "Build times at the top left fit in one line: how many builds are ready and which one finishes next. Tap to see all, tap again to fold.",
+        "AUTO remembers an anchor when switched on (blue ring on the ground). With no enemies near, the hero walks back to it. Walk somewhere yourself and the anchor moves along.",
+        "Mountains block fights: nobody attacks across a mountain. Arrows, spells and abilities shatter on the rock.",
+        "The ponds in the Mistmoor now look like water, with a bank, reeds and a lily pad.",
+        "New in the settings: show or hide the minimap and choose per metal whether its ore veins are marked. Minimap marks are smaller.",
+        "New manual page «Minimap and ores» once you find your first ore vein.",
+        "New in the settings: show or hide minimap marks by kind (fires and waystones, camps, bosses, enemies, secrets, hint goal).",
+        "Talents: the new button «Learn all (n)» puts every free point into the chosen talent. Each tab shows its free points.",
+        "Rifts from level 50: waves stand 2 to 6 levels above you, each with an elite.",
+        "Feedback form: a finger drag in the text field no longer selects and moves text, it only scrolls.",
+        "New menu: five areas instead of nine rows: Hero, Adventure, Village, Help and Settings. Each opens full screen with tabs on top; the game pauses meanwhile.",
+        "Hero: bag, talents and tools. Adventure: hints, map, hunting book and codex. Village: supplies and residents. Help: manual, feedback and about.",
+        "New right in the menu: the map, the tools and the residents (assigning them now works from anywhere).",
+        "Settings in three tabs: Sound, Display (minimap, new: damage numbers on/off) and Game (language, save slots, new game)."
+      ]
+    },
+    {
       "version": "0.2.44",
       "date": "2026-12-17",
       "de": [
@@ -545,5 +586,5 @@
       "Fill in rifts closed before the codex per place, too"
     ]
   },
-  "updated": "2026-12-17T15:47:27Z"
+  "updated": "2026-12-18T13:40:23Z"
 }

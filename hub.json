@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T16:40:01Z",
+  "updated": "2026-12-18T09:24:40Z",
   "games": [
     {
       "id": "hub",
@@ -72,57 +72,61 @@
       },
       "android": {
         "package": "com.yaaidgames.paw_pop",
-        "version_name": "0.4.27",
-        "version_code": 27,
+        "version_name": "0.4.28",
+        "version_code": 28,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/paw_pop.apk",
-        "apk_sha256": "d511b84b48b6d6825a11669c3d87df74839ff0e3922b20c37c526b97e87c9b95",
-        "apk_size": 64271052
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.28/paw_pop.apk",
+        "apk_sha256": "db87a067a9e0421fc71eab702003d9a3808f0db529f5cc72d508a473fb9540c2",
+        "apk_size": 64329587
       },
       "ios": {
         "bundle": "com.yaaidgames.pawpop",
         "url_scheme": "yaaid-pawpop"
       },
-      "released": "2026-12-17",
+      "released": "2026-12-18",
       "media": {
         "poster": "media/paw_pop/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.28/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.28/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.28/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.28/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.28/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.28/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.28/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.28/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.28/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.28/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.27/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.28/trailer.ogv"
       },
       "whats_new": {
         "de": [
-          "Neues App-Icon: Katze, Hund und Hase kuscheln zusammen auf warmem Pfirsich-Hintergrund.",
-          "Pfoten-Party: Ein übriger Regenbogen macht jetzt alle Tiere der häufigsten Sorte zu Linien-Freunden, die zünden. Mehrere Regenbogen nehmen je eine eigene Sorte.",
-          "Stärkere Kombis: Bombe + Bombe sprengt 7×7, ein Schmetterling mit Streifen zündet am Ziel Zeile und Spalte, mit Bombe 5×5, zwei Schmetterlinge schicken drei Kreuz-Schmetterlinge los.",
-          "Vorbereitet: Cloud-Spielstand und Ranglisten über Google Play Games. Alle Speicherplätze landen in der Cloud, ein neues Handy holt den Stand von selbst, bei zwei verschiedenen Spielständen fragt das Spiel einmal, welcher bleibt. Erst aktiv, wenn das Spiel in der Play Console eingerichtet ist; bis dahin ändert sich nichts.",
-          "Einstellungen › Über hat einen Knopf «Datenschutz», der die Datenschutz-Erklärung öffnet.",
-          "Der Hinweis zu verschlossenen Welten auf der Karte deckt den Truhen-Knopf nicht mehr zu.",
-          "Android erkennt Snug Hollow jetzt als Spiel: auf Tablets bleibt es hochkant."
+          "Einstellungen sind jetzt in vier Reiter aufgeteilt: Ton, Anzeige, Spiel und Hilfe.",
+          "Musik und Geräusche haben je einen eigenen Schalter.",
+          "Feedback-Formular: Ein Fingerzug im Textfeld markiert und verschiebt keinen Text mehr, er blättert nur noch.",
+          "Neu: Rangliste für jedes Level! Im Sieg-Fenster und in der Level-Info auf «Rangliste» tippen: die besten 10 mit Namen, deine Zeile hervorgehoben und dein Platz. Mit den Pfeilen blätterst du durch alle gewonnenen Level.",
+          "Wähle deinen Namen für die Rangliste (bis dahin heisst du «Spieler» mit einer Nummer). Ändern geht in der Rangliste oder unter Einstellungen › Spiel.",
+          "Behoben: Das Einstellungsfenster passt immer auf den Bildschirm, auch nachdem sich etwas darin ändert; «Zurück» bleibt erreichbar.",
+          "Neu: Ist eine Truhe bereit, kannst du sie direkt im Fenster «Level geschafft!» öffnen.",
+          "Auf der Karte wackelt der Truhen-Knopf jetzt und zeigt, wie viele Truhen warten; die Lichterkette liegt nicht mehr darüber.",
+          "Im Fenster «Level geschafft!» gibt es neben «Karte» jetzt auch «Hauptmenü»."
         ],
         "en": [
-          "New app icon: cat, dog and bunny snuggled together on a warm peach background.",
-          "Paw party: a leftover rainbow now turns every animal of the most common kind into line friends that fire. Several rainbows each take their own kind.",
-          "Stronger combos: bomb + bomb blasts 7×7, a butterfly with a stripe fires row and column at its target, with a bomb 5×5, two butterflies send out three cross butterflies.",
-          "Prepared: cloud save and leaderboards through Google Play Games. Every save slot goes to the cloud, a new phone picks up your game on its own, and if two different games exist the game asks once which one to keep. Only active once the game is set up in the Play Console; until then nothing changes.",
-          "Settings › About has a «Privacy policy» button that opens the privacy policy.",
-          "The locked-world hint on the map no longer covers the chest button.",
-          "Android now recognises Snug Hollow as a game, so it stays upright on tablets."
+          "Settings are now split into four tabs: Sound, Display, Game and Help.",
+          "Music and sounds each have their own switch.",
+          "Feedback form: a finger drag in the text field no longer selects and moves text, it only scrolls.",
+          "New: a leaderboard for every level! Tap «Leaderboard» in the win window or the level info: the top 10 with names, your row highlighted and your place. The arrows flip through all levels you have won.",
+          "Pick your name for the leaderboard (until then you are «Player» with a number). Change it in the leaderboard or under Settings › Game.",
+          "Fixed: the settings window always fits the screen, even after something in it changes; «Back» stays reachable.",
+          "New: when a chest is ready, open it right in the «Level complete!» window.",
+          "On the map the chest button now wobbles and shows how many chests wait; the fairy lights no longer cover it.",
+          "The «Level complete!» window now has «Main menu» next to «Map»."
         ]
       },
       "test_task": {
-        "de": "Einstellungen › Über › Datenschutz antippen: öffnet sich die Seite im Browser?",
-        "en": "Tap Settings › About › Privacy policy: does the page open in your browser?"
+        "de": "Öffne die Einstellungen, schalte den Ton aus und wieder an: das Fenster bleibt ganz sichtbar. Gewinne ein Level, das eine Truhe freischaltet, und öffne sie im Siegesfenster.",
+        "en": "Open the settings, turn the sound off and on again: the window stays fully visible. Win a level that unlocks a chest and open it in the win window."
       },
       "known_issues": {
         "de": [],

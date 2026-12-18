@@ -3,6 +3,32 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.28",
+      "date": "2026-12-18",
+      "de": [
+        "Einstellungen sind jetzt in vier Reiter aufgeteilt: Ton, Anzeige, Spiel und Hilfe.",
+        "Musik und Geräusche haben je einen eigenen Schalter.",
+        "Feedback-Formular: Ein Fingerzug im Textfeld markiert und verschiebt keinen Text mehr, er blättert nur noch.",
+        "Neu: Rangliste für jedes Level! Im Sieg-Fenster und in der Level-Info auf «Rangliste» tippen: die besten 10 mit Namen, deine Zeile hervorgehoben und dein Platz. Mit den Pfeilen blätterst du durch alle gewonnenen Level.",
+        "Wähle deinen Namen für die Rangliste (bis dahin heisst du «Spieler» mit einer Nummer). Ändern geht in der Rangliste oder unter Einstellungen › Spiel.",
+        "Behoben: Das Einstellungsfenster passt immer auf den Bildschirm, auch nachdem sich etwas darin ändert; «Zurück» bleibt erreichbar.",
+        "Neu: Ist eine Truhe bereit, kannst du sie direkt im Fenster «Level geschafft!» öffnen.",
+        "Auf der Karte wackelt der Truhen-Knopf jetzt und zeigt, wie viele Truhen warten; die Lichterkette liegt nicht mehr darüber.",
+        "Im Fenster «Level geschafft!» gibt es neben «Karte» jetzt auch «Hauptmenü»."
+      ],
+      "en": [
+        "Settings are now split into four tabs: Sound, Display, Game and Help.",
+        "Music and sounds each have their own switch.",
+        "Feedback form: a finger drag in the text field no longer selects and moves text, it only scrolls.",
+        "New: a leaderboard for every level! Tap «Leaderboard» in the win window or the level info: the top 10 with names, your row highlighted and your place. The arrows flip through all levels you have won.",
+        "Pick your name for the leaderboard (until then you are «Player» with a number). Change it in the leaderboard or under Settings › Game.",
+        "Fixed: the settings window always fits the screen, even after something in it changes; «Back» stays reachable.",
+        "New: when a chest is ready, open it right in the «Level complete!» window.",
+        "On the map the chest button now wobbles and shows how many chests wait; the fairy lights no longer cover it.",
+        "The «Level complete!» window now has «Main menu» next to «Map»."
+      ]
+    },
+    {
       "version": "0.4.27",
       "date": "2026-12-17",
       "de": [
@@ -169,5 +195,5 @@
       "Cloud save and leaderboards through Google Play Games (Game Center later)"
     ]
   },
-  "updated": "2026-12-17T16:40:01Z"
+  "updated": "2026-12-18T09:24:40Z"
 }

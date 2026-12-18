@@ -3,6 +3,20 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.46",
+      "date": "2026-12-18",
+      "de": [
+        "Bei Ausweichen, Sturmangriff und Salto springt dein Held nicht mehr, er gleitet sichtbar ans Ziel.",
+        "Im Kampf mit vielen Gegnern liegen Schadenszahlen und Meldungen nicht mehr übereinander, sie stapeln sich lesbar.",
+        "Der Hinweis auf ein fehlendes Werkzeug erscheint nicht mehr mitten im Kampf."
+      ],
+      "en": [
+        "Dodge, charge and backflip no longer make your hero jump: the figure glides visibly to the spot.",
+        "In fights with many enemies, damage numbers and messages no longer cover each other, they stack readably.",
+        "The missing-tool hint no longer pops up in the middle of a fight."
+      ]
+    },
+    {
       "version": "0.2.45",
       "date": "2026-12-18",
       "de": [
@@ -586,5 +600,5 @@
       "Fill in rifts closed before the codex per place, too"
     ]
   },
-  "updated": "2026-12-18T13:40:23Z"
+  "updated": "2026-12-18T20:57:02Z"
 }

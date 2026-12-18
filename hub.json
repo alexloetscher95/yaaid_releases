@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T09:59:49Z",
+  "updated": "2026-12-18T13:24:09Z",
   "games": [
     {
       "id": "hub",
@@ -355,46 +355,50 @@
       },
       "android": {
         "package": "com.yaaidgames.hearthwood",
-        "version_name": "0.2.21",
-        "version_code": 21,
+        "version_name": "0.2.22",
+        "version_code": 22,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/hearthwood.apk",
-        "apk_sha256": "53bc58b96ab2847a732e50056e22bbc9a0bee0181cc1dd3631ce211b99ee2e90",
-        "apk_size": 33116154
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.22/hearthwood.apk",
+        "apk_sha256": "31fdc2dbc9a53565bf4278fcb9f00dccc9543ff3eec00d2cb25878748853774e",
+        "apk_size": 33124606
       },
       "ios": {
         "bundle": "com.yaaidgames.hearthwood",
         "url_scheme": "yaaid-hearthwood"
       },
-      "released": "2026-12-17",
+      "released": "2026-12-18",
       "media": {
         "poster": "media/hearthwood/poster.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.22/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.22/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.22/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.22/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.22/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.22/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.22/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.22/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.22/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.22/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.21/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hearthwood-v0.2.22/trailer.ogv"
       },
       "feedback_key": "hw-4b8d20c6e1",
       "whats_new": {
         "de": [
-          "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat."
+          "Das Menü ist jetzt in vier Reiter aufgeteilt: Ton, Anzeige, Spiel und Hilfe.",
+          "Musik und Geräusche haben je einen eigenen Schalter.",
+          "Feedback-Formular: Ein Fingerzug im Textfeld markiert und verschiebt keinen Text mehr, er blättert nur noch."
         ],
         "en": [
-          "Android now recognises the app as a game, so it stays in portrait on tablets."
+          "The menu is now split into four tabs: Sound, Display, Game and Help.",
+          "Music and sounds each have their own switch.",
+          "Feedback form: a finger drag in the text field no longer selects and moves text, it only scrolls."
         ]
       },
       "test_task": {
-        "de": "Spiel ein paar Runden und schau in die Rangliste. Wenn du zwei Handys hast: Code auf dem einen erstellen, auf dem anderen eingeben.",
-        "en": "Play a few rounds and check the leaderboard. If you have two phones: create a code on one and enter it on the other."
+        "de": "Feedback öffnen, einen längeren Text tippen und mit dem Finger im Textfeld ziehen: Der Text bleibt, wie er ist.",
+        "en": "Open feedback, type a longer text and drag a finger in the text field: the text stays as it is."
       }
     },
     {

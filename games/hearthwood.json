@@ -3,6 +3,20 @@
   "id": "hearthwood",
   "changelog": [
     {
+      "version": "0.2.22",
+      "date": "2026-12-18",
+      "de": [
+        "Das Menü ist jetzt in vier Reiter aufgeteilt: Ton, Anzeige, Spiel und Hilfe.",
+        "Musik und Geräusche haben je einen eigenen Schalter.",
+        "Feedback-Formular: Ein Fingerzug im Textfeld markiert und verschiebt keinen Text mehr, er blättert nur noch."
+      ],
+      "en": [
+        "The menu is now split into four tabs: Sound, Display, Game and Help.",
+        "Music and sounds each have their own switch.",
+        "Feedback form: a finger drag in the text field no longer selects and moves text, it only scrolls."
+      ]
+    },
+    {
       "version": "0.2.21",
       "date": "2026-12-17",
       "de": [
@@ -107,5 +121,5 @@
       "More regions: mountains, coast"
     ]
   },
-  "updated": "2026-12-17T15:31:30Z"
+  "updated": "2026-12-18T13:24:09Z"
 }

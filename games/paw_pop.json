@@ -3,6 +3,32 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.30",
+      "date": "2026-12-19",
+      "de": [
+        "Besser lesbares Brett: Die Blumenwiese liegt jetzt unter den Tieren, Schmetterlinge und andere Spezialsteine bleiben darauf gut sichtbar.",
+        "Der Bomben-Ring hat einen dunklen Rand und ist auch auf Küken und Hase klar zu sehen.",
+        "Doppeltes Eis ist etwas durchsichtiger, die Tiere darunter sind besser zu erkennen.",
+        "Feedback: Auf Android schreibst du jetzt im normalen Textfenster des Handys (Cursor, Markieren, Autokorrektur und Diktieren wie in jeder App). Der Text kommt nicht mehr durcheinander an.",
+        "Feedback: Bis zu 5000 Zeichen, mit Zähler unter dem Feld.",
+        "Punktzahl und Sternbalken zählen jetzt sofort nach dem Zug hoch, nicht erst nach allen Animationen.",
+        "Ruhigeres Brett: Ranken und Blumenwiese sind jetzt dezent gezeichnet, die Tiere stechen wieder heraus.",
+        "Die Hinweisrahmen nach dem «i» eines Auftrags blinken nur gut zwei Sekunden und haben je Auftrag eine eigene Farbe.",
+        "Die Rahmen der letzten Wiesenfelder blinken nur kurz auf, wenn sich etwas ändert."
+      ],
+      "en": [
+        "Easier-to-read board: the flower meadow now sits under the animals, so butterflies and other specials stay clearly visible on it.",
+        "The bomb ring has a dark edge and stands out on chicks and bunnies too.",
+        "Double ice is a little more see-through, so the animals beneath are easier to recognise.",
+        "Feedback: On Android you now write in the phone's own text window (cursor, selection, autocorrect and dictation as in any app). Text no longer arrives jumbled.",
+        "Feedback: Up to 5000 characters, with a counter under the field.",
+        "The score and the star bar now count up right after your move, not only after all animations.",
+        "Calmer board: vines and the flower meadow are drawn more subtly, so the animals stand out again.",
+        "The hint frames after a goal's «i» flash for only about two seconds and have their own colour for each goal.",
+        "The frames on the last meadow cells only flash briefly when something changes."
+      ]
+    },
+    {
       "version": "0.4.29",
       "date": "2026-12-18",
       "de": [
@@ -221,5 +247,5 @@
       "Cloud save and leaderboards through Google Play Games (Game Center later)"
     ]
   },
-  "updated": "2026-12-18T21:18:34Z"
+  "updated": "2026-12-19T09:24:14Z"
 }

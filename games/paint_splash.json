@@ -3,6 +3,22 @@
   "id": "paint_splash",
   "changelog": [
     {
+      "version": "0.2.22",
+      "date": "2026-12-19",
+      "de": [
+        "Feedback: Auf Android schreibst du jetzt im normalen Textfenster des Handys (Cursor, Markieren, Autokorrektur und Diktieren wie in jeder App). Der Text kommt nicht mehr durcheinander an.",
+        "Feedback: Bis zu 5000 Zeichen, mit Zähler unter dem Feld.",
+        "Die Symbole in den runden Knöpfen (Zurück, Rückgängig, Feedback, Bank +1) sitzen jetzt genau in der Mitte.",
+        "Neu: «Teilen» nach jedem fertigen Bild. Schick dein Pixelbild gross als Karte mit seinem Namen an Freunde."
+      ],
+      "en": [
+        "Feedback: On Android you now write in the phone's own text window (cursor, selection, autocorrect and dictation as in any app). Text no longer arrives jumbled.",
+        "Feedback: Up to 5000 characters, with a counter under the field.",
+        "The icons in the round buttons (back, undo, feedback, bench +1) now sit exactly in the middle.",
+        "New: «Share» after every finished picture. Send your pixel picture as a big card with its name to your friends."
+      ]
+    },
+    {
       "version": "0.2.21",
       "date": "2026-12-18",
       "de": [
@@ -85,5 +101,5 @@
       "Music"
     ]
   },
-  "updated": "2026-12-18T21:20:53Z"
+  "updated": "2026-12-19T09:34:25Z"
 }

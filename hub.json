@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T09:24:14Z",
+  "updated": "2026-12-19T09:34:25Z",
   "games": [
     {
       "id": "hub",
@@ -170,59 +170,56 @@
       },
       "android": {
         "package": "com.yaaidgames.paint_splash",
-        "version_name": "0.2.21",
-        "version_code": 21,
+        "version_name": "0.2.22",
+        "version_code": 22,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/paint_splash.apk",
-        "apk_sha256": "df8c5c67640fd9d95c7ab8dfed326519defae489cf90a43a1c0b6504a34a68e4",
-        "apk_size": 30509294
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.22/paint_splash.apk",
+        "apk_sha256": "d7b10e9f55826906db5b6f789137a7e1c4ad69273715d371f1265264e76eaecd",
+        "apk_size": 34013434
       },
       "ios": {
         "bundle": "com.yaaidgames.paintsplash",
         "url_scheme": "yaaid-paintsplash"
       },
-      "released": "2026-12-18",
+      "released": "2026-12-19",
       "media": {
-        "poster": "media/paint_splash/poster.png",
+        "poster": "media/paint_splash/poster_d0f45b742f.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.22/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.22/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.22/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.22/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.22/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.22/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.22/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.22/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.22/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.22/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.22/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.21/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.22/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.22/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.22/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.2.22/shot_08.jpg"
         ]
       },
       "feedback_key": "ps-91a6f3d07b",
       "whats_new": {
         "de": [
-          "Einstellungen in Reitern: Ton · Anzeige · Spiel · Hilfe – gleich aufgebaut wie in allen yaaid-Spielen, ohne langes Scrollen.",
-          "Feedback-Formular: Ein Fingerzug im Textfeld markiert und verschiebt keinen Text mehr, er blättert nur noch.",
-          "Keine Sterne mehr: Nur das Schaffen zählt. Für je drei neu gemalte Bilder gibt es eine Hilfe.",
-          "Im Fenster «Bild fertig!» gibt es jetzt «Karte» neben «Nochmal»."
+          "Feedback: Auf Android schreibst du jetzt im normalen Textfenster des Handys (Cursor, Markieren, Autokorrektur und Diktieren wie in jeder App). Der Text kommt nicht mehr durcheinander an.",
+          "Feedback: Bis zu 5000 Zeichen, mit Zähler unter dem Feld.",
+          "Die Symbole in den runden Knöpfen (Zurück, Rückgängig, Feedback, Bank +1) sitzen jetzt genau in der Mitte.",
+          "Neu: «Teilen» nach jedem fertigen Bild. Schick dein Pixelbild gross als Karte mit seinem Namen an Freunde."
         ],
         "en": [
-          "Settings in tabs: Sound · Display · Game · Help – laid out the same as in every yaaid game, no more long scrolling.",
-          "Feedback form: a finger drag in the text field no longer selects and moves text, it only scrolls.",
-          "No more stars: only finishing counts. Every three newly painted pictures earn a helper.",
-          "The «Picture done!» window now has «Map» next to «Again»."
+          "Feedback: On Android you now write in the phone's own text window (cursor, selection, autocorrect and dictation as in any app). Text no longer arrives jumbled.",
+          "Feedback: Up to 5000 characters, with a counter under the field.",
+          "The icons in the round buttons (back, undo, feedback, bench +1) now sit exactly in the middle.",
+          "New: «Share» after every finished picture. Send your pixel picture as a big card with its name to your friends."
         ]
       },
-      "test_task": {
-        "de": "Male ein neues Bild fertig: keine Sterne, unten «Nochmal» und «Karte». Nach drei neuen Bildern kommt eine Hilfe.",
-        "en": "Finish a new picture: no stars, «Again» and «Map» below. After three new pictures you get a helper."
-      }
+      "test_task": "Male ein Bild fertig, tippe im Gewonnen-Fenster auf «Teilen» und schick die Karte z. B. an dich selbst. Sind Bild (scharfe Pixel) und Text richtig?"
     },
     {
       "id": "hilltop_hamlet",

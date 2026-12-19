@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T13:16:27Z",
+  "updated": "2026-12-19T13:23:09Z",
   "games": [
     {
       "id": "hub",
@@ -771,64 +771,56 @@
       "feedback_key": "ll-a0e9734e8f",
       "android": {
         "package": "com.yaaidgames.lighthouse_logic",
-        "version_name": "0.1.9",
-        "version_code": 9,
+        "version_name": "0.1.10",
+        "version_code": 10,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/lighthouse_logic.apk",
-        "apk_sha256": "71371a3f9e55f71b77b887464af8f178c15ed8d8101cc07e5305bb1337474f7e",
-        "apk_size": 34258794
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.10/lighthouse_logic.apk",
+        "apk_sha256": "aab345168330ccf9baab079b27c8ccc8075b0623b3561d927855250cc8f29ed7",
+        "apk_size": 34264084
       },
-      "released": "2026-12-18",
+      "released": "2026-12-19",
       "ios": {
         "bundle": "com.yaaidgames.lighthouselogic",
         "url_scheme": "yaaid-lighthouselogic"
       },
       "whats_new": {
         "de": [
-          "Einstellungen in Reitern: Ton, Anzeige, Spiel und Hilfe – wie in allen yaaid-Spielen. Jeder Reiter hat nur wenige Zeilen, die Navigation unten bleibt sichtbar.",
-          "Feedback-Formular: Ein Fingerzug im Textfeld markiert und verschiebt keinen Text mehr, er blättert nur noch.",
-          "Rangliste: Die schnellsten Zeiten des heutigen Tagesrätsels als Liste – die besten 10, deine Zeile grün und dein Platz darunter. Nur ohne Tipp gelöst zählt.",
-          "Eigener Name für die Rangliste: Bis du einen wählst, heisst du «Spieler» mit einem Kürzel. «Name ändern» in der Rangliste oder in Einstellungen › Spiel.",
-          "Die Rangliste öffnest du im Sieg-Fenster des Tagesrätsels oder im Kalender (Kachel «Rangliste»).",
-          "Neu: «Teilen» nach dem Tagesrätsel. Schick deine Zeit mit einer Karte an Freunde: Datum, Zeit, ohne Tipp und der Hafen als farbiges Raster, ganz ohne die Lösung zu verraten."
+          "Feedback: Auf Android schreibst du jetzt im normalen Textfenster des Handys (Cursor, Markieren, Autokorrektur und Diktieren wie in jeder App). Der Text kommt nicht mehr durcheinander an.",
+          "Feedback: Bis zu 5000 Zeichen, mit Zähler unter dem Feld."
         ],
         "en": [
-          "Settings in tabs: Sound, Display, Game and Help – the same in every yaaid game. Each tab has only a few rows, the navigation below stays visible.",
-          "Feedback form: a finger drag in the text field no longer selects and moves text, it only scrolls.",
-          "Leaderboard: today's fastest daily puzzle times as a list – the top 10, your row in green and your place below. Only solves without a hint count.",
-          "Your own leaderboard name: until you pick one you are «Player» with a short code. «Change name» on the leaderboard or in Settings › Game.",
-          "Open the leaderboard from the daily puzzle's win window or from the calendar (tile «Ranking»).",
-          "New: «Share» after the daily puzzle. Send your time with a card to your friends: date, time, no hint and the harbour as a coloured grid, without giving away the solution."
+          "Feedback: On Android you now write in the phone's own text window (cursor, selection, autocorrect and dictation as in any app). Text no longer arrives jumbled.",
+          "Feedback: Up to 5000 characters, with a counter under the field."
         ]
       },
       "test_task": {
-        "de": "Löse das Tagesrätsel, tippe im Sieg-Fenster auf «Teilen» und schick das Bild z. B. an dich selbst. Stimmen Datum und Zeit, und verrät die Karte keine Türme?",
-        "en": "Solve the daily puzzle, tap «Share» in the win window and send the picture, e.g. to yourself. Are date and time right, and does the card give away no towers?"
+        "de": "Feedback öffnen und ins Textfeld tippen: Das Android-Textfenster geht auf. Einen längeren Text schreiben, mitten im Text etwas einfügen, «Fertig» tippen und senden.",
+        "en": "Open feedback and tap the text field: the Android text window opens. Write a longer text, insert something in the middle, tap «Done» and send."
       },
       "known_issues": {
         "de": [],
         "en": []
       },
       "media": {
-        "poster": "media/lighthouse_logic/poster.png",
+        "poster": "media/lighthouse_logic/poster_b160d3e267.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.10/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.10/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.10/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.10/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.10/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.10/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.10/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.10/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.10/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.10/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.10/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.9/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.10/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.10/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.10/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.10/shot_08.jpg"
         ]
       }
     },

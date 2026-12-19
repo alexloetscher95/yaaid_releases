@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T14:04:28Z",
+  "updated": "2026-12-19T18:21:22Z",
   "games": [
     {
       "id": "hub",
@@ -315,12 +315,12 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.49",
-        "version_code": 49,
+        "version_name": "0.2.50",
+        "version_code": 50,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.49/reclaim_the_realm.apk",
-        "apk_sha256": "d255a57655b65bf85ac6378d6e66d000c3eaaee6f45d8ecf010f2075d3a84658",
-        "apk_size": 81195731
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.50/reclaim_the_realm.apk",
+        "apk_sha256": "1f6285ab0198ff305cba7edfb83ddbf841fc836ee24bbfd6fbc8d6dd7599c6a8",
+        "apk_size": 81195565
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
@@ -330,55 +330,51 @@
       "media": {
         "poster": "media/reclaim_the_realm/poster_9934f2a5c9.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.49/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.49/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.49/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.49/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.49/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.49/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.49/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.49/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.49/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.49/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.50/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.50/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.50/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.50/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.50/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.50/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.50/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.50/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.50/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.50/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.49/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.50/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.49/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.49/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.49/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.49/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.50/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.50/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.50/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.50/shot_08.jpg"
         ]
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Dein erster Kampf ist geführt: Ein Schattenwicht wird hervorgehoben und erklärt. Bis Stufe 3 kommen die Gegner im Düsterwald einzeln.",
-          "Neue Gegnerarten werden beim ersten Treffen kurz erklärt (Mottenheilerin, Beschwörer, Schildträger, Sporling), ebenso Morgrims Leiste in seiner Arena.",
-          "Einmal kommt ein Totenkopf-Dornkeiler: Lauf weg! Beim ersten Tod sagt dir das Spiel, dass du nichts verlierst.",
-          "Neu im Düsterwald: 25 Ziele führen dich Schritt für Schritt bis zu Morgrim, eines nach dem anderen.",
-          "Am Anfang siehst du nur den Joystick und dein Ziel. Fähigkeit (ab Stufe 2), Ausweichen (ab Stufe 3), AUTO, Menüzeilen, Bauplätze, «Ausbauen» und «Bewohner einteilen» erscheinen erst mit ihrem Ziel.",
-          "Gebäudefenster sind kürzer: Name, Stufe, Ertrag je Minute, die nächste Stufe und ihre Kosten. Alles Weitere (Lager bei geschlossenem Spiel, Bewohner-Bonus) zeigt der runde Knopf «i» neben dem Namen.",
-          "Neu: Ruhm. Hinweise, Bitten der Dörfer, Truhen, Schreine, Ruinen, Risse und Schachtschätze geben Ruhm statt Erfahrung. Erfahrung gibt es nur noch für besiegte Gegner.",
-          "Im Menü unter Dorf › Ruhm kaufst du mit Ruhm dauerhafte Boni: Fleiss (mehr Ertrag), Vorräte (längeres Lager bei geschlossenem Spiel), Guter Ruf (mehr Münzen am Markt) und Baumeister (kürzere Bauzeit). Beim ersten Ruhm zeigt dir eine kurze Lektion den Weg.",
-          "Nach dem Düsterwald führt jedes Gebiet mit einer kurzen Ziel-Reihe durch seine Neuheiten: Gebäude, Waffenwechsel, Ring, Edelstein und den Boss.",
-          "Fehlen dir Rohstoffe für ein Bau-Ziel, steht oben, was noch fehlt, und der Pfeil kommt erst, wenn alles da ist.",
-          "Der erste Holzfäller und der erste Steinbruch sind in 10 Sekunden fertig."
+          "Die Zahl am Menü-Knopf zählt nur noch, was du im Menü schon öffnen kannst. Am Anfang steht dort keine Zahl mehr ohne Grund.",
+          "Die Wahl beim Stufenaufstieg (Lauftempo oder Beuteglück) zählt jetzt am Reiter «Hinweise», wo sie steht, und nicht mehr an «Handwerk».",
+          "Behoben: Nach dem Ziel «Setze deine Fähigkeit 2-mal ein» stand manchmal kein Ziel mehr da, und der Fähigkeitsknopf blinkte weiter. Das nächste Ziel erscheint jetzt immer, und ein Druck während der Erklärung zählt mit.",
+          "Held › Handwerk: Das Blättern klappt jetzt auch, wenn du auf einem Werkzeug anfängst zu ziehen.",
+          "Deine erste Fähigkeit sitzt jetzt in der Ecke rechts unten, jede weitere kommt links daneben dazu. Ausweichen liegt darüber.",
+          "Was ein Gegner dir gibt, steht jetzt auch im Kampf über ihm.",
+          "Die Ziele «Erreiche Stufe 2/3» und «Besiege 5 Verderbte» zeigen auf den nächsten lebenden Gegner, den du schaffen kannst. Am Weg hinter der Lichtung warten drei einzelne Schattenwichte der Stufe 1.",
+          "Wo ein Gegner fiel, liegt ein gelber Ring am Boden. Er füllt sich, darüber steht die Restzeit. Ist er voll, ist der Gegner zurück.",
+          "Unter der Erfahrungsleiste steht jetzt, wie weit du bei den Siegen für die nächste Stufe bist, als Prozentzahl (zum Beispiel «Siege 60 %») statt als Anzahl."
         ],
         "en": [
-          "Your first fight is guided: a shadow imp is framed and explained. Up to level 3 the Gloomwood enemies come one at a time.",
-          "New enemy kinds are explained the first time you meet them (moth healer, summoner, shield bearer, sporeling), and so is Morgrim's bar in his arena.",
-          "Once a skull thorn boar comes: run! On your first fall the game tells you that you lose nothing.",
-          "New in the Gloomwood: 25 goals lead you step by step to Morgrim, one after the other.",
-          "At the start you only see the joystick and your goal. Ability (from level 2), dodge (from level 3), AUTO, menu rows, building plots, «Upgrade» and «Assign residents» appear only with their goal.",
-          "Building windows are shorter: name, level, yield per minute, the next level and its cost. Everything else (store while the game is closed, residents' bonus) is behind the round «i» button next to the name.",
-          "New: fame. Hints, village requests, chests, shrines, ruins, rifts and shaft treasures give fame instead of experience. Experience now only comes from defeated enemies.",
-          "In the menu under Village › Fame you spend fame on lasting boons: Diligence (more yield), Stores (longer storage while the game is closed), Good name (more coins at the market) and Builders (shorter build time). With your first fame a short lesson shows the way.",
-          "After the Gloomwood each area guides you through what is new with a short row of goals: buildings, weapon switch, ring, gem and the boss.",
-          "If a build goal still lacks resources, the top line shows what is missing, and the arrow only comes once you have everything.",
-          "The first woodcutter and the first quarry are done in 10 seconds."
+          "The number on the menu button only counts what you can already open in the menu. At the start it no longer shows a number for nothing.",
+          "The level-up pick (speed or loot luck) now counts on the «Hints» tab, where it is, not on «Crafts».",
+          "Fixed: after the goal «Use your ability twice» there was sometimes no goal left, and the ability button kept glowing. The next goal now always shows, and a press during the explanation counts.",
+          "Hero › Crafts: scrolling now works when your drag starts on a tool.",
+          "Your first ability now sits in the bottom right corner, each further one joins on its left. Dodge is above it.",
+          "What an enemy gives you now stays over it during the fight too.",
+          "The goals «Reach level 2/3» and «Defeat 5 corrupted» point at the nearest living enemy you can beat. Three lone shadow imps of level 1 wait on the path past the glade.",
+          "Where an enemy fell, a yellow ring lies on the ground. It fills up, with the time left over it. When it is full, the enemy is back.",
+          "Under the experience bar, your wins for the next level now show as a percentage (for example «Wins 60 %») instead of a count."
         ]
       },
-      "test_task": "Stell dich vor ein Bau-Ziel, ohne genug Holz zu haben: Siehst du oben, was fehlt?"
+      "test_task": "Neues Spiel: Nach dem ersten Sieg zeigt ein gelber Ring am Boden, wann der Gegner zurückkommt. Fähigkeit in der Ecke rechts unten gut erreichbar?"
     },
     {
       "id": "hearthwood",

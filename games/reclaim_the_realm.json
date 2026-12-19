@@ -3,6 +3,32 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.50",
+      "date": "2026-12-19",
+      "de": [
+        "Die Zahl am Menü-Knopf zählt nur noch, was du im Menü schon öffnen kannst. Am Anfang steht dort keine Zahl mehr ohne Grund.",
+        "Die Wahl beim Stufenaufstieg (Lauftempo oder Beuteglück) zählt jetzt am Reiter «Hinweise», wo sie steht, und nicht mehr an «Handwerk».",
+        "Behoben: Nach dem Ziel «Setze deine Fähigkeit 2-mal ein» stand manchmal kein Ziel mehr da, und der Fähigkeitsknopf blinkte weiter. Das nächste Ziel erscheint jetzt immer, und ein Druck während der Erklärung zählt mit.",
+        "Held › Handwerk: Das Blättern klappt jetzt auch, wenn du auf einem Werkzeug anfängst zu ziehen.",
+        "Deine erste Fähigkeit sitzt jetzt in der Ecke rechts unten, jede weitere kommt links daneben dazu. Ausweichen liegt darüber.",
+        "Was ein Gegner dir gibt, steht jetzt auch im Kampf über ihm.",
+        "Die Ziele «Erreiche Stufe 2/3» und «Besiege 5 Verderbte» zeigen auf den nächsten lebenden Gegner, den du schaffen kannst. Am Weg hinter der Lichtung warten drei einzelne Schattenwichte der Stufe 1.",
+        "Wo ein Gegner fiel, liegt ein gelber Ring am Boden. Er füllt sich, darüber steht die Restzeit. Ist er voll, ist der Gegner zurück.",
+        "Unter der Erfahrungsleiste steht jetzt, wie weit du bei den Siegen für die nächste Stufe bist, als Prozentzahl (zum Beispiel «Siege 60 %») statt als Anzahl."
+      ],
+      "en": [
+        "The number on the menu button only counts what you can already open in the menu. At the start it no longer shows a number for nothing.",
+        "The level-up pick (speed or loot luck) now counts on the «Hints» tab, where it is, not on «Crafts».",
+        "Fixed: after the goal «Use your ability twice» there was sometimes no goal left, and the ability button kept glowing. The next goal now always shows, and a press during the explanation counts.",
+        "Hero › Crafts: scrolling now works when your drag starts on a tool.",
+        "Your first ability now sits in the bottom right corner, each further one joins on its left. Dodge is above it.",
+        "What an enemy gives you now stays over it during the fight too.",
+        "The goals «Reach level 2/3» and «Defeat 5 corrupted» point at the nearest living enemy you can beat. Three lone shadow imps of level 1 wait on the path past the glade.",
+        "Where an enemy fell, a yellow ring lies on the ground. It fills up, with the time left over it. When it is full, the enemy is back.",
+        "Under the experience bar, your wins for the next level now show as a percentage (for example «Wins 60 %») instead of a count."
+      ]
+    },
+    {
       "version": "0.2.49",
       "date": "2026-12-19",
       "de": [
@@ -764,5 +790,5 @@
       "Fill in rifts closed before the codex per place, too"
     ]
   },
-  "updated": "2026-12-19T14:04:28Z"
+  "updated": "2026-12-19T18:21:22Z"
 }

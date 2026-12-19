@@ -3,6 +3,18 @@
   "id": "igloo_glide",
   "changelog": [
     {
+      "version": "0.1.14",
+      "date": "2026-12-19",
+      "de": [
+        "Feedback: Auf Android schreibst du jetzt im normalen Textfenster des Handys (Cursor, Markieren, Autokorrektur und Diktieren wie in jeder App). Der Text kommt nicht mehr durcheinander an.",
+        "Feedback: Bis zu 5000 Zeichen, mit Zähler unter dem Feld."
+      ],
+      "en": [
+        "Feedback: On Android you now write in the phone's own text window (cursor, selection, autocorrect and dictation as in any app). Text no longer arrives jumbled.",
+        "Feedback: Up to 5000 characters, with a counter under the field."
+      ]
+    },
+    {
       "version": "0.1.13",
       "date": "2026-12-18",
       "de": [
@@ -145,5 +157,5 @@
       "Fish to collect and sliding ice blocks"
     ]
   },
-  "updated": "2026-12-18T21:22:16Z"
+  "updated": "2026-12-19T13:16:27Z"
 }

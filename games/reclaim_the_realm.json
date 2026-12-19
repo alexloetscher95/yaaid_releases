@@ -3,6 +3,36 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.49",
+      "date": "2026-12-19",
+      "de": [
+        "Dein erster Kampf ist geführt: Ein Schattenwicht wird hervorgehoben und erklärt. Bis Stufe 3 kommen die Gegner im Düsterwald einzeln.",
+        "Neue Gegnerarten werden beim ersten Treffen kurz erklärt (Mottenheilerin, Beschwörer, Schildträger, Sporling), ebenso Morgrims Leiste in seiner Arena.",
+        "Einmal kommt ein Totenkopf-Dornkeiler: Lauf weg! Beim ersten Tod sagt dir das Spiel, dass du nichts verlierst.",
+        "Neu im Düsterwald: 25 Ziele führen dich Schritt für Schritt bis zu Morgrim, eines nach dem anderen.",
+        "Am Anfang siehst du nur den Joystick und dein Ziel. Fähigkeit (ab Stufe 2), Ausweichen (ab Stufe 3), AUTO, Menüzeilen, Bauplätze, «Ausbauen» und «Bewohner einteilen» erscheinen erst mit ihrem Ziel.",
+        "Gebäudefenster sind kürzer: Name, Stufe, Ertrag je Minute, die nächste Stufe und ihre Kosten. Alles Weitere (Lager bei geschlossenem Spiel, Bewohner-Bonus) zeigt der runde Knopf «i» neben dem Namen.",
+        "Neu: Ruhm. Hinweise, Bitten der Dörfer, Truhen, Schreine, Ruinen, Risse und Schachtschätze geben Ruhm statt Erfahrung. Erfahrung gibt es nur noch für besiegte Gegner.",
+        "Im Menü unter Dorf › Ruhm kaufst du mit Ruhm dauerhafte Boni: Fleiss (mehr Ertrag), Vorräte (längeres Lager bei geschlossenem Spiel), Guter Ruf (mehr Münzen am Markt) und Baumeister (kürzere Bauzeit). Beim ersten Ruhm zeigt dir eine kurze Lektion den Weg.",
+        "Nach dem Düsterwald führt jedes Gebiet mit einer kurzen Ziel-Reihe durch seine Neuheiten: Gebäude, Waffenwechsel, Ring, Edelstein und den Boss.",
+        "Fehlen dir Rohstoffe für ein Bau-Ziel, steht oben, was noch fehlt, und der Pfeil kommt erst, wenn alles da ist.",
+        "Der erste Holzfäller und der erste Steinbruch sind in 10 Sekunden fertig."
+      ],
+      "en": [
+        "Your first fight is guided: a shadow imp is framed and explained. Up to level 3 the Gloomwood enemies come one at a time.",
+        "New enemy kinds are explained the first time you meet them (moth healer, summoner, shield bearer, sporeling), and so is Morgrim's bar in his arena.",
+        "Once a skull thorn boar comes: run! On your first fall the game tells you that you lose nothing.",
+        "New in the Gloomwood: 25 goals lead you step by step to Morgrim, one after the other.",
+        "At the start you only see the joystick and your goal. Ability (from level 2), dodge (from level 3), AUTO, menu rows, building plots, «Upgrade» and «Assign residents» appear only with their goal.",
+        "Building windows are shorter: name, level, yield per minute, the next level and its cost. Everything else (store while the game is closed, residents' bonus) is behind the round «i» button next to the name.",
+        "New: fame. Hints, village requests, chests, shrines, ruins, rifts and shaft treasures give fame instead of experience. Experience now only comes from defeated enemies.",
+        "In the menu under Village › Fame you spend fame on lasting boons: Diligence (more yield), Stores (longer storage while the game is closed), Good name (more coins at the market) and Builders (shorter build time). With your first fame a short lesson shows the way.",
+        "After the Gloomwood each area guides you through what is new with a short row of goals: buildings, weapon switch, ring, gem and the boss.",
+        "If a build goal still lacks resources, the top line shows what is missing, and the arrow only comes once you have everything.",
+        "The first woodcutter and the first quarry are done in 10 seconds."
+      ]
+    },
+    {
       "version": "0.2.48",
       "date": "2026-12-19",
       "de": [
@@ -734,5 +764,5 @@
       "Fill in rifts closed before the codex per place, too"
     ]
   },
-  "updated": "2026-12-19T09:51:02Z"
+  "updated": "2026-12-19T14:04:28Z"
 }

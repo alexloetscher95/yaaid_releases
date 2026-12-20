@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T17:40:06Z",
+  "updated": "2026-12-20T17:59:44Z",
   "games": [
     {
       "id": "hub",
@@ -326,12 +326,12 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.51",
-        "version_code": 51,
+        "version_name": "0.2.52",
+        "version_code": 52,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.51/reclaim_the_realm.apk",
-        "apk_sha256": "54b4575722cc935a4672fda2e007a5f941672a06b5a71636c2f7d85c1dcc6e3b",
-        "apk_size": 81204009
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/reclaim_the_realm.apk",
+        "apk_sha256": "61337ec0ef4f26a2639902816d27edb220c450daf3646e47f8777767900cbc5d",
+        "apk_size": 96068529
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
@@ -341,58 +341,61 @@
       "media": {
         "poster": "media/reclaim_the_realm/poster_9934f2a5c9.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.51/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.51/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.51/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.51/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.51/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.51/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.51/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.51/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.51/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.51/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.51/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.51/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.51/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.51/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.51/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_08.jpg"
         ]
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Behoben: Bei einem kurzen Ruckler konnte dein Held durch die Dornenhecke eines geschlossenen Tors (oder eine dünne Baumwand) springen. Laufen wird jetzt in kurzen Schritten gerechnet, die Hecke hält immer.",
-          "Behoben: Der «i»-Knopf der Schmelzhütte tat scheinbar nichts. Jetzt zeigt er, wofür die Schmelzhütte da ist.",
-          "Liegt dein Ziel weiter weg, steht es am Rand der Minikarte in seiner Richtung.",
-          "Der Totenkopf-Dornkeiler aus der Lektion streunt nicht mehr ewig herum: Fällst du oder entkommst du ihm 30 Sekunden, zieht er sich zurück und kommt nie wieder.",
-          "Graue Gegner (unter deiner Stufe) sind jetzt deutlich schwächer: Sie treffen dich nur noch ein Drittel so hart und nehmen doppelten Schaden. Die Gegnerlager im Düsterwald schaffst du so mit etwas Vorsprung.",
-          "Die Helfer eines Bosses haben keine Farbe mehr und kämpfen so stark wie ihr Boss.",
-          "Behoben: Die Helfer des Beschwörers im Ostlager kamen auf Stufe 7 statt auf seiner Stufe 4.",
-          "Beim Wechsel von einem Fenster ins nächste (etwa vom Gebäude ins Dorf-Fenster) liegt kurz nicht mehr beides übereinander.",
-          "Im Fenster «Über» steht kein Slogan mehr, nur noch «Ein Spiel von yaaid».",
-          "Das Schwert holt jetzt sichtbar aus und schlägt im Takt deiner Angriffe. Der Schaden kommt genau dann, wenn die Klinge trifft.",
-          "Neu: ein grüner Lebensbalken über deinem Helden. Er erscheint im Kampf oder wenn dein Leben nicht voll ist."
+          "Dein Held trägt jetzt sichtbar, was du anlegst: Helm, Brust mit Umhang, Arme, Beine, Waffe und Schild.",
+          "Jedes Rüstungsteil hat einen von vier Looks: Ritter, Barbar, Magier oder Schurke. In der Tasche steht er unter «Aussehen».",
+          "Neu unter Einstellungen › Anzeige: Wähle das Gesicht deines Helden aus vier Gesichtern.",
+          "Neuer Look nach dem yaaid-Design-System: Knöpfe, Schalter mit Haken und ein kräftigeres Lila, das sich besser lesen lässt.",
+          "Musik und Töne lassen sich getrennt ausschalten: je ein Knopf oben im Menü und je ein Schalter in den Einstellungen.",
+          "Der Ring, der die Rückkehr besiegter Gegner zeigt, liegt jetzt flach am Boden unter allen Figuren, die Zeit mitten im Ring.",
+          "Eine Gegnergruppe hat nur noch einen Ring mit einer Zeit. Die Zeit läuft erst, wenn du ihr letztes Mitglied besiegt hast.",
+          "Gegnerlager kommen erst nach 10 Minuten zurück.",
+          "Die Bauzeile oben sagt jetzt, was entsteht: «Holzfäller » Stufe 2 · 0:45», mit dem Gebäude als Symbol.",
+          "Neu: der Essen-Knopf oben neben deinem Leben. Er blinkt, wenn Essen wartet und nichts wirkt; ein Tipp isst deine beste Mahlzeit und deinen besten Trank. Solange etwas wirkt, ist er grau. Nach dem ersten Kochen zeigt dir eine kurze Lektion, wie er geht.",
+          "Der Kochkreis neben dem Lagerfeuer ist etwa doppelt so gross und öffnet die Küche, wo immer du darin stehst.",
+          "Neu auf der grossen Karte: der Schalter «Gegnerstufen». Er färbt die Gegner-Gebiete grau, grün, gelb oder rot, verglichen mit deiner Stufe, und zeigt ihre Stufen.",
+          "Die Dorfgebäude sehen jetzt alle anders aus: Der Holzfäller ist eine Blockhütte, der Steinbruch hat einen Kran, die Schmiede eine offene Esse, die Sternwarte ist ein Turm, der Markt ein Stand mit Markise und so weiter.",
+          "Jedes Gebäude trägt vorne ein grosses Wappen mit einem Symbol (Axt, Spitzhacke, Amboss, Münze ...), damit du von weitem siehst, was es ist."
         ],
         "en": [
-          "Fixed: during a short stutter your hero could jump through the thorn hedge of a shut gate (or a thin tree wall). Walking is now worked out in short steps, so the hedge always holds.",
-          "Fixed: the smelter's «i» button seemed to do nothing. It now shows what the smelter is for.",
-          "A goal farther away now sits on the edge of the minimap, in its direction.",
-          "The skull thorn boar from the lesson no longer roams forever: once you fall or escape it for 30 seconds, it retreats and never comes back.",
-          "Grey enemies (below your level) are much weaker now: they hit you for only a third and take double damage. With a small lead you can clear the camps in the Gloomwood.",
-          "A boss's helpers have no colour any more and fight as strong as their boss.",
-          "Fixed: the summoner's helpers in the east camp came at level 7 instead of its level 4.",
-          "Switching from one window to the next (say from a building to the village window) no longer stacks both for a moment.",
-          "The About window no longer shows a slogan, only «A game by yaaid».",
-          "The sword now visibly winds up and strikes in the rhythm of your attacks. The damage lands exactly when the blade hits.",
-          "New: a green life bar over your hero. It shows during a fight or while your life is not full."
+          "Your hero now visibly wears what you put on: helmet, chest with cape, arms, legs, weapon and shield.",
+          "Every piece of armour has one of four looks: Knight, Barbarian, Mage or Rogue. The bag shows it under «Look».",
+          "New under Settings › Display: pick your hero's face from four faces.",
+          "New look from the yaaid design system: buttons, switches with a tick and a stronger purple that is easier to read.",
+          "Music and sounds switch off separately: one button each at the top of the menu and one switch each in the settings.",
+          "The ring that shows when beaten enemies come back now lies flat on the ground under every figure, its time in the middle.",
+          "An enemy group has a single ring with one time. The time starts once you have beaten its last member.",
+          "Enemy camps come back only after 10 minutes.",
+          "The build line at the top now says what is coming: «Woodcutter » level 2 · 0:45», with the building as its icon.",
+          "New: the food button at the top next to your life. It blinks while food waits and nothing runs; a tap eats your best meal and your best potion. While one runs it is grey. After your first cooking a short lesson shows how it works.",
+          "The cooking circle beside the campfire is about twice as big and opens the kitchen wherever you stand in it.",
+          "New on the big map: the «Enemy levels» switch. It tints the enemy zones grey, green, yellow or red against your level and shows their levels.",
+          "Every village building now looks different: the woodcutter is a log cabin, the quarry has a crane, the smith an open forge, the observatory is a tower, the market a stall with an awning, and so on.",
+          "Each building carries a big crest with a symbol (axe, pickaxe, anvil, coin ...) so you can tell from afar what it is."
         ]
       },
-      "test_task": {
-        "de": "Kämpfe mit dem Schwert gegen einen Gegner: Passt der Schaden zum Moment, in dem die Klinge trifft? Erscheint der grüne Balken über dir und verschwindet er, wenn du wieder voll bist?",
-        "en": "Fight an enemy with the sword: does the damage match the moment the blade hits? Does the green bar appear over you and go away once you are full again?"
-      }
+      "test_task": "Geh durchs Heimatdorf und ein befreites Dorf: Erkennst du jedes Gebäude, ohne es anzutippen?"
     },
     {
       "id": "hearthwood",

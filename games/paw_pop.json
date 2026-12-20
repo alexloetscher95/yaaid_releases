@@ -3,6 +3,36 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.32",
+      "date": "2026-12-20",
+      "de": [
+        "Neu unter Einstellungen › Anzeige: «Grössere Schrift» macht kleine Texte besser lesbar.",
+        "Neu: «Weniger Bewegung» lässt Fenster nur einblenden, ohne Hüpfen, Pulsieren und Wackeln.",
+        "Neue Schalter in den Einstellungen: mit Haken, wenn etwas an ist.",
+        "Löschen fragt klarer nach: «Nein» ist der grosse Knopf, «Ja» ist rot umrandet.",
+        "Kurze Meldungen oben sind jetzt dunkel und gut lesbar.",
+        "Neu unter Einstellungen › Anzeige: «Formen auf Tieren». Jedes Tier bekommt eine kleine Form (Kreis, Quadrat, Herz, Dreieck, Stern, Raute), damit man die Farben auch bei Farbenblindheit auseinanderhält.",
+        "Hauptmenü wieder mittig: Der Schriftzug passt sich der Bildschirmbreite an, die obere Zeile ist schmaler. Vorher sassen alle Knöpfe etwas zu weit rechts.",
+        "Im Fenster «Über» steht kein Slogan mehr, nur noch «Ein Spiel von yaaid».",
+        "Das Fenster «Neue Tiere und Welten» nutzt jetzt die ganze Breite und scrollt, statt kleiner zu werden.",
+        "Im Fenster «Avatar wählen» siehst du deinen Ranglisten-Namen und kannst ihn ändern. Nach dem ersten eigenen Namen geht das noch 3-mal.",
+        "Die Version aus Google Play zeigt «Speicherplätze» und «Fortschritt löschen» nicht mehr (nur Tester-Versionen aus dem Hub)."
+      ],
+      "en": [
+        "New in Settings › Display: «Bigger text» makes small text easier to read.",
+        "New: «Less motion» only fades windows in, without bouncing, pulsing or wobbling.",
+        "New switches in Settings: with a check mark when something is on.",
+        "Deleting asks more clearly: «No» is the big button, «Yes» has a red outline.",
+        "Short messages at the top are now dark and easy to read.",
+        "New in Settings › Display: \"Shapes on animals\". Every animal gets a small shape (circle, square, heart, triangle, star, diamond), so the colours stay apart for colour-blind players.",
+        "Main menu centred again: the title fits the screen width and the top row is narrower. Before, all buttons sat a little too far to the right.",
+        "The About window no longer shows a slogan, only «A game by yaaid».",
+        "The «New animals and worlds» window now uses the full width and scrolls instead of shrinking.",
+        "The «Choose avatar» window shows your leaderboard name and lets you change it. After your first own name you can change it 3 more times.",
+        "The Google Play version no longer shows «Save slots» and «Reset progress» (only tester versions from the Hub do)."
+      ]
+    },
+    {
       "version": "0.4.31",
       "date": "2026-12-20",
       "de": [
@@ -263,5 +293,5 @@
       "Cloud save and leaderboards through Google Play Games (Game Center later)"
     ]
   },
-  "updated": "2026-12-20T09:56:19Z"
+  "updated": "2026-12-20T14:10:00Z"
 }

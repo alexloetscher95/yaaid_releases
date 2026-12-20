@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T23:38:29Z",
+  "updated": "2026-12-20T09:41:23Z",
   "games": [
     {
       "id": "hub",
@@ -182,12 +182,12 @@
       },
       "android": {
         "package": "com.yaaidgames.paint_splash",
-        "version_name": "0.3.23",
-        "version_code": 23,
+        "version_name": "0.3.24",
+        "version_code": 24,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.23/paint_splash.apk",
-        "apk_sha256": "5e89cb07c9a8bb2a61fb57ce06081871bd9cf29ca9f3eea21686c7204ea8eaad",
-        "apk_size": 34099051
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/paint_splash.apk",
+        "apk_sha256": "9960aaebc534102945c3ab2b08d5dfc9e311bedbecdbb022e568affc5014514a",
+        "apk_size": 34096678
       },
       "ios": {
         "bundle": "com.yaaidgames.paintsplash",
@@ -197,57 +197,37 @@
       "media": {
         "poster": "media/paint_splash/poster_d0f45b742f.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.23/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.23/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.23/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.23/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.23/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.23/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.23/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.23/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.23/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.23/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.23/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.23/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.23/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.23/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.23/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_08.jpg"
         ]
       },
       "feedback_key": "ps-91a6f3d07b",
       "whats_new": {
         "de": [
-          "Grosse, bunte Bilder: 48×48 Felder im schattierten Emoji-Stil mit bis zu 8 Farben, Mosaike 96×96, Boss-Bilder 64×64. Viele neue Motive.",
-          "Die Bank hat jetzt meist 4 Plätze. Wer einfach drauflos tippt, verliert oft. Die Reihenfolge zählt, und jedes Level ist lösbar.",
-          "Neu: verbundene Kleckse. Ein Ring in derselben Farbe verbindet Kleckse aus verschiedenen Schlangen. Sie starten nur zusammen, wenn alle vorne stehen.",
-          "Ab Level 22 Zweier-Ketten, ab Level 50 Dreier, ab Level 90 Vierer. Jede neue Stufe kündigt sich mit einem Hinweis an.",
-          "Halten auf einem verbundenen Klecks zeigt, was die ganze Kette malen würde.",
-          "Man sieht jetzt jeden Schuss: Farbtropfen fliegen im Bogen ins Bild und spritzen.",
-          "Treffer in Folge ergeben eine Serie.",
-          "Ist nur noch ein Bankplatz frei, wird die Bank rot und ein Herz schlägt. Rettest du dich mit einem Bank-Klecks, heisst es «Gerettet!».",
-          "Knapp verloren? Das Fenster sagt, wie viele Felder fehlten.",
-          "Neu ab Level 30: graue Steine. Sie blockieren ihre Linie für jeden Klecks.",
-          "Bombenkleckse (mit schwarzer Bombe auf dem Kopf) sprengen 3×3 Felder um einen Stein und malen dort ihre Farbe."
+          "Boss-Bilder und grosse Level laufen flüssiger: die abgedeckten Felder werden nur noch rund um jeden Treffer neu berechnet."
         ],
         "en": [
-          "Big, colourful pictures: 48×48 fields in shaded emoji style with up to 8 colours, mosaics 96×96, boss pictures 64×64. Many new motifs.",
-          "The bench now usually has 4 places. Tapping at random often loses. The order matters, and every level can be solved.",
-          "New: linked blobs. A ring in the same colour links blobs from different queues. They only leave together, once all of them are at the front.",
-          "Pairs from level 22, threes from level 50, fours from level 90. Each new size starts with a hint.",
-          "Holding a linked blob shows what the whole chain would paint.",
-          "You can now see every shot: paint drops fly into the picture in an arc and splash.",
-          "Hits in a row build a streak.",
-          "With only one bench place left, the bench turns red and a heart beats. Save yourself with a bench blob and you get «Saved!».",
-          "Lost by a hair? The window says how many fields were missing.",
-          "New from level 30: grey stones. They block their line for every blob.",
-          "Bomb blobs (with a black bomb on their head) blast 3×3 fields around a stone and paint their colour there."
+          "Boss pictures and big levels run smoother: covered fields are only recalculated around each hit."
         ]
       },
       "test_task": {
-        "de": "Spiel Level 30: Schick die Bombe erst, wenn ein Stein vorne an einer Linie liegt. Ist klar, wann sich die Bombe lohnt?",
-        "en": "Play level 30: send the bomb once a stone is at the front of a line. Is it clear when the bomb pays off?"
+        "de": "Spiel ein Boss-Level: Ruckelt es, wenn viele Treffer schnell hintereinander kommen?",
+        "en": "Play a boss level: does it stutter when many hits land quickly in a row?"
       }
     },
     {

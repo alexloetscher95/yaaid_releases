@@ -3,6 +3,16 @@
   "id": "paint_splash",
   "changelog": [
     {
+      "version": "0.3.24",
+      "date": "2026-12-20",
+      "de": [
+        "Boss-Bilder und grosse Level laufen flüssiger: die abgedeckten Felder werden nur noch rund um jeden Treffer neu berechnet."
+      ],
+      "en": [
+        "Boss pictures and big levels run smoother: covered fields are only recalculated around each hit."
+      ]
+    },
+    {
       "version": "0.3.23",
       "date": "2026-12-20",
       "de": [
@@ -131,5 +141,5 @@
       "Music"
     ]
   },
-  "updated": "2026-12-19T23:38:29Z"
+  "updated": "2026-12-20T09:41:23Z"
 }

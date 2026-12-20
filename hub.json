@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T18:15:43Z",
+  "updated": "2026-12-20T18:34:36Z",
   "games": [
     {
       "id": "hub",
@@ -97,12 +97,13 @@
       },
       "android": {
         "package": "com.yaaidgames.paw_pop",
-        "version_name": "0.4.32",
-        "version_code": 32,
+        "version_name": "0.4.33",
+        "version_code": 33,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.32/paw_pop.apk",
-        "apk_sha256": "75dbd21bf02fd2d49a190e19a6593f7de5a7869f3dc395aa845dcfbf1d43e5ff",
-        "apk_size": 67100317
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/paw_pop.apk",
+        "apk_sha256": "4f067a358e92c26e3039f81c7cf96840a6f2484e9dce85fdac2377dcddba1207",
+        "apk_size": 68846005,
+        "play_url": "https://play.google.com/apps/internaltest/4701069558395036077"
       },
       "ios": {
         "bundle": "com.yaaidgames.pawpop",
@@ -112,57 +113,44 @@
       "media": {
         "poster": "media/paw_pop/poster_14901276b8.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.32/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.32/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.32/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.32/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.32/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.32/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.32/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.32/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.32/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.32/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.32/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.32/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.32/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.32/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.32/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_08.jpg"
         ]
       },
       "whats_new": {
         "de": [
-          "Neu unter Einstellungen › Anzeige: «Grössere Schrift» macht kleine Texte besser lesbar.",
-          "Neu: «Weniger Bewegung» lässt Fenster nur einblenden, ohne Hüpfen, Pulsieren und Wackeln.",
-          "Neue Schalter in den Einstellungen: mit Haken, wenn etwas an ist.",
-          "Löschen fragt klarer nach: «Nein» ist der grosse Knopf, «Ja» ist rot umrandet.",
-          "Kurze Meldungen oben sind jetzt dunkel und gut lesbar.",
-          "Neu unter Einstellungen › Anzeige: «Formen auf Tieren». Jedes Tier bekommt eine kleine Form (Kreis, Quadrat, Herz, Dreieck, Stern, Raute), damit man die Farben auch bei Farbenblindheit auseinanderhält.",
-          "Hauptmenü wieder mittig: Der Schriftzug passt sich der Bildschirmbreite an, die obere Zeile ist schmaler. Vorher sassen alle Knöpfe etwas zu weit rechts.",
-          "Im Fenster «Über» steht kein Slogan mehr, nur noch «Ein Spiel von yaaid».",
-          "Das Fenster «Neue Tiere und Welten» nutzt jetzt die ganze Breite und scrollt, statt kleiner zu werden.",
-          "Im Fenster «Avatar wählen» siehst du deinen Ranglisten-Namen und kannst ihn ändern. Nach dem ersten eigenen Namen geht das noch 3-mal.",
-          "Die Version aus Google Play zeigt «Speicherplätze» und «Fortschritt löschen» nicht mehr (nur Tester-Versionen aus dem Hub)."
+          "Die bereitstehende Bombe trägt jetzt ein kleines Bomben-Abzeichen und ist auf jedem Tier gut zu sehen.",
+          "Neue Töne «Holz und Glöckchen»: Bombe, Kiste und ungültiger Zug sind jetzt auch am Handy-Lautsprecher zu hören.",
+          "Die Musik ist für Handy-Lautsprecher abgemischt und etwas lauter.",
+          "Snug Hollow kommt ab jetzt aus Google Play. Im yaaid Hub tippst du auf «Google Play». Hast du noch die alte Hub-Version, deinstalliere sie zuerst (der Hub zeigt dir wie). Dein Fortschritt bleibt, wenn er in der Cloud gesichert ist.",
+          "Neue Töne für Spezialsteine, geschaffte Stufen und Kisten",
+          "Neue Jingles bei Freude und bei verlorenem Level"
         ],
         "en": [
-          "New in Settings › Display: «Bigger text» makes small text easier to read.",
-          "New: «Less motion» only fades windows in, without bouncing, pulsing or wobbling.",
-          "New switches in Settings: with a check mark when something is on.",
-          "Deleting asks more clearly: «No» is the big button, «Yes» has a red outline.",
-          "Short messages at the top are now dark and easy to read.",
-          "New in Settings › Display: \"Shapes on animals\". Every animal gets a small shape (circle, square, heart, triangle, star, diamond), so the colours stay apart for colour-blind players.",
-          "Main menu centred again: the title fits the screen width and the top row is narrower. Before, all buttons sat a little too far to the right.",
-          "The About window no longer shows a slogan, only «A game by yaaid».",
-          "The «New animals and worlds» window now uses the full width and scrolls instead of shrinking.",
-          "The «Choose avatar» window shows your leaderboard name and lets you change it. After your first own name you can change it 3 more times.",
-          "The Google Play version no longer shows «Save slots» and «Reset progress» (only tester versions from the Hub do)."
+          "A ready bomb now wears a small bomb badge and is easy to spot on every animal.",
+          "New «wood and bells» sounds: the bomb, crates and invalid moves can now be heard on a phone speaker.",
+          "The music is mixed for phone speakers and a little louder.",
+          "Snug Hollow now comes from Google Play. In the yaaid Hub, tap «Google Play». If you still have the old Hub version, uninstall it first (the Hub shows you how). Your progress stays if it is saved in the cloud.",
+          "New sounds for special tiles, cleared levels and crates",
+          "New jingles for happy moments and lost levels"
         ]
       },
-      "test_task": {
-        "de": "Einstellungen › Hilfe › Pakete öffnen: volle Breite, scrollt? Dann im Menü den Avatar antippen: Steht dein Ranglisten-Name dort, und öffnet «Name ändern» das Namensfenster?",
-        "en": "Open Settings › Help › Packs: full width, scrolls? Then tap the avatar in the menu: is your leaderboard name shown, and does «Change name» open the name window?"
-      },
+      "test_task": "Spiele ein Level mit Kisten, baue einen Spezialstein und verliere einmal: Klingen die neuen Töne am Handy gut?",
       "known_issues": {
         "de": [],
         "en": []

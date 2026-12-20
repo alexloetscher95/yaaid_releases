@@ -3,6 +3,26 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.33",
+      "date": "2026-12-20",
+      "de": [
+        "Die bereitstehende Bombe trägt jetzt ein kleines Bomben-Abzeichen und ist auf jedem Tier gut zu sehen.",
+        "Neue Töne «Holz und Glöckchen»: Bombe, Kiste und ungültiger Zug sind jetzt auch am Handy-Lautsprecher zu hören.",
+        "Die Musik ist für Handy-Lautsprecher abgemischt und etwas lauter.",
+        "Snug Hollow kommt ab jetzt aus Google Play. Im yaaid Hub tippst du auf «Google Play». Hast du noch die alte Hub-Version, deinstalliere sie zuerst (der Hub zeigt dir wie). Dein Fortschritt bleibt, wenn er in der Cloud gesichert ist.",
+        "Neue Töne für Spezialsteine, geschaffte Stufen und Kisten",
+        "Neue Jingles bei Freude und bei verlorenem Level"
+      ],
+      "en": [
+        "A ready bomb now wears a small bomb badge and is easy to spot on every animal.",
+        "New «wood and bells» sounds: the bomb, crates and invalid moves can now be heard on a phone speaker.",
+        "The music is mixed for phone speakers and a little louder.",
+        "Snug Hollow now comes from Google Play. In the yaaid Hub, tap «Google Play». If you still have the old Hub version, uninstall it first (the Hub shows you how). Your progress stays if it is saved in the cloud.",
+        "New sounds for special tiles, cleared levels and crates",
+        "New jingles for happy moments and lost levels"
+      ]
+    },
+    {
       "version": "0.4.32",
       "date": "2026-12-20",
       "de": [
@@ -293,5 +313,5 @@
       "Cloud save and leaderboards through Google Play Games (Game Center later)"
     ]
   },
-  "updated": "2026-12-20T14:10:00Z"
+  "updated": "2026-12-20T18:34:36Z"
 }

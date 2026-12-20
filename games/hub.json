@@ -3,6 +3,16 @@
   "id": "hub",
   "changelog": [
     {
+      "version": "0.2.15",
+      "date": "2026-12-20",
+      "de": [
+        "Snug Hollow kommt jetzt aus Google Play: der Knopf «Google Play» öffnet den Store. Ist noch die alte Hub-Version installiert, erklärt der Hub zuerst, dass du sie deinstallieren musst, und öffnet danach Google Play."
+      ],
+      "en": [
+        "Snug Hollow now comes from Google Play: the «Google Play» button opens the store. If the old Hub version is still installed, the Hub first explains that you need to uninstall it, then opens Google Play."
+      ]
+    },
+    {
       "version": "0.2.14",
       "date": "2026-12-19",
       "de": [
@@ -129,5 +139,5 @@
       "Longer trailers for Igloo Glide and Lighthouse Logic"
     ]
   },
-  "updated": "2026-12-19T09:55:12Z"
+  "updated": "2026-12-20T19:46:39Z"
 }

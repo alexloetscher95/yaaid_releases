@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T18:34:36Z",
+  "updated": "2026-12-20T19:46:39Z",
   "games": [
     {
       "id": "hub",
@@ -11,35 +11,35 @@
       },
       "android": {
         "package": "com.yaaidgames.hub",
-        "version_name": "0.2.14",
-        "version_code": 14,
+        "version_name": "0.2.15",
+        "version_code": 15,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.14/hub.apk",
-        "apk_sha256": "cfbe096f6bfba141c75c3cf6bfcbb762d32b6f705ec4399bd5562235beacad36",
-        "apk_size": 30304275
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.15/hub.apk",
+        "apk_sha256": "d29b110755d4bda83c7b9100fbee625e7b743f17cf2aabe34ef529b12972c5b3",
+        "apk_size": 30308188
       },
-      "released": "2026-12-19",
+      "released": "2026-12-20",
       "media": {
         "poster": "media/hub/poster_500072c8d8.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.14/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.14/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.14/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.14/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.14/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.14/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.14/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.14/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.14/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.14/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.15/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.15/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.15/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.15/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.15/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.15/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.15/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.15/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.15/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.15/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.14/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.14/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.14/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.14/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.15/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.15/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.15/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.15/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.14/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.15/trailer.ogv"
       },
       "description": {
         "de": "Every yaaid game to test: install, update, open.",
@@ -51,29 +51,15 @@
       },
       "whats_new": {
         "de": [
-          "Feedback: Auf Android schreibst du jetzt im normalen Textfenster des Handys (Cursor, Markieren, Autokorrektur und Diktieren wie in jeder App). Der Text kommt nicht mehr durcheinander an.",
-          "Feedback: Bis zu 5000 Zeichen, mit Zähler unter dem Feld.",
-          "Behoben: Die Liste zeigte bei Snug Hollow noch das alte Paw-Pop-Bild. Neue Spiel-Bilder ersetzen jetzt das alte, sobald ein Spiel ein Update bekommt.",
-          "Spiele ohne eigenes Listenbild (zum Beispiel River Market) zeigen jetzt ihr erstes Bildschirmfoto.",
-          "Neue Trailer: mit Titelbild, kurzen Untertiteln zu jeder Szene, Musik und Spielgeräuschen und einem Abspann mit den wichtigsten Infos. Sie kommen für Snug Hollow, Reclaim the Realm, Lighthouse Logic, Paint Splash und Igloo Glide.",
-          "Tipp auf den Trailer auf der Detailseite: Er läuft im Vollbild mit Ton. Tippen pausiert, «Zurück» schliesst ihn.",
-          "In der Liste wechseln die Bilder jedes Spiels jetzt von selbst, etwa alle drei Sekunden.",
-          "Detailseite und Liste ruckeln weniger: Bilder werden im Hintergrund geladen."
+          "Snug Hollow kommt jetzt aus Google Play: der Knopf «Google Play» öffnet den Store. Ist noch die alte Hub-Version installiert, erklärt der Hub zuerst, dass du sie deinstallieren musst, und öffnet danach Google Play."
         ],
         "en": [
-          "Feedback: On Android you now write in the phone's own text window (cursor, selection, autocorrect and dictation as in any app). Text no longer arrives jumbled.",
-          "Feedback: Up to 5000 characters, with a counter under the field.",
-          "Fixed: the list still showed the old Paw Pop picture for Snug Hollow. New game pictures now replace the old one as soon as a game gets an update.",
-          "Games without their own list picture (for example River Market) now show their first screenshot.",
-          "New trailers: with a title card, short captions for each scene, music and game sounds and an end card with the key facts. They arrive for Snug Hollow, Reclaim the Realm, Lighthouse Logic, Paint Splash and Igloo Glide.",
-          "Tap the trailer on a game's page: it plays full screen with sound. Tap to pause, «Back» closes it.",
-          "On the list, each game's pictures now change by themselves, about every three seconds.",
-          "Game pages and the list stutter less: pictures load in the background."
+          "Snug Hollow now comes from Google Play: the «Google Play» button opens the store. If the old Hub version is still installed, the Hub first explains that you need to uninstall it, then opens Google Play."
         ]
       },
       "test_task": {
-        "de": "Öffne ein Spiel, tipp auf den Trailer und schau ihn mit Ton an. Ist er gut zu verstehen? Wechseln die Bilder in der Liste in einem angenehmen Tempo?",
-        "en": "Open a game, tap the trailer and watch it with sound. Is it easy to follow? Do the pictures on the list change at a pleasant pace?"
+        "de": "Tippe bei Snug Hollow auf «Google Play»: Kommt der Hinweis zur alten Version, und öffnet sich nach dem Deinstallieren Google Play?",
+        "en": "Tap «Google Play» on Snug Hollow: does the hint about the old version show, and does Google Play open after uninstalling?"
       },
       "tagline": {
         "de": "Alle Testspiele an einem Ort",

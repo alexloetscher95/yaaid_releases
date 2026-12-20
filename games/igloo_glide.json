@@ -3,6 +3,20 @@
   "id": "igloo_glide",
   "changelog": [
     {
+      "version": "0.1.15",
+      "date": "2026-12-20",
+      "de": [
+        "Neuer Look nach dem yaaid-Design-System: Knöpfe, Schalter mit Haken und ein kräftigeres Rot, das sich besser lesen lässt.",
+        "Auf der Karte gibt es je einen Knopf für Musik und für Töne.",
+        "Neu: «Lösung zeigen». Steckst du fest und hast ein Level dreimal neu gestartet, spielt dir ein Knopf die Lösung Zug für Zug vor, gratis und ohne Werbung. Das Level zählt dann mit 1 Stern; selbst gespielt gibt es mehr."
+      ],
+      "en": [
+        "New look from the yaaid design system: buttons, switches with a tick and a stronger red that is easier to read.",
+        "The map has one button for music and one for sounds.",
+        "New: «Show solution». Stuck after restarting a level three times? A button plays the solution for you move by move, free and without ads. The level then counts with 1 star; play it yourself for more."
+      ]
+    },
+    {
       "version": "0.1.14",
       "date": "2026-12-19",
       "de": [
@@ -157,5 +171,5 @@
       "Fish to collect and sliding ice blocks"
     ]
   },
-  "updated": "2026-12-19T13:16:27Z"
+  "updated": "2026-12-20T18:07:56Z"
 }

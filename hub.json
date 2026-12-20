@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T17:59:44Z",
+  "updated": "2026-12-20T18:07:56Z",
   "games": [
     {
       "id": "hub",
@@ -486,31 +486,33 @@
       "feedback_key": "ig-5c2e8a71d4",
       "android": {
         "package": "com.yaaidgames.igloo_glide",
-        "version_name": "0.1.14",
-        "version_code": 14,
+        "version_name": "0.1.15",
+        "version_code": 15,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.14/igloo_glide.apk",
-        "apk_sha256": "b823f566cc7cab72bbe13bf15a4bfe5e3ee7b2da9ed78d93b1bf0b0d1efc82d1",
-        "apk_size": 34806258
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/igloo_glide.apk",
+        "apk_sha256": "30ff4d6571c43ea1179a11a3bf26170ba64d86ab91f07f174627cf3750a5700e",
+        "apk_size": 34897522
       },
       "ios": {
         "bundle": "com.yaaidgames.iglooglide",
         "url_scheme": "yaaid-iglooglide"
       },
-      "released": "2026-12-19",
+      "released": "2026-12-20",
       "whats_new": {
         "de": [
-          "Feedback: Auf Android schreibst du jetzt im normalen Textfenster des Handys (Cursor, Markieren, Autokorrektur und Diktieren wie in jeder App). Der Text kommt nicht mehr durcheinander an.",
-          "Feedback: Bis zu 5000 Zeichen, mit Zähler unter dem Feld."
+          "Neuer Look nach dem yaaid-Design-System: Knöpfe, Schalter mit Haken und ein kräftigeres Rot, das sich besser lesen lässt.",
+          "Auf der Karte gibt es je einen Knopf für Musik und für Töne.",
+          "Neu: «Lösung zeigen». Steckst du fest und hast ein Level dreimal neu gestartet, spielt dir ein Knopf die Lösung Zug für Zug vor, gratis und ohne Werbung. Das Level zählt dann mit 1 Stern; selbst gespielt gibt es mehr."
         ],
         "en": [
-          "Feedback: On Android you now write in the phone's own text window (cursor, selection, autocorrect and dictation as in any app). Text no longer arrives jumbled.",
-          "Feedback: Up to 5000 characters, with a counter under the field."
+          "New look from the yaaid design system: buttons, switches with a tick and a stronger red that is easier to read.",
+          "The map has one button for music and one for sounds.",
+          "New: «Show solution». Stuck after restarting a level three times? A button plays the solution for you move by move, free and without ads. The level then counts with 1 star; play it yourself for more."
         ]
       },
       "test_task": {
-        "de": "Feedback öffnen und ins Textfeld tippen: Das Android-Textfenster geht auf. Einen längeren Text schreiben, mitten im Text etwas einfügen, «Fertig» tippen und senden.",
-        "en": "Open feedback and tap the text field: the Android text window opens. Write a longer text, insert something in the middle, tap «Done» and send."
+        "de": "Starte ein Level dreimal neu (jeweils nach mindestens einem Zug) und tippe auf «Lösung zeigen». Läuft die Lösung sauber durch, und ist das Spotlight verständlich?",
+        "en": "Restart a level three times (each after at least one move) and tap «Show solution». Does the solution play cleanly, and is the spotlight clear?"
       },
       "known_issues": {
         "de": [],
@@ -519,23 +521,23 @@
       "media": {
         "poster": "media/igloo_glide/poster_9ad495ed44.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.14/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.14/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.14/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.14/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.14/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.14/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.14/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.14/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.14/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.14/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.14/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.14/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.14/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.14/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.14/shot_05.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_05.jpg"
         ]
       }
     },

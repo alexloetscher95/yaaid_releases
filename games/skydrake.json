@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "skydrake",
+  "changelog": [
+    {
+      "version": "0.1.2",
+      "date": "2026-12-20",
+      "de": [
+        "Erste Version: Fressen, wachsen, häuten. Eine Insel, drei Stufen, Feuer und Frost, acht Monster und dein Hort."
+      ],
+      "en": [
+        "First version: eat, grow, molt. One island, three stages, fire and frost, eight monsters and your hoard."
+      ]
+    }
+  ],
+  "roadmap": {
+    "de": [
+      "Tempo und Preise nach den ersten Rückmeldungen abstimmen",
+      "Eigene Töne und Musik für Drache und Hort",
+      "Neue Inseln mit eigenen Monstern",
+      "Weitere Stufen und Elemente (Blitz, Gift)"
+    ],
+    "en": [
+      "Tune pace and prices after the first feedback",
+      "Own sounds and music for the dragon and the hoard",
+      "New islands with their own monsters",
+      "More stages and elements (lightning, poison)"
+    ]
+  },
+  "updated": "2026-12-20T11:51:18Z"
+}

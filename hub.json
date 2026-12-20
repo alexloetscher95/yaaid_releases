@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T09:56:19Z",
+  "updated": "2026-12-20T11:51:18Z",
   "games": [
     {
       "id": "hub",
@@ -921,6 +921,79 @@
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.4/shot_04.jpg"
         ],
         "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.4/trailer.ogv"
+      }
+    },
+    {
+      "id": "skydrake",
+      "status": "live",
+      "name": {
+        "de": "Skydrake",
+        "en": "Skydrake"
+      },
+      "tagline": {
+        "de": "Fressen, wachsen, häuten",
+        "en": "Eat, grow, molt"
+      },
+      "description": {
+        "de": "Du bist ein junger Himmelsdrache auf einer schwebenden Insel. Ziehen lenkt, Finger ruhig halten speit Feuer. Grüne Ringe schnappst du, orange röstest du erst, rote sind grösser und beissen. Ein Biss kostet Masse, nie das Leben. Über drei Stufen wächst du, dann häutest du dich und fliegst schneller zur nächsten Insel. Dein Hort glüht auch, wenn du weg bist. Keine Leben, kein Game Over, keine Käufe.",
+        "en": "You are a young sky dragon on a floating island. Drag to fly, hold your finger still to breathe fire. Snap green rings, roast orange ones first, keep clear of red ones: they are bigger and bite. A bite costs mass, never your life. Grow over three stages, then molt and fly faster to the next island. Your hoard glows even while you are away. No lives, no game over, no purchases."
+      },
+      "colors": {
+        "bg": "#EAF3FF",
+        "heading": "#2E2148",
+        "on_bg": "#4A3D66",
+        "primary": "#F26B2A",
+        "primary_dark": "#C4491A",
+        "tint": "#DDEBFF"
+      },
+      "feedback_key": "sd-4b9e17c2f8",
+      "android": {
+        "package": "com.yaaidgames.skydrake",
+        "version_name": "0.1.2",
+        "version_code": 2,
+        "min_version_code": 0,
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.2/skydrake.apk",
+        "apk_sha256": "a646e38594ae3f8f4bd225bfb0ef16cd2a69643a3e45c8542fa1a4dae1ae9b93",
+        "apk_size": 32990243
+      },
+      "released": "2026-12-20",
+      "ios": {
+        "bundle": "com.yaaidgames.skydrake",
+        "url_scheme": "yaaid-skydrake"
+      },
+      "whats_new": {
+        "de": [
+          "Erste Version: Fressen, wachsen, häuten. Eine Insel, drei Stufen, Feuer und Frost, acht Monster und dein Hort."
+        ],
+        "en": [
+          "First version: eat, grow, molt. One island, three stages, fire and frost, eight monsters and your hoard."
+        ]
+      },
+      "test_task": {
+        "de": "Spiel bis zur ersten Häutung: Wie lange hat es gedauert, und war immer klar, was du fressen darfst?",
+        "en": "Play until your first molt: how long did it take, and was it always clear what you may eat?"
+      },
+      "media": {
+        "poster": "media/skydrake/poster_3da6663609.png",
+        "screenshots": [
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.2/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.2/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.2/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.2/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.2/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.2/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.2/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.2/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.2/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.2/shot_10.jpg"
+        ],
+        "slideshow": [
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.2/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.2/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.2/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.2/shot_08.jpg"
+        ],
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.2/trailer.ogv"
       }
     }
   ]

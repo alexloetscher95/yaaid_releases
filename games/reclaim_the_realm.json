@@ -3,6 +3,36 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.51",
+      "date": "2026-12-20",
+      "de": [
+        "Behoben: Bei einem kurzen Ruckler konnte dein Held durch die Dornenhecke eines geschlossenen Tors (oder eine dünne Baumwand) springen. Laufen wird jetzt in kurzen Schritten gerechnet, die Hecke hält immer.",
+        "Behoben: Der «i»-Knopf der Schmelzhütte tat scheinbar nichts. Jetzt zeigt er, wofür die Schmelzhütte da ist.",
+        "Liegt dein Ziel weiter weg, steht es am Rand der Minikarte in seiner Richtung.",
+        "Der Totenkopf-Dornkeiler aus der Lektion streunt nicht mehr ewig herum: Fällst du oder entkommst du ihm 30 Sekunden, zieht er sich zurück und kommt nie wieder.",
+        "Graue Gegner (unter deiner Stufe) sind jetzt deutlich schwächer: Sie treffen dich nur noch ein Drittel so hart und nehmen doppelten Schaden. Die Gegnerlager im Düsterwald schaffst du so mit etwas Vorsprung.",
+        "Die Helfer eines Bosses haben keine Farbe mehr und kämpfen so stark wie ihr Boss.",
+        "Behoben: Die Helfer des Beschwörers im Ostlager kamen auf Stufe 7 statt auf seiner Stufe 4.",
+        "Beim Wechsel von einem Fenster ins nächste (etwa vom Gebäude ins Dorf-Fenster) liegt kurz nicht mehr beides übereinander.",
+        "Im Fenster «Über» steht kein Slogan mehr, nur noch «Ein Spiel von yaaid».",
+        "Das Schwert holt jetzt sichtbar aus und schlägt im Takt deiner Angriffe. Der Schaden kommt genau dann, wenn die Klinge trifft.",
+        "Neu: ein grüner Lebensbalken über deinem Helden. Er erscheint im Kampf oder wenn dein Leben nicht voll ist."
+      ],
+      "en": [
+        "Fixed: during a short stutter your hero could jump through the thorn hedge of a shut gate (or a thin tree wall). Walking is now worked out in short steps, so the hedge always holds.",
+        "Fixed: the smelter's «i» button seemed to do nothing. It now shows what the smelter is for.",
+        "A goal farther away now sits on the edge of the minimap, in its direction.",
+        "The skull thorn boar from the lesson no longer roams forever: once you fall or escape it for 30 seconds, it retreats and never comes back.",
+        "Grey enemies (below your level) are much weaker now: they hit you for only a third and take double damage. With a small lead you can clear the camps in the Gloomwood.",
+        "A boss's helpers have no colour any more and fight as strong as their boss.",
+        "Fixed: the summoner's helpers in the east camp came at level 7 instead of its level 4.",
+        "Switching from one window to the next (say from a building to the village window) no longer stacks both for a moment.",
+        "The About window no longer shows a slogan, only «A game by yaaid».",
+        "The sword now visibly winds up and strikes in the rhythm of your attacks. The damage lands exactly when the blade hits.",
+        "New: a green life bar over your hero. It shows during a fight or while your life is not full."
+      ]
+    },
+    {
       "version": "0.2.50",
       "date": "2026-12-19",
       "de": [
@@ -790,5 +820,5 @@
       "Fill in rifts closed before the codex per place, too"
     ]
   },
-  "updated": "2026-12-19T18:21:22Z"
+  "updated": "2026-12-20T13:53:25Z"
 }

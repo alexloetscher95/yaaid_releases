@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T09:41:23Z",
+  "updated": "2026-12-20T09:56:19Z",
   "games": [
     {
       "id": "hub",
@@ -97,68 +97,55 @@
       },
       "android": {
         "package": "com.yaaidgames.paw_pop",
-        "version_name": "0.4.30",
-        "version_code": 30,
+        "version_name": "0.4.31",
+        "version_code": 31,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.30/paw_pop.apk",
-        "apk_sha256": "ca3cfff06772740d4fdc37419022f41c7f37b1009e23f57eaca6ee9ec2672507",
-        "apk_size": 66732226
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.31/paw_pop.apk",
+        "apk_sha256": "504066f49b5b952fd0d3f18aa5ac6227988a2ffd2ea9405988af7ebeacdfb403",
+        "apk_size": 67070436
       },
       "ios": {
         "bundle": "com.yaaidgames.pawpop",
         "url_scheme": "yaaid-pawpop"
       },
-      "released": "2026-12-19",
+      "released": "2026-12-20",
       "media": {
         "poster": "media/paw_pop/poster_14901276b8.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.30/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.30/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.30/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.30/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.30/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.30/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.30/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.30/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.30/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.30/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.31/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.31/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.31/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.31/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.31/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.31/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.31/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.31/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.31/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.31/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.30/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.31/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.30/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.30/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.30/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.30/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.31/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.31/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.31/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.31/shot_08.jpg"
         ]
       },
       "whats_new": {
         "de": [
-          "Besser lesbares Brett: Die Blumenwiese liegt jetzt unter den Tieren, Schmetterlinge und andere Spezialsteine bleiben darauf gut sichtbar.",
-          "Der Bomben-Ring hat einen dunklen Rand und ist auch auf Küken und Hase klar zu sehen.",
-          "Doppeltes Eis ist etwas durchsichtiger, die Tiere darunter sind besser zu erkennen.",
-          "Feedback: Auf Android schreibst du jetzt im normalen Textfenster des Handys (Cursor, Markieren, Autokorrektur und Diktieren wie in jeder App). Der Text kommt nicht mehr durcheinander an.",
-          "Feedback: Bis zu 5000 Zeichen, mit Zähler unter dem Feld.",
-          "Punktzahl und Sternbalken zählen jetzt sofort nach dem Zug hoch, nicht erst nach allen Animationen.",
-          "Ruhigeres Brett: Ranken und Blumenwiese sind jetzt dezent gezeichnet, die Tiere stechen wieder heraus.",
-          "Die Hinweisrahmen nach dem «i» eines Auftrags blinken nur gut zwei Sekunden und haben je Auftrag eine eigene Farbe.",
-          "Die Rahmen der letzten Wiesenfelder blinken nur kurz auf, wenn sich etwas ändert."
+          "Neuer yaaid-Look: klarere Farben, gut lesbare Knöpfe und neue Symbole für Zurück und Pause.",
+          "Musik und Töne haben jetzt je einen eigenen Knopf: auf dem Startbildschirm oben rechts, im Pausenmenü und im Level.",
+          "Pausenmenü aufgeräumt: Weiter, Nochmal, Einstellungen, Karte; Feedback als kleine Zeile unten.",
+          "Google Play Games ist eingeschaltet (Testphase): Anmelden, Cloud-Spielstand und Ranglisten für Sterne, Endlos und 30 Züge. Vorerst nur für eingetragene Tester."
         ],
         "en": [
-          "Easier-to-read board: the flower meadow now sits under the animals, so butterflies and other specials stay clearly visible on it.",
-          "The bomb ring has a dark edge and stands out on chicks and bunnies too.",
-          "Double ice is a little more see-through, so the animals beneath are easier to recognise.",
-          "Feedback: On Android you now write in the phone's own text window (cursor, selection, autocorrect and dictation as in any app). Text no longer arrives jumbled.",
-          "Feedback: Up to 5000 characters, with a counter under the field.",
-          "The score and the star bar now count up right after your move, not only after all animations.",
-          "Calmer board: vines and the flower meadow are drawn more subtly, so the animals stand out again.",
-          "The hint frames after a goal's «i» flash for only about two seconds and have their own colour for each goal.",
-          "The frames on the last meadow cells only flash briefly when something changes."
+          "New yaaid look: clearer colours, easier-to-read buttons and new icons for back and pause.",
+          "Music and sounds now each have their own button: top right on the start screen, in the pause menu and in the level.",
+          "Tidier pause menu: Continue, Retry, Settings, Map; feedback as a small line at the bottom.",
+          "Google Play Games is switched on (test phase): sign-in, cloud save and leaderboards for stars, endless and 30 moves. For registered testers only for now."
         ]
       },
-      "test_task": {
-        "de": "Spiel ein Level mit Wiese und Ranken (z. B. Level 279): Ist das Brett gut lesbar? Tippe nacheinander auf das «i» von zwei Aufträgen: die Rahmen haben verschiedene Farben und verschwinden nach rund zwei Sekunden.",
-        "en": "Play a level with meadow and vines (e.g. level 279): is the board easy to read? Tap the «i» of two goals one after the other: the frames have different colours and disappear after about two seconds."
-      },
+      "test_task": "Einstellungen › Google Play Games › Anmelden, ein Level spielen, App in den Hintergrund; danach Ranglisten öffnen. Zweites Handy: gleicher Stand kommt von selbst.",
       "known_issues": {
         "de": [],
         "en": []

@@ -3,6 +3,22 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.31",
+      "date": "2026-12-20",
+      "de": [
+        "Neuer yaaid-Look: klarere Farben, gut lesbare Knöpfe und neue Symbole für Zurück und Pause.",
+        "Musik und Töne haben jetzt je einen eigenen Knopf: auf dem Startbildschirm oben rechts, im Pausenmenü und im Level.",
+        "Pausenmenü aufgeräumt: Weiter, Nochmal, Einstellungen, Karte; Feedback als kleine Zeile unten.",
+        "Google Play Games ist eingeschaltet (Testphase): Anmelden, Cloud-Spielstand und Ranglisten für Sterne, Endlos und 30 Züge. Vorerst nur für eingetragene Tester."
+      ],
+      "en": [
+        "New yaaid look: clearer colours, easier-to-read buttons and new icons for back and pause.",
+        "Music and sounds now each have their own button: top right on the start screen, in the pause menu and in the level.",
+        "Tidier pause menu: Continue, Retry, Settings, Map; feedback as a small line at the bottom.",
+        "Google Play Games is switched on (test phase): sign-in, cloud save and leaderboards for stars, endless and 30 moves. For registered testers only for now."
+      ]
+    },
+    {
       "version": "0.4.30",
       "date": "2026-12-19",
       "de": [
@@ -247,5 +263,5 @@
       "Cloud save and leaderboards through Google Play Games (Game Center later)"
     ]
   },
-  "updated": "2026-12-19T09:24:14Z"
+  "updated": "2026-12-20T09:56:19Z"
 }

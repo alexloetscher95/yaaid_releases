@@ -3,6 +3,18 @@
   "id": "lighthouse_logic",
   "changelog": [
     {
+      "version": "0.1.11",
+      "date": "2026-12-20",
+      "de": [
+        "Neuer Look nach dem yaaid-Design-System: Knöpfe, Schalter mit Haken und ein kräftigeres Rot, das sich besser lesen lässt.",
+        "Auf der Karte gibt es je einen Knopf für Musik und für Töne."
+      ],
+      "en": [
+        "New look from the yaaid design system: buttons, switches with a tick and a stronger red that is easier to read.",
+        "The map has one button for music and one for sounds."
+      ]
+    },
+    {
       "version": "0.1.10",
       "date": "2026-12-19",
       "de": [
@@ -119,5 +131,5 @@
       "New elements in the weekend daily puzzle too"
     ]
   },
-  "updated": "2026-12-19T13:23:09Z"
+  "updated": "2026-12-20T14:22:54Z"
 }

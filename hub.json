@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T14:22:54Z",
+  "updated": "2026-12-20T17:40:06Z",
   "games": [
     {
       "id": "hub",
@@ -186,12 +186,12 @@
       },
       "android": {
         "package": "com.yaaidgames.paint_splash",
-        "version_name": "0.3.24",
-        "version_code": 24,
+        "version_name": "0.3.25",
+        "version_code": 25,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/paint_splash.apk",
-        "apk_sha256": "9960aaebc534102945c3ab2b08d5dfc9e311bedbecdbb022e568affc5014514a",
-        "apk_size": 34096678
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/paint_splash.apk",
+        "apk_sha256": "a1b381518bb3cbe4aa6394166b8dc7023df66a0c765f27f34f9b108125a02998",
+        "apk_size": 34951017
       },
       "ios": {
         "bundle": "com.yaaidgames.paintsplash",
@@ -201,37 +201,47 @@
       "media": {
         "poster": "media/paint_splash/poster_d0f45b742f.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.24/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_08.jpg"
         ]
       },
       "feedback_key": "ps-91a6f3d07b",
       "whats_new": {
         "de": [
-          "Boss-Bilder und grosse Level laufen flüssiger: die abgedeckten Felder werden nur noch rund um jeden Treffer neu berechnet."
+          "Neuer Look nach dem yaaid-Design-System: Knöpfe, Schalter mit Haken und ein kräftigeres Rot, das sich besser lesen lässt.",
+          "Auf der Karte gibt es je einen Knopf für Musik und für Töne.",
+          "Grosse Bilder: Das Band fährt schneller.",
+          "Endspurt: Sind nur noch so viele Kleckse übrig wie Bankplätze, wirft das Spiel sie selbst auf die Bahn, dreimal so schnell, bis das Bild fertig ist.",
+          "Pause-Knopf oben links im Level: Das Band hält an. Im Fenster gibt es Weiter, Einstellungen (Ton, Musik, Vibration, Farbpunkte) und Karte.",
+          "Neue ruhige Hintergrundmusik, mit eigenem Schalter «Musik» in den Einstellungen (Reiter Ton)."
         ],
         "en": [
-          "Boss pictures and big levels run smoother: covered fields are only recalculated around each hit."
+          "New look from the yaaid design system: buttons, switches with a tick and a stronger red that is easier to read.",
+          "The map has one button for music and one for sounds.",
+          "Big pictures: the belt runs faster.",
+          "Final sprint: once no more blobs are left than bench places, the game throws them on the belt itself, three times as fast, until the picture is done.",
+          "Pause button at the top left of a level: the belt stops. The window offers Go on, Settings (sound, music, vibration, colour dots) and Map.",
+          "New calm background music, with its own «Music» switch in the settings (Sound tab)."
         ]
       },
       "test_task": {
-        "de": "Spiel ein Boss-Level: Ruckelt es, wenn viele Treffer schnell hintereinander kommen?",
-        "en": "Play a boss level: does it stutter when many hits land quickly in a row?"
+        "de": "Tippe im Level auf Pause: Steht das Band still, und ist die Musik am Handy gut hörbar, aber nicht zu laut?",
+        "en": "Tap pause in a level: does the belt stop, and is the music clearly audible on your phone but not too loud?"
       }
     },
     {

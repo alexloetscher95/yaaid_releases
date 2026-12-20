@@ -3,6 +3,26 @@
   "id": "paint_splash",
   "changelog": [
     {
+      "version": "0.3.25",
+      "date": "2026-12-20",
+      "de": [
+        "Neuer Look nach dem yaaid-Design-System: Knöpfe, Schalter mit Haken und ein kräftigeres Rot, das sich besser lesen lässt.",
+        "Auf der Karte gibt es je einen Knopf für Musik und für Töne.",
+        "Grosse Bilder: Das Band fährt schneller.",
+        "Endspurt: Sind nur noch so viele Kleckse übrig wie Bankplätze, wirft das Spiel sie selbst auf die Bahn, dreimal so schnell, bis das Bild fertig ist.",
+        "Pause-Knopf oben links im Level: Das Band hält an. Im Fenster gibt es Weiter, Einstellungen (Ton, Musik, Vibration, Farbpunkte) und Karte.",
+        "Neue ruhige Hintergrundmusik, mit eigenem Schalter «Musik» in den Einstellungen (Reiter Ton)."
+      ],
+      "en": [
+        "New look from the yaaid design system: buttons, switches with a tick and a stronger red that is easier to read.",
+        "The map has one button for music and one for sounds.",
+        "Big pictures: the belt runs faster.",
+        "Final sprint: once no more blobs are left than bench places, the game throws them on the belt itself, three times as fast, until the picture is done.",
+        "Pause button at the top left of a level: the belt stops. The window offers Go on, Settings (sound, music, vibration, colour dots) and Map.",
+        "New calm background music, with its own «Music» switch in the settings (Sound tab)."
+      ]
+    },
+    {
       "version": "0.3.24",
       "date": "2026-12-20",
       "de": [
@@ -141,5 +161,5 @@
       "Music"
     ]
   },
-  "updated": "2026-12-20T09:41:23Z"
+  "updated": "2026-12-20T17:40:06Z"
 }

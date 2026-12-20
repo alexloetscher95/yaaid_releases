@@ -3,6 +3,26 @@
   "id": "skydrake",
   "changelog": [
     {
+      "version": "0.1.4",
+      "date": "2026-12-20",
+      "de": [
+        "Einstellungen gibt es jetzt auch im Pausenmenü, und die Feedback-Lasche am rechten Rand ist auch beim Fliegen da.",
+        "Der Drache fliegt ruhiger: ein Drittel langsamer, auf allen Stufen gleich schnell.",
+        "Das Küken ist jetzt ein kleiner Drache mit normalen Proportionen.",
+        "Der grüne Balken zeigt das Wachstum der aktuellen Stufe mit Prozentzahl.",
+        "Der Drache sieht auf allen Stufen wie ein richtiger Drache aus: Kopf, Hals, Flügel und Schwanz sind auch von oben gut zu erkennen. Mit jeder Stufe werden die Flügel grösser und die Farben kräftiger.",
+        "Lässt du los, gleitet der Drache aus und behält seine Richtung, statt sich umzudrehen."
+      ],
+      "en": [
+        "Settings are now also in the pause menu, and the feedback tab on the right edge stays while you fly.",
+        "The dragon flies calmer: a third slower, the same speed at every stage.",
+        "The hatchling is now a small dragon with normal proportions.",
+        "The green bar shows the growth of the current stage with a percentage.",
+        "The dragon looks like a real dragon at every stage: head, neck, wings and tail are easy to see from above. With each stage the wings grow and the colours get stronger.",
+        "When you let go, the dragon glides to a stop and keeps facing the same way instead of turning round."
+      ]
+    },
+    {
       "version": "0.1.3",
       "date": "2026-12-20",
       "de": [
@@ -49,5 +69,5 @@
       "More stages and elements (lightning, poison)"
     ]
   },
-  "updated": "2026-12-20T18:15:43Z"
+  "updated": "2026-12-20T22:22:02Z"
 }

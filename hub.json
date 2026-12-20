@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T19:46:39Z",
+  "updated": "2026-12-20T22:22:02Z",
   "games": [
     {
       "id": "hub",
@@ -959,12 +959,12 @@
       "feedback_key": "sd-4b9e17c2f8",
       "android": {
         "package": "com.yaaidgames.skydrake",
-        "version_name": "0.1.3",
-        "version_code": 3,
+        "version_name": "0.1.4",
+        "version_code": 4,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.3/skydrake.apk",
-        "apk_sha256": "208391f673886510825a9264aa9c6ffd414ff3873defe2e41f5352c8760e2d2a",
-        "apk_size": 33142403
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.4/skydrake.apk",
+        "apk_sha256": "7e90c6b1e45d4914003db981f5ac3874dcd3de8000380b62bcdad76e040e0569",
+        "apk_size": 33085145
       },
       "released": "2026-12-20",
       "ios": {
@@ -973,49 +973,47 @@
       },
       "whats_new": {
         "de": [
-          "Schwebst du neben einem Monster mit orangem oder rotem Ring, dreht sich der Drache von selbst zu ihm und speit Feuer.",
-          "Neue Steuerung: Daumen irgendwo aufsetzen und schieben, der Drache fliegt in diese Richtung. Du musst den Finger nicht mehr neu ansetzen.",
-          "Feuer kommt von selbst, sobald ein Monster mit orangem oder rotem Ring vor deiner Nase ist.",
-          "Mehr Übersicht: Die Kamera ist rund 30 % weiter weg.",
-          "Lebensbalken: Ein Biss kostet Leben, keine Masse mehr. Ist der Balken leer, wirst du kurz ohnmächtig und wachst beim Nest ohne Verlust wieder auf.",
-          "Der Hort erklärt sich jetzt zum Mitmachen: Glut einsammeln und die ersten Flügel selbst kaufen.",
-          "Der Drache sieht feiner aus: Das Küken hat einen kleineren Kopf, der Jungdrache legt im Flug die Arme an, und das App-Icon zeigt jetzt den 3D-Drachen."
+          "Einstellungen gibt es jetzt auch im Pausenmenü, und die Feedback-Lasche am rechten Rand ist auch beim Fliegen da.",
+          "Der Drache fliegt ruhiger: ein Drittel langsamer, auf allen Stufen gleich schnell.",
+          "Das Küken ist jetzt ein kleiner Drache mit normalen Proportionen.",
+          "Der grüne Balken zeigt das Wachstum der aktuellen Stufe mit Prozentzahl.",
+          "Der Drache sieht auf allen Stufen wie ein richtiger Drache aus: Kopf, Hals, Flügel und Schwanz sind auch von oben gut zu erkennen. Mit jeder Stufe werden die Flügel grösser und die Farben kräftiger.",
+          "Lässt du los, gleitet der Drache aus und behält seine Richtung, statt sich umzudrehen."
         ],
         "en": [
-          "When you hover next to a monster with an orange or red ring, the dragon turns to it by itself and breathes fire.",
-          "New controls: put your thumb down anywhere and push, the dragon flies that way. No more lifting and placing the finger again.",
-          "Fire comes by itself as soon as a monster with an orange or red ring is in front of your nose.",
-          "Better overview: the camera is about 30 % further out.",
-          "Life bar: a bite takes life, no longer mass. When the bar is empty you faint briefly and wake at the nest without losing anything.",
-          "The hoard now teaches by doing: collect embers and buy your first wings yourself.",
-          "The dragon looks nicer: the hatchling has a smaller head, the young dragon tucks its arms in while flying, and the app icon now shows the 3D dragon."
+          "Settings are now also in the pause menu, and the feedback tab on the right edge stays while you fly.",
+          "The dragon flies calmer: a third slower, the same speed at every stage.",
+          "The hatchling is now a small dragon with normal proportions.",
+          "The green bar shows the growth of the current stage with a percentage.",
+          "The dragon looks like a real dragon at every stage: head, neck, wings and tail are easy to see from above. With each stage the wings grow and the colours get stronger.",
+          "When you let go, the dragon glides to a stop and keeps facing the same way instead of turning round."
         ]
       },
       "test_task": {
-        "de": "Fühlt sich die Steuerung jetzt flüssig an? Wann hat dich ein starker Gegner ohnmächtig gemacht?",
-        "en": "Do the controls feel smooth now? When did a strong monster knock you out?"
+        "de": "Fliege schnell geradeaus und lass los: Der Drache sollte geradeaus schauen bleiben.",
+        "en": "Fly fast in a straight line and let go: the dragon should keep facing forward."
       },
       "media": {
         "poster": "media/skydrake/poster_3da6663609.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.3/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.3/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.3/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.3/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.3/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.3/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.3/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.3/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.3/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.3/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.4/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.4/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.4/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.4/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.4/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.4/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.4/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.4/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.4/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.4/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.3/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.3/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.3/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.3/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.4/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.4/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.4/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.4/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.3/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.4/trailer.ogv"
       }
     }
   ]

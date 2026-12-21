@@ -3,6 +3,16 @@
   "id": "skydrake",
   "changelog": [
     {
+      "version": "0.1.5",
+      "date": "2026-12-21",
+      "de": [
+        "Unter der Haube: Das Spiel misst jetzt, wo es beim Fliegen ruckelt, damit wir die Hänger gezielt beheben können. Sonst ändert sich nichts."
+      ],
+      "en": [
+        "Under the hood: the game now measures where flying stutters, so we can fix the hitches one by one. Nothing else changes."
+      ]
+    },
+    {
       "version": "0.1.4",
       "date": "2026-12-20",
       "de": [
@@ -69,5 +79,5 @@
       "More stages and elements (lightning, poison)"
     ]
   },
-  "updated": "2026-12-20T22:22:02Z"
+  "updated": "2026-12-21T10:12:35Z"
 }

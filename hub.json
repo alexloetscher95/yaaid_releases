@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T11:05:14Z",
+  "updated": "2026-12-21T13:26:06Z",
   "games": [
     {
       "id": "hub",
@@ -85,12 +85,12 @@
       },
       "android": {
         "package": "com.yaaidgames.paw_pop",
-        "version_name": "0.4.34",
-        "version_code": 34,
+        "version_name": "0.4.35",
+        "version_code": 35,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/paw_pop.apk",
-        "apk_sha256": "41b73d8f87037c92358b1cb3238b7ce5c267b37f8d940396fa62a7bd3398ba13",
-        "apk_size": 68870927,
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.35/paw_pop.apk",
+        "apk_sha256": "a53f16fe250c996a08234834f9694c634ff09309fd42c4e06e0d5841649cd7bb",
+        "apk_size": 68870581,
         "play_url": "https://play.google.com/apps/internaltest/4701069558395036077"
       },
       "ios": {
@@ -101,38 +101,39 @@
       "media": {
         "poster": "media/paw_pop/poster_14901276b8.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.35/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.35/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.35/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.35/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.35/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.35/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.35/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.35/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.35/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.35/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.35/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.35/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.35/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.35/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.35/shot_08.jpg"
         ]
       },
       "whats_new": {
         "de": [
-          "Alle Spezialsteine tragen jetzt ein Abzeichen wie die Bombe: weisser Rand, bei den Streifen dazu ein Doppelpfeil oben rechts.",
-          "Cloud-Spielstand: Nach «Fortschritt löschen» kommt das alte Spiel nicht mehr von selbst aus der Cloud zurück. Ist der Spielstand auf dem Handy beschädigt, holt das Spiel stattdessen den Stand aus der Cloud.",
-          "Pfoten-Party in fester Reihenfolge: Zuerst zünden alle Spezialsteine, die noch auf dem Brett liegen, bis nichts mehr nachrutscht. Erst danach zählen die übrigen Züge sichtbar herunter und werden zu Linien-Freunden."
+          "Die Frage «Welcher Spielstand bleibt?» passt jetzt ganz auf den Bildschirm.",
+          "Die Zahl an der Sterne-Truhe auf der Karte wird am rechten Rand nicht mehr abgeschnitten."
         ],
         "en": [
-          "Every special now carries a badge like the bomb: a white rim, and the stripes also show a double arrow in the top-right corner.",
-          "Cloud save: after «Delete progress» the old game no longer comes back from the cloud by itself. If the save on the phone is damaged, the game fetches the cloud's copy instead.",
-          "Paw party in a fixed order: first every special still on the board fires until nothing falls anymore. Only then do your leftover moves count down and turn into line friends."
+          "The «Which game stays?» question now fits the screen.",
+          "The number on the map's star chest is no longer cut off at the right edge."
         ]
       },
-      "test_task": "Gewinne ein Level mit übrigen Zügen und einem Spezialstein auf dem Brett: Zündet zuerst der Spezialstein, und zählt der Zug-Zähler erst danach herunter?",
+      "test_task": {
+        "de": "Schau auf der Karte die Sterne-Truhe an: Ist ihre Zahl ganz zu sehen?",
+        "en": "Look at the star chest on the map: is its number fully visible?"
+      },
       "known_issues": {
         "de": [],
         "en": []

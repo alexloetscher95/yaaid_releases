@@ -3,6 +3,18 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.35",
+      "date": "2026-12-21",
+      "de": [
+        "Die Frage «Welcher Spielstand bleibt?» passt jetzt ganz auf den Bildschirm.",
+        "Die Zahl an der Sterne-Truhe auf der Karte wird am rechten Rand nicht mehr abgeschnitten."
+      ],
+      "en": [
+        "The «Which game stays?» question now fits the screen.",
+        "The number on the map's star chest is no longer cut off at the right edge."
+      ]
+    },
+    {
       "version": "0.4.34",
       "date": "2026-12-21",
       "de": [
@@ -327,5 +339,5 @@
       "Cloud save and leaderboards through Google Play Games (Game Center later)"
     ]
   },
-  "updated": "2026-12-21T09:27:38Z"
+  "updated": "2026-12-21T13:26:06Z"
 }

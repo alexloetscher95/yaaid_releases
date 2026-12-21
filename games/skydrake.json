@@ -3,6 +3,22 @@
   "id": "skydrake",
   "changelog": [
     {
+      "version": "0.1.6",
+      "date": "2026-12-21",
+      "de": [
+        "Die Insel ist jetzt rund: Nestwiese, Fuchswald, Felsenkamm und Sturmgipfel liegen in Ringen um das Nest. Dornenhecke, Felswall und Sturmwand lassen dich nur durch Lücken, bis du gross genug bist.",
+        "Jedes Leben bringt drei Aufträge. Jeder erledigte Auftrag gibt sofort Schuppen, auch wenn du früher heimfliegst.",
+        "Am Sturmgipfel wartet der Sturmkönig als Boss: Röste ihn für 3 Schuppen.",
+        "Fehler behoben: Ein ohnmächtiger Drache konnte von Geschossen weiter getroffen werden und wachte dann nie mehr auf."
+      ],
+      "en": [
+        "The island is round now: Nest Meadow, Fox Wood, Rock Ridge and Storm Peak lie in rings around the nest. Thorn hedge, rock wall and storm wall only let you through gaps until you are big enough.",
+        "Every life brings three quests. Each finished quest gives scales at once, even if you fly home early.",
+        "The Storm King waits on the Storm Peak as a boss: roast him for 3 scales.",
+        "Fixed: a fainted dragon could keep being hit by bolts and then never woke up."
+      ]
+    },
+    {
       "version": "0.1.5",
       "date": "2026-12-21",
       "de": [
@@ -67,17 +83,19 @@
   ],
   "roadmap": {
     "de": [
+      "Ein Reich aus Inseln: gehäutete Inseln bleiben, angeworbene Monster arbeiten für dich",
       "Tempo und Preise nach den ersten Rückmeldungen abstimmen",
       "Eigene Töne und Musik für Drache und Hort",
       "Neue Inseln mit eigenen Monstern",
       "Weitere Stufen und Elemente (Blitz, Gift)"
     ],
     "en": [
+      "A realm of islands: molted islands stay, recruited monsters work for you",
       "Tune pace and prices after the first feedback",
       "Own sounds and music for the dragon and the hoard",
       "New islands with their own monsters",
       "More stages and elements (lightning, poison)"
     ]
   },
-  "updated": "2026-12-21T10:12:35Z"
+  "updated": "2026-12-21T11:05:14Z"
 }

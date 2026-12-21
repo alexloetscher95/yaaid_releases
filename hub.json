@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T10:56:10Z",
+  "updated": "2026-12-21T11:05:14Z",
   "games": [
     {
       "id": "hub",
@@ -947,12 +947,12 @@
       "feedback_key": "sd-4b9e17c2f8",
       "android": {
         "package": "com.yaaidgames.skydrake",
-        "version_name": "0.1.5",
-        "version_code": 5,
+        "version_name": "0.1.6",
+        "version_code": 6,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.5/skydrake.apk",
-        "apk_sha256": "9b79032f5f99a387a54b084edbf9268c92280a11df86f8c505a4382799641916",
-        "apk_size": 33084964
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.6/skydrake.apk",
+        "apk_sha256": "062d3e1a12d0c9c91436994195274f5d91abce3187e39d0660e4e0d20438fa68",
+        "apk_size": 33160420
       },
       "released": "2026-12-21",
       "ios": {
@@ -961,37 +961,43 @@
       },
       "whats_new": {
         "de": [
-          "Unter der Haube: Das Spiel misst jetzt, wo es beim Fliegen ruckelt, damit wir die Hänger gezielt beheben können. Sonst ändert sich nichts."
+          "Die Insel ist jetzt rund: Nestwiese, Fuchswald, Felsenkamm und Sturmgipfel liegen in Ringen um das Nest. Dornenhecke, Felswall und Sturmwand lassen dich nur durch Lücken, bis du gross genug bist.",
+          "Jedes Leben bringt drei Aufträge. Jeder erledigte Auftrag gibt sofort Schuppen, auch wenn du früher heimfliegst.",
+          "Am Sturmgipfel wartet der Sturmkönig als Boss: Röste ihn für 3 Schuppen.",
+          "Fehler behoben: Ein ohnmächtiger Drache konnte von Geschossen weiter getroffen werden und wachte dann nie mehr auf."
         ],
         "en": [
-          "Under the hood: the game now measures where flying stutters, so we can fix the hitches one by one. Nothing else changes."
+          "The island is round now: Nest Meadow, Fox Wood, Rock Ridge and Storm Peak lie in rings around the nest. Thorn hedge, rock wall and storm wall only let you through gaps until you are big enough.",
+          "Every life brings three quests. Each finished quest gives scales at once, even if you fly home early.",
+          "The Storm King waits on the Storm Peak as a boss: roast him for 3 scales.",
+          "Fixed: a fainted dragon could keep being hit by bolts and then never woke up."
         ]
       },
       "test_task": {
-        "de": "Fliege eine Minute lang herum: Wo ruckelt es? Schreib uns Ort und Stufe ins Feedback.",
-        "en": "Fly around for a minute: where does it stutter? Tell us the place and stage in the feedback."
+        "de": "Erledige alle drei Aufträge eines Lebens und besiege den Sturmkönig.",
+        "en": "Finish all three quests of one life and beat the Storm King."
       },
       "media": {
         "poster": "media/skydrake/poster_3da6663609.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.5/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.5/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.5/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.5/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.5/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.5/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.5/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.5/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.5/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.5/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.6/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.6/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.6/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.6/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.6/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.6/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.6/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.6/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.6/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.6/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.5/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.5/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.5/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.5/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.6/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.6/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.6/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.6/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.5/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.6/trailer.ogv"
       }
     }
   ]

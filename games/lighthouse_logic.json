@@ -3,6 +3,16 @@
   "id": "lighthouse_logic",
   "changelog": [
     {
+      "version": "0.1.12",
+      "date": "2026-12-21",
+      "de": [
+        "Vorbereitet für Google Play Games: Cloud-Spielstand für alle Speicherplätze und eine Play-Games-Rangliste für die Tagesrätsel-Zeit. Aktiv erst, wenn Play Games in der Play Console eingerichtet ist; bis dahin ändert sich nichts."
+      ],
+      "en": [
+        "Prepared for Google Play Games: cloud save for every save slot and a Play Games leaderboard for the daily puzzle time. Active only once Play Games is set up in the Play Console; until then nothing changes."
+      ]
+    },
+    {
       "version": "0.1.11",
       "date": "2026-12-20",
       "de": [
@@ -131,5 +141,5 @@
       "New elements in the weekend daily puzzle too"
     ]
   },
-  "updated": "2026-12-20T14:22:54Z"
+  "updated": "2026-12-21T14:30:35Z"
 }

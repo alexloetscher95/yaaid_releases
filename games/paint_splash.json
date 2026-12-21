@@ -3,6 +3,16 @@
   "id": "paint_splash",
   "changelog": [
     {
+      "version": "0.3.28",
+      "date": "2026-12-21",
+      "de": [
+        "Levelstart ohne Hänger: Das nächste Level wird schon im Hintergrund vorbereitet (auf der Karte für «Spielen», im Level für «Weiter», im Tutorial für Level 1). Ein Level, das noch nicht bereit ist, zeigt kurz «Das Level wird vorbereitet ...», statt das Spiel bis zu einer halben Sekunde einzufrieren."
+      ],
+      "en": [
+        "Levels start without a stutter: the next level is now prepared in the background (on the map for «Play», in a level for «Next», in the tutorial for level 1). A level that is not ready yet briefly says «Preparing the level ...» instead of freezing the game for up to half a second."
+      ]
+    },
+    {
       "version": "0.3.27",
       "date": "2026-12-21",
       "de": [
@@ -193,5 +203,5 @@
       "Music"
     ]
   },
-  "updated": "2026-12-21T13:46:32Z"
+  "updated": "2026-12-21T17:46:20Z"
 }

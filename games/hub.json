@@ -3,6 +3,18 @@
   "id": "hub",
   "changelog": [
     {
+      "version": "0.2.17",
+      "date": "2026-12-21",
+      "de": [
+        "Die tanzende Katze verschwindet nicht mehr sofort, wenn man weiter aufs Foto tippt: Tipps zählen erst nach einem kurzen Moment.",
+        "Liste und Detailseite scrollen flüssiger: Die Schrift liegt jetzt auf einer einzigen Bildseite, und die Bilder runden ihre Ecken selbst, statt jede Kachel extra zu zeichnen. Aussehen unverändert."
+      ],
+      "en": [
+        "The dancing cat no longer vanishes right away if you keep tapping the photo: taps only count after a short moment.",
+        "The list and the detail page scroll more smoothly: the font now sits on a single texture page, and pictures round their own corners instead of drawing every tile twice. Same look as before."
+      ]
+    },
+    {
       "version": "0.2.16",
       "date": "2026-12-21",
       "de": [
@@ -151,5 +163,5 @@
       "Longer trailers for Igloo Glide and Lighthouse Logic"
     ]
   },
-  "updated": "2026-12-21T10:04:53Z"
+  "updated": "2026-12-21T18:16:48Z"
 }

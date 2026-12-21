@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T14:30:35Z",
+  "updated": "2026-12-21T15:10:28Z",
   "games": [
     {
       "id": "hub",
@@ -289,12 +289,12 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.53",
-        "version_code": 53,
+        "version_name": "0.2.54",
+        "version_code": 54,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/reclaim_the_realm.apk",
-        "apk_sha256": "acc0f6f63720604757248884e5e21c81bac569c3eaef05ca763d76c962d2441f",
-        "apk_size": 96868785
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/reclaim_the_realm.apk",
+        "apk_sha256": "d352d4f3b119c0cb7d4f3d943716aef2d25052279fb0812242fc2a609398d21e",
+        "apk_size": 148258109
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
@@ -304,56 +304,37 @@
       "media": {
         "poster": "media/reclaim_the_realm/poster_9934f2a5c9.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_08.jpg"
         ]
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Am Markt bringen Holz und Stein jetzt 1 Münze je 10 Stück statt je Stück. Holzfäller und Steinbruch lieferten über Nacht so viel, dass Münzen nichts mehr wert waren. Münzen verdienst du vor allem im Kampf.",
-          "Aufwerten beim Schmied kostet jetzt Metall: immer 10 Eisen, ab Ungewöhnlich auch 10 Silber, und jede höhere Seltenheit verlangt 10 vom nächsten Metall (Gold, Sternenstahl, Lichtkristall).",
-          "Kodex: Risse, die du vor dem Kodex geschlossen hast, stehen jetzt auch bei ihrem Ort. Das Spiel rechnet einmal nach, wo sie waren.",
-          "iPhone: Springt die Musik nach einem Geräusch oder Vibrieren an den Anfang zurück, setzt das Spiel sie jetzt an die richtige Stelle.",
-          "Weniger Ruckler beim Laufen und Kämpfen: Neue Gegner in der Umgebung entstehen jetzt verteilt über mehrere Bilder statt alle in einem. Am Moor-Tor und im Moor waren das Hänger von bis zu einer halben Sekunde.",
-          "Die Welt um dich herum baut sich gut dreimal so schnell auf.",
-          "Bäume, Felsen, Berge und Hecken werden gebündelt gezeichnet: an Stellen mit viel Wald etwa halb so viel Arbeit für die Grafik.",
-          "Das Vibrieren hält das Spiel nicht mehr an.",
-          "Behoben: Bei den Bossen ab Velka hing die Zeile «Schild: x von y gebrochen» unten aus der Boss-Leiste.",
-          "Einstellungen › Musik: Der Titel des laufenden Stücks steht in «Anführungszeichen», weil er ein Eigenname ist."
+          "Vorbereitet für Google Play Games: Cloud-Spielstand für alle drei Speicherplätze. Aktiv erst, wenn Play Games in der Play Console eingerichtet ist; bis dahin ändert sich nichts.",
+          "Schmied: Das Fenster ist wieder so breit wie der Bildschirm. Die Metall-Zeile oben bricht jetzt um, statt Reiter, Werte und Knöpfe rechts abzuschneiden."
         ],
         "en": [
-          "At the market, wood and stone now sell for 1 coin per 10 pieces instead of per piece. The woodcutter and quarry delivered so much overnight that coins were worth nothing. You earn coins mainly by fighting.",
-          "Upgrading at the smith now costs metal: always 10 iron, from uncommon on also 10 silver, and every higher rarity asks for 10 of the next metal (gold, star steel, light crystal).",
-          "Codex: rifts you closed before the codex now also show at their place. The game works out once where they were.",
-          "iPhone: if the music jumps back to the start after a sound or a vibration, the game now puts it back in its place.",
-          "Less stutter while walking and fighting: new enemies nearby now appear spread over several frames instead of all at once. At the moor gate and in the moor this caused hitches of up to half a second.",
-          "The world around you builds about three times faster.",
-          "Trees, rocks, mountains and hedges are drawn in batches: about half the graphics work in dense forest.",
-          "Vibration no longer pauses the game.",
-          "Fixed: from Velka on, the boss bar's line «Shield: x of y broken» hung out below the bar.",
-          "Settings › Music: the title of the playing track is now in «quotation marks», because it is a name."
+          "Prepared for Google Play Games: cloud save for all three save slots. Active only once Play Games is set up in the Play Console; until then nothing changes.",
+          "Smith: the window fits the screen again. The metal line at the top now wraps instead of cutting off tabs, stats and buttons on the right."
         ]
       },
-      "test_task": {
-        "de": "Lauf durchs Moor und zum Moor-Tor: Ruckelt es noch?",
-        "en": "Walk through the moor and to the moor gate: does it still stutter?"
-      }
+      "test_task": "Öffne den Schmied im Heimatdorf und tippe einen Gegenstand an. Passt alles ins Fenster, auch die Knöpfe unten?"
     },
     {
       "id": "hearthwood",

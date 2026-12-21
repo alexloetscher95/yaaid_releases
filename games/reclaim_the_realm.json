@@ -3,6 +3,18 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.54",
+      "date": "2026-12-21",
+      "de": [
+        "Vorbereitet für Google Play Games: Cloud-Spielstand für alle drei Speicherplätze. Aktiv erst, wenn Play Games in der Play Console eingerichtet ist; bis dahin ändert sich nichts.",
+        "Schmied: Das Fenster ist wieder so breit wie der Bildschirm. Die Metall-Zeile oben bricht jetzt um, statt Reiter, Werte und Knöpfe rechts abzuschneiden."
+      ],
+      "en": [
+        "Prepared for Google Play Games: cloud save for all three save slots. Active only once Play Games is set up in the Play Console; until then nothing changes.",
+        "Smith: the window fits the screen again. The metal line at the top now wraps instead of cutting off tabs, stats and buttons on the right."
+      ]
+    },
+    {
       "version": "0.2.53",
       "date": "2026-12-21",
       "de": [
@@ -874,5 +886,5 @@
       "Map 2: a new border village with walls and sieges, levels 51 to 100"
     ]
   },
-  "updated": "2026-12-21T10:56:10Z"
+  "updated": "2026-12-21T15:10:28Z"
 }

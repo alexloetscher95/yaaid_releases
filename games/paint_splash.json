@@ -3,6 +3,26 @@
   "id": "paint_splash",
   "changelog": [
     {
+      "version": "0.3.26",
+      "date": "2026-12-21",
+      "de": [
+        "Endspurt: Das Spiel wirft die letzten Kleckse jetzt in einer Reihenfolge, die gewinnt, statt ein lösbares Bild zu verlieren.",
+        "Nach einer Niederlage leuchten die Felder, die noch fehlen.",
+        "Verbundene Kleckse bleiben verbunden, bis alle leer sind: Mit Rest setzt sich die Kette zusammen auf die Bank und braucht einen Platz je Klecks, auch für leere.",
+        "Ein Tipp auf ein Kettenmitglied auf der Bank schickt die ganze Kette los. Beim ersten Mal erklärt eine kurze Lektion die Regel.",
+        "Alle Level mit Ketten wurden dafür neu geprüft und geeicht.",
+        "Verbundene Kleckse: Ein kleiner Pfeil am Ring zeigt jetzt, auf welcher Seite der Partner steht, auch weiter hinten in der Schlange."
+      ],
+      "en": [
+        "Final sprint: the game now throws the last blobs in an order that wins instead of losing a solvable picture.",
+        "After a loss, the cells still missing light up.",
+        "Linked blobs stay linked until all are empty: with paint left the chain sits on the bench together and needs one place per blob, the empty ones too.",
+        "One tap on a chain member on the bench sends the whole chain. A short lesson explains it the first time.",
+        "All levels with chains were checked and tuned again for this.",
+        "Linked blobs: a small arrow on the ring now shows which side the partner is on, even further back in the queue."
+      ]
+    },
+    {
       "version": "0.3.25",
       "date": "2026-12-20",
       "de": [
@@ -161,5 +181,5 @@
       "Music"
     ]
   },
-  "updated": "2026-12-20T17:40:06Z"
+  "updated": "2026-12-21T09:50:31Z"
 }

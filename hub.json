@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T09:27:38Z",
+  "updated": "2026-12-21T09:50:31Z",
   "games": [
     {
       "id": "hub",
@@ -154,63 +154,60 @@
       },
       "android": {
         "package": "com.yaaidgames.paint_splash",
-        "version_name": "0.3.25",
-        "version_code": 25,
+        "version_name": "0.3.26",
+        "version_code": 26,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/paint_splash.apk",
-        "apk_sha256": "a1b381518bb3cbe4aa6394166b8dc7023df66a0c765f27f34f9b108125a02998",
-        "apk_size": 34951017
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.26/paint_splash.apk",
+        "apk_sha256": "0c950433cc31d6c872fda923ddd89f80b252b85aef0b9250f4bb6bab1bada148",
+        "apk_size": 34967167
       },
       "ios": {
         "bundle": "com.yaaidgames.paintsplash",
         "url_scheme": "yaaid-paintsplash"
       },
-      "released": "2026-12-20",
+      "released": "2026-12-21",
       "media": {
         "poster": "media/paint_splash/poster_d0f45b742f.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.26/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.26/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.26/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.26/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.26/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.26/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.26/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.26/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.26/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.26/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.26/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.25/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.26/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.26/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.26/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.26/shot_08.jpg"
         ]
       },
       "feedback_key": "ps-91a6f3d07b",
       "whats_new": {
         "de": [
-          "Neuer Look nach dem yaaid-Design-System: Knöpfe, Schalter mit Haken und ein kräftigeres Rot, das sich besser lesen lässt.",
-          "Auf der Karte gibt es je einen Knopf für Musik und für Töne.",
-          "Grosse Bilder: Das Band fährt schneller.",
-          "Endspurt: Sind nur noch so viele Kleckse übrig wie Bankplätze, wirft das Spiel sie selbst auf die Bahn, dreimal so schnell, bis das Bild fertig ist.",
-          "Pause-Knopf oben links im Level: Das Band hält an. Im Fenster gibt es Weiter, Einstellungen (Ton, Musik, Vibration, Farbpunkte) und Karte.",
-          "Neue ruhige Hintergrundmusik, mit eigenem Schalter «Musik» in den Einstellungen (Reiter Ton)."
+          "Endspurt: Das Spiel wirft die letzten Kleckse jetzt in einer Reihenfolge, die gewinnt, statt ein lösbares Bild zu verlieren.",
+          "Nach einer Niederlage leuchten die Felder, die noch fehlen.",
+          "Verbundene Kleckse bleiben verbunden, bis alle leer sind: Mit Rest setzt sich die Kette zusammen auf die Bank und braucht einen Platz je Klecks, auch für leere.",
+          "Ein Tipp auf ein Kettenmitglied auf der Bank schickt die ganze Kette los. Beim ersten Mal erklärt eine kurze Lektion die Regel.",
+          "Alle Level mit Ketten wurden dafür neu geprüft und geeicht.",
+          "Verbundene Kleckse: Ein kleiner Pfeil am Ring zeigt jetzt, auf welcher Seite der Partner steht, auch weiter hinten in der Schlange."
         ],
         "en": [
-          "New look from the yaaid design system: buttons, switches with a tick and a stronger red that is easier to read.",
-          "The map has one button for music and one for sounds.",
-          "Big pictures: the belt runs faster.",
-          "Final sprint: once no more blobs are left than bench places, the game throws them on the belt itself, three times as fast, until the picture is done.",
-          "Pause button at the top left of a level: the belt stops. The window offers Go on, Settings (sound, music, vibration, colour dots) and Map.",
-          "New calm background music, with its own «Music» switch in the settings (Sound tab)."
+          "Final sprint: the game now throws the last blobs in an order that wins instead of losing a solvable picture.",
+          "After a loss, the cells still missing light up.",
+          "Linked blobs stay linked until all are empty: with paint left the chain sits on the bench together and needs one place per blob, the empty ones too.",
+          "One tap on a chain member on the bench sends the whole chain. A short lesson explains it the first time.",
+          "All levels with chains were checked and tuned again for this.",
+          "Linked blobs: a small arrow on the ring now shows which side the partner is on, even further back in the queue."
         ]
       },
-      "test_task": {
-        "de": "Tippe im Level auf Pause: Steht das Band still, und ist die Musik am Handy gut hörbar, aber nicht zu laut?",
-        "en": "Tap pause in a level: does the belt stop, and is the music clearly audible on your phone but not too loud?"
-      }
+      "test_task": "Spiele Level 31 und schau, ob die Pfeile an den Ringen zum Partner zeigen."
     },
     {
       "id": "hilltop_hamlet",

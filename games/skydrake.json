@@ -3,6 +3,34 @@
   "id": "skydrake",
   "changelog": [
     {
+      "version": "0.1.7",
+      "date": "2026-12-21",
+      "de": [
+        "Geschlossene Barrieren schützen jetzt in beide Richtungen: Drachenjäger schiessen nicht mehr über die Hecke, und dein Feuer brennt nicht mehr durch eine Barriere hindurch.",
+        "Die Insel ist jetzt eine grosse Karte wie in Reclaim the Realm: sieben Gebiete nebeneinander, getrennt durch Felswände. Durch die Tore kommst du erst ab der richtigen Stufe, dahinter warten stärkere Gegner.",
+        "Besiegte Monster lassen das Material ihres Gebiets fallen: Wachs, Fell, Reisszähne und Federn. Damit baust du im Hort vier neue Ausbauten: schnellere Heilung, Fellpanzer, mehr Münzen und mehr Tempo.",
+        "Das Nest in der Kartenmitte ist dein Hort: Lande darin, dann kommen Münzen und Material heim, du heilst schnell, und der Hort öffnet sich. Mit jeder Häutung wird das Nest grösser.",
+        "Die App startet direkt im Flug. Die Einstellungen öffnest du mit dem Zahnrad oben links.",
+        "Der Hort ist in Reiter aufgeteilt: Glut, Material und Relikte.",
+        "Die runde Insel läuft wieder flüssiger: Boden, Pflanzen und Barrieren werden mit viel weniger Aufwand gezeichnet. Am Spiel selbst ändert sich nichts.",
+        "Neue Steuerung wie in Reclaim the Realm: Der Drache fährt sofort los, hält sofort an und schaut gleich in die neue Richtung.",
+        "Feuer zielt von selbst: Der Kopf dreht sich zum nächsten Monster mit orangem oder rotem Ring, auch wenn du weiterfliegst.",
+        "Der Schatten liegt jetzt direkt unter dem Drachen und zeigt, wo er wirklich ist."
+      ],
+      "en": [
+        "Closed barriers now protect both ways: dragon hunters no longer shoot across the hedge, and your fire no longer burns through a barrier.",
+        "The island is now a big map like in Reclaim the Realm: seven areas side by side, divided by cliffs. Their gates open at the right stage, stronger monsters wait behind them.",
+        "Beaten monsters drop their area's material: wax, fur, fangs and feathers. In the hoard it builds four new upgrades: faster healing, fur armour, more coins and more speed.",
+        "The nest in the middle of the map is your hoard: land in it to bring coins and material home, heal fast and open the hoard. It grows with every molt.",
+        "The app starts right in flight. The gear at the top left opens the settings.",
+        "The hoard is split into tabs: embers, material and relics.",
+        "The round island runs smoother again: ground, plants and barriers are drawn with far less work. Nothing changes in the game itself.",
+        "New controls like in Reclaim the Realm: the dragon starts, stops and turns at once.",
+        "Fire aims by itself: the head turns to the nearest monster with an orange or red ring, even while you fly on.",
+        "The shadow now lies right under the dragon and shows where it really is."
+      ]
+    },
+    {
       "version": "0.1.6",
       "date": "2026-12-21",
       "de": [
@@ -97,5 +125,5 @@
       "More stages and elements (lightning, poison)"
     ]
   },
-  "updated": "2026-12-21T11:05:14Z"
+  "updated": "2026-12-21T20:09:27Z"
 }

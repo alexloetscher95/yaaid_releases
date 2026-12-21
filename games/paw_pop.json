@@ -3,6 +3,16 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.36",
+      "date": "2026-12-21",
+      "de": [
+        "Karte: Der Pfad zur nächsten Welt läuft nicht mehr über deren Namensschild."
+      ],
+      "en": [
+        "Map: The trail to the next world no longer runs across its name sign."
+      ]
+    },
+    {
       "version": "0.4.35",
       "date": "2026-12-21",
       "de": [
@@ -339,5 +349,5 @@
       "Cloud save and leaderboards through Google Play Games (Game Center later)"
     ]
   },
-  "updated": "2026-12-21T13:26:06Z"
+  "updated": "2026-12-21T17:26:31Z"
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:46:20Z",
+  "updated": "2026-12-21T18:04:17Z",
   "games": [
     {
       "id": "hub",
@@ -282,12 +282,12 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.54",
-        "version_code": 54,
+        "version_name": "0.2.55",
+        "version_code": 55,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/reclaim_the_realm.apk",
-        "apk_sha256": "d352d4f3b119c0cb7d4f3d943716aef2d25052279fb0812242fc2a609398d21e",
-        "apk_size": 148258109
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/reclaim_the_realm.apk",
+        "apk_sha256": "ca59fa4fb6956de7d44cffbcfb5a09ec28534315ec01860aee5730697470c1a8",
+        "apk_size": 148259963
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
@@ -297,37 +297,39 @@
       "media": {
         "poster": "media/reclaim_the_realm/poster_9934f2a5c9.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.54/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_08.jpg"
         ]
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Vorbereitet für Google Play Games: Cloud-Spielstand für alle drei Speicherplätze. Aktiv erst, wenn Play Games in der Play Console eingerichtet ist; bis dahin ändert sich nichts.",
-          "Schmied: Das Fenster ist wieder so breit wie der Bildschirm. Die Metall-Zeile oben bricht jetzt um, statt Reiter, Werte und Knöpfe rechts abzuschneiden."
+          "Weniger Ruckler nach dem Laden eines Spielstands und nach einem Bosssieg: Das Spiel sucht die Nester befreiter Gebiete nicht mehr jedes Mal neu. Mit allen sechs Gebieten befreit war das ein Hänger von gut einer Viertelsekunde.",
+          "Am Moor-Tor, im Moor und im Wald braucht die Grafik rund ein Viertel weniger Zeichenaufrufe: Blumen, Pilze und Schilf am Boden werden gebündelt gezeichnet.",
+          "Beim Erkunden wird der Nebel ruhiger nachgeführt (höchstens zehnmal pro Sekunde statt in jedem Bild)."
         ],
         "en": [
-          "Prepared for Google Play Games: cloud save for all three save slots. Active only once Play Games is set up in the Play Console; until then nothing changes.",
-          "Smith: the window fits the screen again. The metal line at the top now wraps instead of cutting off tabs, stats and buttons on the right."
+          "Fewer stutters after loading a save and after beating a boss: the game no longer searches the nests of freed areas anew every time. With all six areas freed that was a hitch of over a quarter of a second.",
+          "At the moor gate, in the moor and in the forest the graphics need about a quarter fewer draw calls: flowers, mushrooms and reeds on the ground are drawn in one batch.",
+          "While exploring, the fog is updated more calmly (at most ten times a second instead of every frame)."
         ]
       },
-      "test_task": "Öffne den Schmied im Heimatdorf und tippe einen Gegenstand an. Passt alles ins Fenster, auch die Knöpfe unten?"
+      "test_task": "Spiel laden, zum Moor-Tor und ins Moor laufen: läuft es flüssiger als in 0.2.53? Nebel am Rand der Sicht beim Laufen ins Unerkundete beobachten."
     },
     {
       "id": "hearthwood",

@@ -3,6 +3,20 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.55",
+      "date": "2026-12-21",
+      "de": [
+        "Weniger Ruckler nach dem Laden eines Spielstands und nach einem Bosssieg: Das Spiel sucht die Nester befreiter Gebiete nicht mehr jedes Mal neu. Mit allen sechs Gebieten befreit war das ein Hänger von gut einer Viertelsekunde.",
+        "Am Moor-Tor, im Moor und im Wald braucht die Grafik rund ein Viertel weniger Zeichenaufrufe: Blumen, Pilze und Schilf am Boden werden gebündelt gezeichnet.",
+        "Beim Erkunden wird der Nebel ruhiger nachgeführt (höchstens zehnmal pro Sekunde statt in jedem Bild)."
+      ],
+      "en": [
+        "Fewer stutters after loading a save and after beating a boss: the game no longer searches the nests of freed areas anew every time. With all six areas freed that was a hitch of over a quarter of a second.",
+        "At the moor gate, in the moor and in the forest the graphics need about a quarter fewer draw calls: flowers, mushrooms and reeds on the ground are drawn in one batch.",
+        "While exploring, the fog is updated more calmly (at most ten times a second instead of every frame)."
+      ]
+    },
+    {
       "version": "0.2.54",
       "date": "2026-12-21",
       "de": [
@@ -886,5 +900,5 @@
       "Map 2: a new border village with walls and sieges, levels 51 to 100"
     ]
   },
-  "updated": "2026-12-21T15:10:28Z"
+  "updated": "2026-12-21T18:04:17Z"
 }

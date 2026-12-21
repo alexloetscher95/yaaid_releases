@@ -3,6 +3,18 @@
   "id": "paint_splash",
   "changelog": [
     {
+      "version": "0.3.27",
+      "date": "2026-12-21",
+      "de": [
+        "Der Hinweis zu den Ketten-Ringen ist kürzer und passt jetzt ganz in die Meldungszeile.",
+        "Vorbereitet für Google Play Games: Cloud-Spielstand für alle Speicherplätze. Aktiv erst, wenn Play Games in der Play Console eingerichtet ist; bis dahin ändert sich nichts."
+      ],
+      "en": [
+        "The hint about chain rings is shorter and now fits the message line.",
+        "Prepared for Google Play Games: cloud save for every save slot. Active only once Play Games is set up in the Play Console; until then nothing changes."
+      ]
+    },
+    {
       "version": "0.3.26",
       "date": "2026-12-21",
       "de": [
@@ -181,5 +193,5 @@
       "Music"
     ]
   },
-  "updated": "2026-12-21T09:50:31Z"
+  "updated": "2026-12-21T13:46:32Z"
 }

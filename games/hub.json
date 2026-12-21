@@ -3,6 +3,18 @@
   "id": "hub",
   "changelog": [
     {
+      "version": "0.2.16",
+      "date": "2026-12-21",
+      "de": [
+        "Neu: Benachrichtigungen. Der Hub kann dir still Bescheid sagen, wenn ein neues Spiel oder eine neue Version da ist, ohne Ton und ohne Vibration. Sie sind aus, bis du sie oben beim Zahnrad unter «Einstellungen» einschaltest.",
+        "Im Hub versteckt sich jetzt eine kleine Überraschung, mit Ton."
+      ],
+      "en": [
+        "New: notifications. The Hub can tell you quietly when a new game or a new version is out, without sound or vibration. They stay off until you switch them on at the gear at the top under «Settings».",
+        "There is a little surprise hidden in the Hub now, with sound."
+      ]
+    },
+    {
       "version": "0.2.15",
       "date": "2026-12-20",
       "de": [
@@ -139,5 +151,5 @@
       "Longer trailers for Igloo Glide and Lighthouse Logic"
     ]
   },
-  "updated": "2026-12-20T19:46:39Z"
+  "updated": "2026-12-21T10:04:53Z"
 }

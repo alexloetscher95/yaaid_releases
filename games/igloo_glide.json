@@ -3,6 +3,18 @@
   "id": "igloo_glide",
   "changelog": [
     {
+      "version": "0.1.16",
+      "date": "2026-12-21",
+      "de": [
+        "Karte ab Kapitel 2: Der «Spielen»-Knopf unter der ersten Scholle deckt die Zeile «Zurück zu Kapitel …» nicht mehr zu.",
+        "Vorbereitet für Google Play Games: Cloud-Spielstand für alle Speicherplätze und Play-Games-Ranglisten für die Tagesrätsel-Züge und die Gesamtsterne. Aktiv erst, wenn Play Games in der Play Console eingerichtet ist; bis dahin ändert sich nichts."
+      ],
+      "en": [
+        "Map from chapter 2: the «Play» button below the first floe no longer covers the «Back to chapter …» line.",
+        "Prepared for Google Play Games: cloud save for every save slot and Play Games leaderboards for the daily puzzle moves and the total stars. Active only once Play Games is set up in the Play Console; until then nothing changes."
+      ]
+    },
+    {
       "version": "0.1.15",
       "date": "2026-12-20",
       "de": [
@@ -171,5 +183,5 @@
       "Fish to collect and sliding ice blocks"
     ]
   },
-  "updated": "2026-12-20T18:07:56Z"
+  "updated": "2026-12-21T14:01:30Z"
 }

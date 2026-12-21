@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T13:46:32Z",
+  "updated": "2026-12-21T14:01:30Z",
   "games": [
     {
       "id": "hub",
@@ -444,34 +444,29 @@
       "feedback_key": "ig-5c2e8a71d4",
       "android": {
         "package": "com.yaaidgames.igloo_glide",
-        "version_name": "0.1.15",
-        "version_code": 15,
+        "version_name": "0.1.16",
+        "version_code": 16,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/igloo_glide.apk",
-        "apk_sha256": "30ff4d6571c43ea1179a11a3bf26170ba64d86ab91f07f174627cf3750a5700e",
-        "apk_size": 34897522
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/igloo_glide.apk",
+        "apk_sha256": "7298ece41a57a60697f9dad750abc242e7a71835c5fc9442ad2188cbdcaaa10b",
+        "apk_size": 35006706
       },
       "ios": {
         "bundle": "com.yaaidgames.iglooglide",
         "url_scheme": "yaaid-iglooglide"
       },
-      "released": "2026-12-20",
+      "released": "2026-12-21",
       "whats_new": {
         "de": [
-          "Neuer Look nach dem yaaid-Design-System: Knöpfe, Schalter mit Haken und ein kräftigeres Rot, das sich besser lesen lässt.",
-          "Auf der Karte gibt es je einen Knopf für Musik und für Töne.",
-          "Neu: «Lösung zeigen». Steckst du fest und hast ein Level dreimal neu gestartet, spielt dir ein Knopf die Lösung Zug für Zug vor, gratis und ohne Werbung. Das Level zählt dann mit 1 Stern; selbst gespielt gibt es mehr."
+          "Karte ab Kapitel 2: Der «Spielen»-Knopf unter der ersten Scholle deckt die Zeile «Zurück zu Kapitel …» nicht mehr zu.",
+          "Vorbereitet für Google Play Games: Cloud-Spielstand für alle Speicherplätze und Play-Games-Ranglisten für die Tagesrätsel-Züge und die Gesamtsterne. Aktiv erst, wenn Play Games in der Play Console eingerichtet ist; bis dahin ändert sich nichts."
         ],
         "en": [
-          "New look from the yaaid design system: buttons, switches with a tick and a stronger red that is easier to read.",
-          "The map has one button for music and one for sounds.",
-          "New: «Show solution». Stuck after restarting a level three times? A button plays the solution for you move by move, free and without ads. The level then counts with 1 star; play it yourself for more."
+          "Map from chapter 2: the «Play» button below the first floe no longer covers the «Back to chapter …» line.",
+          "Prepared for Google Play Games: cloud save for every save slot and Play Games leaderboards for the daily puzzle moves and the total stars. Active only once Play Games is set up in the Play Console; until then nothing changes."
         ]
       },
-      "test_task": {
-        "de": "Starte ein Level dreimal neu (jeweils nach mindestens einem Zug) und tippe auf «Lösung zeigen». Läuft die Lösung sauber durch, und ist das Spotlight verständlich?",
-        "en": "Restart a level three times (each after at least one move) and tap «Show solution». Does the solution play cleanly, and is the spotlight clear?"
-      },
+      "test_task": "Nichts Neues sichtbar: Spielt wie immer ein Level und ein Tagesrätsel. Läuft alles wie vorher?",
       "known_issues": {
         "de": [],
         "en": []
@@ -479,23 +474,23 @@
       "media": {
         "poster": "media/igloo_glide/poster_9ad495ed44.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.15/shot_05.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_05.jpg"
         ]
       }
     },

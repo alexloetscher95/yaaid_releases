@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T22:22:02Z",
+  "updated": "2026-12-21T09:27:38Z",
   "games": [
     {
       "id": "hub",
@@ -83,60 +83,54 @@
       },
       "android": {
         "package": "com.yaaidgames.paw_pop",
-        "version_name": "0.4.33",
-        "version_code": 33,
+        "version_name": "0.4.34",
+        "version_code": 34,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/paw_pop.apk",
-        "apk_sha256": "4f067a358e92c26e3039f81c7cf96840a6f2484e9dce85fdac2377dcddba1207",
-        "apk_size": 68846005,
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/paw_pop.apk",
+        "apk_sha256": "41b73d8f87037c92358b1cb3238b7ce5c267b37f8d940396fa62a7bd3398ba13",
+        "apk_size": 68870927,
         "play_url": "https://play.google.com/apps/internaltest/4701069558395036077"
       },
       "ios": {
         "bundle": "com.yaaidgames.pawpop",
         "url_scheme": "yaaid-pawpop"
       },
-      "released": "2026-12-20",
+      "released": "2026-12-21",
       "media": {
         "poster": "media/paw_pop/poster_14901276b8.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.33/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.34/shot_08.jpg"
         ]
       },
       "whats_new": {
         "de": [
-          "Die bereitstehende Bombe trägt jetzt ein kleines Bomben-Abzeichen und ist auf jedem Tier gut zu sehen.",
-          "Neue Töne «Holz und Glöckchen»: Bombe, Kiste und ungültiger Zug sind jetzt auch am Handy-Lautsprecher zu hören.",
-          "Die Musik ist für Handy-Lautsprecher abgemischt und etwas lauter.",
-          "Snug Hollow kommt ab jetzt aus Google Play. Im yaaid Hub tippst du auf «Google Play». Hast du noch die alte Hub-Version, deinstalliere sie zuerst (der Hub zeigt dir wie). Dein Fortschritt bleibt, wenn er in der Cloud gesichert ist.",
-          "Neue Töne für Spezialsteine, geschaffte Stufen und Kisten",
-          "Neue Jingles bei Freude und bei verlorenem Level"
+          "Alle Spezialsteine tragen jetzt ein Abzeichen wie die Bombe: weisser Rand, bei den Streifen dazu ein Doppelpfeil oben rechts.",
+          "Cloud-Spielstand: Nach «Fortschritt löschen» kommt das alte Spiel nicht mehr von selbst aus der Cloud zurück. Ist der Spielstand auf dem Handy beschädigt, holt das Spiel stattdessen den Stand aus der Cloud.",
+          "Pfoten-Party in fester Reihenfolge: Zuerst zünden alle Spezialsteine, die noch auf dem Brett liegen, bis nichts mehr nachrutscht. Erst danach zählen die übrigen Züge sichtbar herunter und werden zu Linien-Freunden."
         ],
         "en": [
-          "A ready bomb now wears a small bomb badge and is easy to spot on every animal.",
-          "New «wood and bells» sounds: the bomb, crates and invalid moves can now be heard on a phone speaker.",
-          "The music is mixed for phone speakers and a little louder.",
-          "Snug Hollow now comes from Google Play. In the yaaid Hub, tap «Google Play». If you still have the old Hub version, uninstall it first (the Hub shows you how). Your progress stays if it is saved in the cloud.",
-          "New sounds for special tiles, cleared levels and crates",
-          "New jingles for happy moments and lost levels"
+          "Every special now carries a badge like the bomb: a white rim, and the stripes also show a double arrow in the top-right corner.",
+          "Cloud save: after «Delete progress» the old game no longer comes back from the cloud by itself. If the save on the phone is damaged, the game fetches the cloud's copy instead.",
+          "Paw party in a fixed order: first every special still on the board fires until nothing falls anymore. Only then do your leftover moves count down and turn into line friends."
         ]
       },
-      "test_task": "Spiele ein Level mit Kisten, baue einen Spezialstein und verliere einmal: Klingen die neuen Töne am Handy gut?",
+      "test_task": "Gewinne ein Level mit übrigen Zügen und einem Spezialstein auf dem Brett: Zündet zuerst der Spezialstein, und zählt der Zug-Zähler erst danach herunter?",
       "known_issues": {
         "de": [],
         "en": []

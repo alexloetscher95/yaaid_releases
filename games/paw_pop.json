@@ -3,6 +3,20 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.34",
+      "date": "2026-12-21",
+      "de": [
+        "Alle Spezialsteine tragen jetzt ein Abzeichen wie die Bombe: weisser Rand, bei den Streifen dazu ein Doppelpfeil oben rechts.",
+        "Cloud-Spielstand: Nach «Fortschritt löschen» kommt das alte Spiel nicht mehr von selbst aus der Cloud zurück. Ist der Spielstand auf dem Handy beschädigt, holt das Spiel stattdessen den Stand aus der Cloud.",
+        "Pfoten-Party in fester Reihenfolge: Zuerst zünden alle Spezialsteine, die noch auf dem Brett liegen, bis nichts mehr nachrutscht. Erst danach zählen die übrigen Züge sichtbar herunter und werden zu Linien-Freunden."
+      ],
+      "en": [
+        "Every special now carries a badge like the bomb: a white rim, and the stripes also show a double arrow in the top-right corner.",
+        "Cloud save: after «Delete progress» the old game no longer comes back from the cloud by itself. If the save on the phone is damaged, the game fetches the cloud's copy instead.",
+        "Paw party in a fixed order: first every special still on the board fires until nothing falls anymore. Only then do your leftover moves count down and turn into line friends."
+      ]
+    },
+    {
       "version": "0.4.33",
       "date": "2026-12-20",
       "de": [
@@ -313,5 +327,5 @@
       "Cloud save and leaderboards through Google Play Games (Game Center later)"
     ]
   },
-  "updated": "2026-12-20T18:34:36Z"
+  "updated": "2026-12-21T09:27:38Z"
 }

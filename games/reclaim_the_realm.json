@@ -3,6 +3,34 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.53",
+      "date": "2026-12-21",
+      "de": [
+        "Am Markt bringen Holz und Stein jetzt 1 Münze je 10 Stück statt je Stück. Holzfäller und Steinbruch lieferten über Nacht so viel, dass Münzen nichts mehr wert waren. Münzen verdienst du vor allem im Kampf.",
+        "Aufwerten beim Schmied kostet jetzt Metall: immer 10 Eisen, ab Ungewöhnlich auch 10 Silber, und jede höhere Seltenheit verlangt 10 vom nächsten Metall (Gold, Sternenstahl, Lichtkristall).",
+        "Kodex: Risse, die du vor dem Kodex geschlossen hast, stehen jetzt auch bei ihrem Ort. Das Spiel rechnet einmal nach, wo sie waren.",
+        "iPhone: Springt die Musik nach einem Geräusch oder Vibrieren an den Anfang zurück, setzt das Spiel sie jetzt an die richtige Stelle.",
+        "Weniger Ruckler beim Laufen und Kämpfen: Neue Gegner in der Umgebung entstehen jetzt verteilt über mehrere Bilder statt alle in einem. Am Moor-Tor und im Moor waren das Hänger von bis zu einer halben Sekunde.",
+        "Die Welt um dich herum baut sich gut dreimal so schnell auf.",
+        "Bäume, Felsen, Berge und Hecken werden gebündelt gezeichnet: an Stellen mit viel Wald etwa halb so viel Arbeit für die Grafik.",
+        "Das Vibrieren hält das Spiel nicht mehr an.",
+        "Behoben: Bei den Bossen ab Velka hing die Zeile «Schild: x von y gebrochen» unten aus der Boss-Leiste.",
+        "Einstellungen › Musik: Der Titel des laufenden Stücks steht in «Anführungszeichen», weil er ein Eigenname ist."
+      ],
+      "en": [
+        "At the market, wood and stone now sell for 1 coin per 10 pieces instead of per piece. The woodcutter and quarry delivered so much overnight that coins were worth nothing. You earn coins mainly by fighting.",
+        "Upgrading at the smith now costs metal: always 10 iron, from uncommon on also 10 silver, and every higher rarity asks for 10 of the next metal (gold, star steel, light crystal).",
+        "Codex: rifts you closed before the codex now also show at their place. The game works out once where they were.",
+        "iPhone: if the music jumps back to the start after a sound or a vibration, the game now puts it back in its place.",
+        "Less stutter while walking and fighting: new enemies nearby now appear spread over several frames instead of all at once. At the moor gate and in the moor this caused hitches of up to half a second.",
+        "The world around you builds about three times faster.",
+        "Trees, rocks, mountains and hedges are drawn in batches: about half the graphics work in dense forest.",
+        "Vibration no longer pauses the game.",
+        "Fixed: from Velka on, the boss bar's line «Shield: x of y broken» hung out below the bar.",
+        "Settings › Music: the title of the playing track is now in «quotation marks», because it is a name."
+      ]
+    },
+    {
       "version": "0.2.52",
       "date": "2026-12-20",
       "de": [
@@ -838,23 +866,13 @@
   ],
   "roadmap": {
     "de": [
-      "Mächtigere Fähigkeiten: Kombos über Zustände, drei Varianten je Fähigkeit, eine Ultimative je Waffe",
-      "Talente: bis Stufe 50 nur ein Ast-Ende, jede Wahl zählt",
-      "Nach Morvath: Dankesbild, Ausblick und das schmiedbare Set «Sternenwanderer»",
-      "Neun Seltenheiten (Grau bis Prisma) und ein einfacheres Zerlegen-Menü",
-      "Karte 2: neues Grenzdorf mit Mauern und Belagerungen, Stufen 51 bis 100",
-      "Neue Schmied-Rezepte mit Silber",
-      "Risse, die vor dem Kodex geschlossen wurden, auch je Ort nachtragen"
+      "Weniger Ruckler im Moor und am Moor-Tor",
+      "Karte 2: neues Grenzdorf mit Mauern und Belagerungen, Stufen 51 bis 100"
     ],
     "en": [
-      "Mightier abilities: combos through states, three variants per ability, one ultimate per weapon",
-      "Talents: only one branch end until level 50, every choice counts",
-      "After Morvath: a thank-you screen, an outlook and the craftable «Star wanderer» set",
-      "Nine rarities (grey to prismatic) and a simpler salvage menu",
-      "Map 2: a new border village with walls and sieges, levels 51 to 100",
-      "New smith recipes with silver",
-      "Fill in rifts closed before the codex per place, too"
+      "Less stutter in the moor and at the moor gate",
+      "Map 2: a new border village with walls and sieges, levels 51 to 100"
     ]
   },
-  "updated": "2026-12-20T17:59:44Z"
+  "updated": "2026-12-21T10:56:10Z"
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T10:12:35Z",
+  "updated": "2026-12-21T10:56:10Z",
   "games": [
     {
       "id": "hub",
@@ -293,76 +293,71 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.52",
-        "version_code": 52,
+        "version_name": "0.2.53",
+        "version_code": 53,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/reclaim_the_realm.apk",
-        "apk_sha256": "61337ec0ef4f26a2639902816d27edb220c450daf3646e47f8777767900cbc5d",
-        "apk_size": 96068529
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/reclaim_the_realm.apk",
+        "apk_sha256": "acc0f6f63720604757248884e5e21c81bac569c3eaef05ca763d76c962d2441f",
+        "apk_size": 96868785
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
         "url_scheme": "yaaid-reclaimtherealm"
       },
-      "released": "2026-12-20",
+      "released": "2026-12-21",
       "media": {
         "poster": "media/reclaim_the_realm/poster_9934f2a5c9.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.52/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.53/shot_08.jpg"
         ]
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Dein Held trägt jetzt sichtbar, was du anlegst: Helm, Brust mit Umhang, Arme, Beine, Waffe und Schild.",
-          "Jedes Rüstungsteil hat einen von vier Looks: Ritter, Barbar, Magier oder Schurke. In der Tasche steht er unter «Aussehen».",
-          "Neu unter Einstellungen › Anzeige: Wähle das Gesicht deines Helden aus vier Gesichtern.",
-          "Neuer Look nach dem yaaid-Design-System: Knöpfe, Schalter mit Haken und ein kräftigeres Lila, das sich besser lesen lässt.",
-          "Musik und Töne lassen sich getrennt ausschalten: je ein Knopf oben im Menü und je ein Schalter in den Einstellungen.",
-          "Der Ring, der die Rückkehr besiegter Gegner zeigt, liegt jetzt flach am Boden unter allen Figuren, die Zeit mitten im Ring.",
-          "Eine Gegnergruppe hat nur noch einen Ring mit einer Zeit. Die Zeit läuft erst, wenn du ihr letztes Mitglied besiegt hast.",
-          "Gegnerlager kommen erst nach 10 Minuten zurück.",
-          "Die Bauzeile oben sagt jetzt, was entsteht: «Holzfäller » Stufe 2 · 0:45», mit dem Gebäude als Symbol.",
-          "Neu: der Essen-Knopf oben neben deinem Leben. Er blinkt, wenn Essen wartet und nichts wirkt; ein Tipp isst deine beste Mahlzeit und deinen besten Trank. Solange etwas wirkt, ist er grau. Nach dem ersten Kochen zeigt dir eine kurze Lektion, wie er geht.",
-          "Der Kochkreis neben dem Lagerfeuer ist etwa doppelt so gross und öffnet die Küche, wo immer du darin stehst.",
-          "Neu auf der grossen Karte: der Schalter «Gegnerstufen». Er färbt die Gegner-Gebiete grau, grün, gelb oder rot, verglichen mit deiner Stufe, und zeigt ihre Stufen.",
-          "Die Dorfgebäude sehen jetzt alle anders aus: Der Holzfäller ist eine Blockhütte, der Steinbruch hat einen Kran, die Schmiede eine offene Esse, die Sternwarte ist ein Turm, der Markt ein Stand mit Markise und so weiter.",
-          "Jedes Gebäude trägt vorne ein grosses Wappen mit einem Symbol (Axt, Spitzhacke, Amboss, Münze ...), damit du von weitem siehst, was es ist."
+          "Am Markt bringen Holz und Stein jetzt 1 Münze je 10 Stück statt je Stück. Holzfäller und Steinbruch lieferten über Nacht so viel, dass Münzen nichts mehr wert waren. Münzen verdienst du vor allem im Kampf.",
+          "Aufwerten beim Schmied kostet jetzt Metall: immer 10 Eisen, ab Ungewöhnlich auch 10 Silber, und jede höhere Seltenheit verlangt 10 vom nächsten Metall (Gold, Sternenstahl, Lichtkristall).",
+          "Kodex: Risse, die du vor dem Kodex geschlossen hast, stehen jetzt auch bei ihrem Ort. Das Spiel rechnet einmal nach, wo sie waren.",
+          "iPhone: Springt die Musik nach einem Geräusch oder Vibrieren an den Anfang zurück, setzt das Spiel sie jetzt an die richtige Stelle.",
+          "Weniger Ruckler beim Laufen und Kämpfen: Neue Gegner in der Umgebung entstehen jetzt verteilt über mehrere Bilder statt alle in einem. Am Moor-Tor und im Moor waren das Hänger von bis zu einer halben Sekunde.",
+          "Die Welt um dich herum baut sich gut dreimal so schnell auf.",
+          "Bäume, Felsen, Berge und Hecken werden gebündelt gezeichnet: an Stellen mit viel Wald etwa halb so viel Arbeit für die Grafik.",
+          "Das Vibrieren hält das Spiel nicht mehr an.",
+          "Behoben: Bei den Bossen ab Velka hing die Zeile «Schild: x von y gebrochen» unten aus der Boss-Leiste.",
+          "Einstellungen › Musik: Der Titel des laufenden Stücks steht in «Anführungszeichen», weil er ein Eigenname ist."
         ],
         "en": [
-          "Your hero now visibly wears what you put on: helmet, chest with cape, arms, legs, weapon and shield.",
-          "Every piece of armour has one of four looks: Knight, Barbarian, Mage or Rogue. The bag shows it under «Look».",
-          "New under Settings › Display: pick your hero's face from four faces.",
-          "New look from the yaaid design system: buttons, switches with a tick and a stronger purple that is easier to read.",
-          "Music and sounds switch off separately: one button each at the top of the menu and one switch each in the settings.",
-          "The ring that shows when beaten enemies come back now lies flat on the ground under every figure, its time in the middle.",
-          "An enemy group has a single ring with one time. The time starts once you have beaten its last member.",
-          "Enemy camps come back only after 10 minutes.",
-          "The build line at the top now says what is coming: «Woodcutter » level 2 · 0:45», with the building as its icon.",
-          "New: the food button at the top next to your life. It blinks while food waits and nothing runs; a tap eats your best meal and your best potion. While one runs it is grey. After your first cooking a short lesson shows how it works.",
-          "The cooking circle beside the campfire is about twice as big and opens the kitchen wherever you stand in it.",
-          "New on the big map: the «Enemy levels» switch. It tints the enemy zones grey, green, yellow or red against your level and shows their levels.",
-          "Every village building now looks different: the woodcutter is a log cabin, the quarry has a crane, the smith an open forge, the observatory is a tower, the market a stall with an awning, and so on.",
-          "Each building carries a big crest with a symbol (axe, pickaxe, anvil, coin ...) so you can tell from afar what it is."
+          "At the market, wood and stone now sell for 1 coin per 10 pieces instead of per piece. The woodcutter and quarry delivered so much overnight that coins were worth nothing. You earn coins mainly by fighting.",
+          "Upgrading at the smith now costs metal: always 10 iron, from uncommon on also 10 silver, and every higher rarity asks for 10 of the next metal (gold, star steel, light crystal).",
+          "Codex: rifts you closed before the codex now also show at their place. The game works out once where they were.",
+          "iPhone: if the music jumps back to the start after a sound or a vibration, the game now puts it back in its place.",
+          "Less stutter while walking and fighting: new enemies nearby now appear spread over several frames instead of all at once. At the moor gate and in the moor this caused hitches of up to half a second.",
+          "The world around you builds about three times faster.",
+          "Trees, rocks, mountains and hedges are drawn in batches: about half the graphics work in dense forest.",
+          "Vibration no longer pauses the game.",
+          "Fixed: from Velka on, the boss bar's line «Shield: x of y broken» hung out below the bar.",
+          "Settings › Music: the title of the playing track is now in «quotation marks», because it is a name."
         ]
       },
-      "test_task": "Geh durchs Heimatdorf und ein befreites Dorf: Erkennst du jedes Gebäude, ohne es anzutippen?"
+      "test_task": {
+        "de": "Lauf durchs Moor und zum Moor-Tor: Ruckelt es noch?",
+        "en": "Walk through the moor and to the moor gate: does it still stutter?"
+      }
     },
     {
       "id": "hearthwood",

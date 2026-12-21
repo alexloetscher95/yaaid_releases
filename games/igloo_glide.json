@@ -3,6 +3,16 @@
   "id": "igloo_glide",
   "changelog": [
     {
+      "version": "0.1.17",
+      "date": "2026-12-21",
+      "de": [
+        "Karte: Lange Kapitelnamen wie «Gemeinsam rutschen» stehen jetzt ganz da statt mit «…» abgeschnitten."
+      ],
+      "en": [
+        "Map: Long chapter names now show in full instead of ending in «…»."
+      ]
+    },
+    {
       "version": "0.1.16",
       "date": "2026-12-21",
       "de": [
@@ -183,5 +193,5 @@
       "Fish to collect and sliding ice blocks"
     ]
   },
-  "updated": "2026-12-21T14:01:30Z"
+  "updated": "2026-12-21T18:11:21Z"
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:04:17Z",
+  "updated": "2026-12-21T18:11:21Z",
   "games": [
     {
       "id": "hub",
@@ -420,12 +420,12 @@
       "feedback_key": "ig-5c2e8a71d4",
       "android": {
         "package": "com.yaaidgames.igloo_glide",
-        "version_name": "0.1.16",
-        "version_code": 16,
+        "version_name": "0.1.17",
+        "version_code": 17,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/igloo_glide.apk",
-        "apk_sha256": "7298ece41a57a60697f9dad750abc242e7a71835c5fc9442ad2188cbdcaaa10b",
-        "apk_size": 35006706
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/igloo_glide.apk",
+        "apk_sha256": "3d0487877200ec044dedb1bf2e1a9d2d100f6361041cb5f51bc56f99d96b3d36",
+        "apk_size": 35006328
       },
       "ios": {
         "bundle": "com.yaaidgames.iglooglide",
@@ -434,12 +434,10 @@
       "released": "2026-12-21",
       "whats_new": {
         "de": [
-          "Karte ab Kapitel 2: Der «Spielen»-Knopf unter der ersten Scholle deckt die Zeile «Zurück zu Kapitel …» nicht mehr zu.",
-          "Vorbereitet für Google Play Games: Cloud-Spielstand für alle Speicherplätze und Play-Games-Ranglisten für die Tagesrätsel-Züge und die Gesamtsterne. Aktiv erst, wenn Play Games in der Play Console eingerichtet ist; bis dahin ändert sich nichts."
+          "Karte: Lange Kapitelnamen wie «Gemeinsam rutschen» stehen jetzt ganz da statt mit «…» abgeschnitten."
         ],
         "en": [
-          "Map from chapter 2: the «Play» button below the first floe no longer covers the «Back to chapter …» line.",
-          "Prepared for Google Play Games: cloud save for every save slot and Play Games leaderboards for the daily puzzle moves and the total stars. Active only once Play Games is set up in the Play Console; until then nothing changes."
+          "Map: Long chapter names now show in full instead of ending in «…»."
         ]
       },
       "test_task": "Nichts Neues sichtbar: Spielt wie immer ein Level und ein Tagesrätsel. Läuft alles wie vorher?",
@@ -450,23 +448,23 @@
       "media": {
         "poster": "media/igloo_glide/poster_9ad495ed44.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.16/shot_05.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_05.jpg"
         ]
       }
     },

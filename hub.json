@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:09:27Z",
+  "updated": "2026-12-22T00:14:55Z",
   "games": [
     {
       "id": "hub",
@@ -973,6 +973,80 @@
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.7/shot_08.jpg"
         ],
         "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.7/trailer.ogv"
+      }
+    },
+    {
+      "id": "moonquill",
+      "status": "live",
+      "name": {
+        "de": "Moonquill",
+        "en": "Moonquill"
+      },
+      "tagline": {
+        "de": "Zauberschule ohne Hektik",
+        "en": "A cozy school of magic"
+      },
+      "description": {
+        "de": "Gestalte deine Schülerin oder deinen Schüler und zieh in die Akademie ein. Jeden Tag zwei Stunden: In Tränkekunde mischst du mit Zutaten die gesuchte Farbe in möglichst wenigen Schritten, in Zeichenkunde schreibst du leuchtende Zauberzeichen mit der Mondfeder nach. Wähle deinen Mond-Zirkel, bestehe die Prüfungen und lerne neue Zeichen. Keine Leben, keine Käufe, keine Werbung.",
+        "en": "Create your student and move into the academy. Two lessons a day: in Potions you mix the wanted colour from ingredients in as few steps as you can, in Sigils you trace glowing signs with the moon quill. Pick your moon circle, pass the exams and learn new signs. No lives, no purchases, no ads."
+      },
+      "colors": {
+        "bg": "#EDE1C6",
+        "heading": "#3B2B45",
+        "on_bg": "#3B2B45",
+        "primary": "#E0952A",
+        "primary_dark": "#B06A14",
+        "tint": "#F8F0DC"
+      },
+      "feedback_key": "mq-7c41d9e2a5",
+      "android": {
+        "package": "com.yaaidgames.moonquill",
+        "version_name": "0.1.2",
+        "version_code": 2,
+        "min_version_code": 0,
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.2/moonquill.apk",
+        "apk_sha256": "14544ce15d6109c5d3f97694be5398001a6cec51c5e1c349c2caff5b9de21159",
+        "apk_size": 38341363
+      },
+      "released": "2026-12-22",
+      "ios": {
+        "bundle": "com.yaaidgames.moonquill",
+        "url_scheme": "yaaid-moonquill"
+      },
+      "whats_new": {
+        "de": [
+          "Erste spielbare Version: Gestalte deine Figur, wähle deinen Mond-Zirkel und besuche drei Schulwochen mit Tränkekunde und Zeichenkunde.",
+          "Tränkekunde: Mische die Farbe des Rezepts. Der Tropfen über jeder Flasche zeigt, was sie bewirkt.",
+          "Zeichenkunde: Fahr die leuchtenden Punkte mit dem Finger nach. Nach jeder Prüfung lernst du ein neues Zeichen."
+        ],
+        "en": [
+          "First playable version: create your character, pick your moon circle and attend three school weeks of Potions and Sigils.",
+          "Potions: mix the colour of the recipe. The drop above each bottle shows what it does.",
+          "Sigils: trace the glowing dots with your finger. Every exam teaches you a new sign."
+        ]
+      },
+      "test_task": {
+        "de": "Spiel die erste Woche bis zur Prüfung: Ist klar, was du in jeder Stunde tun sollst?",
+        "en": "Play the first week up to the exam: is it clear what to do in each lesson?"
+      },
+      "media": {
+        "poster": "media/moonquill/poster_234061048b.png",
+        "screenshots": [
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.2/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.2/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.2/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.2/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.2/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.2/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.2/shot_07.jpg"
+        ],
+        "slideshow": [
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.2/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.2/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.2/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.2/shot_06.jpg"
+        ],
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.2/trailer.ogv"
       }
     }
   ]

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "moonquill",
+  "changelog": [
+    {
+      "version": "0.1.2",
+      "date": "2026-12-22",
+      "de": [
+        "Erste spielbare Version: Gestalte deine Figur, wähle deinen Mond-Zirkel und besuche drei Schulwochen mit Tränkekunde und Zeichenkunde.",
+        "Tränkekunde: Mische die Farbe des Rezepts. Der Tropfen über jeder Flasche zeigt, was sie bewirkt.",
+        "Zeichenkunde: Fahr die leuchtenden Punkte mit dem Finger nach. Nach jeder Prüfung lernst du ein neues Zeichen."
+      ],
+      "en": [
+        "First playable version: create your character, pick your moon circle and attend three school weeks of Potions and Sigils.",
+        "Potions: mix the colour of the recipe. The drop above each bottle shows what it does.",
+        "Sigils: trace the glowing dots with your finger. Every exam teaches you a new sign."
+      ]
+    }
+  ],
+  "roadmap": {
+    "de": [
+      "Kräuterkunde mit eigenem Gewächshaus",
+      "Lehrkräfte und Eule Pip als gemalte Figuren",
+      "Die Geschichte des ersten Jahres: «Die stille Glocke»",
+      "Räume der Akademie, die deine Zeichen öffnen",
+      "Mehr Möglichkeiten für deine Figur"
+    ],
+    "en": [
+      "Herbology with your own greenhouse",
+      "Teachers and Pip the owl as painted figures",
+      "The story of the first year: «The Silent Bell»",
+      "Rooms of the academy that your signs open",
+      "More options for your character"
+    ]
+  },
+  "updated": "2026-12-22T00:14:55Z"
+}

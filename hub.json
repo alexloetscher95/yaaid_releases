@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T09:53:02Z",
+  "updated": "2026-12-22T10:02:46Z",
   "games": [
     {
       "id": "hub",
@@ -928,69 +928,73 @@
       "feedback_key": "sd-4b9e17c2f8",
       "android": {
         "package": "com.yaaidgames.skydrake",
-        "version_name": "0.1.7",
-        "version_code": 7,
+        "version_name": "0.1.8",
+        "version_code": 8,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.7/skydrake.apk",
-        "apk_sha256": "9f0e0bd59962283a9b55edfbc793fa26dd623c57f5fb1ee3384c43fca3024a46",
-        "apk_size": 33206807
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/skydrake.apk",
+        "apk_sha256": "338aecefe4eee43451e6b96b4f120986bad7b660e49e93c5097d510dac8714e6",
+        "apk_size": 38462566
       },
-      "released": "2026-12-21",
+      "released": "2026-12-22",
       "ios": {
         "bundle": "com.yaaidgames.skydrake",
         "url_scheme": "yaaid-skydrake"
       },
       "whats_new": {
         "de": [
-          "Geschlossene Barrieren schützen jetzt in beide Richtungen: Drachenjäger schiessen nicht mehr über die Hecke, und dein Feuer brennt nicht mehr durch eine Barriere hindurch.",
-          "Die Insel ist jetzt eine grosse Karte wie in Reclaim the Realm: sieben Gebiete nebeneinander, getrennt durch Felswände. Durch die Tore kommst du erst ab der richtigen Stufe, dahinter warten stärkere Gegner.",
-          "Besiegte Monster lassen das Material ihres Gebiets fallen: Wachs, Fell, Reisszähne und Federn. Damit baust du im Hort vier neue Ausbauten: schnellere Heilung, Fellpanzer, mehr Münzen und mehr Tempo.",
-          "Das Nest in der Kartenmitte ist dein Hort: Lande darin, dann kommen Münzen und Material heim, du heilst schnell, und der Hort öffnet sich. Mit jeder Häutung wird das Nest grösser.",
-          "Die App startet direkt im Flug. Die Einstellungen öffnest du mit dem Zahnrad oben links.",
-          "Der Hort ist in Reiter aufgeteilt: Glut, Material und Relikte.",
-          "Die grosse Karte läuft flüssiger: Boden, Pflanzen und Barrieren werden mit viel weniger Aufwand gezeichnet.",
-          "Neue Steuerung wie in Reclaim the Realm: Der Drache fährt sofort los, hält sofort an und schaut gleich in die neue Richtung.",
-          "Feuer zielt von selbst: Der Kopf dreht sich zum nächsten Monster mit orangem oder rotem Ring, auch wenn du weiterfliegst.",
-          "Der Schatten liegt jetzt direkt unter dem Drachen und zeigt, wo er wirklich ist."
+          "Feindliche Monster greifen jetzt an: Kleine wie Goblins halten Abstand und werfen Steine, grosse mit rotem Ring stürmen auf dich zu, egal wie viel grösser sie sind. Eine kurze Lektion erklärt es beim ersten Stein.",
+          "Die Flammen sind über Monstern durchsichtig, so siehst du sie und ihren Ring auch beim Feuerspeien.",
+          "Fehler behoben: An einer Felswand sprang der Drache manchmal zum Tor in der Mitte der Wand. Jetzt hält ihn die Wand nur auf.",
+          "Der Drache speit jetzt auch auf grüne Monster: Sie sind in höchstens einer Sekunde geröstet. So lassen sich Röst-Aufträge auch auf Stufe 3 erfüllen.",
+          "Der Joystick bleibt dort, wo dein Daumen aufsetzt, und wandert nicht mehr mit.",
+          "Die Welt besteht jetzt aus sieben schwebenden Himmelsinseln und ist rund neunmal so gross wie vorher.",
+          "Zwischen den Inseln liegen Wolkenbänke. Auf den Bänken zu stärkeren Inseln tobt ein Sturmwirbel: Erst ab der richtigen Stufe fliegst du hindurch.",
+          "Die Minikarte zeigt die Inseln und Wolkenbänke in deiner Nähe.",
+          "Im Hort haben die vier Material-Ausbauten jetzt ihre Symbole: Wachswaben, Fellpanzer, Goldzähne und Sturmfedern.",
+          "Die Erklärung zum Nest erscheint erst, wenn das Nest ganz im Bild ist, und der Kreis liegt genau darauf.",
+          "Die Kamera ist viel näher am Drachen: Du siehst die Welt um dich herum gross und deutlich.",
+          "Neue Minikarte oben rechts: Sie zeigt viel mehr als der Bildschirm, mit einem Punkt pro Monster in seiner Ringfarbe (grün, orange, rot), dem Nest und deinem Bildausschnitt."
         ],
         "en": [
-          "Closed barriers now protect both ways: dragon hunters no longer shoot across the hedge, and your fire no longer burns through a barrier.",
-          "The island is now a big map like in Reclaim the Realm: seven areas side by side, divided by cliffs. Their gates open at the right stage, stronger monsters wait behind them.",
-          "Beaten monsters drop their area's material: wax, fur, fangs and feathers. In the hoard it builds four new upgrades: faster healing, fur armour, more coins and more speed.",
-          "The nest in the middle of the map is your hoard: land in it to bring coins and material home, heal fast and open the hoard. It grows with every molt.",
-          "The app starts right in flight. The gear at the top left opens the settings.",
-          "The hoard is split into tabs: embers, material and relics.",
-          "The big map runs smoother: ground, plants and barriers are drawn with far less work.",
-          "New controls like in Reclaim the Realm: the dragon starts, stops and turns at once.",
-          "Fire aims by itself: the head turns to the nearest monster with an orange or red ring, even while you fly on.",
-          "The shadow now lies right under the dragon and shows where it really is."
+          "Hostile monsters now attack: small ones like goblins keep their distance and throw stones, big ones with a red ring charge at you, however much bigger they are. A short lesson explains it at the first stone.",
+          "Flames are see-through over monsters, so you see them and their ring while breathing fire.",
+          "Fixed: at a cliff the dragon sometimes jumped to the gate in the middle of the wall. Now the wall just stops it.",
+          "The dragon now breathes at green monsters too: they are roasted within a second. Roasting quests work at stage 3 as well.",
+          "The joystick stays where your thumb lands and no longer moves along.",
+          "The world is now made of seven floating sky islands and is about nine times as big as before.",
+          "Cloud banks lie between the islands. On the banks to stronger islands a storm vortex rages: you fly through only from the right stage.",
+          "The minimap shows the islands and cloud banks near you.",
+          "The four material upgrades in the hoard now have their icons: honeycomb, fur armour, gold fangs and storm plumes.",
+          "The nest lesson waits until the whole nest is on screen, and its circle sits right on it.",
+          "The camera is much closer to the dragon: you see the world around you big and clear.",
+          "New minimap at the top right: it shows much more than the screen, with a dot per monster in its ring colour (green, orange, red), the nest and what your screen shows."
         ]
       },
       "test_task": {
-        "de": "Fliege im Zickzack zwischen den Monstern: Fühlt sich die Steuerung jetzt direkt an?",
-        "en": "Fly zigzag between the monsters: do the controls feel direct now?"
+        "de": "Flieg eine Runde: Findest du mit der Minikarte die roten und orangen Monster, und ist der Boden nah gestochen scharf?",
+        "en": "Fly a round: can you find the red and orange monsters with the minimap, and is the ground sharp up close?"
       },
       "media": {
         "poster": "media/skydrake/poster_3da6663609.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.7/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.7/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.7/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.7/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.7/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.7/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.7/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.7/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.7/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.7/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.7/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.7/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.7/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.7/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.7/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/trailer.ogv"
       }
     },
     {

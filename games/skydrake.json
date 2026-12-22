@@ -3,6 +3,38 @@
   "id": "skydrake",
   "changelog": [
     {
+      "version": "0.1.8",
+      "date": "2026-12-22",
+      "de": [
+        "Feindliche Monster greifen jetzt an: Kleine wie Goblins halten Abstand und werfen Steine, grosse mit rotem Ring stürmen auf dich zu, egal wie viel grösser sie sind. Eine kurze Lektion erklärt es beim ersten Stein.",
+        "Die Flammen sind über Monstern durchsichtig, so siehst du sie und ihren Ring auch beim Feuerspeien.",
+        "Fehler behoben: An einer Felswand sprang der Drache manchmal zum Tor in der Mitte der Wand. Jetzt hält ihn die Wand nur auf.",
+        "Der Drache speit jetzt auch auf grüne Monster: Sie sind in höchstens einer Sekunde geröstet. So lassen sich Röst-Aufträge auch auf Stufe 3 erfüllen.",
+        "Der Joystick bleibt dort, wo dein Daumen aufsetzt, und wandert nicht mehr mit.",
+        "Die Welt besteht jetzt aus sieben schwebenden Himmelsinseln und ist rund neunmal so gross wie vorher.",
+        "Zwischen den Inseln liegen Wolkenbänke. Auf den Bänken zu stärkeren Inseln tobt ein Sturmwirbel: Erst ab der richtigen Stufe fliegst du hindurch.",
+        "Die Minikarte zeigt die Inseln und Wolkenbänke in deiner Nähe.",
+        "Im Hort haben die vier Material-Ausbauten jetzt ihre Symbole: Wachswaben, Fellpanzer, Goldzähne und Sturmfedern.",
+        "Die Erklärung zum Nest erscheint erst, wenn das Nest ganz im Bild ist, und der Kreis liegt genau darauf.",
+        "Die Kamera ist viel näher am Drachen: Du siehst die Welt um dich herum gross und deutlich.",
+        "Neue Minikarte oben rechts: Sie zeigt viel mehr als der Bildschirm, mit einem Punkt pro Monster in seiner Ringfarbe (grün, orange, rot), dem Nest und deinem Bildausschnitt."
+      ],
+      "en": [
+        "Hostile monsters now attack: small ones like goblins keep their distance and throw stones, big ones with a red ring charge at you, however much bigger they are. A short lesson explains it at the first stone.",
+        "Flames are see-through over monsters, so you see them and their ring while breathing fire.",
+        "Fixed: at a cliff the dragon sometimes jumped to the gate in the middle of the wall. Now the wall just stops it.",
+        "The dragon now breathes at green monsters too: they are roasted within a second. Roasting quests work at stage 3 as well.",
+        "The joystick stays where your thumb lands and no longer moves along.",
+        "The world is now made of seven floating sky islands and is about nine times as big as before.",
+        "Cloud banks lie between the islands. On the banks to stronger islands a storm vortex rages: you fly through only from the right stage.",
+        "The minimap shows the islands and cloud banks near you.",
+        "The four material upgrades in the hoard now have their icons: honeycomb, fur armour, gold fangs and storm plumes.",
+        "The nest lesson waits until the whole nest is on screen, and its circle sits right on it.",
+        "The camera is much closer to the dragon: you see the world around you big and clear.",
+        "New minimap at the top right: it shows much more than the screen, with a dot per monster in its ring colour (green, orange, red), the nest and what your screen shows."
+      ]
+    },
+    {
       "version": "0.1.7",
       "date": "2026-12-21",
       "de": [
@@ -125,5 +157,5 @@
       "More stages and elements (lightning, poison)"
     ]
   },
-  "updated": "2026-12-21T20:09:27Z"
+  "updated": "2026-12-22T10:02:46Z"
 }

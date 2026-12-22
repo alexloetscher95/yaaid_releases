@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T18:19:37Z",
+  "updated": "2026-12-22T19:14:41Z",
   "games": [
     {
       "id": "hub",
@@ -286,12 +286,12 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.57",
-        "version_code": 57,
+        "version_name": "0.2.58",
+        "version_code": 58,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/reclaim_the_realm.apk",
-        "apk_sha256": "4accad2bca3ba3a44633fd8102490559687221be50aab7c73f351c572b0eb1c3",
-        "apk_size": 148525302
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.58/reclaim_the_realm.apk",
+        "apk_sha256": "12e97f4d3a9ede0218ec83a963b46145863be404371ab9cdecc781f79bddb811",
+        "apk_size": 148527589
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
@@ -301,39 +301,49 @@
       "media": {
         "poster": "media/reclaim_the_realm/poster_9934f2a5c9.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.58/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.58/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.58/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.58/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.58/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.58/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.58/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.58/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.58/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.58/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.58/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.58/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.58/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.58/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.58/shot_08.jpg"
         ]
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Über der Schmelzhütte steht beim Schmelzen ein Balken mit Anzahl und Restzeit (zum Beispiel «Ofen: noch 7 · 0:36»). Im Ofen flackert Glut, und aus dem Kamin steigt Rauch.",
-          "Das Lager im Westen ist jetzt schaffbar: Seine Wachen sind Stufe 3, und davor kommt das Ziel «Erreiche Stufe 4»."
+          "Aufstieg nur noch mit Erfahrung: Es gibt keine Siege mehr, die du zusätzlich sammeln musst.",
+          "Jede Gegnerstufe gibt eine feste Menge Erfahrung, etwa ein Viertel mehr als die Stufe darunter. Schwächere Gegner geben weniger, aber nie nichts.",
+          "Gegner über deiner Stufe geben mehr, aber höchstens wie vier Stufen über dir. So springst du nicht aus Versehen mehrere Stufen auf einmal.",
+          "Nach jedem Sieg steigt die Erfahrung als gelbe Zahl über dem Gegner auf, zum Beispiel «+37 EP». Die Leiste oben zeigt, wie weit du bist.",
+          "Jede Stufe braucht ein paar Gegner mehr als die letzte: 8 gleich starke bis Stufe 2, auf Stufe 10 etwa 26.",
+          "Die Nester befreiter Gebiete schicken jetzt Gegner der höchsten Stufe ihrer Zone.",
+          "Dein Spielstand bleibt: Die Erfahrungsleiste behält, wie weit sie gefüllt war."
         ],
         "en": [
-          "While smelting, a bar over the smelter shows count and time left (for example «Furnace: 7 left · 0:36»). Embers glow in the furnace and smoke rises from the chimney.",
-          "The western camp can now be beaten: its guards are level 3, and the goal «Reach level 4» comes first."
+          "Levelling up now only needs experience: there are no extra wins to collect any more.",
+          "Each enemy level gives a fixed amount of experience, about a quarter more than the level below. Weaker enemies give less, but never nothing.",
+          "Enemies above your level give more, but at most as much as four levels above you, so you never jump several levels by accident.",
+          "After each kill the experience rises as a yellow number above the enemy, for example \"+37 XP\". The bar at the top shows how far you are.",
+          "Every level needs a few more enemies than the last: 8 of your level to reach level 2, about 26 at level 10.",
+          "Nests in freed regions now send enemies at the top level of their zone.",
+          "Your save stays: the experience bar keeps how full it was."
         ]
       },
       "test_task": {
-        "de": "Schmilz etwas Erz und geh dann mit Stufe 4 ins Lager im Westen: Sind Balken und Lager so in Ordnung?",
-        "en": "Smelt some ore, then take on the western camp at level 4: do the bar and the camp feel right?"
+        "de": "Besiege ein paar Gegner und schau, ob die gelbe EP-Zahl über ihnen aufsteigt und die Leiste wächst. Graue Gegner sollten kleine Zahlen geben.",
+        "en": "Beat a few enemies and check that the yellow XP number rises above them and the bar grows. Grey enemies should give small numbers."
       }
     },
     {

@@ -3,6 +3,28 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.58",
+      "date": "2026-12-22",
+      "de": [
+        "Aufstieg nur noch mit Erfahrung: Es gibt keine Siege mehr, die du zusätzlich sammeln musst.",
+        "Jede Gegnerstufe gibt eine feste Menge Erfahrung, etwa ein Viertel mehr als die Stufe darunter. Schwächere Gegner geben weniger, aber nie nichts.",
+        "Gegner über deiner Stufe geben mehr, aber höchstens wie vier Stufen über dir. So springst du nicht aus Versehen mehrere Stufen auf einmal.",
+        "Nach jedem Sieg steigt die Erfahrung als gelbe Zahl über dem Gegner auf, zum Beispiel «+37 EP». Die Leiste oben zeigt, wie weit du bist.",
+        "Jede Stufe braucht ein paar Gegner mehr als die letzte: 8 gleich starke bis Stufe 2, auf Stufe 10 etwa 26.",
+        "Die Nester befreiter Gebiete schicken jetzt Gegner der höchsten Stufe ihrer Zone.",
+        "Dein Spielstand bleibt: Die Erfahrungsleiste behält, wie weit sie gefüllt war."
+      ],
+      "en": [
+        "Levelling up now only needs experience: there are no extra wins to collect any more.",
+        "Each enemy level gives a fixed amount of experience, about a quarter more than the level below. Weaker enemies give less, but never nothing.",
+        "Enemies above your level give more, but at most as much as four levels above you, so you never jump several levels by accident.",
+        "After each kill the experience rises as a yellow number above the enemy, for example \"+37 XP\". The bar at the top shows how far you are.",
+        "Every level needs a few more enemies than the last: 8 of your level to reach level 2, about 26 at level 10.",
+        "Nests in freed regions now send enemies at the top level of their zone.",
+        "Your save stays: the experience bar keeps how full it was."
+      ]
+    },
+    {
       "version": "0.2.57",
       "date": "2026-12-22",
       "de": [
@@ -934,5 +956,5 @@
       "Map 2: a new border village with walls and sieges, levels 51 to 100"
     ]
   },
-  "updated": "2026-12-22T17:59:43Z"
+  "updated": "2026-12-22T19:14:41Z"
 }

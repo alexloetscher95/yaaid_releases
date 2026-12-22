@@ -3,6 +3,28 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.56",
+      "date": "2026-12-22",
+      "de": [
+        "Symbole in runden Knöpfen (Menü, Essen, Waffe, Schliessen ...) sitzen jetzt genau in der Mitte.",
+        "Der Bauplatz des Holzfällers hat beim Hinweis «Baue den Holzfäller» sofort seinen gelben Ring.",
+        "Die Erfahrungsleiste ist ein normaler Balken: Die Zeile «Siege» darunter ist weg. Siege über Gegner deiner Stufe zählen weiter, die Leiste füllt sich mit ihnen.",
+        "Die Gebäude im Dorf sind fast doppelt so gross, und ihre Türen sind so hoch wie dein Held. Küche, Schmied und die Werkstätten der befreiten Dörfer stehen dafür etwas anders, und kein Bewohner steht mehr hinter einem Haus versteckt.",
+        "Die Lebensbalken aller Gegner in der Nähe sind immer ganz zu sehen: Am Bildrand und unter der Anzeige oben rutschen sie ins Bild, sie weichen den Knöpfen aus, und mehrere übereinander stapeln sich, statt sich zu verdecken.",
+        "Schadenszahlen und Meldungen liegen nicht mehr über den Lebensbalken.",
+        "Die Wohnhäuser im Dorf sind neu: Steinsockel, Fachwerk oben und ein steiles Dach mit Gaube und Kamin. Ihre Tür ist so hoch wie dein Held."
+      ],
+      "en": [
+        "Icons in round buttons (menu, food, weapon, close ...) now sit exactly in the middle.",
+        "The woodcutter's plot shows its yellow ring as soon as the hint «Build the woodcutter» comes.",
+        "The experience bar is a plain bar: the «Wins» line under it is gone. Wins over enemies of your level still count, the bar fills with them.",
+        "The village buildings are almost twice as big, and their doors are as tall as your hero. The kitchen, the smithy and the workshops of the freed villages moved a little for that, and no villager hides behind a house any more.",
+        "The life bars of all enemies nearby are always fully visible: at the screen edge and under the display at the top they slide into view, they keep clear of the buttons, and several in one spot stack instead of covering each other.",
+        "Damage numbers and messages no longer cover the life bars.",
+        "The homes in the village are new: a stone base, half-timbering above and a steep roof with a dormer and a chimney. Their door is as tall as your hero."
+      ]
+    },
+    {
       "version": "0.2.55",
       "date": "2026-12-21",
       "de": [
@@ -900,5 +922,5 @@
       "Map 2: a new border village with walls and sieges, levels 51 to 100"
     ]
   },
-  "updated": "2026-12-21T18:04:17Z"
+  "updated": "2026-12-22T09:53:02Z"
 }

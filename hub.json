@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T09:35:05Z",
+  "updated": "2026-12-22T09:53:02Z",
   "games": [
     {
       "id": "hub",
@@ -289,54 +289,65 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.55",
-        "version_code": 55,
+        "version_name": "0.2.56",
+        "version_code": 56,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/reclaim_the_realm.apk",
-        "apk_sha256": "ca59fa4fb6956de7d44cffbcfb5a09ec28534315ec01860aee5730697470c1a8",
-        "apk_size": 148259963
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/reclaim_the_realm.apk",
+        "apk_sha256": "8c3f08bbd3b3466f8a2acd1c407e9f6979c161be178a2ba0a56a97e12c9fef73",
+        "apk_size": 148520681
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
         "url_scheme": "yaaid-reclaimtherealm"
       },
-      "released": "2026-12-21",
+      "released": "2026-12-22",
       "media": {
         "poster": "media/reclaim_the_realm/poster_9934f2a5c9.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.55/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_08.jpg"
         ]
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Weniger Ruckler nach dem Laden eines Spielstands und nach einem Bosssieg: Das Spiel sucht die Nester befreiter Gebiete nicht mehr jedes Mal neu. Mit allen sechs Gebieten befreit war das ein Hänger von gut einer Viertelsekunde.",
-          "Am Moor-Tor, im Moor und im Wald braucht die Grafik rund ein Viertel weniger Zeichenaufrufe: Blumen, Pilze und Schilf am Boden werden gebündelt gezeichnet.",
-          "Beim Erkunden wird der Nebel ruhiger nachgeführt (höchstens zehnmal pro Sekunde statt in jedem Bild)."
+          "Symbole in runden Knöpfen (Menü, Essen, Waffe, Schliessen ...) sitzen jetzt genau in der Mitte.",
+          "Der Bauplatz des Holzfällers hat beim Hinweis «Baue den Holzfäller» sofort seinen gelben Ring.",
+          "Die Erfahrungsleiste ist ein normaler Balken: Die Zeile «Siege» darunter ist weg. Siege über Gegner deiner Stufe zählen weiter, die Leiste füllt sich mit ihnen.",
+          "Die Gebäude im Dorf sind fast doppelt so gross, und ihre Türen sind so hoch wie dein Held. Küche, Schmied und die Werkstätten der befreiten Dörfer stehen dafür etwas anders, und kein Bewohner steht mehr hinter einem Haus versteckt.",
+          "Die Lebensbalken aller Gegner in der Nähe sind immer ganz zu sehen: Am Bildrand und unter der Anzeige oben rutschen sie ins Bild, sie weichen den Knöpfen aus, und mehrere übereinander stapeln sich, statt sich zu verdecken.",
+          "Schadenszahlen und Meldungen liegen nicht mehr über den Lebensbalken.",
+          "Die Wohnhäuser im Dorf sind neu: Steinsockel, Fachwerk oben und ein steiles Dach mit Gaube und Kamin. Ihre Tür ist so hoch wie dein Held."
         ],
         "en": [
-          "Fewer stutters after loading a save and after beating a boss: the game no longer searches the nests of freed areas anew every time. With all six areas freed that was a hitch of over a quarter of a second.",
-          "At the moor gate, in the moor and in the forest the graphics need about a quarter fewer draw calls: flowers, mushrooms and reeds on the ground are drawn in one batch.",
-          "While exploring, the fog is updated more calmly (at most ten times a second instead of every frame)."
+          "Icons in round buttons (menu, food, weapon, close ...) now sit exactly in the middle.",
+          "The woodcutter's plot shows its yellow ring as soon as the hint «Build the woodcutter» comes.",
+          "The experience bar is a plain bar: the «Wins» line under it is gone. Wins over enemies of your level still count, the bar fills with them.",
+          "The village buildings are almost twice as big, and their doors are as tall as your hero. The kitchen, the smithy and the workshops of the freed villages moved a little for that, and no villager hides behind a house any more.",
+          "The life bars of all enemies nearby are always fully visible: at the screen edge and under the display at the top they slide into view, they keep clear of the buttons, and several in one spot stack instead of covering each other.",
+          "Damage numbers and messages no longer cover the life bars.",
+          "The homes in the village are new: a stone base, half-timbering above and a steep roof with a dormer and a chimney. Their door is as tall as your hero."
         ]
       },
-      "test_task": "Spiel laden, zum Moor-Tor und ins Moor laufen: läuft es flüssiger als in 0.2.53? Nebel am Rand der Sicht beim Laufen ins Unerkundete beobachten."
+      "test_task": {
+        "de": "Kämpfe gegen eine Gruppe am Bildrand: Sind alle Lebensbalken ganz zu sehen?",
+        "en": "Fight a group at the screen edge: are all life bars fully visible?"
+      }
     },
     {
       "id": "hearthwood",

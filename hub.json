@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T00:14:55Z",
+  "updated": "2026-12-22T09:35:05Z",
   "games": [
     {
       "id": "hub",
@@ -155,50 +155,57 @@
       },
       "android": {
         "package": "com.yaaidgames.paint_splash",
-        "version_name": "0.3.28",
-        "version_code": 28,
+        "version_name": "0.3.29",
+        "version_code": 29,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.28/paint_splash.apk",
-        "apk_sha256": "0f7be1a006e1e5cb9ec86af965e64664bfa600674f2c467cd41ecf0a0edbc508",
-        "apk_size": 35081038
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/paint_splash.apk",
+        "apk_sha256": "3f8259d951ebb00a094ee2cfca6a22767927f38f3d7b66184b1e8936d41a91ff",
+        "apk_size": 35082164
       },
       "ios": {
         "bundle": "com.yaaidgames.paintsplash",
         "url_scheme": "yaaid-paintsplash"
       },
-      "released": "2026-12-21",
+      "released": "2026-12-22",
       "media": {
         "poster": "media/paint_splash/poster_d0f45b742f.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.28/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.28/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.28/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.28/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.28/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.28/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.28/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.28/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.28/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.28/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.28/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.28/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.28/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.28/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.28/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_08.jpg"
         ]
       },
       "feedback_key": "ps-91a6f3d07b",
       "whats_new": {
         "de": [
-          "Levelstart ohne Hänger: Das nächste Level wird schon im Hintergrund vorbereitet (auf der Karte für «Spielen», im Level für «Weiter», im Tutorial für Level 1). Ein Level, das noch nicht bereit ist, zeigt kurz «Das Level wird vorbereitet ...», statt das Spiel bis zu einer halben Sekunde einzufrieren."
+          "Bomben: Jedes Feld, das eine Sprengung malt, kostet jetzt einen Vorrat. Dafür reicht die Farbe immer bis zum letzten Feld, egal wo die Bombe sprengt (vorher konnten am Ende 1 bis 2 Felder fehlen).",
+          "Alle Level mit Steinen wurden dafür neu geeicht.",
+          "Lange Bildnamen wie «Geburtstagstorte» stehen oben im Level jetzt ganz da: Die Schrift wird etwas kleiner statt mit «…» abgeschnitten."
         ],
         "en": [
-          "Levels start without a stutter: the next level is now prepared in the background (on the map for «Play», in a level for «Next», in the tutorial for level 1). A level that is not ready yet briefly says «Preparing the level ...» instead of freezing the game for up to half a second."
+          "Bombs: every cell a blast paints now costs one supply. In return a colour always lasts to the last cell, wherever the bomb blasts (before, 1 or 2 cells could be missing at the end).",
+          "All levels with stones were tuned again for this.",
+          "Long picture names now show in full at the top of a level: the text shrinks a little instead of ending in «…»."
         ]
       },
-      "test_task": "Auf der Karte «Spielen» tippen und nach einem Sieg «Weiter»: startet das Level sofort, ohne kurzes Einfrieren? Einen alten Level-Knoten auf der Karte antippen: erscheint kurz «Das Level wird vorbereitet ...» und startet es dann?"
+      "test_task": {
+        "de": "Spiele Level 34 bis zum Ende: Reicht jede Farbe bis zum letzten Feld?",
+        "en": "Play level 34 to the end: does every colour last to the last cell?"
+      }
     },
     {
       "id": "hilltop_hamlet",

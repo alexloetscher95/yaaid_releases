@@ -3,6 +3,20 @@
   "id": "paint_splash",
   "changelog": [
     {
+      "version": "0.3.29",
+      "date": "2026-12-22",
+      "de": [
+        "Bomben: Jedes Feld, das eine Sprengung malt, kostet jetzt einen Vorrat. Dafür reicht die Farbe immer bis zum letzten Feld, egal wo die Bombe sprengt (vorher konnten am Ende 1 bis 2 Felder fehlen).",
+        "Alle Level mit Steinen wurden dafür neu geeicht.",
+        "Lange Bildnamen wie «Geburtstagstorte» stehen oben im Level jetzt ganz da: Die Schrift wird etwas kleiner statt mit «…» abgeschnitten."
+      ],
+      "en": [
+        "Bombs: every cell a blast paints now costs one supply. In return a colour always lasts to the last cell, wherever the bomb blasts (before, 1 or 2 cells could be missing at the end).",
+        "All levels with stones were tuned again for this.",
+        "Long picture names now show in full at the top of a level: the text shrinks a little instead of ending in «…»."
+      ]
+    },
+    {
       "version": "0.3.28",
       "date": "2026-12-21",
       "de": [
@@ -203,5 +217,5 @@
       "Music"
     ]
   },
-  "updated": "2026-12-21T17:46:20Z"
+  "updated": "2026-12-22T09:35:05Z"
 }

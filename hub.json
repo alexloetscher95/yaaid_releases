@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T17:41:23Z",
+  "updated": "2026-12-22T17:59:43Z",
   "games": [
     {
       "id": "hub",
@@ -286,12 +286,12 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.56",
-        "version_code": 56,
+        "version_name": "0.2.57",
+        "version_code": 57,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/reclaim_the_realm.apk",
-        "apk_sha256": "8c3f08bbd3b3466f8a2acd1c407e9f6979c161be178a2ba0a56a97e12c9fef73",
-        "apk_size": 148520681
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/reclaim_the_realm.apk",
+        "apk_sha256": "4accad2bca3ba3a44633fd8102490559687221be50aab7c73f351c572b0eb1c3",
+        "apk_size": 148525302
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
@@ -301,49 +301,39 @@
       "media": {
         "poster": "media/reclaim_the_realm/poster_9934f2a5c9.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.56/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.57/shot_08.jpg"
         ]
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Symbole in runden Knöpfen (Menü, Essen, Waffe, Schliessen ...) sitzen jetzt genau in der Mitte.",
-          "Der Bauplatz des Holzfällers hat beim Hinweis «Baue den Holzfäller» sofort seinen gelben Ring.",
-          "Die Erfahrungsleiste ist ein normaler Balken: Die Zeile «Siege» darunter ist weg. Siege über Gegner deiner Stufe zählen weiter, die Leiste füllt sich mit ihnen.",
-          "Die Gebäude im Dorf sind fast doppelt so gross, und ihre Türen sind so hoch wie dein Held. Küche, Schmied und die Werkstätten der befreiten Dörfer stehen dafür etwas anders, und kein Bewohner steht mehr hinter einem Haus versteckt.",
-          "Die Lebensbalken aller Gegner in der Nähe sind immer ganz zu sehen: Am Bildrand und unter der Anzeige oben rutschen sie ins Bild, sie weichen den Knöpfen aus, und mehrere übereinander stapeln sich, statt sich zu verdecken.",
-          "Schadenszahlen und Meldungen liegen nicht mehr über den Lebensbalken.",
-          "Die Wohnhäuser im Dorf sind neu: Steinsockel, Fachwerk oben und ein steiles Dach mit Gaube und Kamin. Ihre Tür ist so hoch wie dein Held."
+          "Über der Schmelzhütte steht beim Schmelzen ein Balken mit Anzahl und Restzeit (zum Beispiel «Ofen: noch 7 · 0:36»). Im Ofen flackert Glut, und aus dem Kamin steigt Rauch.",
+          "Das Lager im Westen ist jetzt schaffbar: Seine Wachen sind Stufe 3, und davor kommt das Ziel «Erreiche Stufe 4»."
         ],
         "en": [
-          "Icons in round buttons (menu, food, weapon, close ...) now sit exactly in the middle.",
-          "The woodcutter's plot shows its yellow ring as soon as the hint «Build the woodcutter» comes.",
-          "The experience bar is a plain bar: the «Wins» line under it is gone. Wins over enemies of your level still count, the bar fills with them.",
-          "The village buildings are almost twice as big, and their doors are as tall as your hero. The kitchen, the smithy and the workshops of the freed villages moved a little for that, and no villager hides behind a house any more.",
-          "The life bars of all enemies nearby are always fully visible: at the screen edge and under the display at the top they slide into view, they keep clear of the buttons, and several in one spot stack instead of covering each other.",
-          "Damage numbers and messages no longer cover the life bars.",
-          "The homes in the village are new: a stone base, half-timbering above and a steep roof with a dormer and a chimney. Their door is as tall as your hero."
+          "While smelting, a bar over the smelter shows count and time left (for example «Furnace: 7 left · 0:36»). Embers glow in the furnace and smoke rises from the chimney.",
+          "The western camp can now be beaten: its guards are level 3, and the goal «Reach level 4» comes first."
         ]
       },
       "test_task": {
-        "de": "Kämpfe gegen eine Gruppe am Bildrand: Sind alle Lebensbalken ganz zu sehen?",
-        "en": "Fight a group at the screen edge: are all life bars fully visible?"
+        "de": "Schmilz etwas Erz und geh dann mit Stufe 4 ins Lager im Westen: Sind Balken und Lager so in Ordnung?",
+        "en": "Smelt some ore, then take on the western camp at level 4: do the bar and the camp feel right?"
       }
     },
     {

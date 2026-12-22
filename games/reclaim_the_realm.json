@@ -3,6 +3,18 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.57",
+      "date": "2026-12-22",
+      "de": [
+        "Über der Schmelzhütte steht beim Schmelzen ein Balken mit Anzahl und Restzeit (zum Beispiel «Ofen: noch 7 · 0:36»). Im Ofen flackert Glut, und aus dem Kamin steigt Rauch.",
+        "Das Lager im Westen ist jetzt schaffbar: Seine Wachen sind Stufe 3, und davor kommt das Ziel «Erreiche Stufe 4»."
+      ],
+      "en": [
+        "While smelting, a bar over the smelter shows count and time left (for example «Furnace: 7 left · 0:36»). Embers glow in the furnace and smoke rises from the chimney.",
+        "The western camp can now be beaten: its guards are level 3, and the goal «Reach level 4» comes first."
+      ]
+    },
+    {
       "version": "0.2.56",
       "date": "2026-12-22",
       "de": [
@@ -922,5 +934,5 @@
       "Map 2: a new border village with walls and sieges, levels 51 to 100"
     ]
   },
-  "updated": "2026-12-22T09:53:02Z"
+  "updated": "2026-12-22T17:59:43Z"
 }

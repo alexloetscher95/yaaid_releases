@@ -3,6 +3,16 @@
   "id": "moonquill",
   "changelog": [
     {
+      "version": "0.2.4",
+      "date": "2026-12-22",
+      "de": [
+        "Lektionen, Brau-Ecke und Figur-Baukasten öffnen flüssiger: Bilder laden im Hintergrund, solange du in der Halle bist."
+      ],
+      "en": [
+        "Lessons, the brewing corner and the character creator open more smoothly: pictures load in the background while you are in the hall."
+      ]
+    },
+    {
       "version": "0.1.3",
       "date": "2026-12-22",
       "de": [
@@ -61,5 +71,5 @@
       "Later: Herbology, Astronomy, rooms of the academy and expeditions"
     ]
   },
-  "updated": "2026-12-22T13:40:12Z"
+  "updated": "2026-12-22T18:19:37Z"
 }

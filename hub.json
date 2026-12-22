@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T18:11:53Z",
+  "updated": "2026-12-22T18:19:37Z",
   "games": [
     {
       "id": "hub",
@@ -1020,12 +1020,12 @@
       "feedback_key": "mq-7c41d9e2a5",
       "android": {
         "package": "com.yaaidgames.moonquill",
-        "version_name": "0.1.3",
-        "version_code": 3,
+        "version_name": "0.2.4",
+        "version_code": 4,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.3/moonquill.apk",
-        "apk_sha256": "ab78b56b8f0362791fc5ca826774c7d00c44b3a0479c584a5d4f2ac9cdb52433",
-        "apk_size": 43197950
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/moonquill.apk",
+        "apk_sha256": "0f16464cad98a839aa208b57e69cd01009f431a82c132b5ae7808f4d359c7023",
+        "apk_size": 43197686
       },
       "released": "2026-12-22",
       "ios": {
@@ -1034,26 +1034,10 @@
       },
       "whats_new": {
         "de": [
-          "Abwechslung im Unterricht: Ab Woche 2 gibt es neue Aufgaben, nämlich knappe Zutaten und Zeichen aus dem Gedächtnis. Ab Woche 3 kommen «Was fehlt?» und Zeichen aus Bruchstücken dazu.",
-          "Überraschungen: Mal ist der Kessel verhext, mal rempelt Bram dich an, mal hängt die Tafel verkehrt herum.",
-          "Fachstufen 1 bis 20: Sterne geben Erfahrung. Jede Stufe bringt Silbermonde, jede dritte einen Titel und eine neue Farbe, jede fünfte ein bequemes Talent.",
-          "Das Schuljahr hat jetzt 5 Wochen, nach Woche 5 lernst du das Zeichen «Ruf».",
-          "Freizeit nach den Stunden: Triff Juna, Bram oder Selin und werde mit ihnen befreundet (Herzen, Wünsche, Geschenke).",
-          "Neue Brau-Ecke: Braue Tränke, die man an deiner Figur sieht – leuchten, funkeln, schweben, schrumpfen oder halb durchsichtig werden.",
-          "Die Geschichte beginnt am ersten Tag: Rektorin Venn empfängt dich am Steg, und am Abend schweigt die Glocke im Nordturm. Bild-Dialoge erzählen fünf Kapitel, manchmal wählst du eine Antwort.",
-          "Tagebuch: Jede Nacht schreibst du einen Eintrag. Alle Einträge stehen im Zauberbuch.",
-          "Zeichenkunde läuft flüssiger: Das Schreiben mit dem Finger ruckelt nicht mehr."
+          "Lektionen, Brau-Ecke und Figur-Baukasten öffnen flüssiger: Bilder laden im Hintergrund, solange du in der Halle bist."
         ],
         "en": [
-          "More variety in class: from week 2 there are new tasks, scarce ingredients and signs from memory. From week 3 «What is missing?» and signs from fragments join them.",
-          "Surprises: sometimes the cauldron is bewitched, Bram bumps into you or the board hangs upside down.",
-          "Subject levels 1 to 20: stars give experience. Every level pays silver moons, every third a title and a new colour, every fifth a handy talent.",
-          "The school year now has 5 weeks; after week 5 you learn the sign «Call».",
-          "Free time after lessons: meet Juna, Bram or Selin and become friends (hearts, wishes, gifts).",
-          "New brewing corner: brew potions you can see on your character – glow, sparkle, float, shrink or go half see-through.",
-          "The story begins on day one: Headmistress Venn welcomes you at the jetty, and in the evening the bell in the north tower stays silent. Picture dialogues tell five chapters, and sometimes you pick an answer.",
-          "Diary: every night you write an entry. All entries are in the spellbook.",
-          "Sigils run smoother: tracing with your finger no longer stutters."
+          "Lessons, the brewing corner and the character creator open more smoothly: pictures load in the background while you are in the hall."
         ]
       },
       "test_task": {
@@ -1063,24 +1047,24 @@
       "media": {
         "poster": "media/moonquill/poster_9e5ccee8bb.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.3/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.3/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.3/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.3/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.3/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.3/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.3/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.3/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.3/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.3/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.3/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.3/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.3/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.3/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.1.3/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/trailer.ogv"
       }
     }
   ]

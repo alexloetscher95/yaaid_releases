@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T13:40:12Z",
+  "updated": "2026-12-22T17:41:23Z",
   "games": [
     {
       "id": "hub",
@@ -152,12 +152,12 @@
       },
       "android": {
         "package": "com.yaaidgames.paint_splash",
-        "version_name": "0.3.29",
-        "version_code": 29,
+        "version_name": "0.3.30",
+        "version_code": 30,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/paint_splash.apk",
-        "apk_sha256": "3f8259d951ebb00a094ee2cfca6a22767927f38f3d7b66184b1e8936d41a91ff",
-        "apk_size": 35082164
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.30/paint_splash.apk",
+        "apk_sha256": "fc65a2b39c4be029be7a6ca6f8f83e4b1a3b8b1b87431b0f095f3e023a368847",
+        "apk_size": 35085617
       },
       "ios": {
         "bundle": "com.yaaidgames.paintsplash",
@@ -167,41 +167,41 @@
       "media": {
         "poster": "media/paint_splash/poster_d0f45b742f.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.30/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.30/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.30/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.30/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.30/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.30/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.30/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.30/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.30/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.30/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.30/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.29/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.30/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.30/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.30/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.30/shot_08.jpg"
         ]
       },
       "feedback_key": "ps-91a6f3d07b",
       "whats_new": {
         "de": [
-          "Bomben: Jedes Feld, das eine Sprengung malt, kostet jetzt einen Vorrat. Dafür reicht die Farbe immer bis zum letzten Feld, egal wo die Bombe sprengt (vorher konnten am Ende 1 bis 2 Felder fehlen).",
-          "Alle Level mit Steinen wurden dafür neu geeicht.",
-          "Lange Bildnamen wie «Geburtstagstorte» stehen oben im Level jetzt ganz da: Die Schrift wird etwas kleiner statt mit «…» abgeschnitten."
+          "Kleinere Bretter am Albumanfang: Level 1 bis 4 eines Albums haben 32×32 Felder, Level 5 bis 8 40×40, erst die letzten vier 48×48. Der Boss bleibt das grosse Finale.",
+          "Ähnliche Zahlen: Alle Kleckse eines Levels haben fast gleich viel Farbe, Mini-Kleckse mit 1 oder 2 gibt es kaum noch.",
+          "Neu ab Level 38: verdeckte Kleckse. Graue Kleckse mit «?» zeigen Farbe und Zahl erst, wenn sie vorne stehen. Eine kurze Lektion erklärt es beim ersten Mal."
         ],
         "en": [
-          "Bombs: every cell a blast paints now costs one supply. In return a colour always lasts to the last cell, wherever the bomb blasts (before, 1 or 2 cells could be missing at the end).",
-          "All levels with stones were tuned again for this.",
-          "Long picture names now show in full at the top of a level: the text shrinks a little instead of ending in «…»."
+          "Smaller boards at the start of an album: levels 1 to 4 of an album have 32×32 cells, levels 5 to 8 40×40, only the last four 48×48. The boss stays the big finale.",
+          "Similar numbers: all blobs of a level carry about the same amount of paint, tiny blobs with 1 or 2 are rare now.",
+          "New from level 38: hidden blobs. Grey blobs with «?» show colour and number only once they reach the front. A short lesson explains it the first time."
         ]
       },
       "test_task": {
-        "de": "Spiele Level 34 bis zum Ende: Reicht jede Farbe bis zum letzten Feld?",
-        "en": "Play level 34 to the end: does every colour last to the last cell?"
+        "de": "Spiele Level 1 bis 12 eines Albums: Werden die Bretter grösser? Spiele Level 38 bis 40: Musstest du wegen verdeckter Kleckse auch mal neu anfangen?",
+        "en": "Play levels 1 to 12 of an album: do the boards grow? Play levels 38 to 40: did hidden blobs make you start over at least once?"
       }
     },
     {

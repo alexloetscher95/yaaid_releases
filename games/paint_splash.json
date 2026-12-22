@@ -3,6 +3,20 @@
   "id": "paint_splash",
   "changelog": [
     {
+      "version": "0.3.30",
+      "date": "2026-12-22",
+      "de": [
+        "Kleinere Bretter am Albumanfang: Level 1 bis 4 eines Albums haben 32×32 Felder, Level 5 bis 8 40×40, erst die letzten vier 48×48. Der Boss bleibt das grosse Finale.",
+        "Ähnliche Zahlen: Alle Kleckse eines Levels haben fast gleich viel Farbe, Mini-Kleckse mit 1 oder 2 gibt es kaum noch.",
+        "Neu ab Level 38: verdeckte Kleckse. Graue Kleckse mit «?» zeigen Farbe und Zahl erst, wenn sie vorne stehen. Eine kurze Lektion erklärt es beim ersten Mal."
+      ],
+      "en": [
+        "Smaller boards at the start of an album: levels 1 to 4 of an album have 32×32 cells, levels 5 to 8 40×40, only the last four 48×48. The boss stays the big finale.",
+        "Similar numbers: all blobs of a level carry about the same amount of paint, tiny blobs with 1 or 2 are rare now.",
+        "New from level 38: hidden blobs. Grey blobs with «?» show colour and number only once they reach the front. A short lesson explains it the first time."
+      ]
+    },
+    {
       "version": "0.3.29",
       "date": "2026-12-22",
       "de": [
@@ -209,13 +223,11 @@
   ],
   "roadmap": {
     "de": [
-      "Verdeckte Kleckse",
-      "Musik"
+      "Schwierigkeit mit verdeckten Klecksen nach euren Rückmeldungen feinstellen"
     ],
     "en": [
-      "Hidden blobs",
-      "Music"
+      "Fine-tune the difficulty with hidden blobs from your feedback"
     ]
   },
-  "updated": "2026-12-22T09:35:05Z"
+  "updated": "2026-12-22T17:41:23Z"
 }

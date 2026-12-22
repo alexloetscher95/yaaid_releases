@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T17:59:43Z",
+  "updated": "2026-12-22T18:11:53Z",
   "games": [
     {
       "id": "hub",
@@ -915,12 +915,12 @@
       "feedback_key": "sd-4b9e17c2f8",
       "android": {
         "package": "com.yaaidgames.skydrake",
-        "version_name": "0.1.8",
-        "version_code": 8,
+        "version_name": "0.1.9",
+        "version_code": 9,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/skydrake.apk",
-        "apk_sha256": "338aecefe4eee43451e6b96b4f120986bad7b660e49e93c5097d510dac8714e6",
-        "apk_size": 38462566
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.9/skydrake.apk",
+        "apk_sha256": "70e1be670162985fb0710e39ffe0fdb583dad104e34ee37929e72eafde3107b1",
+        "apk_size": 38789133
       },
       "released": "2026-12-22",
       "ios": {
@@ -929,59 +929,69 @@
       },
       "whats_new": {
         "de": [
-          "Feindliche Monster greifen jetzt an: Kleine wie Goblins halten Abstand und werfen Steine, grosse mit rotem Ring stürmen auf dich zu, egal wie viel grösser sie sind. Eine kurze Lektion erklärt es beim ersten Stein.",
-          "Die Flammen sind über Monstern durchsichtig, so siehst du sie und ihren Ring auch beim Feuerspeien.",
-          "Fehler behoben: An einer Felswand sprang der Drache manchmal zum Tor in der Mitte der Wand. Jetzt hält ihn die Wand nur auf.",
-          "Der Drache speit jetzt auch auf grüne Monster: Sie sind in höchstens einer Sekunde geröstet. So lassen sich Röst-Aufträge auch auf Stufe 3 erfüllen.",
-          "Der Joystick bleibt dort, wo dein Daumen aufsetzt, und wandert nicht mehr mit.",
-          "Die Welt besteht jetzt aus sieben schwebenden Himmelsinseln und ist rund neunmal so gross wie vorher.",
-          "Zwischen den Inseln liegen Wolkenbänke. Auf den Bänken zu stärkeren Inseln tobt ein Sturmwirbel: Erst ab der richtigen Stufe fliegst du hindurch.",
-          "Die Minikarte zeigt die Inseln und Wolkenbänke in deiner Nähe.",
-          "Im Hort haben die vier Material-Ausbauten jetzt ihre Symbole: Wachswaben, Fellpanzer, Goldzähne und Sturmfedern.",
-          "Die Erklärung zum Nest erscheint erst, wenn das Nest ganz im Bild ist, und der Kreis liegt genau darauf.",
-          "Die Kamera ist viel näher am Drachen: Du siehst die Welt um dich herum gross und deutlich.",
-          "Neue Minikarte oben rechts: Sie zeigt viel mehr als der Bildschirm, mit einem Punkt pro Monster in seiner Ringfarbe (grün, orange, rot), dem Nest und deinem Bildausschnitt."
+          "Besiegst du ein ganzes Rudel, schliesst sich sein Anführer dir als Begleiter an: Fuchs, Kobold, Wolf, Ritter, Jäger oder Greif.",
+          "Der Begleiter fliegt mit dir und beisst Monster mit orangem und rotem Ring. Man erkennt ihn am goldenen Ring.",
+          "Im Hort gibt es den neuen Reiter «Begleiter»: Dort wählst du, wer mitkommt.",
+          "Bei jeder neuen Stufe wählst du eine von drei Fähigkeiten, zum Beispiel Heisser Atem, Sog, Schnelle Flügel oder Vielfrass. Sie gilt bis zur Häutung, im nächsten Leben wählst du neu.",
+          "Das Pausenmenü zeigt, welche Fähigkeiten du in diesem Leben hast.",
+          "Neue Fertigkeiten Fressen, Rösten und Sammeln: Sie steigen mit jeder Tat bis Stufe 20 auf und bleiben für immer. Jede Stufe gibt etwas mehr Wachstum, Röstkraft oder Anziehweite.",
+          "Im Hort heisst der Reiter «Relikte» jetzt «Drache» und zeigt die Fertigkeiten mit ihrem Fortschritt.",
+          "Über allem, was du noch nicht gesehen hast, liegen Wolken. Wo du hinfliegst, lichten sie sich.",
+          "Die Minikarte merkt sich, was du entdeckt hast, auch für die nächsten Leben. Im Nebel zeigt sie keine Monster.",
+          "Dein Drache jagt weiter, während die App zu ist: Neben der Glut bringt er Wachs, Fell, Reisszähne und Federn, bis zu 12 Stunden lang. Masse gibt es offline keine.",
+          "Im Hort sammelst du Glut und Material mit einem Tipp ein. Beim Start sagt dir ein Hinweis, wenn im Nest Beute wartet.",
+          "Auf den Inseln gibt es jetzt Orte mit Rudeln: Fuchsbau, Goblin-Lager, Wolfshöhle, Burgruine, Steinkreis, Zeltlager und mehr.",
+          "Besiegst du ein ganzes Rudel, gibt es sofort eine Schuppe. Die Minikarte zeigt die Orte, die noch zu räumen sind.",
+          "Teiche und ein Nebelsee: Du fliegst darüber, die Monster müssen aussen herum.",
+          "Neu: die Tagesinsel. Jeden Tag gibt es eine Insel, die für alle gleich ist. Du schlüpfst als Küken ohne Hort, Schuppen und Begleiter, und es zählt die Zeit bis zur Häutung.",
+          "Rangliste der Tagesinsel mit den 10 Schnellsten und deinem Platz. Du kannst deinen Namen wählen, bis dahin heisst du «Spieler …».",
+          "Die Tagesinsel startest du im Hort oder im Pausenmenü, dein normales Leben wartet so lange. In den Einstellungen kannst du deine Ranglisten-Daten löschen."
         ],
         "en": [
-          "Hostile monsters now attack: small ones like goblins keep their distance and throw stones, big ones with a red ring charge at you, however much bigger they are. A short lesson explains it at the first stone.",
-          "Flames are see-through over monsters, so you see them and their ring while breathing fire.",
-          "Fixed: at a cliff the dragon sometimes jumped to the gate in the middle of the wall. Now the wall just stops it.",
-          "The dragon now breathes at green monsters too: they are roasted within a second. Roasting quests work at stage 3 as well.",
-          "The joystick stays where your thumb lands and no longer moves along.",
-          "The world is now made of seven floating sky islands and is about nine times as big as before.",
-          "Cloud banks lie between the islands. On the banks to stronger islands a storm vortex rages: you fly through only from the right stage.",
-          "The minimap shows the islands and cloud banks near you.",
-          "The four material upgrades in the hoard now have their icons: honeycomb, fur armour, gold fangs and storm plumes.",
-          "The nest lesson waits until the whole nest is on screen, and its circle sits right on it.",
-          "The camera is much closer to the dragon: you see the world around you big and clear.",
-          "New minimap at the top right: it shows much more than the screen, with a dot per monster in its ring colour (green, orange, red), the nest and what your screen shows."
+          "Beat a whole herd and its leader joins you as a companion: fox, goblin, wolf, knight, hunter or griffin.",
+          "The companion flies with you and bites monsters with an orange or red ring. You know it by its gold ring.",
+          "The hoard has a new tab «Companions»: there you choose who comes along.",
+          "At every new stage you pick one of three skills, such as Hot breath, Suction, Swift wings or Glutton. It lasts until you molt, and the next life you choose anew.",
+          "The pause menu shows which skills you have in this life.",
+          "New crafts Eating, Roasting and Gathering: they level up with every action up to level 20 and stay for good. Each level gives a little more growth, roasting power or pull range.",
+          "In the hoard the tab «Relics» is now «Dragon» and shows the crafts with their progress.",
+          "Clouds lie over everything you have not seen yet. Where you fly, they lift.",
+          "The minimap remembers what you discovered, also for your next lives. Under the fog it shows no monsters.",
+          "Your dragon keeps hunting while the app is closed: besides embers it brings wax, fur, fangs and feathers, for up to 12 hours. No mass comes offline.",
+          "In the hoard you collect embers and material with one tap. At start a note tells you when loot waits in the nest.",
+          "The islands now have places with herds: fox den, goblin camp, wolf cave, castle ruin, stone circle, tent camp and more.",
+          "Beat a whole herd and you get a scale at once. The minimap shows the places still to clear.",
+          "Ponds and a misty lake: you fly over them, the monsters have to walk round.",
+          "New: the daily island. Every day there is one island, the same for everyone. You hatch as a chick without hoard, scales or companion, and the time up to the molt counts.",
+          "Leaderboard of the daily island with the 10 fastest and your place. You can pick your name, until then you are «Player …».",
+          "Start the daily island in the hoard or the pause menu, your normal life waits meanwhile. In the settings you can delete your leaderboard data."
         ]
       },
       "test_task": {
-        "de": "Flieg eine Runde: Findest du mit der Minikarte die roten und orangen Monster, und ist der Boden nah gestochen scharf?",
-        "en": "Fly a round: can you find the red and orange monsters with the minimap, and is the ground sharp up close?"
+        "de": "Flieg heute die Tagesinsel bis zur Häutung und schau in der Rangliste nach deinem Platz. Gib dir dort einen Namen.",
+        "en": "Fly today's daily island up to the molt and check your place in the leaderboard. Give yourself a name there."
       },
       "media": {
         "poster": "media/skydrake/poster_3da6663609.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.9/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.9/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.9/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.9/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.9/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.9/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.9/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.9/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.9/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.9/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.9/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.9/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.9/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.9/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.8/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.9/trailer.ogv"
       }
     },
     {

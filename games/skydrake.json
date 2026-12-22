@@ -3,6 +3,48 @@
   "id": "skydrake",
   "changelog": [
     {
+      "version": "0.1.9",
+      "date": "2026-12-22",
+      "de": [
+        "Besiegst du ein ganzes Rudel, schliesst sich sein Anführer dir als Begleiter an: Fuchs, Kobold, Wolf, Ritter, Jäger oder Greif.",
+        "Der Begleiter fliegt mit dir und beisst Monster mit orangem und rotem Ring. Man erkennt ihn am goldenen Ring.",
+        "Im Hort gibt es den neuen Reiter «Begleiter»: Dort wählst du, wer mitkommt.",
+        "Bei jeder neuen Stufe wählst du eine von drei Fähigkeiten, zum Beispiel Heisser Atem, Sog, Schnelle Flügel oder Vielfrass. Sie gilt bis zur Häutung, im nächsten Leben wählst du neu.",
+        "Das Pausenmenü zeigt, welche Fähigkeiten du in diesem Leben hast.",
+        "Neue Fertigkeiten Fressen, Rösten und Sammeln: Sie steigen mit jeder Tat bis Stufe 20 auf und bleiben für immer. Jede Stufe gibt etwas mehr Wachstum, Röstkraft oder Anziehweite.",
+        "Im Hort heisst der Reiter «Relikte» jetzt «Drache» und zeigt die Fertigkeiten mit ihrem Fortschritt.",
+        "Über allem, was du noch nicht gesehen hast, liegen Wolken. Wo du hinfliegst, lichten sie sich.",
+        "Die Minikarte merkt sich, was du entdeckt hast, auch für die nächsten Leben. Im Nebel zeigt sie keine Monster.",
+        "Dein Drache jagt weiter, während die App zu ist: Neben der Glut bringt er Wachs, Fell, Reisszähne und Federn, bis zu 12 Stunden lang. Masse gibt es offline keine.",
+        "Im Hort sammelst du Glut und Material mit einem Tipp ein. Beim Start sagt dir ein Hinweis, wenn im Nest Beute wartet.",
+        "Auf den Inseln gibt es jetzt Orte mit Rudeln: Fuchsbau, Goblin-Lager, Wolfshöhle, Burgruine, Steinkreis, Zeltlager und mehr.",
+        "Besiegst du ein ganzes Rudel, gibt es sofort eine Schuppe. Die Minikarte zeigt die Orte, die noch zu räumen sind.",
+        "Teiche und ein Nebelsee: Du fliegst darüber, die Monster müssen aussen herum.",
+        "Neu: die Tagesinsel. Jeden Tag gibt es eine Insel, die für alle gleich ist. Du schlüpfst als Küken ohne Hort, Schuppen und Begleiter, und es zählt die Zeit bis zur Häutung.",
+        "Rangliste der Tagesinsel mit den 10 Schnellsten und deinem Platz. Du kannst deinen Namen wählen, bis dahin heisst du «Spieler …».",
+        "Die Tagesinsel startest du im Hort oder im Pausenmenü, dein normales Leben wartet so lange. In den Einstellungen kannst du deine Ranglisten-Daten löschen."
+      ],
+      "en": [
+        "Beat a whole herd and its leader joins you as a companion: fox, goblin, wolf, knight, hunter or griffin.",
+        "The companion flies with you and bites monsters with an orange or red ring. You know it by its gold ring.",
+        "The hoard has a new tab «Companions»: there you choose who comes along.",
+        "At every new stage you pick one of three skills, such as Hot breath, Suction, Swift wings or Glutton. It lasts until you molt, and the next life you choose anew.",
+        "The pause menu shows which skills you have in this life.",
+        "New crafts Eating, Roasting and Gathering: they level up with every action up to level 20 and stay for good. Each level gives a little more growth, roasting power or pull range.",
+        "In the hoard the tab «Relics» is now «Dragon» and shows the crafts with their progress.",
+        "Clouds lie over everything you have not seen yet. Where you fly, they lift.",
+        "The minimap remembers what you discovered, also for your next lives. Under the fog it shows no monsters.",
+        "Your dragon keeps hunting while the app is closed: besides embers it brings wax, fur, fangs and feathers, for up to 12 hours. No mass comes offline.",
+        "In the hoard you collect embers and material with one tap. At start a note tells you when loot waits in the nest.",
+        "The islands now have places with herds: fox den, goblin camp, wolf cave, castle ruin, stone circle, tent camp and more.",
+        "Beat a whole herd and you get a scale at once. The minimap shows the places still to clear.",
+        "Ponds and a misty lake: you fly over them, the monsters have to walk round.",
+        "New: the daily island. Every day there is one island, the same for everyone. You hatch as a chick without hoard, scales or companion, and the time up to the molt counts.",
+        "Leaderboard of the daily island with the 10 fastest and your place. You can pick your name, until then you are «Player …».",
+        "Start the daily island in the hoard or the pause menu, your normal life waits meanwhile. In the settings you can delete your leaderboard data."
+      ]
+    },
+    {
       "version": "0.1.8",
       "date": "2026-12-22",
       "de": [
@@ -157,5 +199,5 @@
       "More stages and elements (lightning, poison)"
     ]
   },
-  "updated": "2026-12-22T10:02:46Z"
+  "updated": "2026-12-22T18:11:53Z"
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:53:11Z",
+  "updated": "2026-12-23T17:31:53Z",
   "games": [
     {
       "id": "hub",
@@ -308,12 +308,12 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.59",
-        "version_code": 59,
+        "version_name": "0.2.60",
+        "version_code": 60,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.59/reclaim_the_realm.apk",
-        "apk_sha256": "2a8f1fb2c86823cf724a1d245b62d501b0cd59d320e8de32595e2ab440aaca39",
-        "apk_size": 148609057
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/reclaim_the_realm.apk",
+        "apk_sha256": "2606b518ee212b31c128e60b0c398e001dcd29539f2d5ddb2bed6b4e84691de0",
+        "apk_size": 149218114
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
@@ -323,87 +323,59 @@
       "media": {
         "poster": "media/reclaim_the_realm/poster_9934f2a5c9.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.59/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.59/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.59/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.59/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.59/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.59/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.59/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.59/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.59/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.59/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.59/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.59/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.59/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.59/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.59/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_08.jpg"
         ]
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Neuer Stufenaufstieg: Das Spiel hält an, ein Fenster gratuliert mit Ton, und du wählst deinen Stufenbonus (Lauftempo oder Beuteglück) gleich dort.",
-          "Morgrim ist ein echter Boss: Er hat anderthalbmal so viel Leben, und eine Ultimative nimmt einem Boss höchstens 15 % seines Lebens.",
-          "Nach jedem Armbrust- oder Stab-Schuss zeigt ein oranger Balken unter deinem Leben, wie lange du langsamer läufst.",
-          "Der Waffen-Knopf sitzt jetzt rechts über AUTO, der Fächer öffnet nach links. Unten in der Mitte war er im Weg.",
-          "Im Ausrüstungsfenster steht deine Figur in der Mitte, so wie du sie angezogen hast.",
-          "Armbrust und Stab spielen ihre Schuss-Bewegung einmal je Schuss statt im Dauertempo. Alle Gegner zeigen jetzt, wenn sie zubeissen oder schiessen.",
-          "Die Gegnerstufen-Karte zeigt die Stufe jedes sichtbar gefärbten Gebiets, auch wenn du es erst am Rand erkundet hast.",
-          "Talente gibt es nur für Kampfstile, die du schon hast.",
-          "«Teile einen Bewohner ein» führt mit dem Pfeil zum Hof, und dort blinkt der Knopf «Bewohner einteilen».",
-          "Die Küche listet die Rezepte in der Reihenfolge, in der sie dazukommen: das Festmahl gleich nach den ersten drei.",
-          "Der Ofen-Balken springt bei einem fertigen Barren nicht mehr kurz zurück.",
-          "Nach Morgrim zeigt die Zielzeile den Weg ins Nebelmoor, statt leer zu bleiben.",
-          "Gegner-Plaketten verdecken den Joystick nicht mehr.",
-          "Tief in den Kristallgrotten und im Herz der Verderbnis sind die Gegnergruppen grösser: ein bis zwei Kämpfer mehr je Gruppe. So findest du dort genug Gegner für die nächsten Stufen.",
-          "Die Höchststufe ist jetzt 60. Jede Stufe gibt weiter einen Talentpunkt; Sterne gibt es erst auf Stufe 60, deine verdienten Sterne bleiben.",
-          "Im Grenzdorf gibt es drei Bauplätze: Grenzhaus (mehr Betten), Werkstatt (macht Holz und Stein) und Vorratslager (alle Produzenten lagern länger).",
-          "Bewohner, die du in der Werkstatt einteilst, ziehen übers Meer ins Grenzdorf und arbeiten dort.",
-          "Neue Ziele führen durch die drei Bauten, neue Seite in der Anleitung: «Das Grenzdorf».",
-          "Nach dem Sieg über Morvath steht im Heimatdorf neben dem Wegstein ein Teleport-Stein. Er bringt dich übers Meer auf die zweite Karte, ins Grenzdorf.",
-          "Die zweite Karte ist eine runde Insel mit dem Grenzdorf in der Mitte. Ihr Land ist noch leer: Völker, Mauern und Belagerungen kommen in den nächsten Versionen.",
-          "Der Stein im Grenzdorf bringt dich zurück. Die grosse Karte und die Reisekarte der Wegsteine zeigen immer die Insel, auf der du stehst.",
-          "Neue Seite in der Anleitung: «Die zweite Karte».",
-          "Nebenknöpfe sind jetzt weiss mit lila Rand statt blass-lila und heben sich auch auf weissen Fenstern klar ab. Ebenso die Zeilen im Menü, die Bereichs-Reiter und der Menü-Knopf oben rechts.",
-          "Rosa Zahlen-Plaketten und grüne Knöpfe sind etwas dunkler, damit die weisse Schrift darauf gut lesbar ist.",
-          "Zu jedem Boss führt ein ruhiger Pfad: Auf dem Weg vom Pass bis zur Arena bemerkt dich kein Gegner. Die stärkeren Gegner tief im Gebiet stehen abseits.",
-          "Der Pfeil zum Boss führt jetzt diesen Pfad entlang und nicht mehr quer durch die stärkste Zone."
+          "«Bewohner einteilen» erscheint am Hof sofort, wenn du ihn im offenen Fenster fertig baust. Vorher kam der Knopf erst nach dem Schliessen und erneuten Öffnen.",
+          "Die aufgeklappte Bau-Zeile oben zeigt einen Bau pro Zeile und läuft nicht mehr über den Bildschirm hinaus. Statt eines leeren Kästchens steht dort jetzt «…».",
+          "Baust du den Markt (oder ein anderes Gebäude, dessen Bauplatz erst mit seiner Aufgabe erscheint), steht die Baustelle sofort da, auch wenn du schon im Dorf bist.",
+          "Grenzdorf: Das Horn am Torhaus ruft eine Belagerung. Fünf Wellen schlagen auf Palisade und Tor ein, die letzte führt ein Kriegsherr an.",
+          "Der Armbrustturm schiesst jetzt auf die Angreifer. Erreicht einer das Feuer, ist die Belagerung verloren; Schäden reparierst du am Torhaus mit Holz.",
+          "Neues Ziel «Halte eine Belagerung» und neue Anleitungsseite «Belagerungen».",
+          "Grenzdorf: Das Torhaus baut eine Palisade rund ums Dorf, nur das Tor im Süden bleibt offen. Stufe 2 setzt sie auf Steine.",
+          "Neu: Armbrustturm beim Tor.",
+          "Zwei neue Ziele führen durch den Bau, neue Seite in der Anleitung: «Palisade und Turm».",
+          "Behoben: Tier-Meldungen wie «Ein Goldhirsch!» liegen nicht mehr über dem Gebietsnamen.",
+          "Jeder Moment hat jetzt seinen eigenen Ton: Barren aus dem Ofen klingen nach Schmiede, ein Bau nach Holz, Runen nach Glocken, ein Riss nach dunkler Magie. Der Stufenaufstieg spielt eine kleine Fanfare, Essen klingt nach Essen, Beute nach Aufheben.",
+          "Neue Töne auch für Knöpfe, Tasche, Münzen, Truhen und den Schmied."
         ],
         "en": [
-          "New level-up: the game holds, a window congratulates you with a sound, and you pick your level boon (walking speed or loot luck) right there.",
-          "Morgrim is a real boss now: half again as much life, and an ultimate takes a boss at most 15 % of its life.",
-          "After every crossbow or staff shot an orange bar under your life shows how long you walk slower.",
-          "The weapon button now sits on the right above AUTO, its fan opens to the left. In the bottom middle it was in the way.",
-          "The equipment window shows your figure in the middle, dressed as you are.",
-          "Crossbow and staff play their shooting motion once per shot instead of on a fast loop. Every enemy now shows when it bites or shoots.",
-          "The enemy level map shows the level of every tinted area, even when you have only explored its edge.",
-          "Talents only for fighting styles you already have.",
-          "«Give a resident work» leads to the farm with the arrow, and there the «Assign residents» button blinks.",
-          "The kitchen lists recipes in the order they come: the feast right after the first three.",
-          "The furnace bar no longer jumps back for a moment when a bar is done.",
-          "After Morgrim the goal line shows the way into the Mist Moor instead of staying empty.",
-          "Enemy plates no longer cover the joystick.",
-          "Deep in the Crystal Grottoes and the Heart of Corruption the enemy groups are bigger: one or two more fighters per group, so you find enough enemies there for your next levels.",
-          "The top level is 60 now. Every level still gives a talent point; stars only come at level 60, the stars you earned stay.",
-          "The Frontier Village has three plots: a house (more beds), a workshop (makes wood and stone) and a store (all producers store longer).",
-          "Residents you put to work at the workshop move across the sea to the Frontier Village and work there.",
-          "New goals lead through the three buildings, new manual page: «The Frontier Village».",
-          "After you beat Morvath, a teleport stone stands in the home village next to the waystone. It carries you across the sea to the second map, into the Frontier Village.",
-          "The second map is a round island with the Frontier Village in its middle. Its land is still empty: peoples, walls and sieges come in the next versions.",
-          "The stone in the Frontier Village takes you back. The big map and the travel map of the waystones always show the island you stand on.",
-          "New page in the manual: «The second map».",
-          "Secondary buttons are now white with a purple rim instead of pale lilac and stand out clearly, even on white windows. The same goes for the menu rows, the area tabs and the menu button in the top right.",
-          "Pink count badges and green buttons are a little darker, so the white text on them is easy to read.",
-          "A quiet path leads to every boss: on the way from the pass to the arena no enemy notices you. The stronger enemies deep in the area stand away from it.",
-          "The arrow to the boss now leads along this path instead of straight through the strongest zone."
+          "«Assign residents» shows at the farm right away when you finish it with its window open. Before, the button only came after closing and reopening the window.",
+          "The unfolded build line at the top shows one build per line and no longer runs off the screen. An «…» replaces the empty box.",
+          "When you build the market (or another building whose plot only comes with its goal), the scaffold stands there at once, even when you are already in the village.",
+          "Frontier Village: the horn at the gatehouse calls a siege. Five waves hack at palisade and gate, a warlord leads the last one.",
+          "The crossbow tower now shoots at the attackers. If one reaches the fire, the siege is lost; repair damage with wood at the gatehouse.",
+          "New goal «Hold a siege» and new manual page «Sieges».",
+          "Frontier Village: the gatehouse raises a palisade around the village, only the gate to the south stays open. Level 2 sets it on stone.",
+          "New: a crossbow tower by the gate.",
+          "Two new goals lead through building them, new manual page: «Palisade and tower».",
+          "Fixed: animal calls like «A golden stag!» no longer cover the area name.",
+          "Every moment now has a sound of its own: ingots from the furnace sound like a forge, building like wood, runes like bells, a rift like dark magic. Levelling up plays a small fanfare, eating sounds like eating, loot like picking something up.",
+          "New sounds for buttons, the bag, coins, chests and the smith as well."
         ]
       },
       "test_task": {
-        "de": "Folge dem Pfeil zu einem Boss, etwa zu Hjelda in den Frostzinnen: Bleibt der Weg ruhig, bis du an der Arena bist?",
-        "en": "Follow the arrow to a boss, for example to Hjelda in the Frost Peaks: does the way stay quiet until you reach the arena?"
+        "de": "Blase im Grenzdorf am Torhaus das Horn und halte die Belagerung. Achte dabei auf die neuen Töne: Passt jeder Ton zu dem, was passiert?",
+        "en": "Blow the horn at the gatehouse in the Frontier Village and hold the siege. Listen to the new sounds: does each one fit what happens?"
       }
     },
     {

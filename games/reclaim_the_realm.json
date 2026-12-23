@@ -3,6 +3,38 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.60",
+      "date": "2026-12-23",
+      "de": [
+        "«Bewohner einteilen» erscheint am Hof sofort, wenn du ihn im offenen Fenster fertig baust. Vorher kam der Knopf erst nach dem Schliessen und erneuten Öffnen.",
+        "Die aufgeklappte Bau-Zeile oben zeigt einen Bau pro Zeile und läuft nicht mehr über den Bildschirm hinaus. Statt eines leeren Kästchens steht dort jetzt «…».",
+        "Baust du den Markt (oder ein anderes Gebäude, dessen Bauplatz erst mit seiner Aufgabe erscheint), steht die Baustelle sofort da, auch wenn du schon im Dorf bist.",
+        "Grenzdorf: Das Horn am Torhaus ruft eine Belagerung. Fünf Wellen schlagen auf Palisade und Tor ein, die letzte führt ein Kriegsherr an.",
+        "Der Armbrustturm schiesst jetzt auf die Angreifer. Erreicht einer das Feuer, ist die Belagerung verloren; Schäden reparierst du am Torhaus mit Holz.",
+        "Neues Ziel «Halte eine Belagerung» und neue Anleitungsseite «Belagerungen».",
+        "Grenzdorf: Das Torhaus baut eine Palisade rund ums Dorf, nur das Tor im Süden bleibt offen. Stufe 2 setzt sie auf Steine.",
+        "Neu: Armbrustturm beim Tor.",
+        "Zwei neue Ziele führen durch den Bau, neue Seite in der Anleitung: «Palisade und Turm».",
+        "Behoben: Tier-Meldungen wie «Ein Goldhirsch!» liegen nicht mehr über dem Gebietsnamen.",
+        "Jeder Moment hat jetzt seinen eigenen Ton: Barren aus dem Ofen klingen nach Schmiede, ein Bau nach Holz, Runen nach Glocken, ein Riss nach dunkler Magie. Der Stufenaufstieg spielt eine kleine Fanfare, Essen klingt nach Essen, Beute nach Aufheben.",
+        "Neue Töne auch für Knöpfe, Tasche, Münzen, Truhen und den Schmied."
+      ],
+      "en": [
+        "«Assign residents» shows at the farm right away when you finish it with its window open. Before, the button only came after closing and reopening the window.",
+        "The unfolded build line at the top shows one build per line and no longer runs off the screen. An «…» replaces the empty box.",
+        "When you build the market (or another building whose plot only comes with its goal), the scaffold stands there at once, even when you are already in the village.",
+        "Frontier Village: the horn at the gatehouse calls a siege. Five waves hack at palisade and gate, a warlord leads the last one.",
+        "The crossbow tower now shoots at the attackers. If one reaches the fire, the siege is lost; repair damage with wood at the gatehouse.",
+        "New goal «Hold a siege» and new manual page «Sieges».",
+        "Frontier Village: the gatehouse raises a palisade around the village, only the gate to the south stays open. Level 2 sets it on stone.",
+        "New: a crossbow tower by the gate.",
+        "Two new goals lead through building them, new manual page: «Palisade and tower».",
+        "Fixed: animal calls like «A golden stag!» no longer cover the area name.",
+        "Every moment now has a sound of its own: ingots from the furnace sound like a forge, building like wood, runes like bells, a rift like dark magic. Levelling up plays a small fanfare, eating sounds like eating, loot like picking something up.",
+        "New sounds for buttons, the bag, coins, chests and the smith as well."
+      ]
+    },
+    {
       "version": "0.2.59",
       "date": "2026-12-23",
       "de": [
@@ -1016,5 +1048,5 @@
       "Map 2: a new border village with walls and sieges, levels 51 to 100"
     ]
   },
-  "updated": "2026-12-23T10:34:11Z"
+  "updated": "2026-12-23T17:31:53Z"
 }

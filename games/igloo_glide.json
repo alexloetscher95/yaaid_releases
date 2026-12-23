@@ -3,6 +3,16 @@
   "id": "igloo_glide",
   "changelog": [
     {
+      "version": "0.1.18",
+      "date": "2026-12-23",
+      "de": [
+        "Knöpfe besser sichtbar: Nebenknöpfe (z. B. «Nochmal», «Karte», Einstellungen) sind jetzt weiss mit rotem Rand, die Navigation unten und der Tipp-Knopf haben einen blauen Rand."
+      ],
+      "en": [
+        "Buttons stand out better: side buttons (e.g. «Again», «Map», settings) are now white with a red rim, the bottom navigation and the hint button have a blue rim."
+      ]
+    },
+    {
       "version": "0.1.17",
       "date": "2026-12-21",
       "de": [
@@ -193,5 +203,5 @@
       "Fish to collect and sliding ice blocks"
     ]
   },
-  "updated": "2026-12-21T18:11:21Z"
+  "updated": "2026-12-23T17:38:25Z"
 }

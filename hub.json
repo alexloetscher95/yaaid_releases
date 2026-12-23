@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:31:53Z",
+  "updated": "2026-12-23T17:38:25Z",
   "games": [
     {
       "id": "hub",
@@ -467,27 +467,30 @@
       "feedback_key": "ig-5c2e8a71d4",
       "android": {
         "package": "com.yaaidgames.igloo_glide",
-        "version_name": "0.1.17",
-        "version_code": 17,
+        "version_name": "0.1.18",
+        "version_code": 18,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/igloo_glide.apk",
-        "apk_sha256": "3d0487877200ec044dedb1bf2e1a9d2d100f6361041cb5f51bc56f99d96b3d36",
-        "apk_size": 35006328
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/igloo_glide.apk",
+        "apk_sha256": "18af08ec1a2ea3f8bdb328de647fff2e62e6b9c727961c7e284ff843517f3d00",
+        "apk_size": 35027396
       },
       "ios": {
         "bundle": "com.yaaidgames.iglooglide",
         "url_scheme": "yaaid-iglooglide"
       },
-      "released": "2026-12-21",
+      "released": "2026-12-23",
       "whats_new": {
         "de": [
-          "Karte: Lange Kapitelnamen wie «Gemeinsam rutschen» stehen jetzt ganz da statt mit «…» abgeschnitten."
+          "Knöpfe besser sichtbar: Nebenknöpfe (z. B. «Nochmal», «Karte», Einstellungen) sind jetzt weiss mit rotem Rand, die Navigation unten und der Tipp-Knopf haben einen blauen Rand."
         ],
         "en": [
-          "Map: Long chapter names now show in full instead of ending in «…»."
+          "Buttons stand out better: side buttons (e.g. «Again», «Map», settings) are now white with a red rim, the bottom navigation and the hint button have a blue rim."
         ]
       },
-      "test_task": "Nichts Neues sichtbar: Spielt wie immer ein Level und ein Tagesrätsel. Läuft alles wie vorher?",
+      "test_task": {
+        "de": "Schau Karte, Sieg-Fenster und Einstellungen an: Ist jeder Knopf klar als Knopf zu erkennen?",
+        "en": "Look at the map, the win window and the settings: is every button clearly a button?"
+      },
       "known_issues": {
         "de": [],
         "en": []
@@ -495,23 +498,23 @@
       "media": {
         "poster": "media/igloo_glide/poster_9ad495ed44.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.17/shot_05.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_05.jpg"
         ]
       }
     },

@@ -3,6 +3,50 @@
   "id": "moonquill",
   "changelog": [
     {
+      "version": "0.2.5",
+      "date": "2026-12-23",
+      "de": [
+        "Neu: die Akademie-Karte. Tippe in der Halle auf «Akademie» und besuche Räume, Unterricht und Gewächshaus.",
+        "Deine Zeichen öffnen Räume: Licht lenkt einen Strahl über Spiegel, Öffnen dreht Siegelringe, Schweben stapelt Bücher, Ruf schickt Pip zur Sitzstange.",
+        "Jeder Raum verrät etwas über die stille Glocke. Danach wächst sein Übungsrätsel mit und bringt Silbermonde und Zeichenkunde-Erfahrung.",
+        "Das ganze erste Schuljahr: Wochen 9 bis 12 mit vier neuen Kapiteln. Tobiah schreibt dir einen Brief, Bram braut einen Lösetrank, und im Sternbild steckt ein verlorener Ton.",
+        "Nach Woche 11 lernst du das Zeichen Klang. Es öffnet die Glockenstube: Häng kleine Glocken so, dass in jeder Reihe und Spalte jede Glocke einmal klingt.",
+        "Das Finale: Nach der letzten Prüfung steigt ihr in den Nordturm, die grosse Glocke läutet wieder, und beim Abschlussfest wird der Zirkelpokal vergeben. Danach wohnt Tobiah in deinem Turmzimmer.",
+        "Neu ab Woche 2: Kräuterkunde bei Oma Brannock. Pflanze im Beet, was bestellt ist, und erfülle jedem Kraut seinen Wunsch. Grün und Rot zeigen vorher, wo es passt.",
+        "Neues Gewächshaus: Die Samen aus der Kräuterkunde wachsen über Nacht. Die Ernte bringt Silbermonde oder Flaschen für die Brau-Ecke.",
+        "Das Zauberbuch listet die Kräuter, die du kennst.",
+        "Dialogbilder sauberer: keine hellen Ränder mehr an Locken und Federn, und Tobiah erscheint als blauer, halb durchsichtiger Geist.",
+        "«Überspringen» im Dialog sitzt auch auf Handys mit Kamera-Ausschnitt unter der Kopfzeile und verdeckt die Silbermonde nicht mehr.",
+        "Lektionen laufen flüssiger: Tränke- und Zeichenkunde zeichnen ihre Punkte viel sparsamer, und das Speichern lässt das Spiel nicht mehr kurz stocken.",
+        "Neu ab Woche 6: Sternkunde bei Professor Amberly. Verbinde Sterne mit Lichtfäden, bis das Sternbild ganz ist. Die Zahl auf jedem Stern sagt, wie viele Fäden er will.",
+        "Wochen 7 und 8 mit drei neuen Kapiteln der Geschichte.",
+        "Nach Woche 7 lernst du das Zeichen Wandel. Es öffnet die Bildergalerie, und dort wartet jemand auf dich.",
+        "Freitags-Wettstreit: Nach der Prüfung messen sich die Zirkel. Alle lösen dasselbe Rätsel, Juna, Bram und Selin spielen für die anderen Zirkel. Die wenigsten Züge gewinnen Punkte und Silbermonde.",
+        "Ab Woche 2 hast du ein eigenes Turmzimmer: Tausche Bett, Sessel, Lampe, Teppich und mehr, kaufe neue Stücke mit Silbermonden. Auf dem Regal stehen deine Funde.",
+        "Neue Musik: eine Spieldose. Ab Woche 3 spielt eine Harfe mit, ab Woche 6 läuten die Glocken."
+      ],
+      "en": [
+        "New: the academy map. Tap «Academy» in the hall and visit rooms, classes and the greenhouse.",
+        "Your signs open rooms: Light steers a beam over mirrors, Open turns seal rings, Float stacks books, Call sends Pip to his perch.",
+        "Every room reveals something about the silent bell. Then its practice puzzle grows with you and pays silver moons and Sigils experience.",
+        "The whole first school year: weeks 9 to 12 with four new chapters. Tobiah writes you a letter, Bram brews a dissolving potion, and a lost sound hides in a constellation.",
+        "After week 11 you learn the sign Sound. It opens the bell chamber: hang small bells so that each bell rings once in every row and column.",
+        "The finale: after the last exam you climb the north tower, the big bell rings again, and the circle cup is awarded at the end-of-year feast. Afterwards Tobiah lives in your tower room.",
+        "New from week 2: Herbology with Granny Brannock. Plant what the order asks for and give every herb its wish. Green and red show beforehand where it fits.",
+        "New greenhouse: seeds from Herbology grow overnight. The harvest brings silver moons or bottles for the brewing corner.",
+        "The spellbook lists the herbs you know.",
+        "Cleaner dialogue portraits: no light rims around curls and feathers, and Tobiah appears as a blue, half see-through ghost.",
+        "«Skip» in dialogues sits below the header on phones with a camera notch too and no longer hides the silver moons.",
+        "Smoother lessons: potions and sigils draw their dots far more cheaply, and saving no longer makes the game stutter.",
+        "New from week 6: Astronomy with Professor Amberly. Join stars with threads of light until the constellation is whole. The number on each star says how many threads it wants.",
+        "Weeks 7 and 8 with three new chapters of the story.",
+        "After week 7 you learn the sign Change. It opens the picture gallery, and someone is waiting for you there.",
+        "Friday contest: after the exam the circles compete. Everyone solves the same puzzle, Juna, Bram and Selin play for the other circles. The fewest moves win points and silver moons.",
+        "From week 2 you have your own tower room: swap the bed, armchair, lamp, rug and more, buy new pieces with silver moons. Your finds stand on the shelf.",
+        "New music: a music box. From week 3 a harp joins in, from week 6 the bells ring."
+      ]
+    },
+    {
       "version": "0.2.4",
       "date": "2026-12-22",
       "de": [
@@ -55,21 +99,17 @@
   ],
   "roadmap": {
     "de": [
-      "Mehr Abwechslung: neue Aufgaben in Tränkekunde und Zeichenkunde, Überraschungen im Unterricht",
-      "Fachstufen 1 bis 20 mit Titeln, neuem Aussehen und kleinen Talenten",
-      "Die Geschichte «Die stille Glocke» ab dem ersten Tag, mit Tagebuch und Bild-Dialogen",
-      "Lehrkräfte als gemalte Figuren, Freundschaft mit Juna, Bram und Selin",
-      "Trank-Wirkungen, die du an deiner Figur siehst",
-      "Danach: Kräuterkunde, Sternkunde, Räume der Akademie und Expeditionen"
+      "Das ganze erste Schuljahr: Wochen 9 bis 12, das Zeichen Klang, die Glockenstube und das Finale mit Abschlussfest (0.5)",
+      "Akademie-Karte mit Rätselräumen, Sternkunde, Freitags-Wettstreit, Turmzimmer und Spieldosen-Musik (0.4)",
+      "Als Nächstes: Expeditionen nach dem Schuljahr",
+      "Später: eigene Töne, mehr Möbel und Kosmetik fürs Turmzimmer"
     ],
     "en": [
-      "More variety: new tasks in Potions and Sigils, surprises in class",
-      "Subject levels 1 to 20 with titles, new looks and small talents",
-      "The story «The Silent Bell» from day one, told through a diary and picture dialogues",
-      "Teachers as painted figures, friendship with Juna, Bram and Selin",
-      "Potion effects you can see on your character",
-      "Later: Herbology, Astronomy, rooms of the academy and expeditions"
+      "The whole first school year: weeks 9 to 12, the sign Sound, the bell chamber and the finale with the end-of-year feast (0.5)",
+      "Academy map with puzzle rooms, Astronomy, Friday contest, tower room and music-box music (0.4)",
+      "Next: expeditions after the school year",
+      "Later: own sound effects, more furniture and cosmetics for the tower room"
     ]
   },
-  "updated": "2026-12-22T18:19:37Z"
+  "updated": "2026-12-23T09:50:57Z"
 }

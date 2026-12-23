@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T09:43:00Z",
+  "updated": "2026-12-23T09:50:57Z",
   "games": [
     {
       "id": "hub",
@@ -1030,51 +1030,85 @@
       "feedback_key": "mq-7c41d9e2a5",
       "android": {
         "package": "com.yaaidgames.moonquill",
-        "version_name": "0.2.4",
-        "version_code": 4,
+        "version_name": "0.2.5",
+        "version_code": 5,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/moonquill.apk",
-        "apk_sha256": "0f16464cad98a839aa208b57e69cd01009f431a82c132b5ae7808f4d359c7023",
-        "apk_size": 43197686
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.5/moonquill.apk",
+        "apk_sha256": "ca87f8b7c071b32914e011ed69a125bd6c5e301768d64bed0cc44a86aa0dcbce",
+        "apk_size": 44972651
       },
-      "released": "2026-12-22",
+      "released": "2026-12-23",
       "ios": {
         "bundle": "com.yaaidgames.moonquill",
         "url_scheme": "yaaid-moonquill"
       },
       "whats_new": {
         "de": [
-          "Lektionen, Brau-Ecke und Figur-Baukasten öffnen flüssiger: Bilder laden im Hintergrund, solange du in der Halle bist."
+          "Neu: die Akademie-Karte. Tippe in der Halle auf «Akademie» und besuche Räume, Unterricht und Gewächshaus.",
+          "Deine Zeichen öffnen Räume: Licht lenkt einen Strahl über Spiegel, Öffnen dreht Siegelringe, Schweben stapelt Bücher, Ruf schickt Pip zur Sitzstange.",
+          "Jeder Raum verrät etwas über die stille Glocke. Danach wächst sein Übungsrätsel mit und bringt Silbermonde und Zeichenkunde-Erfahrung.",
+          "Das ganze erste Schuljahr: Wochen 9 bis 12 mit vier neuen Kapiteln. Tobiah schreibt dir einen Brief, Bram braut einen Lösetrank, und im Sternbild steckt ein verlorener Ton.",
+          "Nach Woche 11 lernst du das Zeichen Klang. Es öffnet die Glockenstube: Häng kleine Glocken so, dass in jeder Reihe und Spalte jede Glocke einmal klingt.",
+          "Das Finale: Nach der letzten Prüfung steigt ihr in den Nordturm, die grosse Glocke läutet wieder, und beim Abschlussfest wird der Zirkelpokal vergeben. Danach wohnt Tobiah in deinem Turmzimmer.",
+          "Neu ab Woche 2: Kräuterkunde bei Oma Brannock. Pflanze im Beet, was bestellt ist, und erfülle jedem Kraut seinen Wunsch. Grün und Rot zeigen vorher, wo es passt.",
+          "Neues Gewächshaus: Die Samen aus der Kräuterkunde wachsen über Nacht. Die Ernte bringt Silbermonde oder Flaschen für die Brau-Ecke.",
+          "Das Zauberbuch listet die Kräuter, die du kennst.",
+          "Dialogbilder sauberer: keine hellen Ränder mehr an Locken und Federn, und Tobiah erscheint als blauer, halb durchsichtiger Geist.",
+          "«Überspringen» im Dialog sitzt auch auf Handys mit Kamera-Ausschnitt unter der Kopfzeile und verdeckt die Silbermonde nicht mehr.",
+          "Lektionen laufen flüssiger: Tränke- und Zeichenkunde zeichnen ihre Punkte viel sparsamer, und das Speichern lässt das Spiel nicht mehr kurz stocken.",
+          "Neu ab Woche 6: Sternkunde bei Professor Amberly. Verbinde Sterne mit Lichtfäden, bis das Sternbild ganz ist. Die Zahl auf jedem Stern sagt, wie viele Fäden er will.",
+          "Wochen 7 und 8 mit drei neuen Kapiteln der Geschichte.",
+          "Nach Woche 7 lernst du das Zeichen Wandel. Es öffnet die Bildergalerie, und dort wartet jemand auf dich.",
+          "Freitags-Wettstreit: Nach der Prüfung messen sich die Zirkel. Alle lösen dasselbe Rätsel, Juna, Bram und Selin spielen für die anderen Zirkel. Die wenigsten Züge gewinnen Punkte und Silbermonde.",
+          "Ab Woche 2 hast du ein eigenes Turmzimmer: Tausche Bett, Sessel, Lampe, Teppich und mehr, kaufe neue Stücke mit Silbermonden. Auf dem Regal stehen deine Funde.",
+          "Neue Musik: eine Spieldose. Ab Woche 3 spielt eine Harfe mit, ab Woche 6 läuten die Glocken."
         ],
         "en": [
-          "Lessons, the brewing corner and the character creator open more smoothly: pictures load in the background while you are in the hall."
+          "New: the academy map. Tap «Academy» in the hall and visit rooms, classes and the greenhouse.",
+          "Your signs open rooms: Light steers a beam over mirrors, Open turns seal rings, Float stacks books, Call sends Pip to his perch.",
+          "Every room reveals something about the silent bell. Then its practice puzzle grows with you and pays silver moons and Sigils experience.",
+          "The whole first school year: weeks 9 to 12 with four new chapters. Tobiah writes you a letter, Bram brews a dissolving potion, and a lost sound hides in a constellation.",
+          "After week 11 you learn the sign Sound. It opens the bell chamber: hang small bells so that each bell rings once in every row and column.",
+          "The finale: after the last exam you climb the north tower, the big bell rings again, and the circle cup is awarded at the end-of-year feast. Afterwards Tobiah lives in your tower room.",
+          "New from week 2: Herbology with Granny Brannock. Plant what the order asks for and give every herb its wish. Green and red show beforehand where it fits.",
+          "New greenhouse: seeds from Herbology grow overnight. The harvest brings silver moons or bottles for the brewing corner.",
+          "The spellbook lists the herbs you know.",
+          "Cleaner dialogue portraits: no light rims around curls and feathers, and Tobiah appears as a blue, half see-through ghost.",
+          "«Skip» in dialogues sits below the header on phones with a camera notch too and no longer hides the silver moons.",
+          "Smoother lessons: potions and sigils draw their dots far more cheaply, and saving no longer makes the game stutter.",
+          "New from week 6: Astronomy with Professor Amberly. Join stars with threads of light until the constellation is whole. The number on each star says how many threads it wants.",
+          "Weeks 7 and 8 with three new chapters of the story.",
+          "After week 7 you learn the sign Change. It opens the picture gallery, and someone is waiting for you there.",
+          "Friday contest: after the exam the circles compete. Everyone solves the same puzzle, Juna, Bram and Selin play for the other circles. The fewest moves win points and silver moons.",
+          "From week 2 you have your own tower room: swap the bed, armchair, lamp, rug and more, buy new pieces with silver moons. Your finds stand on the shelf.",
+          "New music: a music box. From week 3 a harp joins in, from week 6 the bells ring."
         ]
       },
       "test_task": {
-        "de": "Fahr in Zeichenkunde ein paar Zeichen nach: Folgt die Linie deinem Finger ohne Ruckeln?",
-        "en": "Trace a few signs in Sigils: does the line follow your finger without stutter?"
+        "de": "Spiel bis zum ersten Freitag und mach den Wettstreit, dann richte ab Woche 2 dein Turmzimmer ein. Ist die Musik am Handy gut hörbar?",
+        "en": "Play to the first Friday and do the contest, then furnish your tower room from week 2. Can you hear the music well on your phone?"
       },
       "media": {
         "poster": "media/moonquill/poster_9e5ccee8bb.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.5/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.5/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.5/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.5/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.5/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.5/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.5/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.5/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.5/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.5/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.5/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.5/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.5/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.5/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.5/trailer.ogv"
       }
     },
     {

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T19:14:41Z",
+  "updated": "2026-12-23T09:43:00Z",
   "games": [
     {
       "id": "hub",
@@ -1075,6 +1075,101 @@
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/shot_08.jpg"
         ],
         "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.4/trailer.ogv"
+      }
+    },
+    {
+      "id": "rune_rush",
+      "status": "live",
+      "name": {
+        "de": "Rune Rush",
+        "en": "Rune Rush"
+      },
+      "tagline": {
+        "de": "Runen legen, Linien füllen, den Lauf schmieden",
+        "en": "Place runes, fill lines, forge your run"
+      },
+      "description": {
+        "de": "Zieh Runenteile auf den Amboss. Volle Reihen und Spalten zerspringen in Punkte, einfarbige zählen doppelt. Erreich in 8 Runden jedes Ziel und wähl nach jeder Runde ein Siegel, das deinen Lauf stärker macht.",
+        "en": "Drag rune pieces onto the anvil. Full rows and columns burst into points, one-colour lines count double. Reach every target in 8 rounds and pick a seal after each round to make your run stronger."
+      },
+      "colors": {
+        "bg": "#F6EFE7",
+        "heading": "#1E1B2E",
+        "on_bg": "#5A5570",
+        "primary": "#FF6B4A",
+        "primary_dark": "#D44E30",
+        "tint": "#FFF6E6"
+      },
+      "feedback_key": "rr-4b9d1e72a6",
+      "android": {
+        "package": "com.yaaidgames.rune_rush",
+        "version_name": "0.1.1",
+        "version_code": 1,
+        "min_version_code": 0,
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/rune_rush.apk",
+        "apk_sha256": "33795b83765e92c547529682c03bae62b95682b797e85670a7a06c5bcd9acf87",
+        "apk_size": 33558678
+      },
+      "released": "2026-12-23",
+      "ios": {
+        "bundle": "com.yaaidgames.runerush",
+        "url_scheme": "yaaid-runerush"
+      },
+      "whats_new": {
+        "de": [
+          "Erste Version von Rune Rush: Runenteile auf den Amboss ziehen, Linien füllen, 8 Runden mit Zielen, 14 Siegel, Tageslauf, geführte erste Runde.",
+          "Neu: Rangliste für den Tageslauf. Top 10 von heute und gestern, dein Platz und ein eigener Spitzname (Pokal auf der Tageslauf-Karte oder «Rangliste» im Ergebnis).",
+          "Einstellungen › Spiel: Name ändern und «Meine Ranglisten-Daten löschen».",
+          "Eigene Schmiede-Töne: Stein-Klack beim Ablegen, Kristall-Klirren und Funken beim Zerspringen, Amboss-Schlag beim Hammer, Glanz beim Siegel, Glocken beim Rundensieg.",
+          "Eigene ruhige Schmiede-Musik (nahtlose Schleife), am Handy-Lautsprecher hörbar abgemischt.",
+          "6 neue Siegel, die du über Meilensteine freischaltest (Vorrat, Nachglut, Endspurt, Regenbogen, Blanker Amboss, Glutrest)",
+          "Siegelbuch mit neuem Reiter «Ziele»: was ein Siegel freischaltet und wie weit du bist",
+          "Neue Siegel werden beim Ergebnis gefeiert; der Tageslauf bleibt für alle gleich (nur die Grund-Siegel)"
+        ],
+        "en": [
+          "First version of Rune Rush: drag rune pieces onto the anvil, fill lines, 8 rounds with targets, 14 seals, a daily run, a guided first round.",
+          "New: a leaderboard for the daily run. Top 10 of today and yesterday, your place and your own nickname (trophy on the daily run card or «Leaderboard» on the result).",
+          "Settings › Game: change your name and «Delete my leaderboard data».",
+          "Own forge sounds: a stone clack when placing, crystal chimes and sparks when lines burst, an anvil strike for the hammer, a glow for seals, bells for a won round.",
+          "Own calm forge music (seamless loop), mixed to be heard on a phone speaker.",
+          "6 new seals you unlock through milestones (Stockpile, Afterglow, Final spurt, Rainbow, Clean anvil, Ember rest)",
+          "Seal book with a new «Goals» tab: what unlocks a seal and how far you are",
+          "New seals are celebrated on the result; the daily run stays the same for everyone (base seals only)"
+        ]
+      },
+      "test_task": {
+        "de": "Spiel 3 Läufe: Nach dem dritten sollte «Vorrat» als neues Siegel gefeiert werden. Schau dann im Siegelbuch unter «Ziele», ob der Fortschritt stimmt.",
+        "en": "Play 3 runs: after the third one «Stockpile» should be celebrated as a new seal. Then check the progress under Seals » Goals."
+      },
+      "known_issues": {
+        "de": [
+          "Töne und Musik stammen noch aus Igloo Glide; eigene Schmiede-Töne folgen."
+        ],
+        "en": [
+          "Sounds and music are still Igloo Glide's; own forge sounds will follow."
+        ]
+      },
+      "media": {
+        "poster": "media/rune_rush/poster_8339c74252.png",
+        "screenshots": [
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_10.jpg"
+        ],
+        "slideshow": [
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_08.jpg"
+        ],
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/trailer.ogv"
       }
     }
   ]

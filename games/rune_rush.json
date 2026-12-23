@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "rune_rush",
+  "changelog": [
+    {
+      "version": "0.1.1",
+      "date": "2026-12-23",
+      "de": [
+        "Erste Version von Rune Rush: Runenteile auf den Amboss ziehen, Linien füllen, 8 Runden mit Zielen, 14 Siegel, Tageslauf, geführte erste Runde.",
+        "Neu: Rangliste für den Tageslauf. Top 10 von heute und gestern, dein Platz und ein eigener Spitzname (Pokal auf der Tageslauf-Karte oder «Rangliste» im Ergebnis).",
+        "Einstellungen › Spiel: Name ändern und «Meine Ranglisten-Daten löschen».",
+        "Eigene Schmiede-Töne: Stein-Klack beim Ablegen, Kristall-Klirren und Funken beim Zerspringen, Amboss-Schlag beim Hammer, Glanz beim Siegel, Glocken beim Rundensieg.",
+        "Eigene ruhige Schmiede-Musik (nahtlose Schleife), am Handy-Lautsprecher hörbar abgemischt.",
+        "6 neue Siegel, die du über Meilensteine freischaltest (Vorrat, Nachglut, Endspurt, Regenbogen, Blanker Amboss, Glutrest)",
+        "Siegelbuch mit neuem Reiter «Ziele»: was ein Siegel freischaltet und wie weit du bist",
+        "Neue Siegel werden beim Ergebnis gefeiert; der Tageslauf bleibt für alle gleich (nur die Grund-Siegel)"
+      ],
+      "en": [
+        "First version of Rune Rush: drag rune pieces onto the anvil, fill lines, 8 rounds with targets, 14 seals, a daily run, a guided first round.",
+        "New: a leaderboard for the daily run. Top 10 of today and yesterday, your place and your own nickname (trophy on the daily run card or «Leaderboard» on the result).",
+        "Settings › Game: change your name and «Delete my leaderboard data».",
+        "Own forge sounds: a stone clack when placing, crystal chimes and sparks when lines burst, an anvil strike for the hammer, a glow for seals, bells for a won round.",
+        "Own calm forge music (seamless loop), mixed to be heard on a phone speaker.",
+        "6 new seals you unlock through milestones (Stockpile, Afterglow, Final spurt, Rainbow, Clean anvil, Ember rest)",
+        "Seal book with a new «Goals» tab: what unlocks a seal and how far you are",
+        "New seals are celebrated on the result; the daily run stays the same for everyone (base seals only)"
+      ]
+    }
+  ],
+  "roadmap": {
+    "de": [
+      "Eigene Schmiede-Töne und Musik"
+    ],
+    "en": [
+      "Own forge sounds and music"
+    ]
+  },
+  "updated": "2026-12-23T09:43:00Z"
+}

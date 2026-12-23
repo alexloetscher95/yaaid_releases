@@ -3,6 +3,30 @@
   "id": "paint_splash",
   "changelog": [
     {
+      "version": "0.3.31",
+      "date": "2026-12-23",
+      "de": [
+        "Noch kleinere Bretter: Level 1 bis 4 eines Albums haben 25×25 Felder, Level 5 bis 8 32×32, die letzten vier 40×40. Das Boss-Bild ist mit 48×48 das etwas grössere Finale.",
+        "Alle Level und Boss-Bilder sind dafür neu abgestimmt.",
+        "Nebenknöpfe (Nochmal, Teilen, Karte, Später, Einstellungen …) sind jetzt weiss mit farbigem Rand und heben sich klar ab.",
+        "Navigationsleiste, Album-Kapitel, «Bild des Tages» und die Hilfen im Level haben einen feinen Rand; grüne und goldene Schrift ist dunkler und besser lesbar.",
+        "Bomben sprengen weiter, auch wenn ihre Farbe leer ist: Eine leere Bombe wartet mit 0 auf der Bank und sprengt die Steine später. Erst wenn alle Steine weg sind, ploppt sie. So bleibt kein Stein mehr für immer liegen.",
+        "Die Level mit Steinen und Ketten wurden dafür neu geeicht.",
+        "Verbundene Kleckse mit 0 verschwinden nicht mehr und werden nicht grau: Sie fahren mit ihrer Kette die Runde zu Ende, sitzen normal auf der Bank und fahren wieder mit. Erst wenn alle leer sind, ploppt die Kette.",
+        "Die Level mit Ketten wurden dafür neu geeicht."
+      ],
+      "en": [
+        "Even smaller boards: levels 1 to 4 of an album have 25×25 fields, levels 5 to 8 32×32, the last four 40×40. The boss picture is the slightly bigger finale at 48×48.",
+        "All levels and boss pictures are rebalanced for it.",
+        "Secondary buttons (Again, Share, Map, Later, Settings …) are now white with a coloured rim and stand out clearly.",
+        "The navigation bar, album chapters, “Picture of the day” and the helpers in a level have a fine rim; green and gold text is darker and easier to read.",
+        "Bombs keep blasting when their paint is used up: an empty bomb waits on the bench at 0 and breaks the stones later. It only pops once all stones are gone, so no stone stays for good.",
+        "The levels with stones and chains were tuned again for this.",
+        "Linked blobs at 0 no longer vanish or grey out: they ride the lap with their chain, sit on the bench as usual and ride again. The chain only pops once all are empty.",
+        "The levels with chains were tuned again for this."
+      ]
+    },
+    {
       "version": "0.3.30",
       "date": "2026-12-22",
       "de": [
@@ -229,5 +253,5 @@
       "Fine-tune the difficulty with hidden blobs from your feedback"
     ]
   },
-  "updated": "2026-12-22T17:41:23Z"
+  "updated": "2026-12-23T13:53:11Z"
 }

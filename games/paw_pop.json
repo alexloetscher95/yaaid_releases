@@ -3,6 +3,28 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.38",
+      "date": "2026-12-23",
+      "de": [
+        "Rosa, grüne und rote Knöpfe sind kräftiger, damit die weisse Schrift gut lesbar ist. Die Adventstürchen haben einen Rand.",
+        "Sehen sich zwei Tiere im Brett-Team farblich ähnlich (auch bei Rot-Grün- oder Blau-Gelb-Schwäche), sagt das Team-Fenster es dir und schaltet auf Wunsch die Formen auf den Tieren ein.",
+        "«So geht's» ist jetzt in vier Reiter aufgeteilt: Spielen, Spezial, Hürden und Ziele. Hürden und Ziele zeigen, was dir schon begegnet ist, und passen auch auf kleinere Handys in voller Grösse.",
+        "Die Tier-Pakete heissen jetzt verständlich «Tierpaket Bauernhof» und «Tierpaket Ferne Länder».",
+        "Die Weihnachts-Lichterkette auf der Karte hängt unter der Truhen-Leiste; die Truhe scheint nicht mehr durch offene Fenster.",
+        "Einstellungen › Hilfe zeigt unten die Version statt einer leeren Fläche.",
+        "Die Knöpfe heben sich jetzt klar vom Hintergrund ab (weiss mit farbigem Rand), und auf der Startseite haben die kleinen Knöpfe mehr Abstand zu den grossen."
+      ],
+      "en": [
+        "Pink, green and red buttons are deeper so their white text is easy to read. The advent doors have a rim.",
+        "If two animals in your board team have similar colours (also for red-green or blue-yellow colour blindness), the team window tells you and can turn on the shapes on the animals.",
+        "«How to play» now has four tabs: Play, Specials, Blockers and Goals. Blockers and Goals show what you have already met, and everything fits smaller phones at full size.",
+        "The animal packs now have clear names: «Farm animal pack» and «Far lands animal pack».",
+        "The Christmas fairy lights on the map hang below the chest bar; the chest no longer shines through open windows.",
+        "Settings › Help shows the version at the bottom instead of an empty space.",
+        "Buttons now stand out clearly from the background (white with a coloured outline), and on the start screen the small buttons sit further from the big ones."
+      ]
+    },
+    {
       "version": "0.4.37",
       "date": "2026-12-22",
       "de": [
@@ -359,5 +381,5 @@
       "Cloud save and leaderboards through Google Play Games (Game Center later)"
     ]
   },
-  "updated": "2026-12-22T13:27:05Z"
+  "updated": "2026-12-23T13:27:51Z"
 }

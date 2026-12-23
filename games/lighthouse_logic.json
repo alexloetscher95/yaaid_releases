@@ -3,6 +3,22 @@
   "id": "lighthouse_logic",
   "changelog": [
     {
+      "version": "0.1.13",
+      "date": "2026-12-23",
+      "de": [
+        "Nebenknöpfe (Abbrechen, Nochmal, Karte, Einstellungen, Speicherplätze) sind jetzt weiss mit rotem Rand und gut zu sehen.",
+        "Inaktive Reiter und die Navigation unten haben einen dunklen Rand; Grün mit weisser Schrift ist dunkler und lesbarer.",
+        "Neue Küstenkarte: Die ganze Küste mit allen neun Buchten als Bild. Tippe eine Bucht an, und sie öffnet sich als eigene Landschaft, in der jedes Level ein Leuchtturm am Ufer ist, der nach dem Lösen sein Licht übers Wasser wirft.",
+        "Wochenend-Tagesrätsel mit Spezial: Jedes Wochenende bringt eines der Elemente Nebel, Sockel, Frachter oder Spiegelbojen in den grossen Hafen, mit kurzer Erklärung beim Start."
+      ],
+      "en": [
+        "Secondary buttons (cancel, again, map, settings, save slots) are now white with a red rim and easy to see.",
+        "Inactive tabs and the bottom navigation have a dark rim; green behind white text is darker and easier to read.",
+        "New coast map: the whole coast with all nine bays as one picture. Tap a bay and it opens as its own landscape where every level is a lighthouse on the shore that shines across the water once solved.",
+        "Weekend daily specials: every weekend the big harbour brings fog, plinths, cargo ships or mirror buoys, with a short explanation at the start."
+      ]
+    },
+    {
       "version": "0.1.12",
       "date": "2026-12-21",
       "de": [
@@ -134,12 +150,12 @@
   "roadmap": {
     "de": [
       "Feinschliff an Nebel und Bojen-Spiegeln",
-      "Neue Elemente auch im Wochenend-Tagesrätsel"
+      "Kleine Belohnung für volle Kalender-Monate"
     ],
     "en": [
       "Polish for fog and buoy mirrors",
-      "New elements in the weekend daily puzzle too"
+      "A small reward for full calendar months"
     ]
   },
-  "updated": "2026-12-21T14:30:35Z"
+  "updated": "2026-12-23T17:45:11Z"
 }

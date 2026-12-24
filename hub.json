@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T14:15:28Z",
+  "updated": "2026-12-24T14:22:43Z",
   "games": [
     {
       "id": "hub",
@@ -705,35 +705,29 @@
       "feedback_key": "ll-a0e9734e8f",
       "android": {
         "package": "com.yaaidgames.lighthouse_logic",
-        "version_name": "0.1.13",
-        "version_code": 13,
+        "version_name": "0.1.14",
+        "version_code": 14,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.13/lighthouse_logic.apk",
-        "apk_sha256": "a4af54727bcb9793f9c14931d9894d936e7de8bd2ecdbcc645c41672a0f9fc69",
-        "apk_size": 35999976
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.14/lighthouse_logic.apk",
+        "apk_sha256": "43266c6059f408331b69b194f64b456759b20b5186af53459a9f96c5a2f35b4d",
+        "apk_size": 36005796
       },
-      "released": "2026-12-23",
+      "released": "2026-12-24",
       "ios": {
         "bundle": "com.yaaidgames.lighthouselogic",
         "url_scheme": "yaaid-lighthouselogic"
       },
       "whats_new": {
         "de": [
-          "Nebenknöpfe (Abbrechen, Nochmal, Karte, Einstellungen, Speicherplätze) sind jetzt weiss mit rotem Rand und gut zu sehen.",
-          "Inaktive Reiter und die Navigation unten haben einen dunklen Rand; Grün mit weisser Schrift ist dunkler und lesbarer.",
-          "Neue Küstenkarte: Die ganze Küste mit allen neun Buchten als Bild. Tippe eine Bucht an, und sie öffnet sich als eigene Landschaft, in der jedes Level ein Leuchtturm am Ufer ist, der nach dem Lösen sein Licht übers Wasser wirft.",
-          "Wochenend-Tagesrätsel mit Spezial: Jedes Wochenende bringt eines der Elemente Nebel, Sockel, Frachter oder Spiegelbojen in den grossen Hafen, mit kurzer Erklärung beim Start."
+          "Neu: Lautstärke-Regler für Musik und Töne in den Einstellungen (Reiter Ton). Die Schalter bleiben."
         ],
         "en": [
-          "Secondary buttons (cancel, again, map, settings, save slots) are now white with a red rim and easy to see.",
-          "Inactive tabs and the bottom navigation have a dark rim; green behind white text is darker and easier to read.",
-          "New coast map: the whole coast with all nine bays as one picture. Tap a bay and it opens as its own landscape where every level is a lighthouse on the shore that shines across the water once solved.",
-          "Weekend daily specials: every weekend the big harbour brings fog, plinths, cargo ships or mirror buoys, with a short explanation at the start."
+          "New: volume sliders for music and sounds in the settings (Sound tab). The switches stay."
         ]
       },
       "test_task": {
-        "de": "Öffne die neue Küstenkarte, tippe ein paar Buchten an und scrolle: Ruckelt etwas? Am Samstag oder Sonntag: Ist das Spezial-Element im Tagesrätsel (26./27.12. Nebel) gut erklärt?",
-        "en": "Open the new coast map, tap a few bays and scroll: does anything stutter? On Saturday or Sunday: is the special element in the daily puzzle (26/27 Dec: fog) well explained?"
+        "de": "Öffne die Einstellungen, stelle Musik und Töne mit den Reglern leiser und sag, ob es im Spiel passt.",
+        "en": "Open the settings, turn music and sounds down with the sliders and tell us if it feels right in the game."
       },
       "known_issues": {
         "de": [],
@@ -742,23 +736,23 @@
       "media": {
         "poster": "media/lighthouse_logic/poster_b160d3e267.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.13/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.13/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.13/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.13/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.13/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.13/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.13/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.13/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.13/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.13/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.14/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.14/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.14/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.14/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.14/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.14/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.14/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.14/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.14/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.14/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.13/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.14/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.13/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.13/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.13/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.13/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.14/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.14/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.14/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.14/shot_08.jpg"
         ]
       }
     },

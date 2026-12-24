@@ -3,6 +3,16 @@
   "id": "lighthouse_logic",
   "changelog": [
     {
+      "version": "0.1.14",
+      "date": "2026-12-24",
+      "de": [
+        "Neu: Lautstärke-Regler für Musik und Töne in den Einstellungen (Reiter Ton). Die Schalter bleiben."
+      ],
+      "en": [
+        "New: volume sliders for music and sounds in the settings (Sound tab). The switches stay."
+      ]
+    },
+    {
       "version": "0.1.13",
       "date": "2026-12-23",
       "de": [
@@ -157,5 +167,5 @@
       "A small reward for full calendar months"
     ]
   },
-  "updated": "2026-12-23T17:45:11Z"
+  "updated": "2026-12-24T14:22:43Z"
 }

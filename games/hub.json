@@ -3,6 +3,13 @@
   "id": "hub",
   "changelog": [
     {
+      "version": "0.2.19",
+      "date": "2026-12-24",
+      "de": [
+        "Hub-Publish: --no-apk für Play-Spiele (kein APK in yaaid_releases)"
+      ]
+    },
+    {
       "version": "0.2.18",
       "date": "2026-12-23",
       "de": [
@@ -173,5 +180,5 @@
       "Longer trailers for Igloo Glide and Lighthouse Logic"
     ]
   },
-  "updated": "2026-12-23T17:50:18Z"
+  "updated": "2026-12-24T14:28:24Z"
 }

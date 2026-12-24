@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:20:30Z",
+  "updated": "2026-12-24T10:00:07Z",
   "games": [
     {
       "id": "hub",
@@ -241,52 +241,58 @@
       },
       "android": {
         "package": "com.yaaidgames.hilltop_hamlet",
-        "version_name": "0.7.35",
-        "version_code": 35,
+        "version_name": "0.7.36",
+        "version_code": 36,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/hilltop_hamlet.apk",
-        "apk_sha256": "534d66f742b164230973db33c9d34a89cee3f8b40010cd7dd519fd0dc93889e1",
-        "apk_size": 35249360
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.36/hilltop_hamlet.apk",
+        "apk_sha256": "bf86cfe8de13cda25cd0b059f9fecbabf116bfa9e40b66398afe4030cab16323",
+        "apk_size": 35224370
       },
       "ios": {
         "bundle": "com.yaaidgames.hilltophamlet",
         "url_scheme": "yaaid-hilltophamlet"
       },
-      "released": "2026-12-18",
+      "released": "2026-12-24",
       "media": {
-        "poster": "media/hilltop_hamlet/poster.png",
+        "poster": "media/hilltop_hamlet/poster_82afcbccf4.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.36/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.36/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.36/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.36/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.36/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.36/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.36/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.36/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.36/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.36/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.35/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.36/trailer.ogv",
+        "slideshow": [
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.36/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.36/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.36/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.36/shot_08.jpg"
+        ]
       },
       "feedback_key": "hh-2e5c8b14fa",
       "whats_new": {
         "de": [
-          "Einstellungen sind jetzt in vier Reiter aufgeteilt: Ton, Anzeige, Spiel und Hilfe.",
-          "Musik und Geräusche haben je einen eigenen Schalter.",
-          "«So geht's» findest du jetzt auch unter Einstellungen › Hilfe.",
-          "Feedback-Formular: Ein Fingerzug im Textfeld markiert und verschiebt keinen Text mehr, er blättert nur noch."
+          "Feedback: Auf Android schreibst du jetzt im normalen Textfenster des Handys (Cursor, Markieren, Autokorrektur und Diktieren wie in jeder App). Der Text kommt nicht mehr durcheinander an.",
+          "Feedback: Bis zu 5000 Zeichen, mit Zähler unter dem Feld.",
+          "Lagerfeuer gibt es nicht mehr: Der Feuer-Knopf unten rechts ist weg. Bereits entzündete Feuer bekommst du als Holz und Stein zurück, aufstehen und heilen kannst du am Leuchtfeuer.",
+          "Im Fenster «Über» steht kein Slogan mehr, nur noch «Ein Spiel von yaaid»."
         ],
         "en": [
-          "Settings are now split into four tabs: Sound, Display, Game and Help.",
-          "Music and sounds each have their own switch.",
-          "«How to play» is now also under Settings › Help.",
-          "Feedback form: a finger drag in the text field no longer selects and moves text, it only scrolls."
+          "Feedback: On Android you now write in the phone's own text window (cursor, selection, autocorrect and dictation as in any app). Text no longer arrives jumbled.",
+          "Feedback: Up to 5000 characters, with a counter under the field.",
+          "Campfires are gone: the fire button at the bottom right was removed. Fires you lit come back as wood and stone, you stand up and heal at the beacon.",
+          "The About window no longer shows a slogan, only «A game by yaaid»."
         ]
       },
       "test_task": {
-        "de": "Feedback öffnen, einen längeren Text tippen und mit dem Finger im Textfeld ziehen: Der Text bleibt, wie er ist.",
-        "en": "Open feedback, type a longer text and drag a finger in the text field: the text stays as it is."
+        "de": "Lade einen Spielstand mit Lagerfeuern: Der Knopf unten rechts fehlt, Holz und Stein sind gestiegen.",
+        "en": "Load a save with campfires: the button at the bottom right is gone, wood and stone went up."
       }
     },
     {

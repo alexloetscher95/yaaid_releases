@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "echo_paws",
+  "changelog": [
+    {
+      "version": "0.1.2",
+      "date": "2026-12-24",
+      "de": [
+        "Erste spielbare Version: Adoptiere ein Kätzchen und kümmere dich um Hunger, Sauberkeit, Schlaf und Spass.",
+        "Streicheln, Kitzeln und Nase stupsen. Halte den runden Knopf und sprich: Das Kätzchen spricht dir mit hoher Stimme nach.",
+        "Mini-Spiel Wollknäuel: Fang 60 Sekunden lang Wolle mit der Pfote und verdiene Münzen für Leckerli.",
+        "Neu: Wähle bei der Adoption ein Kätzchen, ein Hündchen oder ein Häschen, je mit drei Fellen und eigener Stimme.",
+        "Dein Tier kommt als Baby und wächst mit eurer Freundschaft: jung ab Stufe 4, erwachsen ab Stufe 8."
+      ],
+      "en": [
+        "First playable version: adopt a kitten and look after its hunger, fur, sleep and fun.",
+        "Stroke, tickle and boop its nose. Hold the round button and talk: the kitten repeats you in a squeaky voice.",
+        "Yarn mini-game: catch yarn with the paw for 60 seconds and earn coins for treats.",
+        "New: adopt a kitten, a puppy or a bunny, each with three furs and its own voice.",
+        "Your pet arrives as a baby and grows with your friendship: young at level 4, grown-up at level 8."
+      ]
+    }
+  ],
+  "roadmap": {
+    "de": [
+      "Als Nächstes: ein zweites Mini-Spiel",
+      "Später: Garten mit Besuchstieren, Zimmer einrichten und ein Album",
+      "Weitere Tierarten"
+    ],
+    "en": [
+      "Next: a second mini-game",
+      "Later: a garden with visiting animals, furnishing the room and an album",
+      "More kinds of pets"
+    ]
+  },
+  "updated": "2026-12-24T21:14:56Z"
+}

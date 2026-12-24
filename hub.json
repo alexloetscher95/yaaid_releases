@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T18:41:29Z",
+  "updated": "2026-12-24T21:14:56Z",
   "games": [
     {
       "id": "hub",
@@ -1170,6 +1170,79 @@
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_08.jpg"
         ],
         "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/trailer.ogv"
+      }
+    },
+    {
+      "id": "echo_paws",
+      "status": "live",
+      "name": {
+        "de": "Plapperpfote",
+        "en": "Echo Paws"
+      },
+      "tagline": {
+        "de": "Ein Kätzchen, das dir nachplappert",
+        "en": "A kitten that talks back"
+      },
+      "description": {
+        "de": "Adoptiere ein Kätzchen, gib ihm einen Namen und kümmere dich um Hunger, Sauberkeit, Schlaf und Spass. Streicheln lässt es schnurren, Kitzeln kichern. Halte den Knopf und sprich: Es plappert dir mit hoher Stimme nach. Im Wollknäuel-Spiel verdienst du Münzen für Leckerli. Keine Strafe für Pausen, keine Käufe, keine Werbung.",
+        "en": "Adopt a kitten, give it a name and look after its hunger, fur, sleep and fun. Stroke it to make it purr, tickle it to make it giggle. Hold the button and talk: it repeats you in a squeaky voice. Catch yarn in the mini-game to earn coins for treats. No penalty for breaks, no purchases, no ads."
+      },
+      "colors": {
+        "bg": "#FFF3E4",
+        "heading": "#4A3428",
+        "on_bg": "#4A3428",
+        "primary": "#F07C5D",
+        "primary_dark": "#C8593C",
+        "tint": "#FFFBF5"
+      },
+      "feedback_key": "ep-105ea1bb24",
+      "android": {
+        "package": "com.yaaidgames.echo_paws",
+        "version_name": "0.1.2",
+        "version_code": 2,
+        "min_version_code": 0,
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/echo_paws.apk",
+        "apk_sha256": "5dfa58e39d716e607c2503ef95b8f2a9c9ae35cda7651afd946ff0dd4daccdbd",
+        "apk_size": 31373403
+      },
+      "released": "2026-12-24",
+      "ios": {
+        "bundle": "com.yaaidgames.echopaws",
+        "url_scheme": "yaaid-echopaws"
+      },
+      "whats_new": {
+        "de": [
+          "Erste spielbare Version: Adoptiere ein Kätzchen und kümmere dich um Hunger, Sauberkeit, Schlaf und Spass.",
+          "Streicheln, Kitzeln und Nase stupsen. Halte den runden Knopf und sprich: Das Kätzchen spricht dir mit hoher Stimme nach.",
+          "Mini-Spiel Wollknäuel: Fang 60 Sekunden lang Wolle mit der Pfote und verdiene Münzen für Leckerli.",
+          "Neu: Wähle bei der Adoption ein Kätzchen, ein Hündchen oder ein Häschen, je mit drei Fellen und eigener Stimme.",
+          "Dein Tier kommt als Baby und wächst mit eurer Freundschaft: jung ab Stufe 4, erwachsen ab Stufe 8."
+        ],
+        "en": [
+          "First playable version: adopt a kitten and look after its hunger, fur, sleep and fun.",
+          "Stroke, tickle and boop its nose. Hold the round button and talk: the kitten repeats you in a squeaky voice.",
+          "Yarn mini-game: catch yarn with the paw for 60 seconds and earn coins for treats.",
+          "New: adopt a kitten, a puppy or a bunny, each with three furs and its own voice.",
+          "Your pet arrives as a baby and grows with your friendship: young at level 4, grown-up at level 8."
+        ]
+      },
+      "test_task": "Starte neu (Einstellungen > Spielstand zurücksetzen), nimm ein Hündchen oder Häschen und sprich mit ihm. Passt die Stimme zum Tier?",
+      "media": {
+        "poster": "media/echo_paws/poster_948b999568.png",
+        "screenshots": [
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/shot_05.jpg"
+        ],
+        "slideshow": [
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/shot_05.jpg"
+        ],
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/trailer.ogv"
       }
     }
   ]

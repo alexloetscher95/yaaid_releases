@@ -3,6 +3,16 @@
   "id": "rune_rush",
   "changelog": [
     {
+      "version": "0.1.2",
+      "date": "2026-12-24",
+      "de": [
+        "Neu: Lautstärke-Regler für Musik und Töne in den Einstellungen (Reiter Ton). Die Schalter bleiben."
+      ],
+      "en": [
+        "New: volume sliders for music and sounds in the settings (Sound tab). The switches stay."
+      ]
+    },
+    {
       "version": "0.1.1",
       "date": "2026-12-23",
       "de": [
@@ -35,5 +45,5 @@
       "Own forge sounds and music"
     ]
   },
-  "updated": "2026-12-23T09:43:00Z"
+  "updated": "2026-12-24T17:45:58Z"
 }

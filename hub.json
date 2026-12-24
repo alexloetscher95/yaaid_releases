@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T17:39:43Z",
+  "updated": "2026-12-24T17:45:58Z",
   "games": [
     {
       "id": "hub",
@@ -1172,43 +1172,29 @@
       "feedback_key": "rr-4b9d1e72a6",
       "android": {
         "package": "com.yaaidgames.rune_rush",
-        "version_name": "0.1.1",
-        "version_code": 1,
+        "version_name": "0.1.2",
+        "version_code": 2,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/rune_rush.apk",
-        "apk_sha256": "33795b83765e92c547529682c03bae62b95682b797e85670a7a06c5bcd9acf87",
-        "apk_size": 33558678
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/rune_rush.apk",
+        "apk_sha256": "4092eb7085336d7c5ccdcc641c2f7f44d0261c1f4c1f52d45eabad7e63acf509",
+        "apk_size": 33563523
       },
-      "released": "2026-12-23",
+      "released": "2026-12-24",
       "ios": {
         "bundle": "com.yaaidgames.runerush",
         "url_scheme": "yaaid-runerush"
       },
       "whats_new": {
         "de": [
-          "Erste Version von Rune Rush: Runenteile auf den Amboss ziehen, Linien füllen, 8 Runden mit Zielen, 14 Siegel, Tageslauf, geführte erste Runde.",
-          "Neu: Rangliste für den Tageslauf. Top 10 von heute und gestern, dein Platz und ein eigener Spitzname (Pokal auf der Tageslauf-Karte oder «Rangliste» im Ergebnis).",
-          "Einstellungen › Spiel: Name ändern und «Meine Ranglisten-Daten löschen».",
-          "Eigene Schmiede-Töne: Stein-Klack beim Ablegen, Kristall-Klirren und Funken beim Zerspringen, Amboss-Schlag beim Hammer, Glanz beim Siegel, Glocken beim Rundensieg.",
-          "Eigene ruhige Schmiede-Musik (nahtlose Schleife), am Handy-Lautsprecher hörbar abgemischt.",
-          "6 neue Siegel, die du über Meilensteine freischaltest (Vorrat, Nachglut, Endspurt, Regenbogen, Blanker Amboss, Glutrest)",
-          "Siegelbuch mit neuem Reiter «Ziele»: was ein Siegel freischaltet und wie weit du bist",
-          "Neue Siegel werden beim Ergebnis gefeiert; der Tageslauf bleibt für alle gleich (nur die Grund-Siegel)"
+          "Neu: Lautstärke-Regler für Musik und Töne in den Einstellungen (Reiter Ton). Die Schalter bleiben."
         ],
         "en": [
-          "First version of Rune Rush: drag rune pieces onto the anvil, fill lines, 8 rounds with targets, 14 seals, a daily run, a guided first round.",
-          "New: a leaderboard for the daily run. Top 10 of today and yesterday, your place and your own nickname (trophy on the daily run card or «Leaderboard» on the result).",
-          "Settings › Game: change your name and «Delete my leaderboard data».",
-          "Own forge sounds: a stone clack when placing, crystal chimes and sparks when lines burst, an anvil strike for the hammer, a glow for seals, bells for a won round.",
-          "Own calm forge music (seamless loop), mixed to be heard on a phone speaker.",
-          "6 new seals you unlock through milestones (Stockpile, Afterglow, Final spurt, Rainbow, Clean anvil, Ember rest)",
-          "Seal book with a new «Goals» tab: what unlocks a seal and how far you are",
-          "New seals are celebrated on the result; the daily run stays the same for everyone (base seals only)"
+          "New: volume sliders for music and sounds in the settings (Sound tab). The switches stay."
         ]
       },
       "test_task": {
-        "de": "Spiel 3 Läufe: Nach dem dritten sollte «Vorrat» als neues Siegel gefeiert werden. Schau dann im Siegelbuch unter «Ziele», ob der Fortschritt stimmt.",
-        "en": "Play 3 runs: after the third one «Stockpile» should be celebrated as a new seal. Then check the progress under Seals » Goals."
+        "de": "Öffne die Einstellungen, stelle Musik und Töne mit den Reglern leiser und sag, ob es im Spiel passt.",
+        "en": "Open the settings, turn music and sounds down with the sliders and tell us if it feels right in the game."
       },
       "known_issues": {
         "de": [
@@ -1221,24 +1207,24 @@
       "media": {
         "poster": "media/rune_rush/poster_8339c74252.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.1/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/trailer.ogv"
       }
     }
   ]

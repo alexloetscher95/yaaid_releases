@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T18:02:21Z",
+  "updated": "2026-12-24T18:21:46Z",
   "games": [
     {
       "id": "hub",
@@ -279,12 +279,12 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.62",
-        "version_code": 62,
+        "version_name": "0.2.63",
+        "version_code": 63,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.62/reclaim_the_realm.apk",
-        "apk_sha256": "f914f86c0571c74db308bdc9fbba4886dd011a145f57d776134e4830990e50be",
-        "apk_size": 155623863
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.63/reclaim_the_realm.apk",
+        "apk_sha256": "ba348b111958378cb2577e2454d5dfdd4632324c5bb581516bb6f247313163ab",
+        "apk_size": 155613165
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
@@ -294,84 +294,32 @@
       "media": {
         "poster": "media/reclaim_the_realm/poster_9934f2a5c9.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.62/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.62/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.62/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.62/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.62/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.62/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.62/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.62/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.62/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.62/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.63/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.63/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.63/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.63/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.63/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.63/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.63/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.63/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.63/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.63/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.62/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.63/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.62/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.62/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.62/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.62/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.63/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.63/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.63/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.63/shot_08.jpg"
         ]
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Die Gebietsbosse stehen jetzt auf der höchsten Stufe ihres Gebiets: Morgrim 9, Velka 17, Karrak 25, Hjelda 33, Ysolde 41, Morvath 50.",
-          "Die Bosse sind deutlich zäher und treffen härter: Karrak, Hjelda, Ysolde und Morvath haben gut doppelt so viel Leben, Morgrim fast doppelt so viel. Ein Bosskampf dauert jetzt eher eine Minute als zwanzig Sekunden.",
-          "Ein Bosssieg gibt jetzt Erfahrung nach der Stufe des Bosses. Vorher zählte jeder Boss wie ein Gegner der Stufe 6.",
-          "Velka, die Moorhexe, ist jetzt doppelt so zäh und trifft doppelt so hart.",
-          "Werkzeugkarten zeigen je Rohstoff, was du hast und was es braucht: rot, wenn etwas fehlt, grün, wenn es reicht.",
-          "Der Markt verkauft jetzt auch x1000 und «Alles» (100 bleiben für Bauten übrig).",
-          "Das Tor-Ziel zeigt die Münzen jetzt als «hast/brauchst» statt als Minuszahl.",
-          "Lebensanzeige und Feedback-Bericht zeigen dasselbe Leben.",
-          "Die erste Befreiung eines Gebiets ruckelt nicht mehr.",
-          "Jedes Gebiet hat jetzt seine eigene Elite: Im Düsterwald stürmt ein Keulen-Ork auf dich zu, im Nebelmoor eine Moorschlange, in den Glutklippen ein Feuerteufel, in den Frostzinnen ein Eisklotz-Yeti, in den Kristallgrotten der Splitterfürst und im Herz der vieläugige Schlund.",
-          "Der Wächter an jedem Pass ist die Elite des Gebiets dahinter, so siehst du schon vorher, was dich erwartet.",
-          "Der Bulle ist kein Gegner mehr. Er lebt jetzt selten als Wildstier auf den Wiesen, wehrt sich nur, wenn du ihn angreifst, und gibt viel Fleisch.",
-          "Glutklippen: Die Glutwerkstatt steht jetzt frei im Dorf, südlich vom Platz zwischen Goldschmied und blauem Wohnhaus. Vorher lag ihr Bauplatz zwischen den Berggipfeln, halb hinter Bergen und einem Baum.",
-          "Hast du sie schon gebaut oder baust du gerade, steht sie nach dem Update mit ihrer Stufe am neuen Platz.",
-          "Karte 2: Die Belagerung am Grenzdorf kommt jetzt auf deiner Stufe, wenn du ins Horn bläst, die ersten Wellen etwas darunter. Vorher standen die Wellen fest auf Stufe 51 bis 59 und waren für einen Helden um Stufe 50 nicht zu halten.",
-          "Der Kriegsherr der letzten Welle zeigt seine Stufe statt eines Totenkopfs und hat vierfaches statt sechsfaches Leben.",
-          "Die Sumpfkönigin Vaskra ist deutlich stärker: Sie hält viel mehr aus und trifft hart. Ein Kampf dauert jetzt etwa eine Minute statt ein paar Sekunden.",
-          "Karte 2: Die Echsen haben jetzt eigene Figuren: Sumpfläufer, Speerwerfer, Schuppenschamane und Panzerechse sind schuppige Echsenkrieger mit Lederrüstung, Waffen und Schwanz statt umgefärbter Tiere.",
-          "Der Echsenhäuptling trägt Helm und Zweihänder, die Sumpfkönigin Vaskra Krone und Speer.",
-          "Die letzte Welle der Belagerung führt jetzt ein Ork-Kriegsherr an.",
-          "Gegnerstufen geordnet: Jedes Gebiet wird vom Eingang aus Band für Band genau eine Stufe stärker. Wer weiter hineinläuft, trifft immer etwas stärkere Gegner und muss keine passenden suchen.",
-          "In einer Gruppe haben alle dieselbe Stufe, eine Elite oder ein seltenes Tier steht nur eine Stufe höher (vorher zwei, und Gruppen hatten bis zu fünf Stufen Unterschied).",
-          "Die Gebiete schliessen lückenlos an: Jedes beginnt bei der Stufe seines Wächters (Nebelmoor 10–17, Glutklippen 18–25, Frostzinnen 26–33, Kristallgrotten 34–41, Herz 42–50; auf Karte 2 genauso bis 100).",
-          "Die Gegnerstufen auf der grossen Karte zeigen jetzt die Bereiche innerhalb der Gebiete, je zwei Stufen zusammen. Der Bereich deiner Stufe leuchtet grün mit weissem Ring: dort steigst du auf.",
-          "Auch befreite Gebiete zeigen ihre Stufen, und unter jedem Gebietsnamen auf der Karte steht seine Stufe, zum Beispiel «Stufe 10–17».",
-          "Jeder Wächter hat genau die Mindeststufe des Gebiets, das er bewacht: Nebelmoor 10, Glutklippen 18, Frostzinnen 26, Kristallgrotten 34, Herz 42.",
-          "Neu im Fenster «Held»: der Reiter «Werte». Er zeigt Leben, Schaden, Tempo, Rüstung und mehr, und unter jedem Wert, woher er kommt."
+          "Im Vorrat steht «Echsenschuppe» wieder ganz da: Lange Namen werden etwas kleiner geschrieben statt abgeschnitten."
         ],
         "en": [
-          "Area bosses now stand at the top level of their area: Morgrim 9, Velka 17, Karrak 25, Hjelda 33, Ysolde 41, Morvath 50.",
-          "Bosses are much tougher and hit harder: Karrak, Hjelda, Ysolde and Morvath have more than twice the life, Morgrim almost twice. A boss fight now lasts closer to a minute than twenty seconds.",
-          "Beating a boss now gives experience by the boss's level. Before, every boss counted as a level 6 enemy.",
-          "Velka, the mire witch, now has twice the life and hits twice as hard.",
-          "Tool cards show what you have and what each resource needs: red while short, green once enough.",
-          "The market now also trades x1000 and «All» (100 stay for building).",
-          "The gate goal now shows coins as «have/need» instead of a minus number.",
-          "The life bar and the feedback report show the same life.",
-          "Freeing your first area no longer stutters.",
-          "Every area now has its own elite: a club orc charges at you in the Gloomwood, a mire serpent in the Mistmoor, a fire devil on the Ember Cliffs, an ice block yeti in the Frost Peaks, the shard lord in the Crystal Grottoes and the many-eyed maw in the Heart.",
-          "The guardian at each pass is the elite of the area behind it, so you see what waits for you before you go.",
-          "The bull is no longer an enemy. It now lives rarely as a wild bull in the meadows, only fights back when you attack it and gives a lot of meat.",
-          "Ember Cliffs: The ember workshop now stands in the open, south of the village square between the goldsmith and the blue cottage. Its plot used to lie among the mountain peaks, half hidden by mountains and a tree.",
-          "If you have built it already or are building it, it stands on the new spot with its level after the update.",
-          "Map 2: the siege at the Frontier Village now comes at your level when you blow the horn, the first waves a little below it. Before, the waves stood fixed at levels 51 to 59 and could not be held by a hero around level 50.",
-          "The warlord of the last wave shows his level instead of a skull and has four times the life instead of six.",
-          "Vaskra the Marsh Queen is much stronger: she takes far more and hits hard. A fight now lasts about a minute instead of a few seconds.",
-          "Map 2: the lizards now have their own figures: marsh runners, spear throwers, scale shamans and armoured lizards are scaly lizard warriors with leather armour, weapons and a tail instead of recoloured animals.",
-          "The lizard chief wears a helmet and a greatsword, Vaskra the Marsh Queen a crown and a spear.",
-          "The last siege wave is now led by an orc warlord.",
-          "Enemy levels in order: every area grows one level stronger band by band from its way in. Walk on and you always meet slightly stronger enemies, no searching.",
-          "Everyone in a group has the same level; an elite or a rare animal stands just one level higher (it was two, and groups spanned up to five levels).",
-          "The areas follow each other without a gap: each starts at its guardian's level (Mistmoor 10–17, Ember Cliffs 18–25, Frost Peaks 26–33, Crystal Grottoes 34–41, Heart 42–50; the same up to 100 on map 2).",
-          "The enemy levels on the big map now show the bands inside the areas, two levels together. The band of your level glows green with a white ring: that is where you level up.",
-          "Freed areas show their levels too, and every area name on the map has its levels underneath, for example «Level 10–17».",
-          "Every guardian has exactly the lowest level of the area he guards: Mistmoor 10, Ember Cliffs 18, Frost Peaks 26, Crystal Grottoes 34, Heart 42.",
-          "New in the «Hero» window: the «Values» tab. It shows life, damage, speed, armor and more, and under each value where it comes from."
+          "The supplies window shows long resource names in full again: they shrink a little instead of being cut off."
         ]
       },
       "test_task": "Im Menü Held und dann Werte öffnen: Stimmt das Leben mit der Anzeige oben überein? Lege ein Ausrüstungsteil an und schau, ob sich der Wert ändert."

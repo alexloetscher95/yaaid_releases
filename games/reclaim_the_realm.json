@@ -3,6 +3,16 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.63",
+      "date": "2026-12-24",
+      "de": [
+        "Im Vorrat steht «Echsenschuppe» wieder ganz da: Lange Namen werden etwas kleiner geschrieben statt abgeschnitten."
+      ],
+      "en": [
+        "The supplies window shows long resource names in full again: they shrink a little instead of being cut off."
+      ]
+    },
+    {
       "version": "0.2.62",
       "date": "2026-12-24",
       "de": [
@@ -1160,5 +1170,5 @@
       "Map 2: a new border village with walls and sieges, levels 51 to 100"
     ]
   },
-  "updated": "2026-12-24T16:32:38Z"
+  "updated": "2026-12-24T18:21:46Z"
 }

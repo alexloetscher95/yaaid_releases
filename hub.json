@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T10:20:52Z",
+  "updated": "2026-12-24T14:15:28Z",
   "games": [
     {
       "id": "hub",
@@ -489,29 +489,29 @@
       "feedback_key": "ig-5c2e8a71d4",
       "android": {
         "package": "com.yaaidgames.igloo_glide",
-        "version_name": "0.1.18",
-        "version_code": 18,
+        "version_name": "0.1.19",
+        "version_code": 19,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/igloo_glide.apk",
-        "apk_sha256": "18af08ec1a2ea3f8bdb328de647fff2e62e6b9c727961c7e284ff843517f3d00",
-        "apk_size": 35027396
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.19/igloo_glide.apk",
+        "apk_sha256": "a491a0e53e5ca90210460ac4e8e3126c84206d5a3e666a0c508695f52d7114ce",
+        "apk_size": 35034811
       },
       "ios": {
         "bundle": "com.yaaidgames.iglooglide",
         "url_scheme": "yaaid-iglooglide"
       },
-      "released": "2026-12-23",
+      "released": "2026-12-24",
       "whats_new": {
         "de": [
-          "Knöpfe besser sichtbar: Nebenknöpfe (z. B. «Nochmal», «Karte», Einstellungen) sind jetzt weiss mit rotem Rand, die Navigation unten und der Tipp-Knopf haben einen blauen Rand."
+          "Neu: Lautstärke-Regler für Musik und Töne in den Einstellungen (Reiter Ton). Die Schalter bleiben."
         ],
         "en": [
-          "Buttons stand out better: side buttons (e.g. «Again», «Map», settings) are now white with a red rim, the bottom navigation and the hint button have a blue rim."
+          "New: volume sliders for music and sounds in the settings (Sound tab). The switches stay."
         ]
       },
       "test_task": {
-        "de": "Schau Karte, Sieg-Fenster und Einstellungen an: Ist jeder Knopf klar als Knopf zu erkennen?",
-        "en": "Look at the map, the win window and the settings: is every button clearly a button?"
+        "de": "Öffne die Einstellungen, stelle Musik und Töne mit den Reglern leiser und sag, ob es im Spiel passt.",
+        "en": "Open the settings, turn music and sounds down with the sliders and tell us if it feels right in the game."
       },
       "known_issues": {
         "de": [],
@@ -520,23 +520,23 @@
       "media": {
         "poster": "media/igloo_glide/poster_9ad495ed44.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.19/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.19/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.19/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.19/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.19/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.19/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.19/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.19/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.19/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.19/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.19/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.18/shot_05.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.19/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.19/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.19/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.19/shot_05.jpg"
         ]
       }
     },

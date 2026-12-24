@@ -3,6 +3,16 @@
   "id": "igloo_glide",
   "changelog": [
     {
+      "version": "0.1.19",
+      "date": "2026-12-24",
+      "de": [
+        "Neu: Lautstärke-Regler für Musik und Töne in den Einstellungen (Reiter Ton). Die Schalter bleiben."
+      ],
+      "en": [
+        "New: volume sliders for music and sounds in the settings (Sound tab). The switches stay."
+      ]
+    },
+    {
       "version": "0.1.18",
       "date": "2026-12-23",
       "de": [
@@ -203,5 +213,5 @@
       "Fish to collect and sliding ice blocks"
     ]
   },
-  "updated": "2026-12-23T17:38:25Z"
+  "updated": "2026-12-24T14:15:28Z"
 }

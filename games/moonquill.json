@@ -3,6 +3,62 @@
   "id": "moonquill",
   "changelog": [
     {
+      "version": "0.2.6",
+      "date": "2026-12-24",
+      "de": [
+        "Der Hinweis «Neu: die Akademie!» verdeckt keine Dialoge und Fenster mehr.",
+        "Neu nach dem Schuljahr: Expeditionen! Am Bootssteg wartet ein Boot, das in vier Gegenden fährt: Nebelmoor, Kristallhöhlen, Versunkene Bibliothek und Mondwiese.",
+        "Jede Reise hat fünf Stationen aus Lektionen und Rätselräumen. Am Ende öffnet sich eine Truhe mit Silbermonden, Erfahrung und einem Fund fürs Turmzimmer, den es nur dort gibt.",
+        "Im Turmzimmer verdeckt Tobiah die Pflanze nicht mehr.",
+        "Ferien nach dem Schuljahr: Jede Expedition dauert jetzt eine Nacht. Danach ist das Gewächshaus gewachsen, Tränke wirken aus, und du hast wieder Freizeit für Freunde und die Brau-Ecke.",
+        "Die Gegenden bringen Samen fürs Gewächshaus mit: Nebelmoos aus dem Moor, Glockenblumen aus den Höhlen, Silbertau aus der Bibliothek, Sonnenkrume und Glutwurz von der Wiese.",
+        "Neu im Baukasten: Brillen (rund, eckig, Halbmond) und Merkmale wie Sommersprossen, ein Muttermal oder ein kleines Mond- oder Stern-Tattoo.",
+        "Sie passen zu jeder Frisur und jedem Umhang. Ändern kannst du die Figur im Turmzimmer mit «Figur ändern».",
+        "Juna, Bram und Selin haben jetzt Aufgaben für dich: Mit jedem Herz Freundschaft bitten sie um etwas, etwa zwei Tränke brauen, dreimal ernten oder beim Wettstreit mitmachen.",
+        "Die Freizeit-Karte zeigt, wie weit eine Aufgabe ist. Ist sie erfüllt, triff den Freund und gib sie ab.",
+        "Belohnungen: Silbermonde, neue Möbel fürs Turmzimmer und die zwei Tiere aus Oma Brannocks Korb, die du nicht gewählt hast.",
+        "Figur-Baukasten: Die Kachel «Braun» zeigt bei der Kapuze kein silbernes Haar mehr, die gewählte Haarfarbe bleibt beim Frisurwechsel erhalten.",
+        "Neu im Baukasten: vier Hautfarben (hell, warm, mittel, dunkel) für jede Frisur und jeden Umhang.",
+        "Neu: Lautstärke-Regler für Musik und Töne in den Einstellungen (Reiter Ton). Die Schalter bleiben.",
+        "Mehr pro Tag: Nach den Stunden hast du jetzt zwei Dinge Freizeit, etwa einen Freund treffen und einen Trank brauen.",
+        "Am Abend: Vor dem Schlafen passiert jede Nacht etwas Kleines, ein Brief von zu Hause, Kekse von Juna, eine Sternschnuppe oder dein Tier kuschelt sich an.",
+        "Neu im Zauberbuch: die Ziele-Seite. Sie zeigt, was es noch zu erreichen gibt, von der stillen Glocke bis zu allen Tieren und Schätzen.",
+        "Zwei neue Fächer: Ab Woche 3 Zauberwesenkunde bei Oma Brannock. Führe jedes Tier auf einem Weg zu seiner Schüssel, ohne dass sich Wege kreuzen, und betritt dabei jedes Feld.",
+        "Ab Woche 4 Verwandlungskunde bei Rektorin Venn: Ein Tierbild ist in Teile zerfallen. Tippe einen Kreis, die vier Teile darum drehen sich, bis das Bild wieder ganz ist.",
+        "Mehr Abwechslung: Die dritte Stunde wechselt jetzt jeden Tag zwischen Kräuter-, Zauberwesen-, Verwandlungs- und Sternkunde.",
+        "Auf Expeditionen gibt es Futterpfade auf der Wiese und Bildteile in der Bibliothek.",
+        "Neu ab Woche 3: der Tierhof! Oma Brannock schenkt dir ein Kätzchen, ein Küken oder ein Ferkel. Es begleitet dich in der Halle.",
+        "Füttere deine Tiere einmal am Tag mit Heu oder ihrem Lieblingskraut aus dem Gewächshaus und bürste sie mit dem Finger. So sammelst du Herzen und Silbermonde.",
+        "Auf der ersten Expedition in jede Gegend befreist du ein weiteres Tier: Moorfrosch, Höhlenfalter, Bücherraupe und Wiesenfuchs."
+      ],
+      "en": [
+        "The «New: the academy!» tip no longer covers dialogues and windows.",
+        "New after the school year: expeditions! A boat at the jetty sails to four regions: Mist Moor, Crystal Caves, Sunken Library and Moon Meadow.",
+        "Every trip has five stations made of lessons and puzzle rooms. At the end a chest opens with silver moons, experience and a find for your tower room that only that region has.",
+        "In the tower room Tobiah no longer hides the plant.",
+        "Holidays after the school year: every expedition now takes a night. Afterwards the greenhouse has grown, potions wear off, and you have free time again for friends and the brewing corner.",
+        "The regions bring seeds for the greenhouse: mist moss from the moor, bellflowers from the caves, silverdew from the library, suncrumb and emberroot from the meadow.",
+        "New in the figure maker: glasses (round, square, half-moon) and marks like freckles, a beauty spot or a little moon or star tattoo.",
+        "They go with every hairstyle and cloak. Change your figure in the tower room with «Change your look».",
+        "Juna, Bram and Selin now have tasks for you: with every heart of friendship they ask for something, like brewing two potions, harvesting three times or playing in the contest.",
+        "The free-time card shows how far a task is. When it is done, meet your friend and hand it in.",
+        "Rewards: silver moons, new furniture for the tower room and the two animals from Granny Brannock's basket you did not choose.",
+        "Character creator: with the hood, the «Brown» card no longer shows silver hair, and your hair colour stays when you change the hairstyle.",
+        "New in the figure maker: four skin tones (light, warm, tan, deep) for every hairstyle and cloak.",
+        "New: volume sliders for music and sounds in the settings (Sound tab). The switches stay.",
+        "More per day: after the lessons you now have free time for two things, like meeting a friend and brewing a potion.",
+        "In the evening: before bed something small happens every night, a letter from home, cookies from Juna, a shooting star or your animal cuddles up.",
+        "New in the spellbook: the goals page. It shows what there is still to reach, from the silent bell to every animal and treasure.",
+        "Two new classes: from week 3 Magical Creatures with Granny Brannock. Lead every animal along a path to its bowl, paths never cross, and walk every field.",
+        "From week 4 Transformation with Headmistress Venn: a picture of an animal has fallen into pieces. Tap a circle and the four pieces around it turn until the picture is whole.",
+        "More variety: the third lesson now changes every day between Herbology, Magical Creatures, Transformation and Astronomy.",
+        "Expeditions have animal paths in the meadow and picture pieces in the library.",
+        "New from week 3: the animal farm! Granny Brannock gives you a kitten, a chick or a piglet. It walks beside you in the hall.",
+        "Feed your animals once a day with hay or their favourite herb from the greenhouse, and brush them with your finger. That earns hearts and silver moons.",
+        "On your first expedition to each region you free another animal: moor frog, cave moth, bookworm and meadow fox."
+      ]
+    },
+    {
       "version": "0.2.5",
       "date": "2026-12-23",
       "de": [
@@ -99,17 +155,27 @@
   ],
   "roadmap": {
     "de": [
+      "Tierhof ab Woche 3: Tiere füttern, bürsten und auf Expeditionen befreien (0.8)",
+      "Ferien: Jede Expedition ist eine Nacht, danach wieder Freizeit, Samen aus den Gegenden (0.7)",
+      "Zwei neue Fächer: Zauberwesenkunde ab Woche 3 und Verwandlungskunde ab Woche 4 (0.8)",
+      "Nebenaufgaben: Juna, Bram und Selin bitten um Hilfe und schenken Möbel und Tiere (0.8)",
+      "Vier Hautfarben, Brillen, Sommersprossen, Muttermal und kleine Tattoos für deine Figur (0.8)",
+      "Als Nächstes: neue Gesichter für die Figur",
+      "Expeditionen nach dem Schuljahr: vier Gegenden, Reisen mit fünf Stationen und Funden fürs Turmzimmer (0.6)",
       "Das ganze erste Schuljahr: Wochen 9 bis 12, das Zeichen Klang, die Glockenstube und das Finale mit Abschlussfest (0.5)",
-      "Akademie-Karte mit Rätselräumen, Sternkunde, Freitags-Wettstreit, Turmzimmer und Spieldosen-Musik (0.4)",
-      "Als Nächstes: Expeditionen nach dem Schuljahr",
       "Später: eigene Töne, mehr Möbel und Kosmetik fürs Turmzimmer"
     ],
     "en": [
+      "Animal farm from week 3: feed, brush and free animals on expeditions (0.8)",
+      "Holidays: every expedition is a night, then free time again, seeds from the regions (0.7)",
+      "Two new classes: Magical Creatures from week 3 and Transformation from week 4 (0.8)",
+      "Side quests: Juna, Bram and Selin ask for help and give furniture and animals (0.8)",
+      "Four skin tones, glasses, freckles, a beauty spot and little tattoos for your figure (0.8)",
+      "Next: new faces for the figure",
+      "Expeditions after the school year: four regions, trips of five stations and finds for the tower room (0.6)",
       "The whole first school year: weeks 9 to 12, the sign Sound, the bell chamber and the finale with the end-of-year feast (0.5)",
-      "Academy map with puzzle rooms, Astronomy, Friday contest, tower room and music-box music (0.4)",
-      "Next: expeditions after the school year",
       "Later: own sound effects, more furniture and cosmetics for the tower room"
     ]
   },
-  "updated": "2026-12-23T09:50:57Z"
+  "updated": "2026-12-24T17:39:43Z"
 }

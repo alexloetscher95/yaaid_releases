@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T15:09:39Z",
+  "updated": "2026-12-24T15:12:21Z",
   "games": [
     {
       "id": "hub",
@@ -80,64 +80,51 @@
       },
       "android": {
         "package": "com.yaaidgames.paw_pop",
-        "version_name": "0.4.38",
-        "version_code": 38,
+        "version_name": "0.4.40",
+        "version_code": 40,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.38/paw_pop.apk",
-        "apk_sha256": "5839f585fae63b74607cfab8f2cae961b58da39df22daf30031111ca074fd204",
-        "apk_size": 68912395,
         "play_url": "https://play.google.com/apps/internaltest/4701069558395036077"
       },
       "ios": {
         "bundle": "com.yaaidgames.pawpop",
         "url_scheme": "yaaid-pawpop"
       },
-      "released": "2026-12-23",
+      "released": "2026-12-24",
       "media": {
         "poster": "media/paw_pop/poster_14901276b8.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.38/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.38/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.38/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.38/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.38/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.38/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.38/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.38/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.38/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.38/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.40/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.40/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.40/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.40/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.40/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.40/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.40/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.40/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.40/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.40/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.38/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.40/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.38/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.38/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.38/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.38/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.40/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.40/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.40/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.40/shot_08.jpg"
         ]
       },
       "whats_new": {
         "de": [
-          "Rosa, grüne und rote Knöpfe sind kräftiger, damit die weisse Schrift gut lesbar ist. Die Adventstürchen haben einen Rand.",
-          "Sehen sich zwei Tiere im Brett-Team farblich ähnlich (auch bei Rot-Grün- oder Blau-Gelb-Schwäche), sagt das Team-Fenster es dir und schaltet auf Wunsch die Formen auf den Tieren ein.",
-          "«So geht's» ist jetzt in vier Reiter aufgeteilt: Spielen, Spezial, Hürden und Ziele. Hürden und Ziele zeigen, was dir schon begegnet ist, und passen auch auf kleinere Handys in voller Grösse.",
-          "Die Tier-Pakete heissen jetzt verständlich «Tierpaket Bauernhof» und «Tierpaket Ferne Länder».",
-          "Die Weihnachts-Lichterkette auf der Karte hängt unter der Truhen-Leiste; die Truhe scheint nicht mehr durch offene Fenster.",
-          "Einstellungen › Hilfe zeigt unten die Version statt einer leeren Fläche.",
-          "Die Knöpfe heben sich jetzt klar vom Hintergrund ab (weiss mit farbigem Rand), und auf der Startseite haben die kleinen Knöpfe mehr Abstand zu den grossen."
+          "Etwas mehr Luft in den Menüs: Reiter, Tier-Knöpfe im Team und die Speicherplätze haben mehr Abstand.",
+          "Die Ziele oben im Level lassen sich einzeln antippen, ohne das Nachbar-Ziel zu erwischen."
         ],
         "en": [
-          "Pink, green and red buttons are deeper so their white text is easy to read. The advent doors have a rim.",
-          "If two animals in your board team have similar colours (also for red-green or blue-yellow colour blindness), the team window tells you and can turn on the shapes on the animals.",
-          "«How to play» now has four tabs: Play, Specials, Blockers and Goals. Blockers and Goals show what you have already met, and everything fits smaller phones at full size.",
-          "The animal packs now have clear names: «Farm animal pack» and «Far lands animal pack».",
-          "The Christmas fairy lights on the map hang below the chest bar; the chest no longer shines through open windows.",
-          "Settings › Help shows the version at the bottom instead of an empty space.",
-          "Buttons now stand out clearly from the background (white with a coloured outline), and on the start screen the small buttons sit further from the big ones."
+          "A little more room in the menus: tabs, the animal buttons in your team and the save slots have more space.",
+          "The goals at the top of a level can be tapped one by one without hitting the goal next to them."
         ]
       },
       "test_task": {
-        "de": "Schau dir die Startseite und ein paar Fenster an: Kannst du jeden Knopf auf Anhieb erkennen?",
-        "en": "Look at the start screen and a few windows: can you spot every button at a glance?"
+        "de": "Starte ein Level mit mehreren Zielen und tippe jedes Ziel oben einmal an: Öffnet sich jedes Mal das richtige?",
+        "en": "Start a level with several goals and tap each goal at the top once: does the right one open every time?"
       },
       "known_issues": {
         "de": [],

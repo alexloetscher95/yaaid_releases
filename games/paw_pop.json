@@ -3,6 +3,18 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.40",
+      "date": "2026-12-24",
+      "de": [
+        "Etwas mehr Luft in den Menüs: Reiter, Tier-Knöpfe im Team und die Speicherplätze haben mehr Abstand.",
+        "Die Ziele oben im Level lassen sich einzeln antippen, ohne das Nachbar-Ziel zu erwischen."
+      ],
+      "en": [
+        "A little more room in the menus: tabs, the animal buttons in your team and the save slots have more space.",
+        "The goals at the top of a level can be tapped one by one without hitting the goal next to them."
+      ]
+    },
+    {
       "version": "0.4.38",
       "date": "2026-12-23",
       "de": [
@@ -381,5 +393,5 @@
       "Cloud save and leaderboards through Google Play Games (Game Center later)"
     ]
   },
-  "updated": "2026-12-23T13:27:51Z"
+  "updated": "2026-12-24T15:12:21Z"
 }

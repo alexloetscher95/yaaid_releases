@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T16:32:38Z",
+  "updated": "2026-12-24T17:16:53Z",
   "games": [
     {
       "id": "hub",
@@ -836,48 +836,64 @@
       "feedback_key": "th-555c492fbb",
       "android": {
         "package": "com.yaaidgames.topping_hop",
-        "version_name": "0.1.3",
-        "version_code": 3,
+        "version_name": "0.1.4",
+        "version_code": 4,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.3/topping_hop.apk",
-        "apk_sha256": "79c4e00c084f11cd53ee47d52460178a8e320ccd5a3f837d6e3fc073ece267f2",
-        "apk_size": 30979188
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.4/topping_hop.apk",
+        "apk_sha256": "78f6ea693bddccf49f1726cedac8f7cfb13f93fe3dc1a2bc8213b9e66bd04f01",
+        "apk_size": 34481327
       },
-      "released": "2026-12-15",
+      "released": "2026-12-24",
       "ios": {
         "bundle": "com.yaaidgames.toppinghop",
         "url_scheme": "yaaid-toppinghop"
       },
       "whats_new": {
         "de": [
-          "Neu: Rangliste! Vergleiche deine Punkte mit allen Spielern, in der Woche und aller Zeiten.",
-          "Wähle unter «Rangliste» › «Name ändern» deinen eigenen Spitznamen.",
-          "Nach jedem Lauf siehst du deinen Platz der Woche. Deine Daten kannst du in den Einstellungen jederzeit löschen."
+          "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat.",
+          "Feedback: Auf Android schreibst du jetzt im normalen Textfenster des Handys (Cursor, Markieren, Autokorrektur und Diktieren wie in jeder App). Der Text kommt nicht mehr durcheinander an.",
+          "Feedback: Bis zu 5000 Zeichen, mit Zähler unter dem Feld.",
+          "Feedback-Formular: Ein Fingerzug im Textfeld markiert und verschiebt keinen Text mehr, er blättert nur noch.",
+          "Neu: Lautstärke-Regler für Musik und Töne in den Einstellungen (Reiter Ton). Die Schalter bleiben.",
+          "Die Einstellungen sind jetzt in Reitern: Ton, Anzeige, Spiel und Hilfe.",
+          "Neu: «Teilen» nach dem Lauf. Schick deine Punkte mit einem Bild der Ergebniskarte an Freunde."
         ],
         "en": [
-          "New: leaderboard! Compare your points with all players, this week and all time.",
-          "Pick your own nickname under «Ranks» › «Change name».",
-          "After every run you see your place this week. You can delete your data in the settings at any time."
+          "Android now recognises the app as a game, so it stays in portrait on tablets.",
+          "Feedback: On Android you now write in the phone's own text window (cursor, selection, autocorrect and dictation as in any app). Text no longer arrives jumbled.",
+          "Feedback: Up to 5000 characters, with a counter under the field.",
+          "Feedback form: a finger drag in the text field no longer selects and moves text, it only scrolls.",
+          "New: volume sliders for music and sounds in the settings (Sound tab). The switches stay.",
+          "The settings now come in tabs: Sound, Display, Game and Help.",
+          "New: «Share» after a run. Send your score with a picture of the result card to your friends."
         ]
       },
-      "test_task": "Spiele zwei Läufe, gib dir unter «Rangliste» einen Namen und schau, ob du in Woche und Allzeit erscheinst.",
+      "test_task": "Spiele einen Lauf, tippe auf «Platsch!» auf «Teilen» und schick das Bild z. B. an dich selbst. Sind Bild und Text richtig?",
       "known_issues": {
         "de": [],
         "en": []
       },
       "media": {
-        "poster": "media/topping_hop/poster.png",
+        "poster": "media/topping_hop/poster_80bd1e5a6d.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.3/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.3/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.3/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.3/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.3/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.3/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.3/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.3/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.4/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.4/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.4/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.4/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.4/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.4/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.4/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.4/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.4/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.4/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.2/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.4/trailer.ogv",
+        "slideshow": [
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.4/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.4/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.4/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.4/shot_08.jpg"
+        ]
       }
     },
     {

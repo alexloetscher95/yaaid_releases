@@ -3,6 +3,20 @@
   "id": "skydrake",
   "changelog": [
     {
+      "version": "0.1.11",
+      "date": "2026-12-24",
+      "de": [
+        "Neu: Lautstärke-Regler für Musik und Töne in den Einstellungen (Reiter Ton). Die Schalter bleiben.",
+        "Ein goldener Pfeil am Bildrand zeigt den Weg zur nächsten Insel, die Minikarte eine goldene Raute.",
+        "Die Hinweiszeile sagt, was noch fehlt: ab welcher Stufe der Sturm aufgeht oder nach welcher Häutung die Nebelwand. Stehst du an der Wand, siehst du das auch bei ausgeschalteter Hinweiszeile."
+      ],
+      "en": [
+        "New: volume sliders for music and sounds in the settings (Sound tab). The switches stay.",
+        "A gold arrow at the edge of the screen shows the way to the next island, the minimap a gold diamond.",
+        "The hint line says what is still missing: the stage that opens the storm, or the molt that lifts the fog wall. At the wall you see it even with the hint line switched off."
+      ]
+    },
+    {
       "version": "0.1.10",
       "date": "2026-12-23",
       "de": [
@@ -277,5 +291,5 @@
       "Tune pace and prices after the first feedback"
     ]
   },
-  "updated": "2026-12-23T18:20:30Z"
+  "updated": "2026-12-24T17:32:44Z"
 }

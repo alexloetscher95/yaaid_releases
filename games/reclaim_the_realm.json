@@ -3,6 +3,18 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.64",
+      "date": "2026-12-24",
+      "de": [
+        "Wegsteine und Teleport-Steine öffnen erst, wenn du eine Sekunde darauf stehst: Ein goldener Ring füllt sich, Durchlaufen öffnet nichts mehr.",
+        "Im Dorf-Reiter «Bewohner» steht jetzt der Grund, warum jemand nicht arbeitet: «(hungrig)» oder «(kein Bett)». Hat der Bauer kein Bett, steht dort, was zu tun ist."
+      ],
+      "en": [
+        "Waystones and teleport stones open only after you stand on them for a second: a golden ring fills, walking past opens nothing.",
+        "The village tab «Residents» now says why someone does not work: «(hungry)» or «(no bed)». If the farmer has no bed, it says what to do."
+      ]
+    },
+    {
       "version": "0.2.63",
       "date": "2026-12-24",
       "de": [
@@ -1170,5 +1182,5 @@
       "Map 2: a new border village with walls and sieges, levels 51 to 100"
     ]
   },
-  "updated": "2026-12-24T18:21:46Z"
+  "updated": "2026-12-24T18:41:29Z"
 }

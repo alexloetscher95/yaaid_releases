@@ -3,6 +3,13 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.41",
+      "date": "2026-12-24",
+      "de": [
+        "Play Games: Log-Zeilen für Anmeldung"
+      ]
+    },
+    {
       "version": "0.4.40",
       "date": "2026-12-24",
       "de": [
@@ -393,5 +400,5 @@
       "Cloud save and leaderboards through Google Play Games (Game Center later)"
     ]
   },
-  "updated": "2026-12-24T15:12:21Z"
+  "updated": "2026-12-24T18:02:21Z"
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T10:00:07Z",
+  "updated": "2026-12-24T10:20:52Z",
   "games": [
     {
       "id": "hub",
@@ -312,74 +312,92 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.60",
-        "version_code": 60,
+        "version_name": "0.2.61",
+        "version_code": 61,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/reclaim_the_realm.apk",
-        "apk_sha256": "2606b518ee212b31c128e60b0c398e001dcd29539f2d5ddb2bed6b4e84691de0",
-        "apk_size": 149218114
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.61/reclaim_the_realm.apk",
+        "apk_sha256": "596aaf92dea7d9e1a5ff98b04ab9c860c37eef0945a5390228098718287611f8",
+        "apk_size": 148955027
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
         "url_scheme": "yaaid-reclaimtherealm"
       },
-      "released": "2026-12-23",
+      "released": "2026-12-24",
       "media": {
         "poster": "media/reclaim_the_realm/poster_9934f2a5c9.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.61/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.61/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.61/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.61/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.61/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.61/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.61/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.61/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.61/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.61/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.61/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.60/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.61/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.61/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.61/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.61/shot_08.jpg"
         ]
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "«Bewohner einteilen» erscheint am Hof sofort, wenn du ihn im offenen Fenster fertig baust. Vorher kam der Knopf erst nach dem Schliessen und erneuten Öffnen.",
-          "Die aufgeklappte Bau-Zeile oben zeigt einen Bau pro Zeile und läuft nicht mehr über den Bildschirm hinaus. Statt eines leeren Kästchens steht dort jetzt «…».",
-          "Baust du den Markt (oder ein anderes Gebäude, dessen Bauplatz erst mit seiner Aufgabe erscheint), steht die Baustelle sofort da, auch wenn du schon im Dorf bist.",
-          "Grenzdorf: Das Horn am Torhaus ruft eine Belagerung. Fünf Wellen schlagen auf Palisade und Tor ein, die letzte führt ein Kriegsherr an.",
-          "Der Armbrustturm schiesst jetzt auf die Angreifer. Erreicht einer das Feuer, ist die Belagerung verloren; Schäden reparierst du am Torhaus mit Holz.",
-          "Neues Ziel «Halte eine Belagerung» und neue Anleitungsseite «Belagerungen».",
-          "Grenzdorf: Das Torhaus baut eine Palisade rund ums Dorf, nur das Tor im Süden bleibt offen. Stufe 2 setzt sie auf Steine.",
-          "Neu: Armbrustturm beim Tor.",
-          "Zwei neue Ziele führen durch den Bau, neue Seite in der Anleitung: «Palisade und Turm».",
-          "Behoben: Tier-Meldungen wie «Ein Goldhirsch!» liegen nicht mehr über dem Gebietsnamen.",
-          "Jeder Moment hat jetzt seinen eigenen Ton: Barren aus dem Ofen klingen nach Schmiede, ein Bau nach Holz, Runen nach Glocken, ein Riss nach dunkler Magie. Der Stufenaufstieg spielt eine kleine Fanfare, Essen klingt nach Essen, Beute nach Aufheben.",
-          "Neue Töne auch für Knöpfe, Tasche, Münzen, Truhen und den Schmied."
+          "Lebensbalken zeigen nur noch die fünf nächsten Gegner im Bild und bleiben über ihrem Gegner, statt sich am Bildrand zu stapeln.",
+          "Jedes Gebäude sagt über dem Ausbau-Knopf, was die nächste Stufe bringt.",
+          "Karte 2: Südlich vom Grenzdorf liegt jetzt Gebiet 1, der Schuppensumpf. Dort leben Echsen in drei Zonen von Stufe 51 bis 59.",
+          "Vier Echsen-Arten: Sumpfläufer beissen schnell, Speerwerfer werfen aus der Ferne, Schuppenschamanen heilen die anderen, Panzerechsen rammen entlang einer Linie. Ihre Figuren sind vorerst grün getönte Platzhalter.",
+          "Am Pass zu Gebiet 2 wartet der Echsenhäuptling auf Stufe 60.",
+          "Die Belagerer am Grenzdorf sind jetzt auch Echsen.",
+          "Drei neue Ziele führen in den Sumpf, neue Seite in der Anleitung: «Der Schuppensumpf».",
+          "Karte 2: Tief im Schuppensumpf wartet jetzt die Sumpfkönigin Vaskra in ihrer Arena (Stufe 59). Sie wirft Speerfächer, peitscht mit dem Schwanz, ruft Sumpfläufer, lässt Gift regnen und taucht unter halbem Leben in den Sumpf, um neben dir aufzutauchen. Ihre Figur ist vorerst ein grün getönter Platzhalter.",
+          "Neu: Echsenschuppen. Jede Echse lässt welche fallen, Panzerechsen 2, der Häuptling 12, Vaskra 25.",
+          "Neue Seltenheit Mythisch (rot), nur auf Karte 2: Uralte Funde werden dort manchmal mythisch, Vaskras erster Sieg bringt sicher einen. Jeder Wert ist 10 % stärker als bei uralt.",
+          "Der Schmied macht einen uralten Gegenstand mythisch (120 Material, 10 Sternenstahl, 10 Lichtkristall, 40 Echsenschuppen).",
+          "Beute auf Karte 2 hat jetzt Gegenstandsstufen bis 59, Schmieden und Härten reichen nach Morvath ebenfalls bis 59.",
+          "Zwei neue Ziele («Besiege Sumpfkönigin Vaskra», «Besitze einen mythischen Gegenstand»), neue Anleitungsseite «Vaskra und mythische Gegenstände». Der Echsenhäuptling kommt als Ziel jetzt nach Vaskra.",
+          "Neue Töne beim Sammeln: Holz hackt lauter und satter, Stein, Eisen und Kräuter klingen neu.",
+          "Neue Töne für Armbrust-Schuss und -Treffer, den Waffen-Fächer, die Falle und die Schritte auf Gras, Erde, Matsch, Stein und Schnee.",
+          "Das Horn am Torhaus bläst jetzt ein echtes Jagdhorn, bevor die Belagerung beginnt.",
+          "Kampf klingt neu: Schwünge, Treffer, Volltreffer, Zauber, Ausweichen und alle Fähigkeiten haben neue Töne.",
+          "Dein Held stöhnt, wenn er getroffen wird, und schreit bei der Raserei.",
+          "Eliten knurren, Bosse brüllen und fallen mit neuen Tönen.",
+          "Neue Melodien für Siege, erledigte Aufgaben, Geheimnisse und den Sieg über Morvath.",
+          "Neue Töne für Tore, fertige Gerichte, das Zurücksetzen der Talente, Jagd-Herausforderungen und jede neue Belagerungswelle."
         ],
         "en": [
-          "«Assign residents» shows at the farm right away when you finish it with its window open. Before, the button only came after closing and reopening the window.",
-          "The unfolded build line at the top shows one build per line and no longer runs off the screen. An «…» replaces the empty box.",
-          "When you build the market (or another building whose plot only comes with its goal), the scaffold stands there at once, even when you are already in the village.",
-          "Frontier Village: the horn at the gatehouse calls a siege. Five waves hack at palisade and gate, a warlord leads the last one.",
-          "The crossbow tower now shoots at the attackers. If one reaches the fire, the siege is lost; repair damage with wood at the gatehouse.",
-          "New goal «Hold a siege» and new manual page «Sieges».",
-          "Frontier Village: the gatehouse raises a palisade around the village, only the gate to the south stays open. Level 2 sets it on stone.",
-          "New: a crossbow tower by the gate.",
-          "Two new goals lead through building them, new manual page: «Palisade and tower».",
-          "Fixed: animal calls like «A golden stag!» no longer cover the area name.",
-          "Every moment now has a sound of its own: ingots from the furnace sound like a forge, building like wood, runes like bells, a rift like dark magic. Levelling up plays a small fanfare, eating sounds like eating, loot like picking something up.",
-          "New sounds for buttons, the bag, coins, chests and the smith as well."
+          "Life bars show only the five nearest enemies on screen and stay above their enemy instead of stacking at the edge.",
+          "Every building says above its upgrade button what the next level brings.",
+          "Map 2: south of the Frontier Village now lies Gebiet 1, the Scale Marsh. Lizards live there in three zones from level 51 to 59.",
+          "Four lizard kinds: marsh runners bite fast, spear throwers throw from afar, scale shamans heal the others, armoured lizards ram along a line. For now their figures are green-tinted placeholders.",
+          "At the pass to Gebiet 2 the lizard chief waits at level 60.",
+          "The besiegers at the Frontier Village are lizards now too.",
+          "Three new goals lead into the marsh, and a new manual page: «The Scale Marsh».",
+          "Map 2: deep in the Scale Marsh Vaskra the Marsh Queen now waits in her arena (level 59). She throws spear fans, lashes her tail, calls marsh runners, rains poison and, below half her life, dives into the marsh to come up beside you. For now her figure is a green-tinted placeholder.",
+          "New: lizard scales. Every lizard leaves some, armoured lizards 2, the chief 12, Vaskra 25.",
+          "New rarity mythic (red), only on Map 2: ancient drops there sometimes turn mythic, and Vaskra's first defeat always brings one. Every stat is 10% stronger than ancient.",
+          "The smith turns an ancient item mythic (120 material, 10 star steel, 10 light crystal, 40 lizard scales).",
+          "Loot on Map 2 now has item levels up to 59; crafting and tempering also reach 59 after Morvath.",
+          "Two new goals («Defeat Vaskra the Marsh Queen», «Own a mythic item») and a new manual page «Vaskra and mythic items». The lizard chief goal now comes after Vaskra.",
+          "New gathering sounds: wood chops louder and fuller, stone, iron and herbs sound new.",
+          "New sounds for crossbow shots and hits, the weapon fan, the trap and footsteps on grass, earth, mud, stone and snow.",
+          "The horn at the gatehouse now blows a real hunting horn before the siege starts.",
+          "Combat sounds new: swings, hits, critical hits, spells, dodges and every ability have new sounds.",
+          "Your hero groans when hit and shouts on Frenzy.",
+          "Elites growl, bosses roar and fall with new sounds.",
+          "New jingles for victories, finished quests, secrets and the victory over Morvath.",
+          "New sounds for gates, finished dishes, resetting talents, hunting challenges and every new siege wave."
         ]
       },
       "test_task": {
-        "de": "Blase im Grenzdorf am Torhaus das Horn und halte die Belagerung. Achte dabei auf die neuen Töne: Passt jeder Ton zu dem, was passiert?",
-        "en": "Blow the horn at the gatehouse in the Frontier Village and hold the siege. Listen to the new sounds: does each one fit what happens?"
+        "de": "Nach den 15 Echsen dem Pfeil zu Vaskras Arena folgen und sie bekämpfen: Sind ihre roten Flächen lesbar, ist sie auf Stufe 58–60 schaffbar, fällt beim ersten Sieg ein roter (mythischer) Gegenstand? Danach beim Schmied einen uralten Gegenstand mit Echsenschuppen mythisch machen.",
+        "en": "After the 15 lizards follow the arrow to Vaskra's arena and fight her: are her red marks readable, can a level 58-60 hero beat her, does her first defeat drop a red (mythic) item? Then make an ancient item mythic at the smith with lizard scales."
       }
     },
     {

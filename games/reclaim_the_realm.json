@@ -3,6 +3,56 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.61",
+      "date": "2026-12-24",
+      "de": [
+        "Lebensbalken zeigen nur noch die fünf nächsten Gegner im Bild und bleiben über ihrem Gegner, statt sich am Bildrand zu stapeln.",
+        "Jedes Gebäude sagt über dem Ausbau-Knopf, was die nächste Stufe bringt.",
+        "Karte 2: Südlich vom Grenzdorf liegt jetzt Gebiet 1, der Schuppensumpf. Dort leben Echsen in drei Zonen von Stufe 51 bis 59.",
+        "Vier Echsen-Arten: Sumpfläufer beissen schnell, Speerwerfer werfen aus der Ferne, Schuppenschamanen heilen die anderen, Panzerechsen rammen entlang einer Linie. Ihre Figuren sind vorerst grün getönte Platzhalter.",
+        "Am Pass zu Gebiet 2 wartet der Echsenhäuptling auf Stufe 60.",
+        "Die Belagerer am Grenzdorf sind jetzt auch Echsen.",
+        "Drei neue Ziele führen in den Sumpf, neue Seite in der Anleitung: «Der Schuppensumpf».",
+        "Karte 2: Tief im Schuppensumpf wartet jetzt die Sumpfkönigin Vaskra in ihrer Arena (Stufe 59). Sie wirft Speerfächer, peitscht mit dem Schwanz, ruft Sumpfläufer, lässt Gift regnen und taucht unter halbem Leben in den Sumpf, um neben dir aufzutauchen. Ihre Figur ist vorerst ein grün getönter Platzhalter.",
+        "Neu: Echsenschuppen. Jede Echse lässt welche fallen, Panzerechsen 2, der Häuptling 12, Vaskra 25.",
+        "Neue Seltenheit Mythisch (rot), nur auf Karte 2: Uralte Funde werden dort manchmal mythisch, Vaskras erster Sieg bringt sicher einen. Jeder Wert ist 10 % stärker als bei uralt.",
+        "Der Schmied macht einen uralten Gegenstand mythisch (120 Material, 10 Sternenstahl, 10 Lichtkristall, 40 Echsenschuppen).",
+        "Beute auf Karte 2 hat jetzt Gegenstandsstufen bis 59, Schmieden und Härten reichen nach Morvath ebenfalls bis 59.",
+        "Zwei neue Ziele («Besiege Sumpfkönigin Vaskra», «Besitze einen mythischen Gegenstand»), neue Anleitungsseite «Vaskra und mythische Gegenstände». Der Echsenhäuptling kommt als Ziel jetzt nach Vaskra.",
+        "Neue Töne beim Sammeln: Holz hackt lauter und satter, Stein, Eisen und Kräuter klingen neu.",
+        "Neue Töne für Armbrust-Schuss und -Treffer, den Waffen-Fächer, die Falle und die Schritte auf Gras, Erde, Matsch, Stein und Schnee.",
+        "Das Horn am Torhaus bläst jetzt ein echtes Jagdhorn, bevor die Belagerung beginnt.",
+        "Kampf klingt neu: Schwünge, Treffer, Volltreffer, Zauber, Ausweichen und alle Fähigkeiten haben neue Töne.",
+        "Dein Held stöhnt, wenn er getroffen wird, und schreit bei der Raserei.",
+        "Eliten knurren, Bosse brüllen und fallen mit neuen Tönen.",
+        "Neue Melodien für Siege, erledigte Aufgaben, Geheimnisse und den Sieg über Morvath.",
+        "Neue Töne für Tore, fertige Gerichte, das Zurücksetzen der Talente, Jagd-Herausforderungen und jede neue Belagerungswelle."
+      ],
+      "en": [
+        "Life bars show only the five nearest enemies on screen and stay above their enemy instead of stacking at the edge.",
+        "Every building says above its upgrade button what the next level brings.",
+        "Map 2: south of the Frontier Village now lies Gebiet 1, the Scale Marsh. Lizards live there in three zones from level 51 to 59.",
+        "Four lizard kinds: marsh runners bite fast, spear throwers throw from afar, scale shamans heal the others, armoured lizards ram along a line. For now their figures are green-tinted placeholders.",
+        "At the pass to Gebiet 2 the lizard chief waits at level 60.",
+        "The besiegers at the Frontier Village are lizards now too.",
+        "Three new goals lead into the marsh, and a new manual page: «The Scale Marsh».",
+        "Map 2: deep in the Scale Marsh Vaskra the Marsh Queen now waits in her arena (level 59). She throws spear fans, lashes her tail, calls marsh runners, rains poison and, below half her life, dives into the marsh to come up beside you. For now her figure is a green-tinted placeholder.",
+        "New: lizard scales. Every lizard leaves some, armoured lizards 2, the chief 12, Vaskra 25.",
+        "New rarity mythic (red), only on Map 2: ancient drops there sometimes turn mythic, and Vaskra's first defeat always brings one. Every stat is 10% stronger than ancient.",
+        "The smith turns an ancient item mythic (120 material, 10 star steel, 10 light crystal, 40 lizard scales).",
+        "Loot on Map 2 now has item levels up to 59; crafting and tempering also reach 59 after Morvath.",
+        "Two new goals («Defeat Vaskra the Marsh Queen», «Own a mythic item») and a new manual page «Vaskra and mythic items». The lizard chief goal now comes after Vaskra.",
+        "New gathering sounds: wood chops louder and fuller, stone, iron and herbs sound new.",
+        "New sounds for crossbow shots and hits, the weapon fan, the trap and footsteps on grass, earth, mud, stone and snow.",
+        "The horn at the gatehouse now blows a real hunting horn before the siege starts.",
+        "Combat sounds new: swings, hits, critical hits, spells, dodges and every ability have new sounds.",
+        "Your hero groans when hit and shouts on Frenzy.",
+        "Elites growl, bosses roar and fall with new sounds.",
+        "New jingles for victories, finished quests, secrets and the victory over Morvath.",
+        "New sounds for gates, finished dishes, resetting talents, hunting challenges and every new siege wave."
+      ]
+    },
+    {
       "version": "0.2.60",
       "date": "2026-12-23",
       "de": [
@@ -1048,5 +1098,5 @@
       "Map 2: a new border village with walls and sieges, levels 51 to 100"
     ]
   },
-  "updated": "2026-12-23T17:31:53Z"
+  "updated": "2026-12-24T10:20:52Z"
 }

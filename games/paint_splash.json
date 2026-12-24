@@ -3,6 +3,18 @@
   "id": "paint_splash",
   "changelog": [
     {
+      "version": "0.3.32",
+      "date": "2026-12-24",
+      "de": [
+        "Neu: Lautstärke-Regler für Musik und Töne in den Einstellungen (Reiter Ton). Die Schalter bleiben.",
+        "Neuer Treffer-Ton: ein weicher, leiser Wassertropfen. Er wird bei einer Serie nicht mehr immer höher."
+      ],
+      "en": [
+        "New: volume sliders for music and sounds in the settings (Sound tab). The switches stay.",
+        "New hit sound: a soft, quiet water drop. It no longer climbs higher during a streak."
+      ]
+    },
+    {
       "version": "0.3.31",
       "date": "2026-12-23",
       "de": [
@@ -253,5 +265,5 @@
       "Fine-tune the difficulty with hidden blobs from your feedback"
     ]
   },
-  "updated": "2026-12-23T13:53:11Z"
+  "updated": "2026-12-24T15:09:39Z"
 }

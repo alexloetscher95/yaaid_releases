@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T14:28:24Z",
+  "updated": "2026-12-24T15:09:39Z",
   "games": [
     {
       "id": "hub",
@@ -162,64 +162,52 @@
       },
       "android": {
         "package": "com.yaaidgames.paint_splash",
-        "version_name": "0.3.31",
-        "version_code": 31,
+        "version_name": "0.3.32",
+        "version_code": 32,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.31/paint_splash.apk",
-        "apk_sha256": "f9dd645d6954b770282fe7db7ac030e8160e968d7ab7629bbb0eccd1e1a8016f",
-        "apk_size": 35100549
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/paint_splash.apk",
+        "apk_sha256": "271f3cefd83e31daaa6a444132b9192f9ccc70900297194a479e076ea418500d",
+        "apk_size": 35106162
       },
       "ios": {
         "bundle": "com.yaaidgames.paintsplash",
         "url_scheme": "yaaid-paintsplash"
       },
-      "released": "2026-12-23",
+      "released": "2026-12-24",
       "media": {
         "poster": "media/paint_splash/poster_d0f45b742f.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.31/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.31/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.31/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.31/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.31/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.31/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.31/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.31/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.31/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.31/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.31/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.31/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.31/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.31/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.31/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_08.jpg"
         ]
       },
       "feedback_key": "ps-91a6f3d07b",
       "whats_new": {
         "de": [
-          "Noch kleinere Bretter: Level 1 bis 4 eines Albums haben 25×25 Felder, Level 5 bis 8 32×32, die letzten vier 40×40. Das Boss-Bild ist mit 48×48 das etwas grössere Finale.",
-          "Alle Level und Boss-Bilder sind dafür neu abgestimmt.",
-          "Nebenknöpfe (Nochmal, Teilen, Karte, Später, Einstellungen …) sind jetzt weiss mit farbigem Rand und heben sich klar ab.",
-          "Navigationsleiste, Album-Kapitel, «Bild des Tages» und die Hilfen im Level haben einen feinen Rand; grüne und goldene Schrift ist dunkler und besser lesbar.",
-          "Bomben sprengen weiter, auch wenn ihre Farbe leer ist: Eine leere Bombe wartet mit 0 auf der Bank und sprengt die Steine später. Erst wenn alle Steine weg sind, ploppt sie. So bleibt kein Stein mehr für immer liegen.",
-          "Die Level mit Steinen und Ketten wurden dafür neu geeicht.",
-          "Verbundene Kleckse mit 0 verschwinden nicht mehr und werden nicht grau: Sie fahren mit ihrer Kette die Runde zu Ende, sitzen normal auf der Bank und fahren wieder mit. Erst wenn alle leer sind, ploppt die Kette.",
-          "Die Level mit Ketten wurden dafür neu geeicht."
+          "Neu: Lautstärke-Regler für Musik und Töne in den Einstellungen (Reiter Ton). Die Schalter bleiben.",
+          "Neuer Treffer-Ton: ein weicher, leiser Wassertropfen. Er wird bei einer Serie nicht mehr immer höher."
         ],
         "en": [
-          "Even smaller boards: levels 1 to 4 of an album have 25×25 fields, levels 5 to 8 32×32, the last four 40×40. The boss picture is the slightly bigger finale at 48×48.",
-          "All levels and boss pictures are rebalanced for it.",
-          "Secondary buttons (Again, Share, Map, Later, Settings …) are now white with a coloured rim and stand out clearly.",
-          "The navigation bar, album chapters, “Picture of the day” and the helpers in a level have a fine rim; green and gold text is darker and easier to read.",
-          "Bombs keep blasting when their paint is used up: an empty bomb waits on the bench at 0 and breaks the stones later. It only pops once all stones are gone, so no stone stays for good.",
-          "The levels with stones and chains were tuned again for this.",
-          "Linked blobs at 0 no longer vanish or grey out: they ride the lap with their chain, sit on the bench as usual and ride again. The chain only pops once all are empty.",
-          "The levels with chains were tuned again for this."
+          "New: volume sliders for music and sounds in the settings (Sound tab). The switches stay.",
+          "New hit sound: a soft, quiet water drop. It no longer climbs higher during a streak."
         ]
       },
-      "test_task": "Schicke in Level 34 eine Kette los, bei der ein Klecks leer wird: Fährt er mit 0 weiter mit?"
+      "test_task": "Male eine lange Serie: Ist der Treffer-Ton jetzt angenehm und gleich hoch?"
     },
     {
       "id": "hilltop_hamlet",

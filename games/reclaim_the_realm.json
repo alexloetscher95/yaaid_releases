@@ -3,6 +3,40 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.66",
+      "date": "2026-12-25",
+      "de": [
+        "Der Lebensbalken über dem Helden verschwindet jetzt auch bei vollem Leben mit einem aktiven Trank.",
+        "«Baue die Sternwarte» kommt erst nach Hjelda, die Runenschmiede erst nach Ysolde: Ziel und Pfeil zeigen nicht mehr ins leere Gebiet, wo noch kein Bauplatz steht.",
+        "Neue Figuren für Morgrim (Pilzfürst), Velka (Moorhexe), den Kristallgolem, die Eisruferin (Frostgeist), Ysolde (Seherin) und die Moorkröte.",
+        "Der Glutkäfer heisst jetzt Glutspinne.",
+        "15 neue Gegner-Varianten: Riesenratten, Knochendiener, Moorschleime, Schneewölfe, Fledermäuse, Skelette, Zombies, Füchse und mehr tauchen ab und zu in ihrem Gebiet auf (gleich stark wie ihre Verwandten).",
+        "Karte 2: Hinter dem Echsenhäuptling öffnet sich für 40 Echsenschuppen und einen Wegzoll Gebiet 2, die Gräberheide der Untoten (Stufe 60 bis 67).",
+        "Neue Gegner: Knochenkrieger mit Schild, Grabschützen, Ghule, die anspringen, und Totenbeschwörer. Ein Totenbeschwörer erweckt einen gefallenen Knochenkrieger einmal neu: besieg ihn zuerst.",
+        "Am Pass zu Gebiet 3 wacht der Todesritter (Stufe 68). Die Höchststufe steigt auf 68.",
+        "Neu: der Stall im Heimatdorf. Nach dem Sieg über Morgrim baust du ihn östlich vom Platz, und er bringt dir ein Pferd.",
+        "Tippe oben auf das Hufeisen neben dem Essen-Knopf: Das Pferd kommt, und du sitzt auf. Geritten bist du 1,7-mal so schnell, auf den Pfaden doppelt so schnell.",
+        "Gekämpft wird zu Fuss: Eine Fähigkeit, Ausweichen, ein Treffer, Sammeln oder ein Gebäudekreis bringen dich herunter. Solange dich ein Gegner jagt, ist das Hufeisen grau.",
+        "Zwei neue Ziele, eine kurze Lektion und die Anleitungsseite «Pferd und Stall». Das Pferd ist vorerst ein Platzhalter, sein eigenes Bild kommt bald.",
+        "Die Seite «Über» zeigt auf Deutsch jetzt auch «Kronland» statt «Reclaim the Realm»."
+      ],
+      "en": [
+        "The life bar over the hero now hides at full life also while a potion is active.",
+        "«Build the observatory» now comes after Hjelda and the runeforge after Ysolde: the goal and arrow no longer point into an empty area without a plot.",
+        "New figures for Morgrim (mushroom lord), Velka (bog witch), the crystal golem, the ice caller (frost spirit), Ysolde (seer) and the bog toad.",
+        "The ember beetle is now the ember spider.",
+        "15 new enemy variants: giant rats, bone servants, bog slimes, snow wolves, bats, skeletons, zombies, foxes and more show up now and then in their area (as strong as their kin).",
+        "Map 2: behind the lizard chief, 40 lizard scales and a toll open Gebiet 2, the Grave Heath of the undead (levels 60 to 67).",
+        "New foes: bone warriors with shields, grave shooters, leaping ghouls and necromancers. A necromancer raises a fallen bone warrior once: beat him first.",
+        "The death knight guards the pass to Gebiet 3 (level 68). The top level rises to 68.",
+        "New: the stable in the home village. After beating Morgrim you build it east of the plaza, and it brings you a horse.",
+        "Tap the horseshoe at the top next to the food button: the horse comes and you sit up. You ride 1.7 times as fast, on the paths twice as fast.",
+        "You fight on foot: an ability, a dodge, a hit, gathering or a building circle gets you off. While an enemy chases you the horseshoe is grey.",
+        "Two new goals, a short lesson and the manual page \"Horse and stable\". The horse is a stand-in for now, its own picture comes soon.",
+        "The About page now shows the game's German name «Kronland» when the game is in German."
+      ]
+    },
+    {
       "version": "0.2.65",
       "date": "2026-12-25",
       "de": [
@@ -1194,5 +1228,5 @@
       "Map 2: a new border village with walls and sieges, levels 51 to 100"
     ]
   },
-  "updated": "2026-12-25T10:50:18Z"
+  "updated": "2026-12-25T14:17:13Z"
 }

@@ -3,6 +3,16 @@
   "id": "hilltop_hamlet",
   "changelog": [
     {
+      "version": "0.7.37",
+      "date": "2026-12-25",
+      "de": [
+        "Das Spiel heisst auf Deutsch jetzt «Hügelweiler». Auf deutschen Handys steht der neue Name unter dem Symbol und im Spiel."
+      ],
+      "en": [
+        "In German the game is now called «Hügelweiler». English stays «Hilltop Hamlet»."
+      ]
+    },
+    {
       "version": "0.7.36",
       "date": "2026-12-24",
       "de": [
@@ -125,5 +135,5 @@
       "Measure and fix stutters while walking on real devices"
     ]
   },
-  "updated": "2026-12-24T10:00:07Z"
+  "updated": "2026-12-25T10:30:39Z"
 }

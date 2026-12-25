@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T21:14:56Z",
+  "updated": "2026-12-25T09:59:44Z",
   "games": [
     {
       "id": "hub",
@@ -131,7 +131,7 @@
       "id": "paint_splash",
       "status": "live",
       "name": {
-        "de": "Paint Splash",
+        "de": "Farbklecks",
         "en": "Paint Splash"
       },
       "tagline": {
@@ -144,52 +144,59 @@
       },
       "android": {
         "package": "com.yaaidgames.paint_splash",
-        "version_name": "0.3.32",
-        "version_code": 32,
+        "version_name": "0.3.33",
+        "version_code": 33,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/paint_splash.apk",
-        "apk_sha256": "271f3cefd83e31daaa6a444132b9192f9ccc70900297194a479e076ea418500d",
-        "apk_size": 35106162
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.33/paint_splash.apk",
+        "apk_sha256": "1791ab8ee6b6f998749893f852f7dc03f4e8528ae6f108423175ed11c19267f7",
+        "apk_size": 35114720
       },
       "ios": {
         "bundle": "com.yaaidgames.paintsplash",
         "url_scheme": "yaaid-paintsplash"
       },
-      "released": "2026-12-24",
+      "released": "2026-12-25",
       "media": {
         "poster": "media/paint_splash/poster_d0f45b742f.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.33/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.33/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.33/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.33/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.33/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.33/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.33/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.33/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.33/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.33/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.33/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.32/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.33/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.33/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.33/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.33/shot_08.jpg"
         ]
       },
       "feedback_key": "ps-91a6f3d07b",
       "whats_new": {
         "de": [
-          "Neu: Lautstärke-Regler für Musik und Töne in den Einstellungen (Reiter Ton). Die Schalter bleiben.",
-          "Neuer Treffer-Ton: ein weicher, leiser Wassertropfen. Er wird bei einer Serie nicht mehr immer höher."
+          "Das Spiel heisst auf Deutsch jetzt «Farbklecks». Auf deutschen Handys steht der neue Name unter dem Symbol und im Spiel.",
+          "Endspurt: Die letzten Kleckse fahren jetzt alle gleichzeitig auf dem Band, und alles läuft doppelt so schnell wie bisher (Band, Farbtropfen und Flüge).",
+          "Ein Fehler im Hintergrund beim Wechseln der Seiten im Pausenfenster ist behoben.",
+          "Sicherer Sieg: Sind nur noch höchstens 5 Kleckse übrig (oder so viele, wie Bank oder Band Plätze haben), erscheint sofort gross «Geschafft!» mit Farbspritzern, auch wenn noch Kleckse fahren. Das Spiel malt den Rest im Endspurt selbst fertig; die Sterne bleiben, wo möglich, deine."
         ],
         "en": [
-          "New: volume sliders for music and sounds in the settings (Sound tab). The switches stay.",
-          "New hit sound: a soft, quiet water drop. It no longer climbs higher during a streak."
+          "In German the game is now called «Farbklecks». English stays «Paint Splash».",
+          "Final sprint: the last blobs now all ride the belt at once, and everything runs twice as fast as before (belt, paint drops and flights).",
+          "Fixed a background error when switching pages in the pause window.",
+          "Sure win: with at most 5 blobs left (or as many as the bench or belt has places), a big «Done!» with paint drops pops up at once, even while blobs still ride. The game finishes the rest in the final sprint; where possible your stars stay as they are."
         ]
       },
-      "test_task": "Male eine lange Serie: Ist der Treffer-Ton jetzt angenehm und gleich hoch?"
+      "test_task": {
+        "de": "Spiel ein Level bis auf 5 Kleckse herunter: Erscheint «Geschafft!» und malt das Spiel den Rest selbst?",
+        "en": "Play a level down to 5 blobs: does «Done!» appear and does the game finish the rest itself?"
+      }
     },
     {
       "id": "hilltop_hamlet",

@@ -3,6 +3,16 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.43",
+      "date": "2026-12-25",
+      "de": [
+        "Die Seite «Über» zeigt auf Deutsch jetzt auch «Fellwinkel» statt «Snug Hollow»."
+      ],
+      "en": [
+        "The About page now shows the game's German name «Fellwinkel» when the game is in German."
+      ]
+    },
+    {
       "version": "0.4.42",
       "date": "2026-12-25",
       "de": [
@@ -410,5 +420,5 @@
       "Cloud save and leaderboards through Google Play Games (Game Center later)"
     ]
   },
-  "updated": "2026-12-25T11:39:36Z"
+  "updated": "2026-12-25T13:26:44Z"
 }

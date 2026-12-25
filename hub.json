@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T13:26:44Z",
+  "updated": "2026-12-25T13:57:23Z",
   "games": [
     {
       "id": "hub",
@@ -218,11 +218,11 @@
       },
       "android": {
         "package": "com.yaaidgames.hilltop_hamlet",
-        "version_name": "0.7.37",
-        "version_code": 37,
+        "version_name": "0.7.38",
+        "version_code": 38,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.37/hilltop_hamlet.apk",
-        "apk_sha256": "f4c13ea3f4ce6904713223622462029d275679237504ae4d13bc41c6c85348fe",
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.38/hilltop_hamlet.apk",
+        "apk_sha256": "9c0a32701b92362d75613c937cc4f99502756fd41a6dd34d3d4a31dd6ab070c2",
         "apk_size": 35224370
       },
       "ios": {
@@ -233,37 +233,37 @@
       "media": {
         "poster": "media/hilltop_hamlet/poster_82afcbccf4.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.37/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.37/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.37/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.37/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.37/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.37/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.37/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.37/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.37/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.37/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.38/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.38/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.38/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.38/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.38/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.38/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.38/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.38/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.38/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.38/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.37/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.38/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.37/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.37/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.37/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.37/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.38/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.38/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.38/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.38/shot_08.jpg"
         ]
       },
       "feedback_key": "hh-2e5c8b14fa",
       "whats_new": {
         "de": [
-          "Das Spiel heisst auf Deutsch jetzt «Hügelweiler». Auf deutschen Handys steht der neue Name unter dem Symbol und im Spiel."
+          "Im Startbild steht «Hügelweiler» jetzt ganz auf einer Zeile, statt mitten im Wort umzubrechen."
         ],
         "en": [
-          "In German the game is now called «Hügelweiler». English stays «Hilltop Hamlet»."
+          "The German title «Hügelweiler» on the start screen no longer breaks in the middle of the word."
         ]
       },
       "test_task": {
-        "de": "Stell dein Handy auf Deutsch: Steht unter dem Symbol und im Spiel «Hügelweiler»? Auf Englisch weiter «Hilltop Hamlet»?",
-        "en": "Set your phone to German: does «Hügelweiler» show under the icon and in the game? In English still «Hilltop Hamlet»?"
+        "de": "Starte das Spiel auf Deutsch: Steht «Hügelweiler» im Startbild auf einer Zeile?",
+        "en": "Start the game in German: is «Hügelweiler» on one line on the start screen?"
       }
     },
     {

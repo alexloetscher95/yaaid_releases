@@ -3,6 +3,16 @@
   "id": "hilltop_hamlet",
   "changelog": [
     {
+      "version": "0.7.38",
+      "date": "2026-12-25",
+      "de": [
+        "Im Startbild steht «Hügelweiler» jetzt ganz auf einer Zeile, statt mitten im Wort umzubrechen."
+      ],
+      "en": [
+        "The German title «Hügelweiler» on the start screen no longer breaks in the middle of the word."
+      ]
+    },
+    {
       "version": "0.7.37",
       "date": "2026-12-25",
       "de": [
@@ -135,5 +145,5 @@
       "Measure and fix stutters while walking on real devices"
     ]
   },
-  "updated": "2026-12-25T10:30:39Z"
+  "updated": "2026-12-25T13:57:23Z"
 }

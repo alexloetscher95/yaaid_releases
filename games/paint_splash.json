@@ -3,6 +3,16 @@
   "id": "paint_splash",
   "changelog": [
     {
+      "version": "0.3.34",
+      "date": "2026-12-25",
+      "de": [
+        "Das Spiel heisst auch auf Deutsch wieder «Paint Splash» (statt «Farbklecks»), unter dem Symbol und im Spiel."
+      ],
+      "en": [
+        "The German name «Farbklecks» is gone: the game is called «Paint Splash» in every language again."
+      ]
+    },
+    {
       "version": "0.3.33",
       "date": "2026-12-25",
       "de": [
@@ -281,5 +291,5 @@
       "Fine-tune the difficulty with hidden blobs from your feedback"
     ]
   },
-  "updated": "2026-12-25T09:59:44Z"
+  "updated": "2026-12-25T17:55:08Z"
 }

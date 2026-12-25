@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T10:30:39Z",
+  "updated": "2026-12-25T10:50:18Z",
   "games": [
     {
       "id": "hub",
@@ -267,7 +267,7 @@
       "id": "reclaim_the_realm",
       "status": "live",
       "name": {
-        "de": "Reclaim the Realm",
+        "de": "Kronland",
         "en": "Reclaim the Realm"
       },
       "tagline": {
@@ -280,49 +280,49 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.64",
-        "version_code": 64,
+        "version_name": "0.2.65",
+        "version_code": 65,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.64/reclaim_the_realm.apk",
-        "apk_sha256": "9ed6591df57073230bdadc92e90ef379428c621fbd12bd22c641a478bba40119",
-        "apk_size": 155616852
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.65/reclaim_the_realm.apk",
+        "apk_sha256": "43e2d372aa3a187b132667ef5ac6f8268e8f202ce71c1f27f238754b8284dc4b",
+        "apk_size": 155617346
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
         "url_scheme": "yaaid-reclaimtherealm"
       },
-      "released": "2026-12-24",
+      "released": "2026-12-25",
       "media": {
         "poster": "media/reclaim_the_realm/poster_9934f2a5c9.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.64/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.64/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.64/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.64/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.64/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.64/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.64/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.64/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.64/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.64/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.65/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.65/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.65/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.65/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.65/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.65/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.65/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.65/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.65/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.65/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.64/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.65/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.64/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.64/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.64/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.64/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.65/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.65/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.65/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.65/shot_08.jpg"
         ]
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Wegsteine und Teleport-Steine öffnen erst, wenn du eine Sekunde darauf stehst: Ein goldener Ring füllt sich, Durchlaufen öffnet nichts mehr.",
-          "Im Dorf-Reiter «Bewohner» steht jetzt der Grund, warum jemand nicht arbeitet: «(hungrig)» oder «(kein Bett)». Hat der Bauer kein Bett, steht dort, was zu tun ist."
+          "Das Spiel heisst auf Deutsch jetzt «Kronland». Auf deutschen Handys steht der neue Name unter dem Symbol und im Spiel.",
+          "Sprechblasen der Bewohner bleiben ganz im Bild, auch wenn jemand am Bildschirmrand steht."
         ],
         "en": [
-          "Waystones and teleport stones open only after you stand on them for a second: a golden ring fills, walking past opens nothing.",
-          "The village tab «Residents» now says why someone does not work: «(hungry)» or «(no bed)». If the farmer has no bed, it says what to do."
+          "In German the game is now called «Kronland». English stays «Reclaim the Realm».",
+          "Residents' speech bubbles stay fully on screen, even when someone stands at the edge."
         ]
       },
       "test_task": "Lauf über einen Wegstein hinweg (nichts geht auf), bleib dann darauf stehen, bis der Ring voll ist."

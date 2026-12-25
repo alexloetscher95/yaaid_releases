@@ -3,6 +3,18 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.65",
+      "date": "2026-12-25",
+      "de": [
+        "Das Spiel heisst auf Deutsch jetzt «Kronland». Auf deutschen Handys steht der neue Name unter dem Symbol und im Spiel.",
+        "Sprechblasen der Bewohner bleiben ganz im Bild, auch wenn jemand am Bildschirmrand steht."
+      ],
+      "en": [
+        "In German the game is now called «Kronland». English stays «Reclaim the Realm».",
+        "Residents' speech bubbles stay fully on screen, even when someone stands at the edge."
+      ]
+    },
+    {
       "version": "0.2.64",
       "date": "2026-12-24",
       "de": [
@@ -1182,5 +1194,5 @@
       "Map 2: a new border village with walls and sieges, levels 51 to 100"
     ]
   },
-  "updated": "2026-12-24T18:41:29Z"
+  "updated": "2026-12-25T10:50:18Z"
 }

@@ -3,6 +3,48 @@
   "id": "echo_paws",
   "changelog": [
     {
+      "version": "0.1.3",
+      "date": "2026-12-25",
+      "de": [
+        "Neu: die Kamera im Zimmer. Fotografier dein Tier, die Fotos sammelt das Album (Buch oben). Sie bleiben auf deinem Handy.",
+        "Das Spiel heisst auch auf Deutsch wieder «Echo Paws» (statt «Plapperpfote»), unter dem Symbol und im Spiel.",
+        "Neu: Rassen! Beim Einzug wählst du eine von fünf Rassen je Tierart, zum Beispiel Siam, Maine Coon, Husky, Corgi, Widder oder Löwenkopf, und danach das Fell.",
+        "Neu: Sterne und Accessoires! Die Sterne aus jedem Spiel und jeder neuen Freundschaftsstufe kaufen im Kleiderschrank Mütze, Brille, Halstuch, Flügel und mehr. Anprobieren ist gratis.",
+        "Neu: die Spielkiste! Tipp auf «Spielen» und wähle eines von vier Spielen.",
+        "Leckerli-Tausch: Wisch Leckerli so, dass drei gleiche in einer Reihe stehen. Ein Tausch ohne Reihe kostet nichts.",
+        "Futter-Memory: Finde die acht Paare mit möglichst wenigen Zügen.",
+        "Apportieren im Garten: Zieh vom Ball weg und lass los. Der Punkt zeigt, wo er landet, und dein Tier holt ihn.",
+        "Jedes Spiel gibt Münzen, Herzen und bis zu drei Sterne. Die besten Sterne stehen auf der Karte in der Spielkiste.",
+        "Neu: Das Wohlfühl-Herz. Kraule Kopf und Kinn in kleinen Kreisen, streichle den Rücken lang. Ist das Herz voll, rollt sich dein Tier auf den Rücken und will am Bauch gekrault werden.",
+        "Die Bürste liegt jetzt in deiner Hand: Bürste die Knoten aus dem Fell.",
+        "Neues Badezimmer: duschen, einschäumen, abspülen und föhnen, alles mit dem Finger.",
+        "Füttern mit der Hand: Zieh das Futter zum Mund. Die Augen folgen deinem Finger, und manchmal gähnt dein Tier.",
+        "Neu: Träume! Schläft dein Tier, schwebt eine Traumwolke über ihm. Tipp darauf und lauf mit ihm über drei Wolkenbahnen.",
+        "Wisch nach links oder rechts, fang Funken und Monde und weich den Gewitterwolken aus. Der Traum dauert 90 Sekunden, hinfallen gibt es nicht.",
+        "Neu: der Tierladen! Mit Münzen kaufst du Möbel, die gleich im Zimmer stehen (Bilder, Kissen, Körbchen, Lampe, Sternteppich, Kletterbaum), Spielzeug zum Antippen und Futter wie Kuchen.",
+        "Neu: tägliche Aufgaben! Jeden Tag drei Aufgaben für Sterne. Schaffst du an fünf Tagen einer Woche alle drei, gibt es ein Accessoire, das es nur so gibt. Ein verpasster Tag kostet nichts."
+      ],
+      "en": [
+        "New: the camera in the room. Take photos of your pet; the album (book at the top) keeps them. They stay on your phone.",
+        "The German name «Plapperpfote» is gone: the game is called «Echo Paws» in every language again.",
+        "New: breeds! When your pet moves in, pick one of five breeds per kind, such as Siamese, Maine Coon, Husky, Corgi, Lop or Lionhead, and then its fur.",
+        "New: stars and accessories! The stars from every game and every new friendship level buy a beanie, glasses, a bandana, wings and more in the wardrobe. Trying on is free.",
+        "New: the toy box! Tap «Play» and pick one of four games.",
+        "Treat swap: swipe treats so that three alike stand in a row. A swap without a row costs nothing.",
+        "Snack memory: find the eight pairs in as few turns as you can.",
+        "Fetch in the garden: pull back from the ball and let go. The dot shows where it lands, and your pet brings it back.",
+        "Every game gives coins, hearts and up to three stars. Your best stars show on its card in the toy box.",
+        "New: the cosy heart. Scratch the head and chin in small circles, stroke the back in long lines. When the heart is full, your pet rolls onto its back for a belly rub.",
+        "The brush is in your hand now: brush the knots out of the fur.",
+        "New bathroom: shower, soap, rinse and blow-dry, all with your finger.",
+        "Feed by hand: drag the food to the mouth. The eyes follow your finger, and sometimes your pet yawns.",
+        "New: dreams! When your pet sleeps, a dream cloud floats above it. Tap it and run with your pet over three cloud lanes.",
+        "Swipe left or right, catch sparks and moons, and dodge the storm clouds. A dream lasts 90 seconds, and there is no falling.",
+        "New: the pet shop! Coins buy furniture that stands in the room right away (pictures, a cushion, a basket, a lamp, a star rug, a cat tree), toys to tap and food like cake.",
+        "New: daily tasks! Three tasks a day earn stars. Do all three on five days of a week for an accessory you can only get that way. Missing a day costs nothing."
+      ]
+    },
+    {
       "version": "0.1.2",
       "date": "2026-12-24",
       "de": [
@@ -23,15 +65,13 @@
   ],
   "roadmap": {
     "de": [
-      "Als Nächstes: ein zweites Mini-Spiel",
-      "Später: Garten mit Besuchstieren, Zimmer einrichten und ein Album",
-      "Weitere Tierarten"
+      "Als Nächstes: Garten mit Besuchstieren (Garten-Reiter im Tierladen)",
+      "Danach: Store-reif machen und drei Spielstände"
     ],
     "en": [
-      "Next: a second mini-game",
-      "Later: a garden with visiting animals, furnishing the room and an album",
-      "More kinds of pets"
+      "Next: a garden with visiting animals (garden tab in the pet shop)",
+      "Then: getting store-ready and three save slots"
     ]
   },
-  "updated": "2026-12-24T21:14:56Z"
+  "updated": "2026-12-25T19:14:14Z"
 }

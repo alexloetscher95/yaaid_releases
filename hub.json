@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T19:07:27Z",
+  "updated": "2026-12-25T19:14:14Z",
   "games": [
     {
       "id": "hub",
@@ -1167,16 +1167,16 @@
       "id": "echo_paws",
       "status": "live",
       "name": {
-        "de": "Plapperpfote",
+        "de": "Echo Paws",
         "en": "Echo Paws"
       },
       "tagline": {
-        "de": "Ein Kätzchen, das dir nachplappert",
-        "en": "A kitten that talks back"
+        "de": "Ein Tierbaby, das dir nachplappert",
+        "en": "A pet that talks back"
       },
       "description": {
-        "de": "Adoptiere ein Kätzchen, gib ihm einen Namen und kümmere dich um Hunger, Sauberkeit, Schlaf und Spass. Streicheln lässt es schnurren, Kitzeln kichern. Halte den Knopf und sprich: Es plappert dir mit hoher Stimme nach. Im Wollknäuel-Spiel verdienst du Münzen für Leckerli. Keine Strafe für Pausen, keine Käufe, keine Werbung.",
-        "en": "Adopt a kitten, give it a name and look after its hunger, fur, sleep and fun. Stroke it to make it purr, tickle it to make it giggle. Hold the button and talk: it repeats you in a squeaky voice. Catch yarn in the mini-game to earn coins for treats. No penalty for breaks, no purchases, no ads."
+        "de": "Adoptiere ein Kätzchen, ein Hündchen oder ein Häschen, gib ihm einen Namen und kümmere dich um Hunger, Sauberkeit, Schlaf und Spass. Es kommt als Baby und wächst mit eurer Freundschaft. Halte den Knopf und sprich: Es plappert dir mit seiner eigenen hohen Stimme nach. Im Wollknäuel-Spiel verdienst du Münzen für Leckerli. Keine Strafe für Pausen, keine Käufe, keine Werbung.",
+        "en": "Adopt a kitten, a puppy or a bunny, give it a name and look after its hunger, fur, sleep and fun. It arrives as a baby and grows with your friendship. Hold the button and talk: it repeats you in its own squeaky voice. Catch yarn in the mini-game to earn coins for treats. No penalty for breaks, no purchases, no ads."
       },
       "colors": {
         "bg": "#FFF3E4",
@@ -1189,51 +1189,77 @@
       "feedback_key": "ep-105ea1bb24",
       "android": {
         "package": "com.yaaidgames.echo_paws",
-        "version_name": "0.1.2",
-        "version_code": 2,
+        "version_name": "0.1.3",
+        "version_code": 3,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/echo_paws.apk",
-        "apk_sha256": "5dfa58e39d716e607c2503ef95b8f2a9c9ae35cda7651afd946ff0dd4daccdbd",
-        "apk_size": 31373403
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/echo_paws.apk",
+        "apk_sha256": "f9e344a8fb1f53e036cd94a74574671ef6d7f319746fdcbeb4e0492f1abb8bbb",
+        "apk_size": 34210818
       },
-      "released": "2026-12-24",
+      "released": "2026-12-25",
       "ios": {
         "bundle": "com.yaaidgames.echopaws",
         "url_scheme": "yaaid-echopaws"
       },
       "whats_new": {
         "de": [
-          "Erste spielbare Version: Adoptiere ein Kätzchen und kümmere dich um Hunger, Sauberkeit, Schlaf und Spass.",
-          "Streicheln, Kitzeln und Nase stupsen. Halte den runden Knopf und sprich: Das Kätzchen spricht dir mit hoher Stimme nach.",
-          "Mini-Spiel Wollknäuel: Fang 60 Sekunden lang Wolle mit der Pfote und verdiene Münzen für Leckerli.",
-          "Neu: Wähle bei der Adoption ein Kätzchen, ein Hündchen oder ein Häschen, je mit drei Fellen und eigener Stimme.",
-          "Dein Tier kommt als Baby und wächst mit eurer Freundschaft: jung ab Stufe 4, erwachsen ab Stufe 8."
+          "Neu: die Kamera im Zimmer. Fotografier dein Tier, die Fotos sammelt das Album (Buch oben). Sie bleiben auf deinem Handy.",
+          "Das Spiel heisst auch auf Deutsch wieder «Echo Paws» (statt «Plapperpfote»), unter dem Symbol und im Spiel.",
+          "Neu: Rassen! Beim Einzug wählst du eine von fünf Rassen je Tierart, zum Beispiel Siam, Maine Coon, Husky, Corgi, Widder oder Löwenkopf, und danach das Fell.",
+          "Neu: Sterne und Accessoires! Die Sterne aus jedem Spiel und jeder neuen Freundschaftsstufe kaufen im Kleiderschrank Mütze, Brille, Halstuch, Flügel und mehr. Anprobieren ist gratis.",
+          "Neu: die Spielkiste! Tipp auf «Spielen» und wähle eines von vier Spielen.",
+          "Leckerli-Tausch: Wisch Leckerli so, dass drei gleiche in einer Reihe stehen. Ein Tausch ohne Reihe kostet nichts.",
+          "Futter-Memory: Finde die acht Paare mit möglichst wenigen Zügen.",
+          "Apportieren im Garten: Zieh vom Ball weg und lass los. Der Punkt zeigt, wo er landet, und dein Tier holt ihn.",
+          "Jedes Spiel gibt Münzen, Herzen und bis zu drei Sterne. Die besten Sterne stehen auf der Karte in der Spielkiste.",
+          "Neu: Das Wohlfühl-Herz. Kraule Kopf und Kinn in kleinen Kreisen, streichle den Rücken lang. Ist das Herz voll, rollt sich dein Tier auf den Rücken und will am Bauch gekrault werden.",
+          "Die Bürste liegt jetzt in deiner Hand: Bürste die Knoten aus dem Fell.",
+          "Neues Badezimmer: duschen, einschäumen, abspülen und föhnen, alles mit dem Finger.",
+          "Füttern mit der Hand: Zieh das Futter zum Mund. Die Augen folgen deinem Finger, und manchmal gähnt dein Tier.",
+          "Neu: Träume! Schläft dein Tier, schwebt eine Traumwolke über ihm. Tipp darauf und lauf mit ihm über drei Wolkenbahnen.",
+          "Wisch nach links oder rechts, fang Funken und Monde und weich den Gewitterwolken aus. Der Traum dauert 90 Sekunden, hinfallen gibt es nicht.",
+          "Neu: der Tierladen! Mit Münzen kaufst du Möbel, die gleich im Zimmer stehen (Bilder, Kissen, Körbchen, Lampe, Sternteppich, Kletterbaum), Spielzeug zum Antippen und Futter wie Kuchen.",
+          "Neu: tägliche Aufgaben! Jeden Tag drei Aufgaben für Sterne. Schaffst du an fünf Tagen einer Woche alle drei, gibt es ein Accessoire, das es nur so gibt. Ein verpasster Tag kostet nichts."
         ],
         "en": [
-          "First playable version: adopt a kitten and look after its hunger, fur, sleep and fun.",
-          "Stroke, tickle and boop its nose. Hold the round button and talk: the kitten repeats you in a squeaky voice.",
-          "Yarn mini-game: catch yarn with the paw for 60 seconds and earn coins for treats.",
-          "New: adopt a kitten, a puppy or a bunny, each with three furs and its own voice.",
-          "Your pet arrives as a baby and grows with your friendship: young at level 4, grown-up at level 8."
+          "New: the camera in the room. Take photos of your pet; the album (book at the top) keeps them. They stay on your phone.",
+          "The German name «Plapperpfote» is gone: the game is called «Echo Paws» in every language again.",
+          "New: breeds! When your pet moves in, pick one of five breeds per kind, such as Siamese, Maine Coon, Husky, Corgi, Lop or Lionhead, and then its fur.",
+          "New: stars and accessories! The stars from every game and every new friendship level buy a beanie, glasses, a bandana, wings and more in the wardrobe. Trying on is free.",
+          "New: the toy box! Tap «Play» and pick one of four games.",
+          "Treat swap: swipe treats so that three alike stand in a row. A swap without a row costs nothing.",
+          "Snack memory: find the eight pairs in as few turns as you can.",
+          "Fetch in the garden: pull back from the ball and let go. The dot shows where it lands, and your pet brings it back.",
+          "Every game gives coins, hearts and up to three stars. Your best stars show on its card in the toy box.",
+          "New: the cosy heart. Scratch the head and chin in small circles, stroke the back in long lines. When the heart is full, your pet rolls onto its back for a belly rub.",
+          "The brush is in your hand now: brush the knots out of the fur.",
+          "New bathroom: shower, soap, rinse and blow-dry, all with your finger.",
+          "Feed by hand: drag the food to the mouth. The eyes follow your finger, and sometimes your pet yawns.",
+          "New: dreams! When your pet sleeps, a dream cloud floats above it. Tap it and run with your pet over three cloud lanes.",
+          "Swipe left or right, catch sparks and moons, and dodge the storm clouds. A dream lasts 90 seconds, and there is no falling.",
+          "New: the pet shop! Coins buy furniture that stands in the room right away (pictures, a cushion, a basket, a lamp, a star rug, a cat tree), toys to tap and food like cake.",
+          "New: daily tasks! Three tasks a day earn stars. Do all three on five days of a week for an accessory you can only get that way. Missing a day costs nothing."
         ]
       },
-      "test_task": "Starte neu (Einstellungen > Spielstand zurücksetzen), nimm ein Hündchen oder Häschen und sprich mit ihm. Passt die Stimme zum Tier?",
+      "test_task": "Öffne den Tierladen (rundes Häuschen links), kauf ein Möbel und schau, ob es im Zimmer gut steht. Tippe das Klemmbrett rechts an: Klappen die drei Aufgaben von heute, und meldet das Zimmer, wenn eine erledigt ist?",
       "media": {
-        "poster": "media/echo_paws/poster_948b999568.png",
+        "poster": "media/echo_paws/poster_f413a20e24.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/shot_05.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_07.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/shot_05.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_06.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.2/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/trailer.ogv"
       }
     }
   ]

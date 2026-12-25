@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T14:17:13Z",
+  "updated": "2026-12-25T17:28:31Z",
   "games": [
     {
       "id": "hub",
@@ -67,7 +67,7 @@
       "id": "paw_pop",
       "status": "live",
       "name": {
-        "de": "Fellwinkel",
+        "de": "Snug Hollow",
         "en": "Snug Hollow"
       },
       "tagline": {
@@ -80,8 +80,8 @@
       },
       "android": {
         "package": "com.yaaidgames.paw_pop",
-        "version_name": "0.4.43",
-        "version_code": 43,
+        "version_name": "0.4.44",
+        "version_code": 44,
         "min_version_code": 0,
         "play_url": "https://play.google.com/apps/internaltest/4701069558395036077"
       },
@@ -93,36 +93,36 @@
       "media": {
         "poster": "media/paw_pop/poster_14901276b8.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.43/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.43/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.43/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.43/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.43/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.43/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.43/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.43/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.43/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.43/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.44/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.44/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.44/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.44/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.44/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.44/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.44/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.44/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.44/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.44/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.43/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.44/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.43/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.43/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.43/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.43/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.44/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.44/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.44/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.44/shot_08.jpg"
         ]
       },
       "whats_new": {
         "de": [
-          "Die Seite «Über» zeigt auf Deutsch jetzt auch «Fellwinkel» statt «Snug Hollow»."
+          "Das Spiel heisst auch auf Deutsch wieder «Snug Hollow» (statt «Fellwinkel»), unter dem Symbol und im Spiel."
         ],
         "en": [
-          "The About page now shows the game's German name «Fellwinkel» when the game is in German."
+          "The German name «Fellwinkel» is gone: the game is called «Snug Hollow» in every language again."
         ]
       },
       "test_task": {
-        "de": "Stell das Spiel auf Deutsch und öffne «Über»: Steht dort «Fellwinkel»?",
-        "en": "Switch the game to German and open About: does it say «Fellwinkel»?"
+        "de": "Stell das Handy auf Deutsch: Steht unter dem Symbol, im Startbild und unter «Über» überall «Snug Hollow»?",
+        "en": "Set your phone to German: does it say «Snug Hollow» under the icon, on the start screen and in About?"
       },
       "known_issues": {
         "de": [],

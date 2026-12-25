@@ -3,6 +3,22 @@
   "id": "skydrake",
   "changelog": [
     {
+      "version": "0.1.12",
+      "date": "2026-12-25",
+      "de": [
+        "Dein Leben bleibt: Schliesst das Handy das Spiel oder kommt ein Update, fliegt dein Drache beim nächsten Start mit derselben Stufe weiter (vorher warst du wieder ein Küken auf Stufe 1).",
+        "Mit dem Daumen fliegt der Drache jetzt über jede offene Wolkenbank, auf allen Stufen (vorher blieb er an der Mündung stehen).",
+        "Der goldene Pfeil hält sein Ziel, bis du dort gelandet bist, und führt um Buchten herum.",
+        "Nach der Häutung sagt das Spiel klar: Das neue Leben beginnt als Küken auf Stufe 1, die Schuppen bleiben."
+      ],
+      "en": [
+        "Your life stays: if the phone closes the game or an update arrives, your dragon flies on at the same stage on the next start (before, you were a chick at stage 1 again).",
+        "With the thumb the dragon now flies across every open cloud bank, on every stage (it used to stop at the mouth).",
+        "The gold arrow keeps its goal until you have landed there and leads around bays.",
+        "After a molt the game says it plainly: the new life starts as a chick at stage 1, the scales stay."
+      ]
+    },
+    {
       "version": "0.1.11",
       "date": "2026-12-24",
       "de": [
@@ -291,5 +307,5 @@
       "Tune pace and prices after the first feedback"
     ]
   },
-  "updated": "2026-12-24T17:32:44Z"
+  "updated": "2026-12-25T18:59:52Z"
 }

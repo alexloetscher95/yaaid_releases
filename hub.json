@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T18:25:33Z",
+  "updated": "2026-12-25T18:59:52Z",
   "games": [
     {
       "id": "hub",
@@ -947,52 +947,57 @@
       "feedback_key": "sd-4b9e17c2f8",
       "android": {
         "package": "com.yaaidgames.skydrake",
-        "version_name": "0.1.11",
-        "version_code": 11,
+        "version_name": "0.1.12",
+        "version_code": 12,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.11/skydrake.apk",
-        "apk_sha256": "90f669f61d5d6cf01d0c2f1cd8d9d28cb4c0f69c18ae273edf02994c1c8bbd31",
-        "apk_size": 60846613
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.12/skydrake.apk",
+        "apk_sha256": "0dfa120345234be98fbf890e7d18fd2fd56a05c052cf8700ea800d5d20837658",
+        "apk_size": 60850624
       },
-      "released": "2026-12-24",
+      "released": "2026-12-25",
       "ios": {
         "bundle": "com.yaaidgames.skydrake",
         "url_scheme": "yaaid-skydrake"
       },
       "whats_new": {
         "de": [
-          "Neu: Lautstärke-Regler für Musik und Töne in den Einstellungen (Reiter Ton). Die Schalter bleiben.",
-          "Ein goldener Pfeil am Bildrand zeigt den Weg zur nächsten Insel, die Minikarte eine goldene Raute.",
-          "Die Hinweiszeile sagt, was noch fehlt: ab welcher Stufe der Sturm aufgeht oder nach welcher Häutung die Nebelwand. Stehst du an der Wand, siehst du das auch bei ausgeschalteter Hinweiszeile."
+          "Dein Leben bleibt: Schliesst das Handy das Spiel oder kommt ein Update, fliegt dein Drache beim nächsten Start mit derselben Stufe weiter (vorher warst du wieder ein Küken auf Stufe 1).",
+          "Mit dem Daumen fliegt der Drache jetzt über jede offene Wolkenbank, auf allen Stufen (vorher blieb er an der Mündung stehen).",
+          "Der goldene Pfeil hält sein Ziel, bis du dort gelandet bist, und führt um Buchten herum.",
+          "Nach der Häutung sagt das Spiel klar: Das neue Leben beginnt als Küken auf Stufe 1, die Schuppen bleiben."
         ],
         "en": [
-          "New: volume sliders for music and sounds in the settings (Sound tab). The switches stay.",
-          "A gold arrow at the edge of the screen shows the way to the next island, the minimap a gold diamond.",
-          "The hint line says what is still missing: the stage that opens the storm, or the molt that lifts the fog wall. At the wall you see it even with the hint line switched off."
+          "Your life stays: if the phone closes the game or an update arrives, your dragon flies on at the same stage on the next start (before, you were a chick at stage 1 again).",
+          "With the thumb the dragon now flies across every open cloud bank, on every stage (it used to stop at the mouth).",
+          "The gold arrow keeps its goal until you have landed there and leads around bays.",
+          "After a molt the game says it plainly: the new life starts as a chick at stage 1, the scales stay."
         ]
       },
-      "test_task": "Flieg zu einer Wolkenwand, die noch zu ist: Zeigt der Pfeil hin, und sagt die Zeile unten, was fehlt?",
+      "test_task": {
+        "de": "Folge auf Stufe 3 dem goldenen Pfeil über eine Wolkenbank zur nächsten Insel.",
+        "en": "At stage 3, follow the gold arrow across a cloud bank to the next island."
+      },
       "media": {
         "poster": "media/skydrake/poster_3da6663609.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.11/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.11/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.11/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.11/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.11/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.11/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.11/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.11/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.11/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.11/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.12/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.12/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.12/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.12/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.12/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.12/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.12/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.12/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.12/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.12/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.11/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.11/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.11/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.11/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.12/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.12/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.12/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.12/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.11/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.12/trailer.ogv"
       }
     },
     {

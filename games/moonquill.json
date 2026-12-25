@@ -3,6 +3,28 @@
   "id": "moonquill",
   "changelog": [
     {
+      "version": "0.2.7",
+      "date": "2026-12-25",
+      "de": [
+        "Am Bootssteg stehen bei der Versunkenen Bibliothek und der Mondwiese jetzt «Verwandlung» und «Wesen» statt Platzhalter-Text.",
+        "Eigene Töne für die Zauberschule: Celesta und Glöckchen im Klang der Spieldose statt der alten Töne.",
+        "Jedes Fach klingt anders: Der Kessel blubbt, die Feder kratzt, Samen fallen in die Erde, und Lichtfäden zwischen Sternen klingen.",
+        "Ein neues Zeichen oder ein Zirkel klingt nach dem Lied der stillen Glocke.",
+        "Neu in Kräuterkunde ab Woche 5: «Oma hat vorgepflanzt». Ein paar Pflanzen auf goldenem Boden wachsen schon und bleiben stehen. Pflanz den Rest des Auftrags drumherum.",
+        "Neu in Sternkunde ab Woche 8: die Wolkennacht. Wolken verdecken manche Zahlen. So ein Stern will mindestens einen Faden, wie viele, verraten die anderen Sterne.",
+        "Die dritte Stunde wechselt ihre Aufgaben jetzt wirklich ab, auch wenn ein Fach nur alle paar Tage dran ist."
+      ],
+      "en": [
+        "At the jetty, the Sunken Library and Moon Meadow now show «Transformation» and «Creatures» instead of placeholder text.",
+        "Own sounds for the magic school: celesta and little bells that match the music box instead of the old sounds.",
+        "Every subject sounds different: the cauldron bubbles, the quill scratches, seeds drop into the earth and threads of starlight ring.",
+        "A new sign or a circle rings with the tune of the silent bell.",
+        "New in Herbology from week 5: «Oma planted ahead». A few plants on golden soil already grow and stay. Plant the rest of the order around them.",
+        "New in Astronomy from week 8: the cloudy night. Clouds hide some numbers. Such a star wants at least one thread; the other stars tell you how many.",
+        "The third lesson now really takes turns with its tasks, even when a subject only comes every few days."
+      ]
+    },
+    {
       "version": "0.2.6",
       "date": "2026-12-24",
       "de": [
@@ -160,10 +182,12 @@
       "Zwei neue Fächer: Zauberwesenkunde ab Woche 3 und Verwandlungskunde ab Woche 4 (0.8)",
       "Nebenaufgaben: Juna, Bram und Selin bitten um Hilfe und schenken Möbel und Tiere (0.8)",
       "Vier Hautfarben, Brillen, Sommersprossen, Muttermal und kleine Tattoos für deine Figur (0.8)",
-      "Als Nächstes: neue Gesichter für die Figur",
+      "Neue Aufgaben: «Oma hat vorgepflanzt» in Kräuterkunde und Wolkennächte in Sternkunde (0.9)",
+      "Eigene Zauberschul-Töne: Kessel, Feder, Glöckchen und Sternfäden (0.9)",
       "Expeditionen nach dem Schuljahr: vier Gegenden, Reisen mit fünf Stationen und Funden fürs Turmzimmer (0.6)",
       "Das ganze erste Schuljahr: Wochen 9 bis 12, das Zeichen Klang, die Glockenstube und das Finale mit Abschlussfest (0.5)",
-      "Später: eigene Töne, mehr Möbel und Kosmetik fürs Turmzimmer"
+      "Später: mehr Möbel und Kosmetik fürs Turmzimmer",
+      "Später: neue Gesichter für die Figur"
     ],
     "en": [
       "Animal farm from week 3: feed, brush and free animals on expeditions (0.8)",
@@ -171,11 +195,13 @@
       "Two new classes: Magical Creatures from week 3 and Transformation from week 4 (0.8)",
       "Side quests: Juna, Bram and Selin ask for help and give furniture and animals (0.8)",
       "Four skin tones, glasses, freckles, a beauty spot and little tattoos for your figure (0.8)",
-      "Next: new faces for the figure",
+      "New tasks: «Oma planted ahead» in Herbology and cloudy nights in Astronomy (0.9)",
+      "Own magic-school sounds: cauldron, quill, little bells and star threads (0.9)",
       "Expeditions after the school year: four regions, trips of five stations and finds for the tower room (0.6)",
       "The whole first school year: weeks 9 to 12, the sign Sound, the bell chamber and the finale with the end-of-year feast (0.5)",
-      "Later: own sound effects, more furniture and cosmetics for the tower room"
+      "Later: more furniture and cosmetics for the tower room",
+      "Later: new faces for the figure"
     ]
   },
-  "updated": "2026-12-24T17:39:43Z"
+  "updated": "2026-12-25T19:07:27Z"
 }

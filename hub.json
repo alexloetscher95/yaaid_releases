@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-26T17:55:57Z",
+  "updated": "2026-12-26T18:04:17Z",
   "games": [
     {
       "id": "hub",
@@ -1185,12 +1185,12 @@
       "feedback_key": "ep-105ea1bb24",
       "android": {
         "package": "com.yaaidgames.echo_paws",
-        "version_name": "0.1.5",
-        "version_code": 5,
+        "version_name": "0.1.6",
+        "version_code": 6,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/echo_paws.apk",
-        "apk_sha256": "04a10930022a49ad7afd4dea422b7999b652d3be5445f4e6518160d55f7df9eb",
-        "apk_size": 34470678
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.6/echo_paws.apk",
+        "apk_sha256": "eb352704aaf48e9443ef5972ec7a37b203b4b5714fe39c43056beb4ad2374294",
+        "apk_size": 35794980
       },
       "released": "2026-12-26",
       "ios": {
@@ -1199,53 +1199,63 @@
       },
       "whats_new": {
         "de": [
-          "Spielstände und Tierwahl: Der Zurück-Knopf ist wieder so gross wie überall, gut zu treffen.",
-          "Neu im Kleiderschrank: Kappe, Partyhut, Sonnenbrille, Fliege und Umhang.",
-          "Neu im Tierladen: der Reiter «Deko» mit Bildern und Teppichen, dazu Mondbild, Streifenteppich, Sternenkissen und Sternenlampe.",
-          "Mehr im Garten: Tippe das Blumenbeet an, dann schnuppert dein Tier an den Blumen. In der Hundehütte hält es ein kurzes Nickerchen.",
-          "Neu: der Garten bei Nacht! Ab 20 Uhr leuchtet der Mond, Blaumeise und Schmetterling schlafen, dafür kommen Eule und Glühwürmchen ins Besucherbuch.",
-          "Die Zeit läuft jetzt auch im Laden, im Kleiderschrank und in den Spielen: Dein Tier wird dort müde und hungrig wie im Zimmer.",
-          "Neu: ein Spiegel im Kleiderschrank! Dort probierst du eine andere Rasse oder ein anderes Fell an und nimmst den neuen Look gratis. Name, Herzen und Accessoires bleiben.",
-          "Neu im Garten: Tippe das Planschbecken an, dann springt dein Tier hinein und planscht.",
-          "Neu im Garten: Tippe das Futterhaus an, dann streut dein Tier Körner für die Vögel.",
-          "Die Stufe auf der Spielstand-Karte passt jetzt in eine Zeile.",
-          "Möbel tun jetzt etwas: Steht ein Körbchen im Zimmer, schläft dein Tier darin und erholt sich schneller. Die Lampe leuchtet als Nachtlicht, solange es schläft.",
-          "Android: Zweimal Zurück im Zimmer schliesst das Spiel."
+          "Neues Spiel in der Spielkiste: «Wo ist das Leckerli?» Das Leckerli versteckt sich unter einem Becher, die Becher tauschen, und du tippst auf den richtigen.",
+          "Sechs Runden, jede mit mehr und schnelleren Tauschen. Alle gefunden = drei Sterne.",
+          "Zimmer: «Halten und sprechen» über dem Mikrofon steht nicht mehr am Bildrand.",
+          "Beim Nachsprechen klingt jetzt jede Tierart anders: der Hund wärmer, der Hase heller.",
+          "Wacht dein Tier im Traum ausgeschlafen auf, heisst der Knopf «Aufwachen», und im Zimmer ist es wach.",
+          "Das Album blättert jetzt ohne Ruckeln.",
+          "Behoben: Bei Maine Coon, Perser, Löwenkopf und einigen Schwänzen war das Fell am Rand gerade abgeschnitten. Jetzt sind Mähnen und Halskrausen ganz zu sehen.",
+          "Neue Tierart: das Füchslein! Wähle Rotfuchs, Schneefuchs, Fennek, Silberfuchs oder Kreuzfuchs. Es keckert, wenn es dir nachspricht, und schnattert leise beim Streicheln.",
+          "Füchse naschen gern Brombeeren.",
+          "Neu: Jahreszeiten im Garten! Unten im Garten wählst du Frühling, Sommer, Herbst, Winter oder Weihnachten.",
+          "Im Herbst regnet es und Blätter fallen, im Winter schneit es und ein Schneemann steht im Garten, an Weihnachten funkeln Christbaum und Lichterkette. Jede Jahreszeit hat ihr eigenes gemütliches Geräusch: Vogelgezwitscher, Regen, Wind oder Schlittenglöckchen.",
+          "Neues Spiel in der Spielkiste: Pfoten-Echo. Vier Pfoten leuchten mit einem Ton nacheinander auf, du tippst sie in derselben Reihenfolge nach. Jede Runde kommt eine Pfote dazu.",
+          "Im Tierladen steht die Kauf-Meldung jetzt oben und verdeckt keine Artikel mehr.",
+          "Neues Spiel in der Spielkiste: Seifenblasen! Tipp die aufsteigenden Blasen an, bevor sie wegfliegen. Regenbogenblasen zählen drei, und gegen Ende kommen sie immer schneller.",
+          "Neu im Kleiderschrank: der Reiter «Stimme»! Wähle für jedes Tier, wie es dir nachspricht: niedlich, lustig mit Zittern, brummig oder tierisch. Tierisch antwortet ohne Worte mit eigenen Lauten, in deinem Takt und deiner Melodie.",
+          "Mit «Tierlaute» nimmt dein Tier nie etwas auf und antwortet immer mit seinem eigenen Laut. Antippen spielt jede Stimme zur Probe vor.",
+          "Dein Tier lebt mehr: Lässt du es in Ruhe, schaut es sich um, legt den Kopf schief, schnuppert, streckt sich oder schlägt mit dem Schwanz."
         ],
         "en": [
-          "Save slots and pet choice: the back button is full size again and easy to tap.",
-          "New in the wardrobe: cap, party hat, sunglasses, bow tie and cape.",
-          "New in the pet shop: the «Decor» tab with pictures and rugs, plus a moon picture, a striped rug, a star cushion and a star lamp.",
-          "More in the garden: tap the flower bed and your pet sniffs the flowers. In the kennel it takes a short nap.",
-          "New: the garden at night! From 8 pm the moon shines, the blue tit and the butterfly sleep, and the owl and the fireflies visit instead.",
-          "Time now also runs in the shop, the wardrobe and the games: your pet gets tired and hungry there just like in the room.",
-          "New: a mirror in the wardrobe! Try on another breed or fur and take the new look for free. Name, hearts and accessories stay.",
-          "New in the garden: tap the paddling pool and your pet jumps in and splashes.",
-          "New in the garden: tap the bird house and your pet scatters seeds for the birds.",
-          "The level on the save slot card now fits on one line.",
-          "Furniture does something now: with a basket in the room your pet sleeps in it and rests faster. The lamp glows as a night light while it sleeps.",
-          "Android: pressing back twice in the room closes the game."
+          "New game in the toy box: «Find the treat». The treat hides under a cup, the cups swap, and you tap the right one.",
+          "Six rounds, each with more and faster swaps. Find them all for three stars.",
+          "Room: «Hold and talk» above the microphone no longer touches the screen edge.",
+          "When repeating, each kind now sounds different: the dog warmer, the bunny brighter.",
+          "If your pet wakes up rested in a dream, the button says «Wake up» and it is awake in the room.",
+          "The album now turns pages without stutter.",
+          "Fixed: the fur of the Maine Coon, Persian, lionhead and some tails was cut off straight at the edge. Manes and ruffs now show in full.",
+          "New pet: the fox cub! Pick a red fox, snow fox, fennec, silver fox or cross fox. It yips when it repeats you and chatters softly while you stroke it.",
+          "Foxes love blackberries.",
+          "New: seasons in the garden! At the bottom of the garden you pick spring, summer, autumn, winter or Christmas.",
+          "In autumn it rains and leaves fall, in winter it snows and a snowman stands in the garden, at Christmas the tree and a string of lights twinkle. Each season has its own cosy sound: birdsong, rain, wind or sleigh bells.",
+          "New game in the toy box: Paw echo. Four paws light up with a sound one after another, and you tap them back in the same order. Each round adds a paw.",
+          "In the pet shop the purchase message now shows at the top and no longer covers items.",
+          "New game in the toy box: soap bubbles! Tap the rising bubbles before they float away. Rainbow bubbles count three, and towards the end they come faster and faster.",
+          "New in the wardrobe: the «Voice» tab! Pick for each pet how it repeats you: cute, funny with a wobble, grumbly or animal. Animal answers without words, with its own calls in your rhythm and melody.",
+          "With «Pet sounds» your pet records nothing and always answers with its own call. Tap a voice to hear it first.",
+          "Your pet feels more alive: left alone, it looks around, tilts its head, sniffs, stretches or flicks its tail."
         ]
       },
-      "test_task": "Kauf Körbchen und Lampe im Tierladen und schick dein Tier schlafen: Rollt es sich im Körbchen ein, und leuchtet die Lampe?",
+      "test_task": "Lass dein Tier im Zimmer eine halbe Minute in Ruhe: Bewegt es sich von selbst, und hört es auf, sobald du es antippst?",
       "media": {
-        "poster": "media/echo_paws/poster_74d2a3ba02.png",
+        "poster": "media/echo_paws/poster_f605b8566a.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_07.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.6/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.6/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.6/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.6/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.6/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.6/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.6/shot_07.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_06.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.6/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.6/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.6/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.6/shot_06.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.6/trailer.ogv"
       }
     }
   ]

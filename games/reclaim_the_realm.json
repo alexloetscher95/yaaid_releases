@@ -3,6 +3,48 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.69",
+      "date": "2026-12-26",
+      "de": [
+        "Jede Waffe trägt jetzt ihre eigene Ausrüstung: Schwert, Armbrust und Stab haben je einen Satz, die Tasche teilen sie sich. Ein Waffenwechsel wechselt den ganzen Satz.",
+        "Ein Teil passt nur bis zur Stufe dieser Waffe. Zu starke Teile sind in der Tasche aufgehellt und zeigen die nötige Stufe.",
+        "Tasche, Schmied und Runenschmiede haben einen Reiter je Waffe.",
+        "Alte Spielstände: Deine anderen Waffen bekommen einmal eine Kopie deiner Rüstung, nichts geht verloren.",
+        "Held erschaffen: Die Überschriften Frisur, Haarfarbe und Haut haben wieder Luft zur Reihe darüber.",
+        "Karte 2: Hoch in den Riesenhöhen wartet Bergkönig Grumhald (Stufe 75). Riesen lassen Runensteine fallen; damit hebt der Schmied Gegenstände über Stufe 68. Expeditionen gehen jetzt auch in die Riesenhöhen.",
+        "Karte 2: Hinter dem Riesenjarl öffnen sich die Elementarfelder (Stufe 76 bis 83) mit Erdkolossen, Flammenirrlichtern, Sturmruferinnen und Wogengeistern. Ein Erdkoloss zerbricht beim Fallen in zwei Steinlinge. Am nächsten Pass wacht der Elementarfürst (Stufe 84), die Höchststufe steigt auf 84.",
+        "Karte 2: Im Grenzhaus schickst du bis zu drei Bewohner für 1, 4 oder 8 Stunden auf Expedition in befreite Gebiete, auch wenn das Spiel zu ist. Sie bringen Waren, seltene Zutaten und manchmal ein Fundstück und werden mit jeder Reise bessere Späher.",
+        "Karte 2: Die Riesen der Riesenhöhen und Bergkönig Grumhald haben jetzt eigene Figuren.",
+        "Karte 2, Gebiet 3: Hinter dem Todesritter öffnen sich die Riesenhöhen (Stufe 68 bis 75) mit Hügelriesen, Felswerfern, Runenruferinnen und Klipptrollen. Riesen sind schwer, kein Schlag stösst sie zurück. Am Pass zu Gebiet 4 wacht der Riesenjarl, die Höchststufe steigt auf 76.",
+        "Karte 2: Hinter dem Elementarfürsten öffnet sich der Schattenhain (Stufe 84 bis 91) mit Schattenelfen. Ihr Schattenschleier lässt manche Treffer durchrutschen, ausser du verlangsamst, frierst oder betäubst sie. Am nächsten Pass wacht der Schattenmarschall (Stufe 92), die Höchststufe steigt auf 92.",
+        "Karte 2: Im Norden der Elementarfelder wartet Thyra, die Herrin der Elemente (Stufe 83). Elementare lassen Elementarkerne fallen; damit hebt der Schmied Gegenstände über Stufe 76. Im Lager stehen Echsenschuppen, Seelenasche, Runensteine und Kerne jetzt im Reiter «Schmiede».",
+        "Jede Waffe hat jetzt ihre eigene Stufe: Nur Siege mit Schwert, Armbrust oder Stab machen genau diese Waffe stärker (Leben, Schaden, Fähigkeiten, Talentpunkte).",
+        "Eine neue Waffe beginnt auf Stufe 1 und bekommt dreifache EP, bis sie deine stärkste erreicht. Die Armbrust übst du am besten im Düsterwald.",
+        "Talentpunkte kommen aus der Stufe der eigenen Waffe (einer alle zwei Stufen). Die Heldenstufe ist die deiner stärksten Waffe: Sie zählt für Tore, Aufträge und Stufenboni.",
+        "Alte Spielstände: Jede Waffe bekommt deine bisherige Stufe, nichts geht verloren.",
+        "Der Waffenwechsel geht jetzt ohne Ruckler: Die Figur jeder Waffe mit ihrer eigenen Ausrüstung liegt schon bereit."
+      ],
+      "en": [
+        "Every weapon now wears its own gear: sword, crossbow and staff each have a set and share the bag. Switching weapons switches the whole set.",
+        "A piece fits only up to that weapon's level. Pieces that are too strong are dimmed in the bag and show the level they need.",
+        "The bag, the smith and the rune forge have a tab per weapon.",
+        "Old saves: your other weapons get a copy of your armour once, nothing is lost.",
+        "Hero creator: the Hair, Hair colour and Skin headings have room to the row above again.",
+        "Map 2: high in the Giants' Heights Grumhald the Mountain King waits (level 75). Giants drop rune stones; the smith needs them to bring items past level 68. Expeditions now also go to the Giants' Heights.",
+        "Map 2: behind the giant jarl the Elemental Wilds open (levels 76 to 83) with earth colossi, flame wisps, storm callers and tide spirits. An earth colossus breaks into two stonelings when it falls. The elemental lord guards the next pass (level 84), the top level rises to 84.",
+        "Map 2: from the frontier house you send up to three residents on 1, 4 or 8 hour expeditions into freed areas, also while the game is closed. They bring goods, rare ingredients and sometimes gear, and become better scouts with every trip.",
+        "Map 2: the giants of the Giants' Heights and Grumhald the Mountain King now have their own figures.",
+        "Map 2, area 3: behind the death knight the Giants' Heights open (levels 68 to 75) with hill giants, rock hurlers, rune callers and cliff trolls. Giants are heavy, no blow pushes them back. The giant jarl guards the pass to area 4, the top level rises to 76.",
+        "Map 2: behind the elemental lord the Shadow Grove opens (levels 84 to 91) with shadow elves. Their shadow veil lets some hits slip through unless you slow, freeze or stun them. The shadow marshal guards the next pass (level 92), the top level rises to 92.",
+        "Map 2: in the north of the Elemental Wilds Thyra, Mistress of the Elements, waits (level 83). Elementals drop elemental cores; the smith needs them to bring items past level 76. In the store, lizard scales, soul ash, rune stones and cores now sit in the «Forge» tab.",
+        "Every weapon now has its own level: only wins with the sword, crossbow or staff make that weapon stronger (life, damage, abilities, talent points).",
+        "A new weapon starts on level 1 and gets triple xp until it reaches your strongest. Train the crossbow in the Gloomwood.",
+        "Talent points come from the level of their own weapon (one every two levels). Your hero level is your strongest weapon's: it counts for gates, tasks and level boons.",
+        "Old saves: every weapon gets your level so far, nothing is lost.",
+        "Switching weapons no longer stutters: the figure of every weapon in its own gear is ready ahead of time."
+      ]
+    },
+    {
       "version": "0.2.68",
       "date": "2026-12-26",
       "de": [
@@ -1416,15 +1458,13 @@
   ],
   "roadmap": {
     "de": [
-      "Karte 2 geht weiter: Gebiet 3 mit den Riesen, danach Elementare, Schattenelfen und das Heer der Kriegsherren",
-      "Held erschaffen: Heldin oder Held, Frisur, Bart, Haar- und Hautfarbe und Name",
-      "Expeditionen: Bewohner ziehen los, während du weg bist, und bringen Beute mit"
+      "Karte 2 geht weiter: der Boss des Schattenhains, danach das Heer der Kriegsherren",
+      "Held erschaffen: Heldin oder Held, Frisur, Bart, Haar- und Hautfarbe und Name"
     ],
     "en": [
-      "Map 2 continues: area 3 with the giants, then elementals, shadow elves and the warlords' army",
-      "Create your hero: heroine or hero, hairstyle, beard, hair and skin colour and name",
-      "Expeditions: villagers head out while you are away and bring back loot"
+      "Map 2 continues: the boss of the Shadow Grove, then the warlords' army",
+      "Create your hero: heroine or hero, hairstyle, beard, hair and skin colour and name"
     ]
   },
-  "updated": "2026-12-26T14:19:48Z"
+  "updated": "2026-12-26T17:46:28Z"
 }

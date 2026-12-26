@@ -3,6 +3,18 @@
   "id": "skydrake",
   "changelog": [
     {
+      "version": "0.1.13",
+      "date": "2026-12-26",
+      "de": [
+        "Das Spiel läuft flüssiger: Hort und Einstellungen öffnen ohne Ruckeln, weil die Welt darunter nicht mehr mitgezeichnet wird.",
+        "Ein neues Leben, die Tagesinsel und ein Sprachwechsel starten ohne langen Hänger."
+      ],
+      "en": [
+        "Smoother play: the hoard and the settings open without stutter, the world under them is no longer drawn.",
+        "A new life, the daily island and a language change start without a long freeze."
+      ]
+    },
+    {
       "version": "0.1.12",
       "date": "2026-12-25",
       "de": [
@@ -307,5 +319,5 @@
       "Tune pace and prices after the first feedback"
     ]
   },
-  "updated": "2026-12-25T18:59:52Z"
+  "updated": "2026-12-26T14:42:09Z"
 }

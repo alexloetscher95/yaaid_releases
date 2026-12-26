@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-26T17:46:28Z",
+  "updated": "2026-12-26T17:55:57Z",
   "games": [
     {
       "id": "hub",
@@ -1032,12 +1032,12 @@
       "feedback_key": "mq-7c41d9e2a5",
       "android": {
         "package": "com.yaaidgames.moonquill",
-        "version_name": "0.2.9",
-        "version_code": 9,
+        "version_name": "0.2.10",
+        "version_code": 10,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.9/moonquill.apk",
-        "apk_sha256": "bd4372e03691dc8c36ffa978267ef5f2f0adf0ec434689f07925c36743a583c0",
-        "apk_size": 65227157
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.10/moonquill.apk",
+        "apk_sha256": "01af87506b5bdece8fd9e003d6d8b6a533dabaf3aec3b73128b387fdc33f305b",
+        "apk_size": 65222711
       },
       "released": "2026-12-26",
       "ios": {
@@ -1046,54 +1046,36 @@
       },
       "whats_new": {
         "de": [
-          "Turmzimmer: Lange Möbelnamen wie «Glühwürmchenglas» passen jetzt in ihre Karte.",
-          "Schuljahr 2, Woche 8: In der Nacht kommen die Mondräuber über den See und wollen die Glut. Halte sie im Glutkeller mit deinen Zeichen auf.",
-          "Ein Sieg bringt viel Duell-Erfahrung. Verlieren kostet nichts, du kannst es gleich nochmal versuchen.",
-          "Das Rätsel im Leuchtfeuer heisst jetzt «Leuchtfeuer: der Lichtweg» statt wie der Nebelgang.",
-          "Die rote Lampe aus den Kristallhöhlen heisst jetzt «Fliegenpilzlampe», damit es nur noch eine «Pilzlampe» gibt.",
-          "Flüssiger: Die Verwandlungs-Lektion der Wochenfahrt öffnet etwa zehnmal schneller, das Leuchtfeuer baut sein grosses Rätsel im Hintergrund, und das Zauberbuch lädt die Freundes-Bilder schon in der Halle.",
-          "Ab Woche 2 hat eine Prüfung zwei Teile mit verschiedenen Aufgaben, etwa erst Farbe mischen und dann knappe Zutaten.",
-          "Jeder Teil braucht einen Stern, die Prüfung bekommt den Durchschnitt beider Teile. Eine Karte erklärt das vor der ersten gemischten Prüfung.",
-          "Neu in Tränkekunde ab Woche 9: die Doppelbestellung. Zwei Rezepte im selben Kessel: Braue das erste und mach daraus das zweite, ohne den Kessel zu leeren.",
-          "Neu in Zeichenkunde ab Woche 10: Spiegelschrift. Die Tafel zeigt das Zeichen im Spiegel, du schreibst es richtig herum.",
-          "Beide neuen Aufgaben kommen auch auf Expeditionen und der Wochenfahrt vor."
+          "Turmzimmer: Auch «Wolkenmuschelbett» passt jetzt ganz in seine Karte.",
+          "Duell: Hinter «Mondpause» scheint der Duelltitel nicht mehr durch."
         ],
         "en": [
-          "Tower room: long furniture names now fit inside their card.",
-          "School year 2, week 8: at night the moon robbers come across the lake for the Glut. Stop them in the ember cellar with your signs.",
-          "A win gives a lot of duel experience. Losing costs nothing, you can try again right away.",
-          "The puzzle in the beacon is now called «Beacon: the light path» instead of sharing the mist corridor's name.",
-          "German: two different lamps were both called «Pilzlampe»; the red one from the crystal caves is now «Fliegenpilzlampe».",
-          "Smoother: the Wochenfahrt's transfiguration lesson opens about ten times faster, the beacon builds its big puzzle in the background, and the spell book loads the friends' portraits while you are in the hall.",
-          "From week 2 an exam has two parts with different tasks, for example first mix the colour, then scarce ingredients.",
-          "Each part needs one star; the exam gets the average of both. A card explains this before the first mixed exam.",
-          "New in Potions from week 9: the double order. Two recipes in one cauldron: brew the first, then turn it into the second without emptying the cauldron.",
-          "New in Sigils from week 10: mirror writing. The board shows the sign in a mirror, you write it the right way round.",
-          "Both new tasks also come up on expeditions and the Wochenfahrt."
+          "Tower room: even «Cloud shell bed» now fits its card.",
+          "Duel: the duel title no longer shows through behind «Moon pause»."
         ]
       },
       "test_task": "Spiel in Woche 9 eine Doppelbestellung und in Woche 10 eine Spiegelschrift-Lektion. Ist klar, was zu tun ist?",
       "media": {
         "poster": "media/moonquill/poster_9e5ccee8bb.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.9/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.9/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.9/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.9/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.9/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.9/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.9/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.9/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.9/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.9/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.10/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.10/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.10/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.10/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.10/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.10/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.10/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.10/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.10/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.10/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.9/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.9/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.9/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.9/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.10/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.10/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.10/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.10/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.9/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.10/trailer.ogv"
       }
     },
     {

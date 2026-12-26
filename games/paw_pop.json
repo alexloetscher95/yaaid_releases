@@ -3,6 +3,18 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.45",
+      "date": "2026-12-26",
+      "de": [
+        "Brett-Team: Tiere tauschen und Looks wählen reagiert sofort, ohne kurzes Stocken.",
+        "Stern-Shop öffnet ohne Ruckeln."
+      ],
+      "en": [
+        "Board team: swapping animals and picking looks responds at once, without a short stutter.",
+        "The star shop opens without a hitch."
+      ]
+    },
+    {
       "version": "0.4.44",
       "date": "2026-12-25",
       "de": [
@@ -430,5 +442,5 @@
       "Retune levels 521 to 720 after your feedback"
     ]
   },
-  "updated": "2026-12-25T17:28:31Z"
+  "updated": "2026-12-26T17:27:34Z"
 }

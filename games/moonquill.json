@@ -3,6 +3,36 @@
   "id": "moonquill",
   "changelog": [
     {
+      "version": "0.2.9",
+      "date": "2026-12-26",
+      "de": [
+        "Turmzimmer: Lange Möbelnamen wie «Glühwürmchenglas» passen jetzt in ihre Karte.",
+        "Schuljahr 2, Woche 8: In der Nacht kommen die Mondräuber über den See und wollen die Glut. Halte sie im Glutkeller mit deinen Zeichen auf.",
+        "Ein Sieg bringt viel Duell-Erfahrung. Verlieren kostet nichts, du kannst es gleich nochmal versuchen.",
+        "Das Rätsel im Leuchtfeuer heisst jetzt «Leuchtfeuer: der Lichtweg» statt wie der Nebelgang.",
+        "Die rote Lampe aus den Kristallhöhlen heisst jetzt «Fliegenpilzlampe», damit es nur noch eine «Pilzlampe» gibt.",
+        "Flüssiger: Die Verwandlungs-Lektion der Wochenfahrt öffnet etwa zehnmal schneller, das Leuchtfeuer baut sein grosses Rätsel im Hintergrund, und das Zauberbuch lädt die Freundes-Bilder schon in der Halle.",
+        "Ab Woche 2 hat eine Prüfung zwei Teile mit verschiedenen Aufgaben, etwa erst Farbe mischen und dann knappe Zutaten.",
+        "Jeder Teil braucht einen Stern, die Prüfung bekommt den Durchschnitt beider Teile. Eine Karte erklärt das vor der ersten gemischten Prüfung.",
+        "Neu in Tränkekunde ab Woche 9: die Doppelbestellung. Zwei Rezepte im selben Kessel: Braue das erste und mach daraus das zweite, ohne den Kessel zu leeren.",
+        "Neu in Zeichenkunde ab Woche 10: Spiegelschrift. Die Tafel zeigt das Zeichen im Spiegel, du schreibst es richtig herum.",
+        "Beide neuen Aufgaben kommen auch auf Expeditionen und der Wochenfahrt vor."
+      ],
+      "en": [
+        "Tower room: long furniture names now fit inside their card.",
+        "School year 2, week 8: at night the moon robbers come across the lake for the Glut. Stop them in the ember cellar with your signs.",
+        "A win gives a lot of duel experience. Losing costs nothing, you can try again right away.",
+        "The puzzle in the beacon is now called «Beacon: the light path» instead of sharing the mist corridor's name.",
+        "German: two different lamps were both called «Pilzlampe»; the red one from the crystal caves is now «Fliegenpilzlampe».",
+        "Smoother: the Wochenfahrt's transfiguration lesson opens about ten times faster, the beacon builds its big puzzle in the background, and the spell book loads the friends' portraits while you are in the hall.",
+        "From week 2 an exam has two parts with different tasks, for example first mix the colour, then scarce ingredients.",
+        "Each part needs one star; the exam gets the average of both. A card explains this before the first mixed exam.",
+        "New in Potions from week 9: the double order. Two recipes in one cauldron: brew the first, then turn it into the second without emptying the cauldron.",
+        "New in Sigils from week 10: mirror writing. The board shows the sign in a mirror, you write it the right way round.",
+        "Both new tasks also come up on expeditions and the Wochenfahrt."
+      ]
+    },
+    {
       "version": "0.2.8",
       "date": "2026-12-26",
       "de": [
@@ -253,5 +283,5 @@
       "A spell duel in the story of school year 2 (moon robbers in week 8)"
     ]
   },
-  "updated": "2026-12-26T09:29:20Z"
+  "updated": "2026-12-26T14:53:38Z"
 }

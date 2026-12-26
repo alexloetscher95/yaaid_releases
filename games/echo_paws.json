@@ -3,6 +3,24 @@
   "id": "echo_paws",
   "changelog": [
     {
+      "version": "0.1.4",
+      "date": "2026-12-26",
+      "de": [
+        "Neu: der Garten! Im Tierladen gibt es Futterhaus, Blumenbeet, Hundehütte und Planschbecken. Durchs Fenster im Zimmer gehst du in den Garten.",
+        "Jedes Gartending lockt Besuch an: Blaumeise, Eichhörnchen, Schmetterling, Igel und Frosch. Tippe sie an, um Hallo zu sagen. Wer zum ersten Mal kommt, landet im Besucherbuch und bringt Sterne.",
+        "Neu: drei Spielstände! In den Einstellungen (Reiter «Spiel», Knopf «Spielstände») hast du drei Plätze für drei Tiere, jedes mit eigenen Münzen, eigenem Zuhause und eigenem Besuch.",
+        "Neu: Datenschutz-Hinweis in den Einstellungen unter «Hilfe», «Über».",
+        "Lange Texte passen jetzt: «Erwachsen · Stufe 8» oben im Zimmer und Namen wie «Blumenkranz» im Kleiderschrank werden kleiner statt abgeschnitten."
+      ],
+      "en": [
+        "New: the garden! The pet shop sells a bird house, a flower bed, a kennel and a paddling pool. The window in the room leads to the garden.",
+        "Every garden thing brings visitors: a blue tit, a squirrel, a butterfly, a hedgehog and a frog. Tap them to say hello. First-time visitors go into the visitor book and bring stars.",
+        "New: three save slots! In the settings (tab «Game», button «Save slots») you have three places for three pets, each with its own coins, home and visitors.",
+        "New: privacy policy in the settings under «Help», «About».",
+        "Long texts fit now: the level line at the top of the room and names in the wardrobe shrink instead of being cut off."
+      ]
+    },
+    {
       "version": "0.1.3",
       "date": "2026-12-25",
       "de": [
@@ -73,5 +91,5 @@
       "Then: more visiting animals and playing in the garden"
     ]
   },
-  "updated": "2026-12-25T19:14:14Z"
+  "updated": "2026-12-26T09:37:46Z"
 }

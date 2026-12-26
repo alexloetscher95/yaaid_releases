@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-26T09:29:20Z",
+  "updated": "2026-12-26T09:37:46Z",
   "games": [
     {
       "id": "hub",
@@ -1289,77 +1289,53 @@
       "feedback_key": "ep-105ea1bb24",
       "android": {
         "package": "com.yaaidgames.echo_paws",
-        "version_name": "0.1.3",
-        "version_code": 3,
+        "version_name": "0.1.4",
+        "version_code": 4,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/echo_paws.apk",
-        "apk_sha256": "f9e344a8fb1f53e036cd94a74574671ef6d7f319746fdcbeb4e0492f1abb8bbb",
-        "apk_size": 34210818
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/echo_paws.apk",
+        "apk_sha256": "f7dbfe08b5410cff43fb9ddb2d6d5f4afaa4abd0f0238a9d94cf6cd784770c90",
+        "apk_size": 34332045
       },
-      "released": "2026-12-25",
+      "released": "2026-12-26",
       "ios": {
         "bundle": "com.yaaidgames.echopaws",
         "url_scheme": "yaaid-echopaws"
       },
       "whats_new": {
         "de": [
-          "Neu: die Kamera im Zimmer. Fotografier dein Tier, die Fotos sammelt das Album (Buch oben). Sie bleiben auf deinem Handy.",
-          "Das Spiel heisst auch auf Deutsch wieder «Echo Paws» (statt «Plapperpfote»), unter dem Symbol und im Spiel.",
-          "Neu: Rassen! Beim Einzug wählst du eine von fünf Rassen je Tierart, zum Beispiel Siam, Maine Coon, Husky, Corgi, Widder oder Löwenkopf, und danach das Fell.",
-          "Neu: Sterne und Accessoires! Die Sterne aus jedem Spiel und jeder neuen Freundschaftsstufe kaufen im Kleiderschrank Mütze, Brille, Halstuch, Flügel und mehr. Anprobieren ist gratis.",
-          "Neu: die Spielkiste! Tipp auf «Spielen» und wähle eines von vier Spielen.",
-          "Leckerli-Tausch: Wisch Leckerli so, dass drei gleiche in einer Reihe stehen. Ein Tausch ohne Reihe kostet nichts.",
-          "Futter-Memory: Finde die acht Paare mit möglichst wenigen Zügen.",
-          "Apportieren im Garten: Zieh vom Ball weg und lass los. Der Punkt zeigt, wo er landet, und dein Tier holt ihn.",
-          "Jedes Spiel gibt Münzen, Herzen und bis zu drei Sterne. Die besten Sterne stehen auf der Karte in der Spielkiste.",
-          "Neu: Das Wohlfühl-Herz. Kraule Kopf und Kinn in kleinen Kreisen, streichle den Rücken lang. Ist das Herz voll, rollt sich dein Tier auf den Rücken und will am Bauch gekrault werden.",
-          "Die Bürste liegt jetzt in deiner Hand: Bürste die Knoten aus dem Fell.",
-          "Neues Badezimmer: duschen, einschäumen, abspülen und föhnen, alles mit dem Finger.",
-          "Füttern mit der Hand: Zieh das Futter zum Mund. Die Augen folgen deinem Finger, und manchmal gähnt dein Tier.",
-          "Neu: Träume! Schläft dein Tier, schwebt eine Traumwolke über ihm. Tipp darauf und lauf mit ihm über drei Wolkenbahnen.",
-          "Wisch nach links oder rechts, fang Funken und Monde und weich den Gewitterwolken aus. Der Traum dauert 90 Sekunden, hinfallen gibt es nicht.",
-          "Neu: der Tierladen! Mit Münzen kaufst du Möbel, die gleich im Zimmer stehen (Bilder, Kissen, Körbchen, Lampe, Sternteppich, Kletterbaum), Spielzeug zum Antippen und Futter wie Kuchen.",
-          "Neu: tägliche Aufgaben! Jeden Tag drei Aufgaben für Sterne. Schaffst du an fünf Tagen einer Woche alle drei, gibt es ein Accessoire, das es nur so gibt. Ein verpasster Tag kostet nichts."
+          "Neu: der Garten! Im Tierladen gibt es Futterhaus, Blumenbeet, Hundehütte und Planschbecken. Durchs Fenster im Zimmer gehst du in den Garten.",
+          "Jedes Gartending lockt Besuch an: Blaumeise, Eichhörnchen, Schmetterling, Igel und Frosch. Tippe sie an, um Hallo zu sagen. Wer zum ersten Mal kommt, landet im Besucherbuch und bringt Sterne.",
+          "Neu: drei Spielstände! In den Einstellungen (Reiter «Spiel», Knopf «Spielstände») hast du drei Plätze für drei Tiere, jedes mit eigenen Münzen, eigenem Zuhause und eigenem Besuch.",
+          "Neu: Datenschutz-Hinweis in den Einstellungen unter «Hilfe», «Über».",
+          "Lange Texte passen jetzt: «Erwachsen · Stufe 8» oben im Zimmer und Namen wie «Blumenkranz» im Kleiderschrank werden kleiner statt abgeschnitten."
         ],
         "en": [
-          "New: the camera in the room. Take photos of your pet; the album (book at the top) keeps them. They stay on your phone.",
-          "The German name «Plapperpfote» is gone: the game is called «Echo Paws» in every language again.",
-          "New: breeds! When your pet moves in, pick one of five breeds per kind, such as Siamese, Maine Coon, Husky, Corgi, Lop or Lionhead, and then its fur.",
-          "New: stars and accessories! The stars from every game and every new friendship level buy a beanie, glasses, a bandana, wings and more in the wardrobe. Trying on is free.",
-          "New: the toy box! Tap «Play» and pick one of four games.",
-          "Treat swap: swipe treats so that three alike stand in a row. A swap without a row costs nothing.",
-          "Snack memory: find the eight pairs in as few turns as you can.",
-          "Fetch in the garden: pull back from the ball and let go. The dot shows where it lands, and your pet brings it back.",
-          "Every game gives coins, hearts and up to three stars. Your best stars show on its card in the toy box.",
-          "New: the cosy heart. Scratch the head and chin in small circles, stroke the back in long lines. When the heart is full, your pet rolls onto its back for a belly rub.",
-          "The brush is in your hand now: brush the knots out of the fur.",
-          "New bathroom: shower, soap, rinse and blow-dry, all with your finger.",
-          "Feed by hand: drag the food to the mouth. The eyes follow your finger, and sometimes your pet yawns.",
-          "New: dreams! When your pet sleeps, a dream cloud floats above it. Tap it and run with your pet over three cloud lanes.",
-          "Swipe left or right, catch sparks and moons, and dodge the storm clouds. A dream lasts 90 seconds, and there is no falling.",
-          "New: the pet shop! Coins buy furniture that stands in the room right away (pictures, a cushion, a basket, a lamp, a star rug, a cat tree), toys to tap and food like cake.",
-          "New: daily tasks! Three tasks a day earn stars. Do all three on five days of a week for an accessory you can only get that way. Missing a day costs nothing."
+          "New: the garden! The pet shop sells a bird house, a flower bed, a kennel and a paddling pool. The window in the room leads to the garden.",
+          "Every garden thing brings visitors: a blue tit, a squirrel, a butterfly, a hedgehog and a frog. Tap them to say hello. First-time visitors go into the visitor book and bring stars.",
+          "New: three save slots! In the settings (tab «Game», button «Save slots») you have three places for three pets, each with its own coins, home and visitors.",
+          "New: privacy policy in the settings under «Help», «About».",
+          "Long texts fit now: the level line at the top of the room and names in the wardrobe shrink instead of being cut off."
         ]
       },
-      "test_task": "Öffne den Tierladen (rundes Häuschen links), kauf ein Möbel und schau, ob es im Zimmer gut steht. Tippe das Klemmbrett rechts an: Klappen die drei Aufgaben von heute, und meldet das Zimmer, wenn eine erledigt ist?",
+      "test_task": "Öffne in den Einstellungen den Reiter «Spiel», dann «Spielstände», und adoptiere auf Platz 2 ein zweites Tier. Wechsle zurück auf Platz 1: Ist dein erstes Tier mit allen Münzen und Möbeln noch da?",
       "media": {
-        "poster": "media/echo_paws/poster_f413a20e24.png",
+        "poster": "media/echo_paws/poster_74d2a3ba02.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_07.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_07.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/shot_06.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_06.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.3/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/trailer.ogv"
       }
     }
   ]

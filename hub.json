@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-26T14:53:38Z",
+  "updated": "2026-12-26T15:02:40Z",
   "games": [
     {
       "id": "hub",
@@ -1269,12 +1269,12 @@
       "feedback_key": "ep-105ea1bb24",
       "android": {
         "package": "com.yaaidgames.echo_paws",
-        "version_name": "0.1.4",
-        "version_code": 4,
+        "version_name": "0.1.5",
+        "version_code": 5,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/echo_paws.apk",
-        "apk_sha256": "f7dbfe08b5410cff43fb9ddb2d6d5f4afaa4abd0f0238a9d94cf6cd784770c90",
-        "apk_size": 34332045
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/echo_paws.apk",
+        "apk_sha256": "04a10930022a49ad7afd4dea422b7999b652d3be5445f4e6518160d55f7df9eb",
+        "apk_size": 34470678
       },
       "released": "2026-12-26",
       "ios": {
@@ -1283,39 +1283,53 @@
       },
       "whats_new": {
         "de": [
-          "Neu: der Garten! Im Tierladen gibt es Futterhaus, Blumenbeet, Hundehütte und Planschbecken. Durchs Fenster im Zimmer gehst du in den Garten.",
-          "Jedes Gartending lockt Besuch an: Blaumeise, Eichhörnchen, Schmetterling, Igel und Frosch. Tippe sie an, um Hallo zu sagen. Wer zum ersten Mal kommt, landet im Besucherbuch und bringt Sterne.",
-          "Neu: drei Spielstände! In den Einstellungen (Reiter «Spiel», Knopf «Spielstände») hast du drei Plätze für drei Tiere, jedes mit eigenen Münzen, eigenem Zuhause und eigenem Besuch.",
-          "Neu: Datenschutz-Hinweis in den Einstellungen unter «Hilfe», «Über».",
-          "Lange Texte passen jetzt: «Erwachsen · Stufe 8» oben im Zimmer und Namen wie «Blumenkranz» im Kleiderschrank werden kleiner statt abgeschnitten."
+          "Spielstände und Tierwahl: Der Zurück-Knopf ist wieder so gross wie überall, gut zu treffen.",
+          "Neu im Kleiderschrank: Kappe, Partyhut, Sonnenbrille, Fliege und Umhang.",
+          "Neu im Tierladen: der Reiter «Deko» mit Bildern und Teppichen, dazu Mondbild, Streifenteppich, Sternenkissen und Sternenlampe.",
+          "Mehr im Garten: Tippe das Blumenbeet an, dann schnuppert dein Tier an den Blumen. In der Hundehütte hält es ein kurzes Nickerchen.",
+          "Neu: der Garten bei Nacht! Ab 20 Uhr leuchtet der Mond, Blaumeise und Schmetterling schlafen, dafür kommen Eule und Glühwürmchen ins Besucherbuch.",
+          "Die Zeit läuft jetzt auch im Laden, im Kleiderschrank und in den Spielen: Dein Tier wird dort müde und hungrig wie im Zimmer.",
+          "Neu: ein Spiegel im Kleiderschrank! Dort probierst du eine andere Rasse oder ein anderes Fell an und nimmst den neuen Look gratis. Name, Herzen und Accessoires bleiben.",
+          "Neu im Garten: Tippe das Planschbecken an, dann springt dein Tier hinein und planscht.",
+          "Neu im Garten: Tippe das Futterhaus an, dann streut dein Tier Körner für die Vögel.",
+          "Die Stufe auf der Spielstand-Karte passt jetzt in eine Zeile.",
+          "Möbel tun jetzt etwas: Steht ein Körbchen im Zimmer, schläft dein Tier darin und erholt sich schneller. Die Lampe leuchtet als Nachtlicht, solange es schläft.",
+          "Android: Zweimal Zurück im Zimmer schliesst das Spiel."
         ],
         "en": [
-          "New: the garden! The pet shop sells a bird house, a flower bed, a kennel and a paddling pool. The window in the room leads to the garden.",
-          "Every garden thing brings visitors: a blue tit, a squirrel, a butterfly, a hedgehog and a frog. Tap them to say hello. First-time visitors go into the visitor book and bring stars.",
-          "New: three save slots! In the settings (tab «Game», button «Save slots») you have three places for three pets, each with its own coins, home and visitors.",
-          "New: privacy policy in the settings under «Help», «About».",
-          "Long texts fit now: the level line at the top of the room and names in the wardrobe shrink instead of being cut off."
+          "Save slots and pet choice: the back button is full size again and easy to tap.",
+          "New in the wardrobe: cap, party hat, sunglasses, bow tie and cape.",
+          "New in the pet shop: the «Decor» tab with pictures and rugs, plus a moon picture, a striped rug, a star cushion and a star lamp.",
+          "More in the garden: tap the flower bed and your pet sniffs the flowers. In the kennel it takes a short nap.",
+          "New: the garden at night! From 8 pm the moon shines, the blue tit and the butterfly sleep, and the owl and the fireflies visit instead.",
+          "Time now also runs in the shop, the wardrobe and the games: your pet gets tired and hungry there just like in the room.",
+          "New: a mirror in the wardrobe! Try on another breed or fur and take the new look for free. Name, hearts and accessories stay.",
+          "New in the garden: tap the paddling pool and your pet jumps in and splashes.",
+          "New in the garden: tap the bird house and your pet scatters seeds for the birds.",
+          "The level on the save slot card now fits on one line.",
+          "Furniture does something now: with a basket in the room your pet sleeps in it and rests faster. The lamp glows as a night light while it sleeps.",
+          "Android: pressing back twice in the room closes the game."
         ]
       },
-      "test_task": "Öffne in den Einstellungen den Reiter «Spiel», dann «Spielstände», und adoptiere auf Platz 2 ein zweites Tier. Wechsle zurück auf Platz 1: Ist dein erstes Tier mit allen Münzen und Möbeln noch da?",
+      "test_task": "Kauf Körbchen und Lampe im Tierladen und schick dein Tier schlafen: Rollt es sich im Körbchen ein, und leuchtet die Lampe?",
       "media": {
         "poster": "media/echo_paws/poster_74d2a3ba02.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_07.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_07.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/shot_06.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/shot_06.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.4/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.5/trailer.ogv"
       }
     }
   ]

@@ -3,6 +3,20 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.73",
+      "date": "2026-12-27",
+      "de": [
+        "Der AUTO-Knopf ist ausgeschaltet besser zu sehen, und Hinweise überdecken den Mond-Knopf nicht mehr.",
+        "Weniger Ruckler beim Laufen durch neue Gegenden, nach einer Reise und nach dem Befreien eines Gebiets: die Welt baut sich schneller auf.",
+        "Behoben: Fehlermeldungen im Log beim Antippen von Knöpfen, die sich sofort neu aufbauen (z. B. Tutorial «Weiter»)."
+      ],
+      "en": [
+        "The AUTO button is easier to see when off, and hints no longer cover the moon button.",
+        "Fewer stutters when walking into new parts of the world, after a journey and after freeing an area: the world builds up faster.",
+        "Fixed: error messages in the log when tapping buttons that rebuild at once (e.g. tutorial «Next»)."
+      ]
+    },
+    {
       "version": "0.2.72",
       "date": "2026-12-27",
       "de": [
@@ -1598,5 +1612,5 @@
       "Own sounds per enemy group and a voice for the heroine"
     ]
   },
-  "updated": "2026-12-27T17:49:08Z"
+  "updated": "2026-12-27T18:52:44Z"
 }

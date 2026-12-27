@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T18:24:43Z",
+  "updated": "2026-12-27T18:52:44Z",
   "games": [
     {
       "id": "hub",
@@ -281,12 +281,12 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.72",
-        "version_code": 72,
+        "version_name": "0.2.73",
+        "version_code": 73,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/reclaim_the_realm.apk",
-        "apk_sha256": "0e5014b6ddf929ff69240983bca3dbc12f2c59f98a1d62920cdf230a21ba6eb0",
-        "apk_size": 181784158
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/reclaim_the_realm.apk",
+        "apk_sha256": "44f7eb4b1682da1d532688afb8015a30398b1a0088d7b642b2bdef118e0dc1af",
+        "apk_size": 181786353
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
@@ -296,40 +296,36 @@
       "media": {
         "poster": "media/reclaim_the_realm/poster_9934f2a5c9.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_08.jpg"
         ]
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Anselm im Heimatdorf und Ragna im Grenzdorf stehen jetzt als echte Figuren da, so wie die Bewohner: Anselm in lila Robe mit Stab, Ragna in grünem Mantel mit Speer.",
-          "Nachts liegt ein zweizeiliger Hinweis nicht mehr unter dem Mond-Knopf neben dem Zoom.",
-          "Karte: Die Zeile «Geheimnisse» bricht nie mehr mitten in «Riesenhöhen 0/5» um.",
-          "Runenschmiede, Schmied und Talente passen auch auf kleinen Bildschirmen ganz ins Bild.",
-          "Karte 2: In befreiten Gebieten reissen jetzt Risse auf. Aus ihnen kommt das Volk des Gebiets, und Schliessen bringt seinen Rohstoff."
+          "Der AUTO-Knopf ist ausgeschaltet besser zu sehen, und Hinweise überdecken den Mond-Knopf nicht mehr.",
+          "Weniger Ruckler beim Laufen durch neue Gegenden, nach einer Reise und nach dem Befreien eines Gebiets: die Welt baut sich schneller auf.",
+          "Behoben: Fehlermeldungen im Log beim Antippen von Knöpfen, die sich sofort neu aufbauen (z. B. Tutorial «Weiter»)."
         ],
         "en": [
-          "Anselm in the home village and Ragna in the Grenzdorf now stand there as real figures, like the residents: Anselm in a purple robe with a staff, Ragna in a green coat with a spear.",
-          "At night a two-line hint no longer lies under the moon button next to the zoom.",
-          "Map: the «Secrets» line never breaks inside a pair like «Giants' Heights 0/5» any more.",
-          "The rune forge, smith and talent windows now fit completely on small screens.",
-          "Map 2: rifts now tear open in freed areas. The area's people come out, closing one pays their resource."
+          "The AUTO button is easier to see when off, and hints no longer cover the moon button.",
+          "Fewer stutters when walking into new parts of the world, after a journey and after freeing an area: the world builds up faster.",
+          "Fixed: error messages in the log when tapping buttons that rebuild at once (e.g. tutorial «Next»)."
         ]
       },
       "test_task": {

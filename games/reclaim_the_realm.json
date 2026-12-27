@@ -3,6 +3,48 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.71",
+      "date": "2026-12-27",
+      "de": [
+        "Neu im Heimatdorf: Anselm, der Dorfälteste, steht beim Lagerfeuer. Er erzählt dir jedes Kapitel und nimmt es ab, wenn es fertig ist.",
+        "Ein «!» über Anselm heisst: neues Kapitel. Ein «?»: Kapitel fertig. Bleib kurz bei ihm stehen, gib es ab und hol dir die Belohnung.",
+        "Das Fenster «Hinweise» heisst jetzt «Aufträge» und hat Reiter: Haupt (Anselms Kapitel), Bewohner (ihre Aufträge mit Fortschritt), Bitten und Tipps.",
+        "«Erledigt» findest du jetzt als Knopf unten neben «Schliessen».",
+        "Befreite Bewohner bitten jetzt zuerst um einen kurzen Auftrag, der zu ihrem Handwerk passt, und arbeiten erst danach fürs Dorf.",
+        "Ist der Auftrag geschafft, steht ein blaues «?» über dem Bewohner. Geh zu ihm ins Dorf und gib ihn ab. Wer schon befreit war, arbeitet weiter wie bisher.",
+        "Ein neues Spiel beginnt mit AUTO aus. Jeder Spielstand merkt sich seinen eigenen AUTO-Schalter; bestehende Spielstände behalten ihre Einstellung. AUTO kämpft erst, wenn sein Knopf zu sehen ist.",
+        "Nach dem ersten Kampf, der dich Leben gekostet hat, erklärt ein Hinweis am Lebensbalken, wie Leben zurückkommt: von selbst kurz nach dem Kampf, sofort ganz am Lagerfeuer.",
+        "Der Ziel-Pfeil bei «Erreiche Stufe …» und «Besiege Gegner» zeigt nur noch auf grüne Gegner deiner Stufe, nicht mehr auf stärkere.",
+        "Thyra, die Herrin der Elemente, und der Klipptroll haben jetzt eigene Figuren.",
+        "Nachts im Dorf: Die Strassenlaternen leuchten jetzt wirklich, mit hellem Glas, Lichtkegel und einem Lichtfleck am Boden.",
+        "Lagerfeuer leuchten warm in den Flammen und auf dem Boden, die Fenster der Dorfhäuser glühen warmgelb. Die Nacht bleibt dunkel, ist aber nicht mehr grau.",
+        "Im Grenzdorf auf Karte 2 wartet Ragna, die Vorsteherin. Sie erzählt 8 Kapitel der Grenze (Dorf, Palisade, dann je Gebiet eines) und nimmt sie mit eigener Belohnung ab.",
+        "Die Schildträger-Lektion kommt erst, wenn du den Ausweich-Knopf hast.",
+        "Nachts schläft jetzt etwa die Hälfte der Wildtiere: Sie liegen still, und über ihnen steigen kleine «Z» auf.",
+        "Schlafende Tiere wachen auf, wenn du nahe herankommst oder zuschlägst; ein Schlag weckt auch die Tiere daneben. Ein Tipp erklärt es beim ersten Mal.",
+        "Tasche, Schmied und Runenschmiede: Bei Waffenstufe 100 ragen die Fenster nicht mehr über den Bildschirmrand, die Waffen-Reiter werden etwas kleiner geschrieben."
+      ],
+      "en": [
+        "New in the home village: Anselm, the village elder, stands by the campfire. He tells you every chapter and takes it when it is done.",
+        "An «!» over Anselm means a new chapter, a «?» a finished one. Stop by him for a moment, hand it in and get its reward.",
+        "The «Hints» window is now called «Quests» and has tabs: Main (Anselm's chapters), People (their asks with progress), Requests and Tips.",
+        "«Done» is now a button at the bottom next to «Close».",
+        "Freed residents now first ask for a short task that fits their trade, and only then work for the village.",
+        "Once it is done a blue «?» shows over them. Walk up to them in the village and hand it in. Residents freed before keep working as before.",
+        "A new game starts with AUTO off. Every save keeps its own AUTO switch; existing saves keep their setting. AUTO only fights once its button is shown.",
+        "After the first fight that cost you life, a hint at the life bar explains how life comes back: by itself shortly after a fight, fully at once at a campfire.",
+        "The goal arrow for «Reach level …» and «Defeat enemies» now points only at green enemies of your level, no longer at stronger ones.",
+        "Thyra, mistress of the elements, and the cliff troll now have figures of their own.",
+        "At night in the village the street lanterns really shine now: bright glass, a cone of light and a pool of light on the ground.",
+        "Campfires glow warm in their flames and on the ground, and the windows of the village houses glow warm yellow. The night stays dark but is no longer grey.",
+        "Ragna, head of the frontier village, waits on map 2. She tells 8 chapters of the frontier (village, palisade, then one per area) and takes them in with their own reward.",
+        "The shield bearer lesson now waits until you have the dodge button.",
+        "At night about half the wild animals now sleep: they lie still with small «Z» rising above them.",
+        "Sleeping animals wake when you come close or strike; a blow wakes the animals next to them too. A tip explains it the first time.",
+        "Bag, smith and rune forge: at weapon level 100 the windows no longer stick out past the screen edge; the weapon tabs use a slightly smaller font."
+      ]
+    },
+    {
       "version": "0.2.70",
       "date": "2026-12-27",
       "de": [
@@ -1529,14 +1571,12 @@
   "roadmap": {
     "de": [
       "Karte 2 bekommt eigene Figuren für die Elementare und Thyra",
-      "Held erschaffen: Heldin oder Held, Frisur, Bart, Haar- und Hautfarbe und Name",
-      "Dorfältester Anselm am Feuer: Er gibt die Kapitel, und befreite Bewohner bitten um einen kurzen Auftrag, bevor sie arbeiten"
+      "Held erschaffen: Heldin oder Held, Frisur, Bart, Haar- und Hautfarbe und Name"
     ],
     "en": [
       "Map 2 gets its own figures for the elementals and Thyra",
-      "Create your hero: heroine or hero, hairstyle, beard, hair and skin colour and name",
-      "Village elder Anselm by the fire hands out the chapters, and freed residents ask for a short task before they work"
+      "Create your hero: heroine or hero, hairstyle, beard, hair and skin colour and name"
     ]
   },
-  "updated": "2026-12-27T08:12:10Z"
+  "updated": "2026-12-27T13:54:48Z"
 }

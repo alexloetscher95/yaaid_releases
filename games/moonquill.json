@@ -3,6 +3,66 @@
   "id": "moonquill",
   "changelog": [
     {
+      "version": "0.2.11",
+      "date": "2026-12-27",
+      "de": [
+        "Silber hat jetzt ein Ziel: Auf der Akademie-Karte richtest du ab Woche 2 die Akademie her. Acht Arbeiten, von zwei neuen Beeten und einem grösseren Trankschrank bis zur goldenen Glocke.",
+        "Die Wächter vor der Expeditions-Truhe halten Tiere gefangen: Besiege sie oft genug, und Staubhase, Kellerkrebs, Wolkenhuhn und Mondflamingo ziehen in deinen Tierhof.",
+        "Der Tierhof hat jetzt 12 Tiere: Das Sammelziel «Tiere» im Zauberbuch zählt die neuen mit.",
+        "In Schuljahr 2, Woche 11, nagen Moorkobolde an den Seilen der Boote: Rette sie im Duell, bevor die Akademie zum Felsen rudert.",
+        "Neu in der Freizeit: Szenen zu zweit. Haben zwei Freunde genug Herzen, warten sie zusammen auf dich, etwa Juna und Bram.",
+        "Eine Szene zu zweit kostet eine Freizeit-Aktion und bringt beiden einen Freundschaftspunkt. Je Paar gibt es zwei Szenen, und ganz am Ende eine mit allen dreien.",
+        "Gesperrte Knöpfe sind besser zu sehen: «Fertig» in Zeichenkunde hat jetzt einen Kasten, und im Duell scheinen keine Blumen mehr durch «Funke».",
+        "In Schuljahr 1, Woche 10, schleichen Moorkobolde zu Brams Zimmer: Beschütze den glänzenden Klöppel im Duell.",
+        "Die Truhe der Kristallhöhlen bringt jetzt Kristallstaub für die Brau-Ecke. Er nimmt von jeder Farbe eins weg und macht den neuen Frosttrank möglich: eisiger Schimmer und Glitzer wie Schnee.",
+        "Am Laternenabend in Woche 7 stehlen Moorkobolde die Laternen: Am nächsten Morgen holst du sie im Duell zurück.",
+        "Story-Duelle sagen am Anfang nicht mehr, dass jemand vor einer Truhe steht.",
+        "Neu in der Sprechstunde: Lehrkräfte bitten dich um Hilfe. Meisterin Dorn, Professor Amberly, Oma Brannock und Rektorin Venn haben je zwei Aufgaben.",
+        "Eine erfüllte Aufgabe bringt Silbermonde, Freundschaft und Erfahrung im Fach der Lehrkraft.",
+        "In jeder Lektion sitzt jetzt die gemalte Lehrkraft neben der Meldungszeile, und bei einem guten Ergebnis freut sie sich mit dir.",
+        "Kapitel 10: Nach der Kellerszene bietet die Brau-Ecke einmal den Lösetrank für Bram an. Er bringt dir Freundschaft mit Bram und 20 Silbermonde.",
+        "Neu in Tränkekunde ab Woche 11: der Pannentrank. Im Kessel ist schon viel zu viel drin. Rette ihn mit Mondstaub und den Tausch-Flaschen.",
+        "Neu in Zeichenkunde ab Woche 11: die Zeichen-Kette. Zwei Zeichen stehen nebeneinander wie ein Wort, du fährst beide in einem Zug nach.",
+        "Beide neuen Aufgaben kommen auch auf Expeditionen und der Wochenfahrt vor.",
+        "Pip ist jetzt auch eine Freundin: Ab Tag 3 kannst du in der Freizeit mit deiner Eule reden.",
+        "Pip hat sechs eigene Geschichten, ist stolz auf deine erste neue Drei-Sterne-Lektion des Tages und baut dir beim fünften Herz ein Nestbett fürs Turmzimmer.",
+        "Expeditionen: Zehn neue kleine Szenen unterwegs, zwei je Gegend, ab der vierten Reise. Unter anderem triffst du Meisterin Dorn in den Höhlen und Oma Brannock auf dem Wolkengipfel.",
+        "Kapitel 10: Nach der Seil-Szene schenkt dir Oma Brannock einen Ableger. Pflanz ihn im Gewächshaus: Nach drei Nächten wird daraus eine Seil-Ranke für dein Turmzimmer.",
+        "Neue Aufgabe in Kräuterkunde ab Woche 9: Umtopfen. Ein Sturm hat Pflanzen im Beet vertauscht. Tipp eine Pflanze an, dann ihren neuen Platz, und bring alle mit wenigen Tauschen zum Strahlen.",
+        "Dein Turmzimmer hat einen neuen Platz: eine Wandleuchte unter dem Fenster, mit sechs Leuchten zur Wahl.",
+        "Der Freitags-Wettstreit ist jetzt für alle dasselbe Rätsel, und im Ergebnis siehst du deinen Platz unter allen, die diese Schulwoche gespielt haben.",
+        "Wettstreit: Mit Internet treten jetzt echte Spieler, die das Rätsel der Woche schon gelöst haben, für die anderen Zirkel an. Ohne Verbindung spielen wie bisher Juna, Bram und Selin."
+      ],
+      "en": [
+        "Silver now has a goal: from week 2 you fix up the academy on the academy map. Eight works, from two new beds and a bigger potion cabinet to the golden bell.",
+        "The guards before the expedition chest hold animals captive: beat them often enough and the dust bunny, cellar crab, cloud hen and moon flamingo move into your animal farm.",
+        "The animal farm now has 12 animals: the «Animals» goal in the spell book counts the new ones too.",
+        "In school year 2, week 11, bog kobolds gnaw the boats' ropes: save them in a duel before the academy rows to the rock.",
+        "New in free time: scenes for two. When two friends have enough hearts, they wait for you together, like Juna and Bram.",
+        "A scene for two takes one free-time action and gives both a friendship point. Each pair has two scenes, and at the very end there is one with all three.",
+        "Locked buttons are easier to see: «Done» in sigils now has a box, and flowers no longer shine through «Spark» in duels.",
+        "In school year 1, week 10, bog kobolds creep to Bram's room: guard the shining clapper in a duel.",
+        "The Crystal Caves chest now brings crystal dust for the brewing corner. It takes one of every colour away and opens the new frost potion: an icy sheen and glints like snow.",
+        "On lantern evening in week 7 bog kobolds steal the lanterns: the next morning you win them back in a duel.",
+        "Story duels no longer say at the start that someone stands in front of a chest.",
+        "New in office hours: teachers ask you for help. Master Dorn, Professor Amberly, Granny Brannock and Headmistress Venn each have two tasks.",
+        "A finished task brings silver moons, friendship and experience in the teacher's subject.",
+        "In every lesson the painted teacher now sits beside the message line and is happy with you after a good result.",
+        "Chapter 10: After the cellar scene the brewing corner offers Bram's dissolving potion once. It brings friendship with Bram and 20 silver moons.",
+        "New in Potions from week 11: the botched potion. The cauldron already holds far too much. Save it with moon dust and the swapping bottles.",
+        "New in Sigils from week 11: the sign chain. Two signs stand side by side like a word, and you trace both in one go.",
+        "Both new tasks also come up on expeditions and the weekly trip.",
+        "Pip is your friend now too: from day 3 you can talk to your owl in your free time.",
+        "Pip has six stories of her own, is proud of your first new three-star lesson of the day and builds you a nest bed for the tower room at the fifth heart.",
+        "Expeditions: ten new little scenes on the way, two per region, from the fourth trip. Among others you meet Master Dorn in the caves and Granny Brannock on the Cloud Peaks.",
+        "Chapter 10: After the rope scene Granny Brannock gives you a cutting. Plant it in the greenhouse: after three nights it becomes a rope vine for your tower room.",
+        "New herbology task from week 9: repotting. A storm shuffled the plants in the bed. Tap a plant, then its new place, and make them all happy in few swaps.",
+        "Your tower room has a new place: a wall lamp under the window, with six lamps to choose from.",
+        "The Friday contest is now the same puzzle for everyone, and the result shows your place among everyone who played that school week.",
+        "Contest: with a connection, real players who already solved the week's puzzle now stand in for the other circles. Offline, Juna, Bram and Selin play as before."
+      ]
+    },
+    {
       "version": "0.2.10",
       "date": "2026-12-26",
       "de": [
@@ -289,11 +349,11 @@
   ],
   "roadmap": {
     "de": [
-      "Zauberduell in der Geschichte von Schuljahr 2 (Mondräuber in Woche 8)"
+      "Am Emulator nachmessen: Räume, Einstellungen und Halle flüssiger"
     ],
     "en": [
-      "A spell duel in the story of school year 2 (moon robbers in week 8)"
+      "Measured on a phone: smoother rooms, settings and hall"
     ]
   },
-  "updated": "2026-12-26T17:55:57Z"
+  "updated": "2026-12-27T09:37:30Z"
 }

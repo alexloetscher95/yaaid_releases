@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T14:57:02Z",
+  "updated": "2026-12-27T17:28:07Z",
   "games": [
     {
       "id": "hub",
@@ -80,8 +80,8 @@
       },
       "android": {
         "package": "com.yaaidgames.paw_pop",
-        "version_name": "0.4.47",
-        "version_code": 47,
+        "version_name": "0.4.48",
+        "version_code": 48,
         "min_version_code": 0,
         "play_url": "https://play.google.com/apps/internaltest/4701069558395036077"
       },
@@ -93,44 +93,40 @@
       "media": {
         "poster": "media/paw_pop/poster_14901276b8.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.48/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.48/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.48/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.48/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.48/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.48/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.48/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.48/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.48/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.48/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.48/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.48/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.48/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.48/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.48/shot_08.jpg"
         ]
       },
       "whats_new": {
         "de": [
-          "Level 400 ist jetzt wirklich extrem schwer: weniger Züge, härtere Steine und ein eigenes Banner.",
-          "Die lila «sehr schweren» Level sind jetzt wirklich schwer, und jedes 100. Level ist ein extrem schweres Highlight.",
-          "Team schnell ändern: Sobald ein neues Tier offen ist, öffnen die tanzenden Tiere im Hauptmenü die Team-Auswahl.",
-          "Der Sterne-Shop heisst jetzt «Tiere» und hat drei Reiter: Team, Rassen und Neue Tiere (mit Fortschritt bis zum nächsten Tier).",
-          "Sterne klarer: oben «zum Ausgeben» (Antippen erklärt die Rechnung), beim Abenteuer «verdient»."
+          "Gewinnst du mit dem letzten Zug, gibt es +1000 Bonuspunkte.",
+          "Der Hinweis zu Bau-Zielen (z. B. «3 Bomben») zeigt nur noch das passende Rezept.",
+          "Behoben: Fehlermeldungen im Log beim Antippen von Knöpfen, die sich sofort neu aufbauen (Tutorial «Weiter», Team, Missionen)."
         ],
         "en": [
-          "Level 400 is now truly extremely hard: fewer moves, tougher rocks and its own banner.",
-          "The purple «super hard» levels are now really hard, and every 100th level is an extremely hard highlight.",
-          "Change your team fast: once a new animal is open, the dancing animals in the main menu open the team picker.",
-          "The star shop is now called «Animals» with three tabs: Team, Breeds and New animals (with progress to the next animal).",
-          "Clearer stars: «to spend» at the top (tap it for the maths), «earned» on the Adventure button."
+          "Win with your very last move and get +1000 bonus points.",
+          "The help for build goals (e.g. «3 bombs») now shows only the matching recipe.",
+          "Fixed: error messages in the log when tapping buttons that rebuild at once (tutorial «Next», team, missions)."
         ]
       },
       "test_task": {
-        "de": "Tippe im Menü auf die tanzenden Tiere und tausche ein Tier im Team. Öffne dann «Tiere» und schau dir die drei Reiter an.",
-        "en": "Tap the dancing animals in the menu and swap one animal in your team. Then open «Animals» and look at the three tabs."
+        "de": "Gewinne ein Level genau mit dem letzten Zug und achte auf das Banner «Letzter Zug! +1000».",
+        "en": "Win a level with exactly your last move and look for the «Last move! +1000» banner."
       },
       "known_issues": {
         "de": [],

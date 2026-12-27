@@ -3,6 +3,20 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.48",
+      "date": "2026-12-27",
+      "de": [
+        "Gewinnst du mit dem letzten Zug, gibt es +1000 Bonuspunkte.",
+        "Der Hinweis zu Bau-Zielen (z. B. «3 Bomben») zeigt nur noch das passende Rezept.",
+        "Behoben: Fehlermeldungen im Log beim Antippen von Knöpfen, die sich sofort neu aufbauen (Tutorial «Weiter», Team, Missionen)."
+      ],
+      "en": [
+        "Win with your very last move and get +1000 bonus points.",
+        "The help for build goals (e.g. «3 bombs») now shows only the matching recipe.",
+        "Fixed: error messages in the log when tapping buttons that rebuild at once (tutorial «Next», team, missions)."
+      ]
+    },
+    {
       "version": "0.4.47",
       "date": "2026-12-27",
       "de": [
@@ -472,5 +486,5 @@
       "Retune levels 521 to 720 after your feedback"
     ]
   },
-  "updated": "2026-12-27T14:45:46Z"
+  "updated": "2026-12-27T17:28:07Z"
 }

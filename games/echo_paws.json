@@ -3,6 +3,40 @@
   "id": "echo_paws",
   "changelog": [
     {
+      "version": "0.1.7",
+      "date": "2026-12-27",
+      "de": [
+        "Garten: In der Jahreszeiten-Leiste ist «Weihnachten» jetzt so gross wie die anderen Jahreszeiten.",
+        "Der Garten öffnet ohne Ruckler: seine Bilder werden schon im Zimmer still vorgeladen.",
+        "Im Garten kannst du dein Tier jetzt streicheln, am Bauch kraulen und die Nase stupsen, wie im Zimmer.",
+        "Bei Regen und Schnee sitzt dein Tier im Garten in einer kleinen Holzhütte.",
+        "Dackel und Corgi haben jetzt einen richtigen Hals zwischen Kopf und Körper.",
+        "Neu: Die Katze ist jetzt ein weiches 3D-Tier, in allen Rassen und Fellen.",
+        "Mehr Gesichter: Tippst du dem Tier auf die Nase, staunt es mit grossen Augen. Ab und zu zwinkert es dir zu.",
+        "Die Ohren bewegen sich jetzt einzeln: Sie zucken ab und zu, hängen im Schlaf und spitzen sich, wenn das Tier staunt.",
+        "Neu im Tierladen: Tierschloss, Aquarium, Bücherregal, Königsbett, Mondlampe, Wolkenkissen, zwei Teppiche, zwei Bilder, Federangel und Robotermaus zum Sparen.",
+        "Die Freundschaft wächst nach dem Erwachsenwerden langsamer: Stufe 20 ist jetzt ein Ziel über viele Wochen.",
+        "Spielkisten-Runden bringen etwas weniger Münzen. Bisherige Freundschaftsstufen bleiben erhalten.",
+        "Neues App-Symbol: das Kätzchen jetzt auch dort in weichem 3D.",
+        "Neu: Auch Hund, Hase und Fuchs sind jetzt weiche 3D-Tiere, in allen Rassen und Fellen."
+      ],
+      "en": [
+        "Garden: In the season bar, «Christmas» is now as big as the other seasons.",
+        "The garden opens without a hitch: its pictures load quietly while you are in the room.",
+        "In the garden you can now stroke your pet, rub its belly and boop its nose, like in the room.",
+        "In rain and snow your pet sits in a little wooden hut in the garden.",
+        "Dachshund and corgi now have a proper neck between head and body.",
+        "New: the cat is now a soft 3D pet, in every breed and fur.",
+        "More faces: tap your pet's nose and it looks amazed with big eyes. Now and then it winks at you.",
+        "The ears now move on their own: they twitch now and then, droop in sleep and perk up when your pet is amazed.",
+        "New in the pet shop to save up for: pet castle, aquarium, bookshelf, royal bed, moon lamp, cloud cushion, two rugs, two pictures, a feather toy and a robot mouse.",
+        "Friendship grows more slowly once your pet is grown up: level 20 is now a goal for many weeks.",
+        "Toy box rounds pay a few coins less. Friendship levels you already reached stay.",
+        "New app icon: the kitten in soft 3D there too.",
+        "New: dog, bunny and fox are now soft 3D pets too, in every breed and fur."
+      ]
+    },
+    {
       "version": "0.1.6",
       "date": "2026-12-26",
       "de": [
@@ -165,5 +199,5 @@
       "Later: getting Echo Paws ready for the Play Store"
     ]
   },
-  "updated": "2026-12-26T18:04:17Z"
+  "updated": "2026-12-27T09:45:34Z"
 }

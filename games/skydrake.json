@@ -3,6 +3,20 @@
   "id": "skydrake",
   "changelog": [
     {
+      "version": "0.1.14",
+      "date": "2026-12-27",
+      "de": [
+        "Behoben: Fehlermeldungen im Log beim Antippen von Knöpfen, die sich sofort neu aufbauen (z. B. Tutorial «Weiter»).",
+        "Neu: Zoom-Knopf unter der Minikarte. Ein Tipp wechselt zwischen 100, 85 und 70 %, weit weg siehst du deutlich mehr von der Insel. Die Wahl bleibt gespeichert.",
+        "Der goldene Pfeil heisst jetzt «Neue Insel» und zeigt nur noch zu Inseln, die du schon erreichst. Ist der Weg noch zu, gibt es keinen Pfeil, die Zeile unten sagt, was fehlt."
+      ],
+      "en": [
+        "Fixed: error messages in the log when tapping buttons that rebuild at once (e.g. tutorial «Next»).",
+        "New: zoom button under the minimap. A tap steps 100, 85 and 70 %; far out you see much more of the island. The choice is saved.",
+        "The gold arrow now says «New island» and only points to islands you can reach already. When the way is still closed there is no arrow; the line at the bottom says what is missing."
+      ]
+    },
+    {
       "version": "0.1.13",
       "date": "2026-12-26",
       "de": [
@@ -319,5 +333,5 @@
       "Tune pace and prices after the first feedback"
     ]
   },
-  "updated": "2026-12-26T14:42:09Z"
+  "updated": "2026-12-27T18:05:09Z"
 }

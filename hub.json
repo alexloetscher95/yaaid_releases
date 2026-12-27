@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T18:52:44Z",
+  "updated": "2026-12-27T19:27:54Z",
   "games": [
     {
       "id": "hub",
@@ -281,12 +281,12 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.73",
-        "version_code": 73,
+        "version_name": "0.2.74",
+        "version_code": 74,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/reclaim_the_realm.apk",
-        "apk_sha256": "44f7eb4b1682da1d532688afb8015a30398b1a0088d7b642b2bdef118e0dc1af",
-        "apk_size": 181786353
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.74/reclaim_the_realm.apk",
+        "apk_sha256": "6fa34b348b6c1e55e508eb1d3abf0d30c412195aa7898aac457ecd7c0a73e591",
+        "apk_size": 181786564
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
@@ -296,41 +296,39 @@
       "media": {
         "poster": "media/reclaim_the_realm/poster_9934f2a5c9.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.74/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.74/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.74/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.74/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.74/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.74/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.74/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.74/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.74/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.74/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.74/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.73/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.74/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.74/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.74/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.74/shot_08.jpg"
         ]
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Der AUTO-Knopf ist ausgeschaltet besser zu sehen, und Hinweise überdecken den Mond-Knopf nicht mehr.",
-          "Weniger Ruckler beim Laufen durch neue Gegenden, nach einer Reise und nach dem Befreien eines Gebiets: die Welt baut sich schneller auf.",
-          "Behoben: Fehlermeldungen im Log beim Antippen von Knöpfen, die sich sofort neu aufbauen (z. B. Tutorial «Weiter»)."
+          "Kein kurzes Einfrieren mehr, wenn das Spiel in den Einstellungen oder Extras zweimal schnell hintereinander speichert.",
+          "Das Ausrüstungsfenster passt jetzt auch auf kleine Handys (es wird bei Bedarf etwas kleiner gezeichnet)."
         ],
         "en": [
-          "The AUTO button is easier to see when off, and hints no longer cover the moon button.",
-          "Fewer stutters when walking into new parts of the world, after a journey and after freeing an area: the world builds up faster.",
-          "Fixed: error messages in the log when tapping buttons that rebuild at once (e.g. tutorial «Next»)."
+          "No more short freeze when the game saves twice in a row in the settings or extras.",
+          "The gear window now fits small phones too (it is drawn a little smaller when needed)."
         ]
       },
       "test_task": {
-        "de": "Befreie ein Gebiet auf Karte 2 und schliesse dort einen Riss. Passen Stärke und Belohnung?",
-        "en": "Free an area on map 2 and close a rift there. Do strength and reward feel right?"
+        "de": "Öffne Einstellungen und Extras, wechsle schnell Reiter und Optionen: Ruckelt es? Öffne die Tasche auf einem kleinen Handy.",
+        "en": "Open settings and extras, switch tabs and options quickly: does it stutter? Open the bag on a small phone."
       }
     },
     {

@@ -3,6 +3,18 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.74",
+      "date": "2026-12-27",
+      "de": [
+        "Kein kurzes Einfrieren mehr, wenn das Spiel in den Einstellungen oder Extras zweimal schnell hintereinander speichert.",
+        "Das Ausrüstungsfenster passt jetzt auch auf kleine Handys (es wird bei Bedarf etwas kleiner gezeichnet)."
+      ],
+      "en": [
+        "No more short freeze when the game saves twice in a row in the settings or extras.",
+        "The gear window now fits small phones too (it is drawn a little smaller when needed)."
+      ]
+    },
+    {
       "version": "0.2.73",
       "date": "2026-12-27",
       "de": [
@@ -1612,5 +1624,5 @@
       "Own sounds per enemy group and a voice for the heroine"
     ]
   },
-  "updated": "2026-12-27T18:52:44Z"
+  "updated": "2026-12-27T19:27:54Z"
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T08:12:10Z",
+  "updated": "2026-12-27T09:26:44Z",
   "games": [
     {
       "id": "hub",
@@ -80,8 +80,8 @@
       },
       "android": {
         "package": "com.yaaidgames.paw_pop",
-        "version_name": "0.4.45",
-        "version_code": 45,
+        "version_name": "0.4.46",
+        "version_code": 46,
         "min_version_code": 0,
         "play_url": "https://play.google.com/apps/internaltest/4701069558395036077"
       },
@@ -89,42 +89,42 @@
         "bundle": "com.yaaidgames.pawpop",
         "url_scheme": "yaaid-pawpop"
       },
-      "released": "2026-12-26",
+      "released": "2026-12-27",
       "media": {
         "poster": "media/paw_pop/poster_14901276b8.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.45/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.45/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.45/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.45/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.45/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.45/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.45/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.45/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.45/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.45/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.45/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.45/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.45/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.45/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.45/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_08.jpg"
         ]
       },
       "whats_new": {
         "de": [
-          "Brett-Team: Tiere tauschen und Looks wählen reagiert sofort, ohne kurzes Stocken.",
-          "Stern-Shop öffnet ohne Ruckeln."
+          "Cloud-Spielstand: Liegt ein Stand nirgends hinten (Level, Sterne, Münzen, Looks, Rekorde), übernimmt das Spiel ihn ohne Rückfrage. Gefragt wird nur noch bei echtem Zwiespalt.",
+          "Siegesfenster auf Spanisch, Italienisch und Portugiesisch passt wieder auf den Bildschirm."
         ],
         "en": [
-          "Board team: swapping animals and picking looks responds at once, without a short stutter.",
-          "The star shop opens without a hitch."
+          "Cloud save: when one game is nowhere behind the other (level, stars, coins, looks, records), it is kept without asking. You are only asked when each game is ahead somewhere.",
+          "The level-complete window fits the screen again in Spanish, Italian and Portuguese."
         ]
       },
       "test_task": {
-        "de": "Stell das Handy auf Deutsch: Steht unter dem Symbol, im Startbild und unter «Über» überall «Snug Hollow»?",
-        "en": "Set your phone to German: does it say «Snug Hollow» under the icon, on the start screen and in About?"
+        "de": "Auf zwei Geräten spielen, auf einem nur ein paar Münzen mehr holen: Beim Wechsel darf keine Frage «Welcher Spielstand bleibt?» kommen.",
+        "en": "Play on two devices, earn a few more coins on one: switching must not ask «Which game stays?»."
       },
       "known_issues": {
         "de": [],

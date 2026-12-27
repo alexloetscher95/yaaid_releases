@@ -3,6 +3,20 @@
   "id": "echo_paws",
   "changelog": [
     {
+      "version": "0.1.9",
+      "date": "2026-12-27",
+      "de": [
+        "Neue Töne: Klicks, Herzen, die Level-Melodie und der Sieg klingen jetzt nach echten Instrumenten, Fressen, Planschen, Schaum und Dusche nach echten Aufnahmen.",
+        "Neue Musik: ein ruhiges, verspieltes Stück, das besser zum gemütlichen Spielen passt.",
+        "Behoben: Fehlermeldungen im Log beim Antippen von Knöpfen, die sich sofort neu aufbauen (z. B. Tutorial «Weiter»)."
+      ],
+      "en": [
+        "New sounds: clicks, hearts, the level-up tune and the win jingle use real instruments now; eating, splashing, foam and the shower are real recordings.",
+        "New music: a calm, playful tune that fits cozy play better.",
+        "Fixed: error messages in the log when tapping buttons that rebuild at once (e.g. tutorial «Next»)."
+      ]
+    },
+    {
       "version": "0.1.8",
       "date": "2026-12-27",
       "de": [
@@ -229,5 +243,5 @@
       "Later: getting Echo Paws ready for the Play Store"
     ]
   },
-  "updated": "2026-12-27T14:16:22Z"
+  "updated": "2026-12-27T18:24:43Z"
 }

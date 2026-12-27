@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T13:54:48Z",
+  "updated": "2026-12-27T14:16:22Z",
   "games": [
     {
       "id": "hub",
@@ -1236,12 +1236,12 @@
       "feedback_key": "ep-105ea1bb24",
       "android": {
         "package": "com.yaaidgames.echo_paws",
-        "version_name": "0.1.7",
-        "version_code": 7,
+        "version_name": "0.1.8",
+        "version_code": 8,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.7/echo_paws.apk",
-        "apk_sha256": "c52eeb6f62bb2e690762db17f0d67dc02cbc52ba1f1cf299be2c27938bafd3f8",
-        "apk_size": 37690919
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.8/echo_paws.apk",
+        "apk_sha256": "91962bef62f93b93e07e2f251e73e8ea0045acab4a4634eeef0bc35ce3e7a17f",
+        "apk_size": 39070239
       },
       "released": "2026-12-27",
       "ios": {
@@ -1250,55 +1250,51 @@
       },
       "whats_new": {
         "de": [
-          "Garten: In der Jahreszeiten-Leiste ist «Weihnachten» jetzt so gross wie die anderen Jahreszeiten.",
-          "Der Garten öffnet ohne Ruckler: seine Bilder werden schon im Zimmer still vorgeladen.",
-          "Im Garten kannst du dein Tier jetzt streicheln, am Bauch kraulen und die Nase stupsen, wie im Zimmer.",
-          "Bei Regen und Schnee sitzt dein Tier im Garten in einer kleinen Holzhütte.",
-          "Dackel und Corgi haben jetzt einen richtigen Hals zwischen Kopf und Körper.",
-          "Neu: Die Katze ist jetzt ein weiches 3D-Tier, in allen Rassen und Fellen.",
-          "Mehr Gesichter: Tippst du dem Tier auf die Nase, staunt es mit grossen Augen. Ab und zu zwinkert es dir zu.",
-          "Die Ohren bewegen sich jetzt einzeln: Sie zucken ab und zu, hängen im Schlaf und spitzen sich, wenn das Tier staunt.",
-          "Neu im Tierladen: Tierschloss, Aquarium, Bücherregal, Königsbett, Mondlampe, Wolkenkissen, zwei Teppiche, zwei Bilder, Federangel und Robotermaus zum Sparen.",
-          "Die Freundschaft wächst nach dem Erwachsenwerden langsamer: Stufe 20 ist jetzt ein Ziel über viele Wochen.",
-          "Spielkisten-Runden bringen etwas weniger Münzen. Bisherige Freundschaftsstufen bleiben erhalten.",
-          "Neues App-Symbol: das Kätzchen jetzt auch dort in weichem 3D.",
-          "Neu: Auch Hund, Hase und Fuchs sind jetzt weiche 3D-Tiere, in allen Rassen und Fellen."
+          "Das Badezimmer ist jetzt weich in 3D: Fliesen, ein rundes Fenster, ein Handtuch, eine Badeente und eine Wanne mit Wasser und Schaum.",
+          "Die Besuchstiere im Garten sind jetzt weich in 3D: Vogel, Eichhörnchen, Schmetterling, Igel, Frosch, Eule und Glühwürmchen.",
+          "Katze und Hund klingen jetzt echt: Miauen, Schnurren und Bellen sind echte Tieraufnahmen. Auch der Herbstregen im Garten ist jetzt echter Regen.",
+          "Der Garten ist jetzt weich in 3D: Zaun, Baum, Wiese und Terrasse, dazu Frühling mit Blüten, Herbst mit buntem Laub, Winter mit Schnee und Weihnachten mit Lichterkette. Auch Futterhaus, Blumenbeet, Hundehütte, Planschbecken, Schneemann, Christbaum und die Hütte sind neu.",
+          "Im Tierladen sind die Bilder jetzt klarer: Lampen sind grösser, Kissen haben keinen grauen Rand mehr.",
+          "Apportieren und Seifenblasen spielen jetzt auf einem weichen 3D-Rasen mit Büschen, Blumen und einer Hecke.",
+          "Auch das Spielzeug ist jetzt weich in 3D: Wasserball, Spielmaus, Kauknochen, Tunnel, Federangel und Robotermaus.",
+          "Stimme: «Tierisch» und «Tierlaute» sind weg. Hatte dein Tier eine davon, spricht es jetzt wieder normal.",
+          "Beim Nachsprechen klingt jede Tierart jetzt deutlich anders: der Hund tief und brummig, die Katze hell, der Fuchs keckernd und der Hase hoch und flatternd. Auch Niedlich, Lustig und Brummig sind kräftiger.",
+          "Neu in den Einstellungen unter «Ton»: «Tierantworten». Mit eigenem Schalter und Regler stellst du ein, wie laut dein Tier dir nachspricht und antwortet. Die übrigen Geräusche bleiben, wie sie sind.",
+          "Das Wohnzimmer ist jetzt weich in 3D, wie die Tiere: Fenster mit Aussicht, Sofa, Holzboden und alle Möbel aus dem Tierladen mit sanften Schatten."
         ],
         "en": [
-          "Garden: In the season bar, «Christmas» is now as big as the other seasons.",
-          "The garden opens without a hitch: its pictures load quietly while you are in the room.",
-          "In the garden you can now stroke your pet, rub its belly and boop its nose, like in the room.",
-          "In rain and snow your pet sits in a little wooden hut in the garden.",
-          "Dachshund and corgi now have a proper neck between head and body.",
-          "New: the cat is now a soft 3D pet, in every breed and fur.",
-          "More faces: tap your pet's nose and it looks amazed with big eyes. Now and then it winks at you.",
-          "The ears now move on their own: they twitch now and then, droop in sleep and perk up when your pet is amazed.",
-          "New in the pet shop to save up for: pet castle, aquarium, bookshelf, royal bed, moon lamp, cloud cushion, two rugs, two pictures, a feather toy and a robot mouse.",
-          "Friendship grows more slowly once your pet is grown up: level 20 is now a goal for many weeks.",
-          "Toy box rounds pay a few coins less. Friendship levels you already reached stay.",
-          "New app icon: the kitten in soft 3D there too.",
-          "New: dog, bunny and fox are now soft 3D pets too, in every breed and fur."
+          "The bathroom is soft 3D now: tiles, a round window, a towel, a rubber duck and a tub with water and foam.",
+          "The garden visitors are soft 3D now: bird, squirrel, butterfly, hedgehog, frog, owl and fireflies.",
+          "Cats and dogs now sound real: meowing, purring and barking are real animal recordings. The autumn rain in the garden is real rain now too.",
+          "The garden is soft 3D now: fence, tree, lawn and terrace, with blossoms in spring, colourful leaves in autumn, snow in winter and fairy lights at Christmas. The bird house, flower bed, kennel, paddling pool, snowman, Christmas tree and hut are new too.",
+          "The pet shop pictures are clearer: lamps are bigger and cushions no longer have a grey edge.",
+          "Fetch and Bubbles now play on a soft 3D lawn with bushes, flowers and a hedge.",
+          "The toys are soft 3D now too: beach ball, toy mouse, chew bone, tunnel, feather wand and robot mouse.",
+          "Voice: «Animal» and «Pet sounds» are gone. If your pet had one, it speaks normally again.",
+          "When repeating you, every kind now sounds clearly different: the dog low and growly, the cat bright, the fox chattering and the bunny high and fluttery. Cute, Funny and Grumbly are stronger too.",
+          "New in the settings under «Sound»: «Pet answers». With its own switch and slider you set how loud your pet repeats you and answers. The other sounds stay as they are.",
+          "The living room is now soft 3D, like the pets: a window with a view, a sofa, a wooden floor and every piece of shop furniture with soft shadows."
         ]
       },
-      "test_task": "Probier im Spiegel des Kleiderschranks Hund-, Hasen- und Fuchsrassen an: Sitzen Accessoires und Gesicht richtig?",
+      "test_task": "Schau dir das Zimmer an und stell im Tierladen ein paar Möbel auf (Kletterbaum, Aquarium, Teppiche, Lampe, Kissen, Körbchen). Steht alles an seinem Platz und passt zum Tier?",
       "media": {
-        "poster": "media/echo_paws/poster_f605b8566a.png",
+        "poster": "media/echo_paws/poster_b921f62630.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.7/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.7/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.7/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.7/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.7/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.7/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.7/shot_07.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.8/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.8/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.8/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.8/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.8/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.8/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.8/shot_07.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.7/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.7/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.7/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.7/shot_06.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.8/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.8/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.8/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.8/shot_06.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.7/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.8/trailer.ogv"
       }
     }
   ]

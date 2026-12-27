@@ -3,6 +3,36 @@
   "id": "echo_paws",
   "changelog": [
     {
+      "version": "0.1.8",
+      "date": "2026-12-27",
+      "de": [
+        "Das Badezimmer ist jetzt weich in 3D: Fliesen, ein rundes Fenster, ein Handtuch, eine Badeente und eine Wanne mit Wasser und Schaum.",
+        "Die Besuchstiere im Garten sind jetzt weich in 3D: Vogel, Eichhörnchen, Schmetterling, Igel, Frosch, Eule und Glühwürmchen.",
+        "Katze und Hund klingen jetzt echt: Miauen, Schnurren und Bellen sind echte Tieraufnahmen. Auch der Herbstregen im Garten ist jetzt echter Regen.",
+        "Der Garten ist jetzt weich in 3D: Zaun, Baum, Wiese und Terrasse, dazu Frühling mit Blüten, Herbst mit buntem Laub, Winter mit Schnee und Weihnachten mit Lichterkette. Auch Futterhaus, Blumenbeet, Hundehütte, Planschbecken, Schneemann, Christbaum und die Hütte sind neu.",
+        "Im Tierladen sind die Bilder jetzt klarer: Lampen sind grösser, Kissen haben keinen grauen Rand mehr.",
+        "Apportieren und Seifenblasen spielen jetzt auf einem weichen 3D-Rasen mit Büschen, Blumen und einer Hecke.",
+        "Auch das Spielzeug ist jetzt weich in 3D: Wasserball, Spielmaus, Kauknochen, Tunnel, Federangel und Robotermaus.",
+        "Stimme: «Tierisch» und «Tierlaute» sind weg. Hatte dein Tier eine davon, spricht es jetzt wieder normal.",
+        "Beim Nachsprechen klingt jede Tierart jetzt deutlich anders: der Hund tief und brummig, die Katze hell, der Fuchs keckernd und der Hase hoch und flatternd. Auch Niedlich, Lustig und Brummig sind kräftiger.",
+        "Neu in den Einstellungen unter «Ton»: «Tierantworten». Mit eigenem Schalter und Regler stellst du ein, wie laut dein Tier dir nachspricht und antwortet. Die übrigen Geräusche bleiben, wie sie sind.",
+        "Das Wohnzimmer ist jetzt weich in 3D, wie die Tiere: Fenster mit Aussicht, Sofa, Holzboden und alle Möbel aus dem Tierladen mit sanften Schatten."
+      ],
+      "en": [
+        "The bathroom is soft 3D now: tiles, a round window, a towel, a rubber duck and a tub with water and foam.",
+        "The garden visitors are soft 3D now: bird, squirrel, butterfly, hedgehog, frog, owl and fireflies.",
+        "Cats and dogs now sound real: meowing, purring and barking are real animal recordings. The autumn rain in the garden is real rain now too.",
+        "The garden is soft 3D now: fence, tree, lawn and terrace, with blossoms in spring, colourful leaves in autumn, snow in winter and fairy lights at Christmas. The bird house, flower bed, kennel, paddling pool, snowman, Christmas tree and hut are new too.",
+        "The pet shop pictures are clearer: lamps are bigger and cushions no longer have a grey edge.",
+        "Fetch and Bubbles now play on a soft 3D lawn with bushes, flowers and a hedge.",
+        "The toys are soft 3D now too: beach ball, toy mouse, chew bone, tunnel, feather wand and robot mouse.",
+        "Voice: «Animal» and «Pet sounds» are gone. If your pet had one, it speaks normally again.",
+        "When repeating you, every kind now sounds clearly different: the dog low and growly, the cat bright, the fox chattering and the bunny high and fluttery. Cute, Funny and Grumbly are stronger too.",
+        "New in the settings under «Sound»: «Pet answers». With its own switch and slider you set how loud your pet repeats you and answers. The other sounds stay as they are.",
+        "The living room is now soft 3D, like the pets: a window with a view, a sofa, a wooden floor and every piece of shop furniture with soft shadows."
+      ]
+    },
+    {
       "version": "0.1.7",
       "date": "2026-12-27",
       "de": [
@@ -199,5 +229,5 @@
       "Later: getting Echo Paws ready for the Play Store"
     ]
   },
-  "updated": "2026-12-27T09:45:34Z"
+  "updated": "2026-12-27T14:16:22Z"
 }

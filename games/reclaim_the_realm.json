@@ -3,6 +3,28 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.75",
+      "date": "2026-12-27",
+      "de": [
+        "Bewohner stehen im Dorf nicht mehr halb hinter einem Dach (beim Stall, Steinbruch, Holzfäller und Markt).",
+        "Wenn du stirbst, fällt dein Held um, das Bild wird grau und «Du bist tot» erscheint. Mit «Wiederbeleben» geht es am Lagerfeuer weiter.",
+        "Wildtiere, die zurückschlagen, beissen jetzt spürbar statt ständig «verfehlt» zu zeigen.",
+        "Bei den Bauplätzen liegen keine Steine und Kräuter mehr.",
+        "Das Mond-/Sonnen-Symbol unter der Karte ist grösser.",
+        "Der Zoom-Knopf ist von Spielbeginn an da.",
+        "Der Mond-Knopf (Nacht überspringen) zeigt seinen Mond jetzt gross und gut sichtbar statt als winzigen Punkt."
+      ],
+      "en": [
+        "Villagers no longer stand half hidden behind a roof (at the stable, quarry, woodcutter and market).",
+        "When you die, your hero falls over, the picture turns grey and «You are dead» shows. «Revive» brings you back at the campfire.",
+        "Wild animals that fight back now really bite instead of showing «missed» over and over.",
+        "No more rocks or herbs next to the building plots.",
+        "The moon/sun symbol under the map is bigger.",
+        "The zoom button is there from the very start.",
+        "The moon button (skip the night) now shows a big, clear moon instead of a tiny speck."
+      ]
+    },
+    {
       "version": "0.2.74",
       "date": "2026-12-27",
       "de": [
@@ -1624,5 +1646,5 @@
       "Own sounds per enemy group and a voice for the heroine"
     ]
   },
-  "updated": "2026-12-27T19:27:54Z"
+  "updated": "2026-12-27T21:46:47Z"
 }

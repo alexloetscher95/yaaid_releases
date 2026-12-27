@@ -3,6 +3,22 @@
   "id": "moonquill",
   "changelog": [
     {
+      "version": "0.2.12",
+      "date": "2026-12-27",
+      "de": [
+        "Akademie-Karte: Das Fenster «Die Akademie herrichten» ragt nicht mehr über den rechten Rand, die Knöpfe «Noch nicht» und «Silber zahlen» passen jetzt nebeneinander.",
+        "Figur-Baukasten: Jede Frisur gibt es jetzt in jeder Haarfarbe. Vorher zeigte zum Beispiel Stirnband mit blonden Haaren still braune Haare oder eine andere Frisur.",
+        "Figur-Baukasten: Jede Frisur passt jetzt zu jedem Umhang. Vorher zeigte zum Beispiel Kapuze mit weinrotem Umhang still lange Haare.",
+        "Der helle Rand um Umhang und Stiefel der Figur ist weg."
+      ],
+      "en": [
+        "Academy map: the «Fix up the academy» window no longer sticks out past the right edge; «Not yet» and «Pay silver» now fit side by side.",
+        "Character creator: every hair style now comes in every hair colour. Before, a headband with blond hair quietly showed brown hair or another style.",
+        "Character creator: every hair style now goes with every cloak. Before, a hood with the wine cloak quietly showed long hair instead.",
+        "The light rim around the figure's cloak and boots is gone."
+      ]
+    },
+    {
       "version": "0.2.11",
       "date": "2026-12-27",
       "de": [
@@ -349,11 +365,13 @@
   ],
   "roadmap": {
     "de": [
-      "Am Emulator nachmessen: Räume, Einstellungen und Halle flüssiger"
+      "Am Emulator nachmessen: Räume, Einstellungen und Halle flüssiger",
+      "Figur-Baukasten: neue Frisuren, Kleidung und Hüte"
     ],
     "en": [
-      "Measured on a phone: smoother rooms, settings and hall"
+      "Measured on a phone: smoother rooms, settings and hall",
+      "Character creator: new hair styles, clothes and hats"
     ]
   },
-  "updated": "2026-12-27T09:37:30Z"
+  "updated": "2026-12-27T14:57:02Z"
 }

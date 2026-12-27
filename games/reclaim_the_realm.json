@@ -1570,12 +1570,14 @@
   ],
   "roadmap": {
     "de": [
-      "Karte 2 bekommt eigene Figuren für die Elementare und Thyra",
-      "Held erschaffen: Heldin oder Held, Frisur, Bart, Haar- und Hautfarbe und Name"
+      "Karte 2 bekommt eigene Figuren für die Elementare",
+      "Neue Talentbäume: drei Bäume je Waffe mit echter Wahl",
+      "Eigene Töne je Gegnergruppe und eine Stimme für die Heldin"
     ],
     "en": [
-      "Map 2 gets its own figures for the elementals and Thyra",
-      "Create your hero: heroine or hero, hairstyle, beard, hair and skin colour and name"
+      "Map 2 gets its own figures for the elementals",
+      "New talent trees: three trees per weapon with real choices",
+      "Own sounds per enemy group and a voice for the heroine"
     ]
   },
   "updated": "2026-12-27T13:54:48Z"

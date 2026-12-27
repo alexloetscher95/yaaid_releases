@@ -3,6 +3,76 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.70",
+      "date": "2026-12-27",
+      "de": [
+        "Einstellungen: Die Minimap hat einen eigenen Reiter, «Anzeige» passt wieder ohne Scrollen.",
+        "Schmied: Die Kosten auf den Knöpfen brechen nicht mehr mitten im Wort um.",
+        "Ruhm: Das Grenzdorf hat drei eigene Boni – festere Mauern, schärfere Turm-Bolzen und mehr Waren von Expeditionen.",
+        "Kampftexte: Gleiche Wörter wie «Ausgewichen!» zählen jetzt hoch (×2, ×3), statt sich übereinander zu stapeln.",
+        "Grosse Karte: Gebietsnamen am Rand werden nicht mehr abgeschnitten.",
+        "Die Ziele sind jetzt in 10 Kapitel des Dorfältesten Anselm gegliedert: Jedes fertige Kapitel bringt eine eigene Belohnung (Ruhm, Rohstoffe, später ein Teil).",
+        "Das Hinweise-Fenster zeigt, in welchem Kapitel du bist und wie viele Ziele noch fehlen. Bisherige Kapitel werden einmal nachgezahlt.",
+        "Karte 2: Nach dem Sieg über Grozhak dankt eine eigene Seite und zeigt, was noch wartet. Im Kodex kannst du sie wieder ansehen.",
+        "Karte 2: Die Belagerung am Grenzdorf kommt jetzt vom Volk des tiefsten Gebiets, das du geöffnet hast, von Echsen bis Orks.",
+        "Belagerer sind ab Stufe 55 nicht mehr übermächtig.",
+        "Karte 2: Jedes befreite Gebiet bringt vier Bitten aus dem Grenzdorf, mit uralten und mythischen Gegenständen als Lohn.",
+        "Karte 2: Jedes Gebiet sieht jetzt anders aus: Sumpf, fahle Heide, Hochland, Elementarfelder, Schattenwald und verbrannte Kriegsmark.",
+        "Karte 2: In jedem Gebiet liegen jetzt vier Truhen und ein Schrein, zwei Truhen versteckt im Baumring.",
+        "Karte 2: Im Süden der Kriegsmark wartet der Endboss Grozhak, Morvaths General (Stufe 99). Fällt einer seiner Plünderer in seiner Nähe, gerät er in Wut. Orks lassen Kriegsstahl fallen, den der Schmied ab Stufe 92 braucht.",
+        "Karte 2: Hinter dem Schattenmarschall öffnet sich die Kriegsmark (Stufe 92 bis 100) mit dem Heer der Kriegsherren. Fällt ein Ork, geraten die Orks in seiner Nähe in Wut und werden schneller und härter. Die Höchststufe steigt auf 100.",
+        "Karte 2: Die Orks der Kriegsmark und Grozhak haben eigene Figuren.",
+        "Karte 2: Die Schattenelfen und Sylvara haben eigene Figuren.",
+        "Karte 2: Im Osten des Schattenhains wartet Sylvara, die Herrin der Nacht (Stufe 91). Sie trägt den Schattenschleier wie ihr Volk. Schattenelfen lassen Schattenseide fallen, die der Schmied ab Stufe 84 braucht.",
+        "Karte 2: Riesenjarl, Elementarfürst und Schattenmarschall an den Pässen sind etwas leichter.",
+        "Grosse Karte: Die Zoom-Knöpfe sind jetzt lila und auch auf hellem Nebel gut zu sehen.",
+        "Kodex: Die Gegner stehen jetzt auf Seiten (« Seite 1/3 ») und zeigen die Karte, auf der du gerade bist.",
+        "Schmiede: Viele Kosten stehen jetzt gut lesbar in einer eigenen Zeile unter den Knöpfen.",
+        "Der Mond/Sonne-Knopf verdeckt das offene Menü nicht mehr.",
+        "Feedback schickt jetzt deinen Spielstand mit (Häkchen im Formular, ohne Heldennamen). So können wir die Balance mit deinen echten Werten nachmessen.",
+        "Bitte bei Balance-Fragen einfach ein Feedback senden: dein Stand kommt automatisch mit.",
+        "Talentbäume ausgeglichen: Alle neun Wege machen jetzt ähnlich viel Schaden, jeder auf seine Art.",
+        "Eis ist stärker: Frost-Stapel machen Gegner brüchig (mehr Zauberschaden), und die Frostkugel trifft im Eis-Weg härter.",
+        "Gift-Fehler behoben: Die Giftwolke machte alle Gift-Stapel viel zu stark. Dafür hält sie jetzt länger, und Gift wirkt etwas stärker.",
+        "Scharfschütze: Die Ruhe-Punkte geben etwas weniger Schaden, er bleibt aber der beste Weg gegen einzelne Gegner.",
+        "Wiedereinstieg: Nach einem Sturz wachst du am zuletzt benutzten Lagerfeuer oder am Wegstein bzw. Teleport-Stein auf, zu dem du zuletzt gereist bist – auf beiden Karten.",
+        "Die Lagerfeuer der befreiten Gebiete brennen jetzt auf dem Dorfplatz beim Wegstein statt neben der Boss-Arena."
+      ],
+      "en": [
+        "Settings: the minimap has its own tab, «Display» fits without scrolling again.",
+        "Smith: the costs on the buttons no longer break in the middle.",
+        "Fame: the frontier village has three boons of its own – stouter walls, sharper tower bolts and more goods from expeditions.",
+        "Combat texts: repeated words like «Dodged!» now count up (×2, ×3) instead of piling up.",
+        "Big map: area names at the edge are no longer cut off.",
+        "Your goals now come in 10 chapters from the village elder Anselm: every finished chapter pays its own reward (fame, resources, later a piece of gear).",
+        "The hints window shows which chapter you are in and how many goals are left. Chapters you already finished are paid once.",
+        "Map 2: after beating Grozhak a page of its own thanks you and shows what is still waiting. You can see it again in the codex.",
+        "Map 2: the siege of the frontier village now comes from the people of the deepest area you have opened, from lizards to orcs.",
+        "Besiegers are no longer overpowered from level 55.",
+        "Map 2: every freed area brings four requests from the frontier village, paying ancient and mythic items.",
+        "Map 2: every area now looks different: marsh, pale heath, highlands, elemental wilds, shadow forest and the burnt warlords' march.",
+        "Map 2: every area now hides four chests and a shrine, two chests in a ring of trees.",
+        "Map 2: In the south of the Warlords' March the final boss Grozhak, Morvath's general, waits (level 99). When one of his raiders falls near him he flies into a fury. Orcs leave war steel, which the smith needs past level 92.",
+        "Map 2: behind the shadow marshal the Warlords' March opens (levels 92 to 100) with the warlords' host. When an orc falls, the orcs near it fly into a fury, faster and harder. The top level rises to 100.",
+        "Map 2: the orcs of the Warlords' March and Grozhak have figures of their own.",
+        "Map 2: the shadow elves and Sylvara have figures of their own.",
+        "Map 2: In the east of the Shadow Grove Sylvara, Mistress of the Night, waits (level 91). She wears the shadow veil like her people. Shadow elves leave shadow silk, which the smith needs past level 84.",
+        "Map 2: the giant jarl, the elemental lord and the shadow marshal at the passes are a bit easier.",
+        "Big map: the zoom buttons are now purple and easy to see on light fog.",
+        "Codex: the enemies now come in pages (« Page 1/3 ») and show the map you are on.",
+        "Smith: long costs now stand readable on their own line under the buttons.",
+        "The moon/sun button no longer covers the open menu.",
+        "Feedback now sends your game save along (box in the form, without the hero's name), so we can check the balance with your real values.",
+        "For balance questions just send feedback: your save comes along by itself.",
+        "Talent trees balanced: all nine paths now deal similar damage, each in its own way.",
+        "Ice is stronger: frost stacks make foes brittle (more spell damage), and the frost orb hits harder on the ice path.",
+        "Poison bug fixed: the poison cloud made every poison stack far too strong. It now lasts longer, and poison is a bit stronger.",
+        "Sharpshooter: calm pips give a little less damage, but it stays the best path against single foes.",
+        "Respawn: after a fall you wake at the campfire you used last, or at the waystone or teleport stone you last travelled to – on both maps.",
+        "The campfires of freed areas now burn on the village square by the waystone instead of beside the boss arena."
+      ]
+    },
+    {
       "version": "0.2.69",
       "date": "2026-12-26",
       "de": [
@@ -1458,13 +1528,15 @@
   ],
   "roadmap": {
     "de": [
-      "Karte 2 geht weiter: der Boss des Schattenhains, danach das Heer der Kriegsherren",
-      "Held erschaffen: Heldin oder Held, Frisur, Bart, Haar- und Hautfarbe und Name"
+      "Karte 2 bekommt eigene Figuren für die Elementare und Thyra",
+      "Held erschaffen: Heldin oder Held, Frisur, Bart, Haar- und Hautfarbe und Name",
+      "Dorfältester Anselm am Feuer: Er gibt die Kapitel, und befreite Bewohner bitten um einen kurzen Auftrag, bevor sie arbeiten"
     ],
     "en": [
-      "Map 2 continues: the boss of the Shadow Grove, then the warlords' army",
-      "Create your hero: heroine or hero, hairstyle, beard, hair and skin colour and name"
+      "Map 2 gets its own figures for the elementals and Thyra",
+      "Create your hero: heroine or hero, hairstyle, beard, hair and skin colour and name",
+      "Village elder Anselm by the fire hands out the chapters, and freed residents ask for a short task before they work"
     ]
   },
-  "updated": "2026-12-26T17:46:28Z"
+  "updated": "2026-12-27T08:12:10Z"
 }

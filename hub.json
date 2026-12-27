@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T18:05:09Z",
+  "updated": "2026-12-27T18:16:28Z",
   "games": [
     {
       "id": "hub",
@@ -1015,12 +1015,12 @@
       "feedback_key": "mq-7c41d9e2a5",
       "android": {
         "package": "com.yaaidgames.moonquill",
-        "version_name": "0.2.12",
-        "version_code": 12,
+        "version_name": "0.2.13",
+        "version_code": 13,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.12/moonquill.apk",
-        "apk_sha256": "34a7b0931c0b0fd0dadf0a298fb78a3940d4e16a34d05c21de02f09829fb6a7d",
-        "apk_size": 53656398
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/moonquill.apk",
+        "apk_sha256": "c0b0a13a07da70fc937d88ef7563f71eed41bc6de9e17baf67937215555b7b22",
+        "apk_size": 53660392
       },
       "released": "2026-12-27",
       "ios": {
@@ -1029,40 +1029,41 @@
       },
       "whats_new": {
         "de": [
-          "Akademie-Karte: Das Fenster «Die Akademie herrichten» ragt nicht mehr über den rechten Rand, die Knöpfe «Noch nicht» und «Silber zahlen» passen jetzt nebeneinander.",
-          "Figur-Baukasten: Jede Frisur gibt es jetzt in jeder Haarfarbe. Vorher zeigte zum Beispiel Stirnband mit blonden Haaren still braune Haare oder eine andere Frisur.",
-          "Figur-Baukasten: Jede Frisur passt jetzt zu jedem Umhang. Vorher zeigte zum Beispiel Kapuze mit weinrotem Umhang still lange Haare.",
-          "Der helle Rand um Umhang und Stiefel der Figur ist weg."
+          "Behoben: Fehlermeldungen im Log beim Antippen von Knöpfen, die sich sofort neu aufbauen (z. B. Tutorial «Weiter»).",
+          "Ergebnisse sagen «Züge: 1» statt «1 Züge», etwa im Lichträtsel und beim Wettstreit.",
+          "Zeichenkunde hängt die Tafel nicht mehr zwei Tage hintereinander verkehrt herum auf: Dieselbe Überraschung kommt nie an zwei Tagen in Folge."
         ],
         "en": [
-          "Academy map: the «Fix up the academy» window no longer sticks out past the right edge; «Not yet» and «Pay silver» now fit side by side.",
-          "Character creator: every hair style now comes in every hair colour. Before, a headband with blond hair quietly showed brown hair or another style.",
-          "Character creator: every hair style now goes with every cloak. Before, a hood with the wine cloak quietly showed long hair instead.",
-          "The light rim around the figure's cloak and boots is gone."
+          "Fixed: error messages in the log when tapping buttons that rebuild at once (e.g. tutorial «Next»).",
+          "Results now say «Moves: 1» instead of «1 moves», for example in the light puzzle and the contest.",
+          "Sign lessons no longer hang the board upside down two days in a row: the same surprise never comes on two days running."
         ]
       },
-      "test_task": "Wähle im Baukasten die Kapuze oder das Stirnband und dann einen anderen Umhang: Die Frisur muss bleiben.",
+      "test_task": {
+        "de": "Spiel Tag 3 und 4: Die verkehrte Tafel in Zeichenkunde kommt nur an einem der beiden Tage. Steht nach einem Rätsel «Züge: 1»?",
+        "en": "Play days 3 and 4: the upside-down board in sign lessons comes on only one of the two days. Does a puzzle result say «Moves: 1»?"
+      },
       "media": {
         "poster": "media/moonquill/poster_9e5ccee8bb.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.12/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.12/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.12/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.12/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.12/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.12/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.12/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.12/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.12/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.12/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.12/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.12/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.12/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.12/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.12/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/trailer.ogv"
       }
     },
     {

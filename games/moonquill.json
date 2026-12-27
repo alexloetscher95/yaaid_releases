@@ -3,6 +3,20 @@
   "id": "moonquill",
   "changelog": [
     {
+      "version": "0.2.13",
+      "date": "2026-12-27",
+      "de": [
+        "Behoben: Fehlermeldungen im Log beim Antippen von Knöpfen, die sich sofort neu aufbauen (z. B. Tutorial «Weiter»).",
+        "Ergebnisse sagen «Züge: 1» statt «1 Züge», etwa im Lichträtsel und beim Wettstreit.",
+        "Zeichenkunde hängt die Tafel nicht mehr zwei Tage hintereinander verkehrt herum auf: Dieselbe Überraschung kommt nie an zwei Tagen in Folge."
+      ],
+      "en": [
+        "Fixed: error messages in the log when tapping buttons that rebuild at once (e.g. tutorial «Next»).",
+        "Results now say «Moves: 1» instead of «1 moves», for example in the light puzzle and the contest.",
+        "Sign lessons no longer hang the board upside down two days in a row: the same surprise never comes on two days running."
+      ]
+    },
+    {
       "version": "0.2.12",
       "date": "2026-12-27",
       "de": [
@@ -373,5 +387,5 @@
       "Character creator: new hair styles, clothes and hats"
     ]
   },
-  "updated": "2026-12-27T14:57:02Z"
+  "updated": "2026-12-27T18:16:28Z"
 }

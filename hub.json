@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T17:28:07Z",
+  "updated": "2026-12-27T17:49:08Z",
   "games": [
     {
       "id": "hub",
@@ -281,12 +281,12 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.71",
-        "version_code": 71,
+        "version_name": "0.2.72",
+        "version_code": 72,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.71/reclaim_the_realm.apk",
-        "apk_sha256": "a2c7e35c85fcfb627e1d625604d2a5b7bf1cba7fedbb5540af236806169a9ab1",
-        "apk_size": 181353144
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/reclaim_the_realm.apk",
+        "apk_sha256": "0e5014b6ddf929ff69240983bca3dbc12f2c59f98a1d62920cdf230a21ba6eb0",
+        "apk_size": 181784158
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
@@ -296,69 +296,45 @@
       "media": {
         "poster": "media/reclaim_the_realm/poster_9934f2a5c9.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.71/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.71/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.71/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.71/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.71/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.71/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.71/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.71/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.71/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.71/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.71/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.71/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.71/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.71/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.71/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.72/shot_08.jpg"
         ]
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Neu im Heimatdorf: Anselm, der Dorfälteste, steht beim Lagerfeuer. Er erzählt dir jedes Kapitel und nimmt es ab, wenn es fertig ist.",
-          "Ein «!» über Anselm heisst: neues Kapitel. Ein «?»: Kapitel fertig. Bleib kurz bei ihm stehen, gib es ab und hol dir die Belohnung.",
-          "Das Fenster «Hinweise» heisst jetzt «Aufträge» und hat Reiter: Haupt (Anselms Kapitel), Bewohner (ihre Aufträge mit Fortschritt), Bitten und Tipps.",
-          "«Erledigt» findest du jetzt als Knopf unten neben «Schliessen».",
-          "Befreite Bewohner bitten jetzt zuerst um einen kurzen Auftrag, der zu ihrem Handwerk passt, und arbeiten erst danach fürs Dorf.",
-          "Ist der Auftrag geschafft, steht ein blaues «?» über dem Bewohner. Geh zu ihm ins Dorf und gib ihn ab. Wer schon befreit war, arbeitet weiter wie bisher.",
-          "Ein neues Spiel beginnt mit AUTO aus. Jeder Spielstand merkt sich seinen eigenen AUTO-Schalter; bestehende Spielstände behalten ihre Einstellung. AUTO kämpft erst, wenn sein Knopf zu sehen ist.",
-          "Nach dem ersten Kampf, der dich Leben gekostet hat, erklärt ein Hinweis am Lebensbalken, wie Leben zurückkommt: von selbst kurz nach dem Kampf, sofort ganz am Lagerfeuer.",
-          "Der Ziel-Pfeil bei «Erreiche Stufe …» und «Besiege Gegner» zeigt nur noch auf grüne Gegner deiner Stufe, nicht mehr auf stärkere.",
-          "Thyra, die Herrin der Elemente, und der Klipptroll haben jetzt eigene Figuren.",
-          "Nachts im Dorf: Die Strassenlaternen leuchten jetzt wirklich, mit hellem Glas, Lichtkegel und einem Lichtfleck am Boden.",
-          "Lagerfeuer leuchten warm in den Flammen und auf dem Boden, die Fenster der Dorfhäuser glühen warmgelb. Die Nacht bleibt dunkel, ist aber nicht mehr grau.",
-          "Im Grenzdorf auf Karte 2 wartet Ragna, die Vorsteherin. Sie erzählt 8 Kapitel der Grenze (Dorf, Palisade, dann je Gebiet eines) und nimmt sie mit eigener Belohnung ab.",
-          "Die Schildträger-Lektion kommt erst, wenn du den Ausweich-Knopf hast.",
-          "Nachts schläft jetzt etwa die Hälfte der Wildtiere: Sie liegen still, und über ihnen steigen kleine «Z» auf.",
-          "Schlafende Tiere wachen auf, wenn du nahe herankommst oder zuschlägst; ein Schlag weckt auch die Tiere daneben. Ein Tipp erklärt es beim ersten Mal.",
-          "Tasche, Schmied und Runenschmiede: Bei Waffenstufe 100 ragen die Fenster nicht mehr über den Bildschirmrand, die Waffen-Reiter werden etwas kleiner geschrieben."
+          "Anselm im Heimatdorf und Ragna im Grenzdorf stehen jetzt als echte Figuren da, so wie die Bewohner: Anselm in lila Robe mit Stab, Ragna in grünem Mantel mit Speer.",
+          "Nachts liegt ein zweizeiliger Hinweis nicht mehr unter dem Mond-Knopf neben dem Zoom.",
+          "Karte: Die Zeile «Geheimnisse» bricht nie mehr mitten in «Riesenhöhen 0/5» um.",
+          "Runenschmiede, Schmied und Talente passen auch auf kleinen Bildschirmen ganz ins Bild.",
+          "Karte 2: In befreiten Gebieten reissen jetzt Risse auf. Aus ihnen kommt das Volk des Gebiets, und Schliessen bringt seinen Rohstoff."
         ],
         "en": [
-          "New in the home village: Anselm, the village elder, stands by the campfire. He tells you every chapter and takes it when it is done.",
-          "An «!» over Anselm means a new chapter, a «?» a finished one. Stop by him for a moment, hand it in and get its reward.",
-          "The «Hints» window is now called «Quests» and has tabs: Main (Anselm's chapters), People (their asks with progress), Requests and Tips.",
-          "«Done» is now a button at the bottom next to «Close».",
-          "Freed residents now first ask for a short task that fits their trade, and only then work for the village.",
-          "Once it is done a blue «?» shows over them. Walk up to them in the village and hand it in. Residents freed before keep working as before.",
-          "A new game starts with AUTO off. Every save keeps its own AUTO switch; existing saves keep their setting. AUTO only fights once its button is shown.",
-          "After the first fight that cost you life, a hint at the life bar explains how life comes back: by itself shortly after a fight, fully at once at a campfire.",
-          "The goal arrow for «Reach level …» and «Defeat enemies» now points only at green enemies of your level, no longer at stronger ones.",
-          "Thyra, mistress of the elements, and the cliff troll now have figures of their own.",
-          "At night in the village the street lanterns really shine now: bright glass, a cone of light and a pool of light on the ground.",
-          "Campfires glow warm in their flames and on the ground, and the windows of the village houses glow warm yellow. The night stays dark but is no longer grey.",
-          "Ragna, head of the frontier village, waits on map 2. She tells 8 chapters of the frontier (village, palisade, then one per area) and takes them in with their own reward.",
-          "The shield bearer lesson now waits until you have the dodge button.",
-          "At night about half the wild animals now sleep: they lie still with small «Z» rising above them.",
-          "Sleeping animals wake when you come close or strike; a blow wakes the animals next to them too. A tip explains it the first time.",
-          "Bag, smith and rune forge: at weapon level 100 the windows no longer stick out past the screen edge; the weapon tabs use a slightly smaller font."
+          "Anselm in the home village and Ragna in the Grenzdorf now stand there as real figures, like the residents: Anselm in a purple robe with a staff, Ragna in a green coat with a spear.",
+          "At night a two-line hint no longer lies under the moon button next to the zoom.",
+          "Map: the «Secrets» line never breaks inside a pair like «Giants' Heights 0/5» any more.",
+          "The rune forge, smith and talent windows now fit completely on small screens.",
+          "Map 2: rifts now tear open in freed areas. The area's people come out, closing one pays their resource."
         ]
       },
       "test_task": {
-        "de": "Befreie einen Bewohner und gib seinen Auftrag ab (blaues «?»), dann sprich mit Anselm am Lagerfeuer: Sind Auftragsbuch und Kapitel klar? Geh danach nachts auf die Sonnwiesen: Schlafen einige Tiere mit «Z» und wachen sie auf, wenn du nahe kommst?",
-        "en": "Free a resident and hand in their ask (blue «?»), then talk to Anselm at the campfire: are the quest book and the chapters clear? Then visit the Sun Meadows at night: do some animals sleep with «Z» and wake when you come close?"
+        "de": "Befreie ein Gebiet auf Karte 2 und schliesse dort einen Riss. Passen Stärke und Belohnung?",
+        "en": "Free an area on map 2 and close a rift there. Do strength and reward feel right?"
       }
     },
     {

@@ -3,6 +3,24 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.72",
+      "date": "2026-12-27",
+      "de": [
+        "Anselm im Heimatdorf und Ragna im Grenzdorf stehen jetzt als echte Figuren da, so wie die Bewohner: Anselm in lila Robe mit Stab, Ragna in grünem Mantel mit Speer.",
+        "Nachts liegt ein zweizeiliger Hinweis nicht mehr unter dem Mond-Knopf neben dem Zoom.",
+        "Karte: Die Zeile «Geheimnisse» bricht nie mehr mitten in «Riesenhöhen 0/5» um.",
+        "Runenschmiede, Schmied und Talente passen auch auf kleinen Bildschirmen ganz ins Bild.",
+        "Karte 2: In befreiten Gebieten reissen jetzt Risse auf. Aus ihnen kommt das Volk des Gebiets, und Schliessen bringt seinen Rohstoff."
+      ],
+      "en": [
+        "Anselm in the home village and Ragna in the Grenzdorf now stand there as real figures, like the residents: Anselm in a purple robe with a staff, Ragna in a green coat with a spear.",
+        "At night a two-line hint no longer lies under the moon button next to the zoom.",
+        "Map: the «Secrets» line never breaks inside a pair like «Giants' Heights 0/5» any more.",
+        "The rune forge, smith and talent windows now fit completely on small screens.",
+        "Map 2: rifts now tear open in freed areas. The area's people come out, closing one pays their resource."
+      ]
+    },
+    {
       "version": "0.2.71",
       "date": "2026-12-27",
       "de": [
@@ -1580,5 +1598,5 @@
       "Own sounds per enemy group and a voice for the heroine"
     ]
   },
-  "updated": "2026-12-27T13:54:48Z"
+  "updated": "2026-12-27T17:49:08Z"
 }

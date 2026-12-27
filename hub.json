@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T14:16:22Z",
+  "updated": "2026-12-27T14:45:46Z",
   "games": [
     {
       "id": "hub",
@@ -80,8 +80,8 @@
       },
       "android": {
         "package": "com.yaaidgames.paw_pop",
-        "version_name": "0.4.46",
-        "version_code": 46,
+        "version_name": "0.4.47",
+        "version_code": 47,
         "min_version_code": 0,
         "play_url": "https://play.google.com/apps/internaltest/4701069558395036077"
       },
@@ -93,38 +93,44 @@
       "media": {
         "poster": "media/paw_pop/poster_14901276b8.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.46/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.47/shot_08.jpg"
         ]
       },
       "whats_new": {
         "de": [
-          "Cloud-Spielstand: Liegt ein Stand nirgends hinten (Level, Sterne, Münzen, Looks, Rekorde), übernimmt das Spiel ihn ohne Rückfrage. Gefragt wird nur noch bei echtem Zwiespalt.",
-          "Siegesfenster auf Spanisch, Italienisch und Portugiesisch passt wieder auf den Bildschirm."
+          "Level 400 ist jetzt wirklich extrem schwer: weniger Züge, härtere Steine und ein eigenes Banner.",
+          "Die lila «sehr schweren» Level sind jetzt wirklich schwer, und jedes 100. Level ist ein extrem schweres Highlight.",
+          "Team schnell ändern: Sobald ein neues Tier offen ist, öffnen die tanzenden Tiere im Hauptmenü die Team-Auswahl.",
+          "Der Sterne-Shop heisst jetzt «Tiere» und hat drei Reiter: Team, Rassen und Neue Tiere (mit Fortschritt bis zum nächsten Tier).",
+          "Sterne klarer: oben «zum Ausgeben» (Antippen erklärt die Rechnung), beim Abenteuer «verdient»."
         ],
         "en": [
-          "Cloud save: when one game is nowhere behind the other (level, stars, coins, looks, records), it is kept without asking. You are only asked when each game is ahead somewhere.",
-          "The level-complete window fits the screen again in Spanish, Italian and Portuguese."
+          "Level 400 is now truly extremely hard: fewer moves, tougher rocks and its own banner.",
+          "The purple «super hard» levels are now really hard, and every 100th level is an extremely hard highlight.",
+          "Change your team fast: once a new animal is open, the dancing animals in the main menu open the team picker.",
+          "The star shop is now called «Animals» with three tabs: Team, Breeds and New animals (with progress to the next animal).",
+          "Clearer stars: «to spend» at the top (tap it for the maths), «earned» on the Adventure button."
         ]
       },
       "test_task": {
-        "de": "Auf zwei Geräten spielen, auf einem nur ein paar Münzen mehr holen: Beim Wechsel darf keine Frage «Welcher Spielstand bleibt?» kommen.",
-        "en": "Play on two devices, earn a few more coins on one: switching must not ask «Which game stays?»."
+        "de": "Tippe im Menü auf die tanzenden Tiere und tausche ein Tier im Team. Öffne dann «Tiere» und schau dir die drei Reiter an.",
+        "en": "Tap the dancing animals in the menu and swap one animal in your team. Then open «Animals» and look at the three tabs."
       },
       "known_issues": {
         "de": [],

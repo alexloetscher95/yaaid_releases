@@ -3,6 +3,24 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.47",
+      "date": "2026-12-27",
+      "de": [
+        "Level 400 ist jetzt wirklich extrem schwer: weniger Züge, härtere Steine und ein eigenes Banner.",
+        "Die lila «sehr schweren» Level sind jetzt wirklich schwer, und jedes 100. Level ist ein extrem schweres Highlight.",
+        "Team schnell ändern: Sobald ein neues Tier offen ist, öffnen die tanzenden Tiere im Hauptmenü die Team-Auswahl.",
+        "Der Sterne-Shop heisst jetzt «Tiere» und hat drei Reiter: Team, Rassen und Neue Tiere (mit Fortschritt bis zum nächsten Tier).",
+        "Sterne klarer: oben «zum Ausgeben» (Antippen erklärt die Rechnung), beim Abenteuer «verdient»."
+      ],
+      "en": [
+        "Level 400 is now truly extremely hard: fewer moves, tougher rocks and its own banner.",
+        "The purple «super hard» levels are now really hard, and every 100th level is an extremely hard highlight.",
+        "Change your team fast: once a new animal is open, the dancing animals in the main menu open the team picker.",
+        "The star shop is now called «Animals» with three tabs: Team, Breeds and New animals (with progress to the next animal).",
+        "Clearer stars: «to spend» at the top (tap it for the maths), «earned» on the Adventure button."
+      ]
+    },
+    {
       "version": "0.4.46",
       "date": "2026-12-27",
       "de": [
@@ -454,5 +472,5 @@
       "Retune levels 521 to 720 after your feedback"
     ]
   },
-  "updated": "2026-12-27T09:26:44Z"
+  "updated": "2026-12-27T14:45:46Z"
 }

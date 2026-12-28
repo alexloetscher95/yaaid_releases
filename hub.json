@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T22:09:53Z",
+  "updated": "2026-12-28T22:18:17Z",
   "games": [
     {
       "id": "hub",
@@ -1513,12 +1513,12 @@
       "feedback_key": "wf-3e8a51c7d2",
       "android": {
         "package": "com.yaaidgames.wardfire",
-        "version_name": "0.1.15",
-        "version_code": 15,
+        "version_name": "0.1.16",
+        "version_code": 16,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.15/wardfire.apk",
-        "apk_sha256": "ef044dd2b65abcfcc8c0156055cf65c538abf4c638c68e1e82654a3a6a5ff26d",
-        "apk_size": 37480329
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.16/wardfire.apk",
+        "apk_sha256": "c25d04d59772ef48172138b1f9e5d921820aacb6a0bec70e43ff0b0036e3666b",
+        "apk_size": 46630384
       },
       "released": "2026-12-28",
       "ios": {
@@ -1527,48 +1527,80 @@
       },
       "whats_new": {
         "de": [
-          "Wardfire hat ein eigenes App-Symbol: der Ritter mit erhobenem Schwert vor dem Lagerfeuer.",
-          "Der Keulen-Ork ist etwas weniger zäh, und Minute 3 bis 4 ist etwas ruhiger.",
-          "Bei vielen Treffern vibriert das Handy seltener (weniger Ruckler).",
-          "Eigene Töne: Schwerthieb, Rüstung, Feuer, Gebrüll und Münzen klingen jetzt echt.",
-          "Neue Musik «Am Wachtfeuer» mit Laute, Flöte und knisterndem Lagerfeuer.",
-          "Erste Version von Wardfire: Kapitel 1 «Pilzwald», Ritter mit sechs Waffen, sechs Teilen und drei Fusionen.",
-          "Keulen-Ork als Elite mit Schatztruhe, Pilzfürst als Boss nach 10 Minuten.",
-          "Lager mit vier Talenten, geführter erster Lauf."
+          "Neu: Ausrüstung! Nach jedem Lauf findest du Schwert, Helm, Harnisch, Stiefel, Ring oder Amulett in neun Seltenheiten.",
+          "Im Lager unter «Ausrüstung» legst du Teile an; drei gleiche verschmelzen zu einem selteneren.",
+          "Ist der Beutel voll, werden alte Teile zu Gold.",
+          "Schliesst das Handy die App mitten im Lauf, ist das gefundene Gold nicht mehr weg: Es wird beim nächsten Start ausbezahlt.",
+          "«Lauf beenden» zeigt jetzt «Lauf beendet» statt «Der Ritter ist gefallen».",
+          "Waldläuferin und Magierin: Hinweiszeile und Ergebnis sprechen von ihnen, nicht vom Ritter.",
+          "«Tutorial nochmal» mitten im Lauf zahlt das Gold des Laufs zuerst aus.",
+          "Erster Lauf: Die Lektion bei der Kartenwahl liegt nicht mehr über dem Titel.",
+          "Feedback geht nicht mehr verloren: Was noch nicht angekommen ist, bleibt auf dem Handy und wird später nochmals gesendet.",
+          "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück.",
+          "Neu: Kapitel 3 «Frostpass»! Es öffnet, sobald du den Moorgeist besiegt hast.",
+          "Schnelle Frostwölfe, Kristallwesen, der Splitterfürst und am Ende der Yeti. Noch mehr Gold und die seltenste Ausrüstung.",
+          "Fehler behoben: Nach einem verlorenen Lauf steht jetzt der richtige Held im Titel.",
+          "Neu: zwei Heldinnen! Die Waldläuferin startet mit der Armbrust, die Magierin mit dem Feuerball.",
+          "Tippe im Lager auf den Helden am Feuer, um sie mit Gold freizuschalten und zu wählen.",
+          "Neu: Kapitel 2 «Moor»! Es öffnet sich, sobald du den Pilzfürsten einmal besiegt hast.",
+          "Im Moor warten Ratten, Irrlichter, Skelette, Moorschlangen und Untote, dazu der Sumpfjäger und der Moorgeist.",
+          "Das Moor zahlt mehr Gold und lässt seltenere Ausrüstung fallen. Im Lager wählst du das Kapitel.",
+          "Der Ritter ist robuster: +20 Leben und 10 % Rüstung.",
+          "Schadenszahlen stapeln sich am Boss nicht mehr so dicht.",
+          "Schadenszahlen: Über getroffenen Gegnern steigen Zahlen auf, grosse Treffer golden.",
+          "Schlägt der Boss zu, wackelt das Bild kurz.",
+          "Beides kannst du in Einstellungen » Anzeige ausschalten.",
+          "Neuer Look nach dem yaaid-Styleguide: Hauptknöpfe in einem dunkleren Glut-Orange mit gut lesbarer weisser Schrift, Nebenknöpfe weiss mit orangem Rand, Schalter mit Haken.",
+          "Im Lager oben rechts und im Pausenmenü je ein Knopf für Musik und für Töne.",
+          "Die Knöpfe unten im Lager haben einen Rand und heben sich besser vom Pergament ab.",
+          "Beim Start erscheint das neue yaaid-Logo, im «Über»-Fenster die Plakette «ein Spiel von yaaid.»."
         ],
         "en": [
-          "Wardfire has its own app icon: the knight with his sword raised in front of the campfire.",
-          "The club orc is a little less tough, and minutes 3 to 4 are a little calmer.",
-          "When you take many hits the phone buzzes less often (fewer stutters).",
-          "Own sounds: sword swings, armour, fire, roars and coins now sound real.",
-          "New music «At the Watchfire» with lute, flute and a crackling campfire.",
-          "First version of Wardfire: chapter 1 «Mushroom Wood», a knight with six weapons, six items and three fusions.",
-          "Club orc as an elite with a treasure chest, the Mushroom Lord as the boss after 10 minutes.",
-          "Camp with four talents, guided first run."
+          "New: gear! After every run you find a sword, helm, armour, boots, ring or amulet in nine rarities.",
+          "In the camp under «Gear» you wear them; three equal pieces merge into a rarer one.",
+          "When the bag is full, old pieces turn into gold.",
+          "If the phone closes the app mid-run, the gold you found is no longer lost: it is paid at the next start.",
+          "«Leave run» now says «Run ended» instead of «The knight is down».",
+          "Ranger and mage: the hint line and the result talk about them, not the knight.",
+          "«Replay tutorial» mid-run pays the run's gold first.",
+          "First run: the lesson at the card pick no longer covers the title.",
+          "Feedback is no longer lost: anything not delivered yet stays on the phone and is sent again later.",
+          "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards.",
+          "New: Chapter 3 «Frost Pass»! It opens once you beat the Moor Wraith.",
+          "Fast frost wolves, crystal beasts, the shard lord and the Yeti at the end. Even more gold and the rarest gear.",
+          "Fixed: after a lost run the title names the right hero.",
+          "New: two heroines! The ranger starts with the crossbow, the mage with the fireball.",
+          "Tap the hero at the camp fire to unlock them with gold and pick one.",
+          "New: chapter 2 «Moor»! It opens once you have beaten the Mushroom Lord.",
+          "Rats, wisps, skeletons, serpents and husks wait in the moor, with the bog hunter and the Moor Wraith.",
+          "The moor pays more gold and drops rarer gear. Pick the chapter in the camp.",
+          "The knight is sturdier: +20 life and 10 % armour.",
+          "Damage numbers no longer pile up so tightly on the boss.",
+          "Damage numbers: numbers rise above enemies you hit, big hits in gold.",
+          "When the boss slams, the screen shakes briefly.",
+          "You can turn both off in Settings » View.",
+          "New look following the yaaid style guide: main buttons in a darker ember orange with readable white text, side buttons white with an orange rim, switches with a tick.",
+          "One button for music and one for sounds at the top right of the camp and in the pause menu.",
+          "The buttons at the bottom of the camp have a rim and stand out better from the parchment.",
+          "The new yaaid logo at start, and the «a game by yaaid.» plaque in About."
         ]
       },
       "test_task": {
-        "de": "Spiel einen ganzen Lauf und sag, ob es zu leicht oder zu schwer war.",
-        "en": "Play a whole run and tell us whether it was too easy or too hard."
+        "de": "Tippe im Lager oben rechts Musik und Töne je einmal aus und wieder an, pausiere einen Lauf und versuche es dort auch, und öffne Einstellungen > Hilfe > Über.",
+        "en": "In the camp, switch music and sounds off and on again with the buttons at the top right, do the same in the pause menu of a run, then open Settings > Help > About."
       },
       "media": {
-        "poster": "media/wardfire/poster_d544d2ae23.png",
+        "poster": "media/wardfire/poster_686c09a883.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.15/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.15/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.15/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.15/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.15/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.15/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.15/shot_07.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.16/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.16/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.16/shot_03.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.15/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.15/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.15/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.15/shot_06.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.16/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.16/shot_03.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.15/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.16/trailer.ogv"
       }
     }
   ]

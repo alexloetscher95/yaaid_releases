@@ -3,6 +3,68 @@
   "id": "wardfire",
   "changelog": [
     {
+      "version": "0.1.16",
+      "date": "2026-12-28",
+      "de": [
+        "Neu: Ausrüstung! Nach jedem Lauf findest du Schwert, Helm, Harnisch, Stiefel, Ring oder Amulett in neun Seltenheiten.",
+        "Im Lager unter «Ausrüstung» legst du Teile an; drei gleiche verschmelzen zu einem selteneren.",
+        "Ist der Beutel voll, werden alte Teile zu Gold.",
+        "Schliesst das Handy die App mitten im Lauf, ist das gefundene Gold nicht mehr weg: Es wird beim nächsten Start ausbezahlt.",
+        "«Lauf beenden» zeigt jetzt «Lauf beendet» statt «Der Ritter ist gefallen».",
+        "Waldläuferin und Magierin: Hinweiszeile und Ergebnis sprechen von ihnen, nicht vom Ritter.",
+        "«Tutorial nochmal» mitten im Lauf zahlt das Gold des Laufs zuerst aus.",
+        "Erster Lauf: Die Lektion bei der Kartenwahl liegt nicht mehr über dem Titel.",
+        "Feedback geht nicht mehr verloren: Was noch nicht angekommen ist, bleibt auf dem Handy und wird später nochmals gesendet.",
+        "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück.",
+        "Neu: Kapitel 3 «Frostpass»! Es öffnet, sobald du den Moorgeist besiegt hast.",
+        "Schnelle Frostwölfe, Kristallwesen, der Splitterfürst und am Ende der Yeti. Noch mehr Gold und die seltenste Ausrüstung.",
+        "Fehler behoben: Nach einem verlorenen Lauf steht jetzt der richtige Held im Titel.",
+        "Neu: zwei Heldinnen! Die Waldläuferin startet mit der Armbrust, die Magierin mit dem Feuerball.",
+        "Tippe im Lager auf den Helden am Feuer, um sie mit Gold freizuschalten und zu wählen.",
+        "Neu: Kapitel 2 «Moor»! Es öffnet sich, sobald du den Pilzfürsten einmal besiegt hast.",
+        "Im Moor warten Ratten, Irrlichter, Skelette, Moorschlangen und Untote, dazu der Sumpfjäger und der Moorgeist.",
+        "Das Moor zahlt mehr Gold und lässt seltenere Ausrüstung fallen. Im Lager wählst du das Kapitel.",
+        "Der Ritter ist robuster: +20 Leben und 10 % Rüstung.",
+        "Schadenszahlen stapeln sich am Boss nicht mehr so dicht.",
+        "Schadenszahlen: Über getroffenen Gegnern steigen Zahlen auf, grosse Treffer golden.",
+        "Schlägt der Boss zu, wackelt das Bild kurz.",
+        "Beides kannst du in Einstellungen » Anzeige ausschalten.",
+        "Neuer Look nach dem yaaid-Styleguide: Hauptknöpfe in einem dunkleren Glut-Orange mit gut lesbarer weisser Schrift, Nebenknöpfe weiss mit orangem Rand, Schalter mit Haken.",
+        "Im Lager oben rechts und im Pausenmenü je ein Knopf für Musik und für Töne.",
+        "Die Knöpfe unten im Lager haben einen Rand und heben sich besser vom Pergament ab.",
+        "Beim Start erscheint das neue yaaid-Logo, im «Über»-Fenster die Plakette «ein Spiel von yaaid.»."
+      ],
+      "en": [
+        "New: gear! After every run you find a sword, helm, armour, boots, ring or amulet in nine rarities.",
+        "In the camp under «Gear» you wear them; three equal pieces merge into a rarer one.",
+        "When the bag is full, old pieces turn into gold.",
+        "If the phone closes the app mid-run, the gold you found is no longer lost: it is paid at the next start.",
+        "«Leave run» now says «Run ended» instead of «The knight is down».",
+        "Ranger and mage: the hint line and the result talk about them, not the knight.",
+        "«Replay tutorial» mid-run pays the run's gold first.",
+        "First run: the lesson at the card pick no longer covers the title.",
+        "Feedback is no longer lost: anything not delivered yet stays on the phone and is sent again later.",
+        "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards.",
+        "New: Chapter 3 «Frost Pass»! It opens once you beat the Moor Wraith.",
+        "Fast frost wolves, crystal beasts, the shard lord and the Yeti at the end. Even more gold and the rarest gear.",
+        "Fixed: after a lost run the title names the right hero.",
+        "New: two heroines! The ranger starts with the crossbow, the mage with the fireball.",
+        "Tap the hero at the camp fire to unlock them with gold and pick one.",
+        "New: chapter 2 «Moor»! It opens once you have beaten the Mushroom Lord.",
+        "Rats, wisps, skeletons, serpents and husks wait in the moor, with the bog hunter and the Moor Wraith.",
+        "The moor pays more gold and drops rarer gear. Pick the chapter in the camp.",
+        "The knight is sturdier: +20 life and 10 % armour.",
+        "Damage numbers no longer pile up so tightly on the boss.",
+        "Damage numbers: numbers rise above enemies you hit, big hits in gold.",
+        "When the boss slams, the screen shakes briefly.",
+        "You can turn both off in Settings » View.",
+        "New look following the yaaid style guide: main buttons in a darker ember orange with readable white text, side buttons white with an orange rim, switches with a tick.",
+        "One button for music and one for sounds at the top right of the camp and in the pause menu.",
+        "The buttons at the bottom of the camp have a rim and stand out better from the parchment.",
+        "The new yaaid logo at start, and the «a game by yaaid.» plaque in About."
+      ]
+    },
+    {
       "version": "0.1.15",
       "date": "2026-12-28",
       "de": [
@@ -29,13 +91,11 @@
   ],
   "roadmap": {
     "de": [
-      "Ausrüstung aus Truhen in neun Seltenheiten",
-      "Kapitel 2 im Moor und weitere Helden"
+      "Feinschliff: Minute 5 bis 7 etwas ruhiger für entspannte Spieler"
     ],
     "en": [
-      "Gear from chests in nine rarities",
-      "Chapter 2 in the moor and more heroes"
+      "Polish: minutes 5 to 7 a bit calmer for relaxed players"
     ]
   },
-  "updated": "2026-12-28T14:09:24Z"
+  "updated": "2026-12-28T22:18:17Z"
 }

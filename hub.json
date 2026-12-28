@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T17:30:46Z",
+  "updated": "2026-12-28T18:05:32Z",
   "games": [
     {
       "id": "hub",
@@ -216,12 +216,12 @@
       },
       "android": {
         "package": "com.yaaidgames.hilltop_hamlet",
-        "version_name": "0.7.40",
-        "version_code": 40,
+        "version_name": "0.7.41",
+        "version_code": 41,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.40/hilltop_hamlet.apk",
-        "apk_sha256": "281f8049e47aab320551523a6a6067c7b65ec73965f852b53654191a9768a716",
-        "apk_size": 35224370
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/hilltop_hamlet.apk",
+        "apk_sha256": "4b1a940ed2c4397e25cf9f3a83d85551726f822ba8aafc422cb2ff521d09073c",
+        "apk_size": 35228466
       },
       "ios": {
         "bundle": "com.yaaidgames.hilltophamlet",
@@ -231,37 +231,37 @@
       "media": {
         "poster": "media/hilltop_hamlet/poster_82afcbccf4.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.40/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.40/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.40/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.40/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.40/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.40/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.40/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.40/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.40/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.40/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.40/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.40/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.40/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.40/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.40/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_08.jpg"
         ]
       },
       "feedback_key": "hh-2e5c8b14fa",
       "whats_new": {
         "de": [
-          "Kleiner Fehler behoben: Knöpfe, die sich gerade neu aufbauen, reagieren beim Antippen jetzt sauber."
+          "Feedback geht nicht mehr verloren: Was noch nicht angekommen ist, bleibt auf dem Handy und wird später nochmals gesendet."
         ],
         "en": [
-          "Small fix: buttons that are just being rebuilt now react cleanly when tapped."
+          "Feedback is no longer lost: anything not delivered yet stays on the phone and is sent again later."
         ]
       },
       "test_task": {
-        "de": "Spiel eine Insel und tippe dabei zügig durch Bau-Menü und Wünsche: Reagiert jeder Knopf?",
-        "en": "Play an island and tap quickly through the build menu and wishes: does every button react?"
+        "de": "Schalte den Flugmodus ein und schick ein kurzes Feedback mit dem Wort «Flugmodus». Schalte das Internet wieder ein und öffne das Spiel nochmals: Das Feedback wird dann nachgeschickt.",
+        "en": "Turn on flight mode and send short feedback with the word «flight mode». Turn the internet back on and open the game again: the feedback is then sent later."
       }
     },
     {

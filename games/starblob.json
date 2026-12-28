@@ -3,6 +3,56 @@
   "id": "starblob",
   "changelog": [
     {
+      "version": "0.1.3",
+      "date": "2026-12-28",
+      "de": [
+        "Neue, eigene Gegner im Märchenwald: Pilzling, Waldmaus, Glanzkäfer, Krötchen, Ringelnatter, Netzspinne, Moosgolem und ein Pilzkönig mit Krone.",
+        "Sie sind rund und glänzend wie dein Schleim.",
+        "Eigene Töne: Der Sternschleim schmatzt, schlürft und blubbert, der Pilzkönig stampft hörbar.",
+        "Eigene Musik «Sternschleim im Märchenwald» mit Kalimba, Marimba und Holzflöte.",
+        "Auch im Frostwald eigene Gegner: Schneefuchs, Eiswirbel, Frostwolf, Eishirsch, Yeti, Eisgolem und ein eingerollter Frostwurm mit Eiskrone.",
+        "Neues Gebiet: der Frostwald! Nach dem Pilzkönig fliegst du mit der Kapsel hin, zurück geht es jederzeit.",
+        "Vier verschneite Zonen mit Fuchs, Eiswirbel, Wolf, Frosthirsch, Yeti und Eisgolem, oben wartet der Frostwurm.",
+        "Neues Gebiet: die Glutberge! Nach dem Frostwurm fliegst du mit der Kapsel hin.",
+        "Vier Zonen aus Asche, Lava und Basalt mit Funkenwicht, Glutkäfer, Feuersalamander, Lavaschnecke, Basaltkröte und Magmagolem, oben im Krater wartet der Glutdrache.",
+        "Neues Kapsel-Modul Sporen-Lockstoff: Gefressene Gegner kommen schneller wieder.",
+        "Das Kapsel-Fenster hat jetzt Reiter: «Module» und «Fliegen».",
+        "Trifft ein Biss mehrere Gegner, steht nur noch eine Zahl da (z. B. 120 ×3).",
+        "Die Welt braucht nur noch halb so viele Zeichenaufrufe: Lichtung und Wald sollten flüssiger laufen.",
+        "Stufe und Lebensbalken der Gegner stehen jetzt immer über Bäumen und Büschen.",
+        "Neues Kapsel-Modul Mutationslabor: Jede Mutation kann bis zu zwei Stufen höher.",
+        "Die Laborstufen schimmern golden an deinem Schleim.",
+        "Zwei neue Mutationen: Feenflügel (+8 % Tempo je Stufe) und Fühler (+12 % Reichweite je Stufe).",
+        "Beide sieht man am Schleim: Flügel auf dem Rücken, Fühler mit leuchtenden Spitzen.",
+        "Neue Mutation Saugmund: Jeder Biss heilt dich ein wenig.",
+        "Das Mutationen-Fenster hat jetzt Reiter «Kampf» und «Sinne».",
+        "Die Sporenwand vor dem Pilzkönig ist jetzt auch 3D: leuchtende Sporenballen."
+      ],
+      "en": [
+        "New enemies of our own in the fairy-tale forest: toadstool, wood mouse, shiny beetle, toadlet, ring snake, web spider, moss golem and a Mushroom King with a crown.",
+        "They are round and glossy like your slime.",
+        "Own sounds: the star slime chomps, slurps and bubbles, the Mushroom King stamps loudly.",
+        "Own music «Star Slime in the Fairy Forest» with kalimba, marimba and wooden flute.",
+        "Our own enemies in the Frostwood too: snow fox, ice whirl, frost wolf, ice stag, yeti, ice golem and a coiled Frost Wyrm with an ice crown.",
+        "New area: the Frostwood! After the Mushroom King your pod flies you there, and back whenever you like.",
+        "Four snowy zones with fox, ice whirl, wolf, frost stag, yeti and ice golem, the Frost Wyrm waits on top.",
+        "New area: the Ember Peaks! After the Frost Wyrm your pod flies you there.",
+        "Four zones of ash, lava and basalt with cinder imp, ember beetle, fire salamander, lava snail, basalt tortoise and magma golem, the Ember Drake waits in the crater.",
+        "New pod module spore lure: eaten enemies come back sooner.",
+        "The pod window now has tabs: «Modules» and «Fly».",
+        "When one bite hits several enemies, a single number shows (e.g. 120 ×3).",
+        "The world needs only half as many draw calls: the glade and the forest should run more smoothly.",
+        "Enemy levels and life bars now always show above trees and bushes.",
+        "New pod module mutation lab: every mutation can go up to two steps higher.",
+        "Lab steps shimmer golden on your slime.",
+        "Two new mutations: fairy wings (+8 % speed per step) and feelers (+12 % reach per step).",
+        "Both show on your slime: wings on its back, feelers with glowing tips.",
+        "New mutation sucker mouth: every bite heals you a little.",
+        "The mutations window now has the tabs «Fight» and «Senses».",
+        "The spore wall before the Mushroom King is 3D now too: glowing spore balls."
+      ]
+    },
+    {
       "version": "0.1.2",
       "date": "2026-12-28",
       "de": [
@@ -18,16 +68,8 @@
     }
   ],
   "roadmap": {
-    "de": [
-      "Eigene Töne und Musik für den Märchenwald",
-      "Zweites Gebiet hinter dem Pilzkönig",
-      "Mehr Mutationen und Kapsel-Module"
-    ],
-    "en": [
-      "Own sounds and music for the fairy-tale forest",
-      "A second area beyond the Mushroom King",
-      "More mutations and pod modules"
-    ]
+    "de": [],
+    "en": []
   },
-  "updated": "2026-12-28T00:37:35Z"
+  "updated": "2026-12-28T13:58:48Z"
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T13:49:51Z",
+  "updated": "2026-12-28T13:58:48Z",
   "games": [
     {
       "id": "hub",
@@ -1350,12 +1350,12 @@
       },
       "android": {
         "package": "com.yaaidgames.starblob",
-        "version_name": "0.1.2",
-        "version_code": 2,
+        "version_name": "0.1.3",
+        "version_code": 3,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/starblob.apk",
-        "apk_sha256": "4a7751b20825e3329ea22ced261719e4f59d5948e02fa3b6c28614508213feed",
-        "apk_size": 33990909
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.3/starblob.apk",
+        "apk_sha256": "4126632bbfbf14cde4daeaf5802efca36ceced6b5ccb7383367601a01f585956",
+        "apk_size": 37128286
       },
       "released": "2026-12-28",
       "ios": {
@@ -1365,40 +1365,76 @@
       "media": {
         "poster": "media/starblob/poster_cb36d5877f.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.3/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.3/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.3/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.3/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.3/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.3/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.3/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.3/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.3/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.3/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.3/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.3/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.3/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.3/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.3/trailer.ogv"
       },
       "whats_new": {
         "de": [
-          "Die erste Version von Starblob: ein Sternschleim im Märchenwald im 3D-Look, vier Zonen mit Hecken, sieben Gegnerarten und der Pilzkönig.",
-          "Gegner wehren sich ab dem ersten Biss; Ringe zeigen ihre Stärke.",
-          "Werte, Mutationen und die Kapsel (sammelt auch, wenn du weg bist) werden nach und nach frei."
+          "Neue, eigene Gegner im Märchenwald: Pilzling, Waldmaus, Glanzkäfer, Krötchen, Ringelnatter, Netzspinne, Moosgolem und ein Pilzkönig mit Krone.",
+          "Sie sind rund und glänzend wie dein Schleim.",
+          "Eigene Töne: Der Sternschleim schmatzt, schlürft und blubbert, der Pilzkönig stampft hörbar.",
+          "Eigene Musik «Sternschleim im Märchenwald» mit Kalimba, Marimba und Holzflöte.",
+          "Auch im Frostwald eigene Gegner: Schneefuchs, Eiswirbel, Frostwolf, Eishirsch, Yeti, Eisgolem und ein eingerollter Frostwurm mit Eiskrone.",
+          "Neues Gebiet: der Frostwald! Nach dem Pilzkönig fliegst du mit der Kapsel hin, zurück geht es jederzeit.",
+          "Vier verschneite Zonen mit Fuchs, Eiswirbel, Wolf, Frosthirsch, Yeti und Eisgolem, oben wartet der Frostwurm.",
+          "Neues Gebiet: die Glutberge! Nach dem Frostwurm fliegst du mit der Kapsel hin.",
+          "Vier Zonen aus Asche, Lava und Basalt mit Funkenwicht, Glutkäfer, Feuersalamander, Lavaschnecke, Basaltkröte und Magmagolem, oben im Krater wartet der Glutdrache.",
+          "Neues Kapsel-Modul Sporen-Lockstoff: Gefressene Gegner kommen schneller wieder.",
+          "Das Kapsel-Fenster hat jetzt Reiter: «Module» und «Fliegen».",
+          "Trifft ein Biss mehrere Gegner, steht nur noch eine Zahl da (z. B. 120 ×3).",
+          "Die Welt braucht nur noch halb so viele Zeichenaufrufe: Lichtung und Wald sollten flüssiger laufen.",
+          "Stufe und Lebensbalken der Gegner stehen jetzt immer über Bäumen und Büschen.",
+          "Neues Kapsel-Modul Mutationslabor: Jede Mutation kann bis zu zwei Stufen höher.",
+          "Die Laborstufen schimmern golden an deinem Schleim.",
+          "Zwei neue Mutationen: Feenflügel (+8 % Tempo je Stufe) und Fühler (+12 % Reichweite je Stufe).",
+          "Beide sieht man am Schleim: Flügel auf dem Rücken, Fühler mit leuchtenden Spitzen.",
+          "Neue Mutation Saugmund: Jeder Biss heilt dich ein wenig.",
+          "Das Mutationen-Fenster hat jetzt Reiter «Kampf» und «Sinne».",
+          "Die Sporenwand vor dem Pilzkönig ist jetzt auch 3D: leuchtende Sporenballen."
         ],
         "en": [
-          "The first version of Starblob: a star slime in a fairy-tale forest in a 3D look, four zones with hedges, seven kinds of enemies and the Mushroom King.",
-          "Enemies fight back after your first bite; rings show their strength.",
-          "Stats, mutations and the pod (collects while you are away) unlock step by step."
+          "New enemies of our own in the fairy-tale forest: toadstool, wood mouse, shiny beetle, toadlet, ring snake, web spider, moss golem and a Mushroom King with a crown.",
+          "They are round and glossy like your slime.",
+          "Own sounds: the star slime chomps, slurps and bubbles, the Mushroom King stamps loudly.",
+          "Own music «Star Slime in the Fairy Forest» with kalimba, marimba and wooden flute.",
+          "Our own enemies in the Frostwood too: snow fox, ice whirl, frost wolf, ice stag, yeti, ice golem and a coiled Frost Wyrm with an ice crown.",
+          "New area: the Frostwood! After the Mushroom King your pod flies you there, and back whenever you like.",
+          "Four snowy zones with fox, ice whirl, wolf, frost stag, yeti and ice golem, the Frost Wyrm waits on top.",
+          "New area: the Ember Peaks! After the Frost Wyrm your pod flies you there.",
+          "Four zones of ash, lava and basalt with cinder imp, ember beetle, fire salamander, lava snail, basalt tortoise and magma golem, the Ember Drake waits in the crater.",
+          "New pod module spore lure: eaten enemies come back sooner.",
+          "The pod window now has tabs: «Modules» and «Fly».",
+          "When one bite hits several enemies, a single number shows (e.g. 120 ×3).",
+          "The world needs only half as many draw calls: the glade and the forest should run more smoothly.",
+          "Enemy levels and life bars now always show above trees and bushes.",
+          "New pod module mutation lab: every mutation can go up to two steps higher.",
+          "Lab steps shimmer golden on your slime.",
+          "Two new mutations: fairy wings (+8 % speed per step) and feelers (+12 % reach per step).",
+          "Both show on your slime: wings on its back, feelers with glowing tips.",
+          "New mutation sucker mouth: every bite heals you a little.",
+          "The mutations window now has the tabs «Fight» and «Senses».",
+          "The spore wall before the Mushroom King is 3D now too: glowing spore balls."
         ]
       },
       "test_task": {
-        "de": "Spiel bis zum Pilzkönig: Wie lange hat es gedauert, und war ein Ring einmal unklar?",
-        "en": "Play until the Mushroom King: how long did it take, and was a ring ever unclear?"
+        "de": "Flieg vom Märchenwald in den Frostwald und weiter in die Glutberge: Läuft es überall flüssig, und erkennst du die neuen Gegner gut?",
+        "en": "Fly from the fairy-tale forest to the Frostwood and on to the Ember Peaks: does it run smoothly everywhere, and can you tell the new enemies apart?"
       }
     }
   ]

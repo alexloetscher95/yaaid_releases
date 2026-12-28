@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T20:38:47Z",
+  "updated": "2026-12-28T21:03:09Z",
   "games": [
     {
       "id": "hub",
@@ -289,12 +289,12 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.77",
-        "version_code": 77,
+        "version_name": "0.2.78",
+        "version_code": 78,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.77/reclaim_the_realm.apk",
-        "apk_sha256": "8340c14a9999470d92e26639cc50c46cdbe738519ca077cbe4da3002573f56a0",
-        "apk_size": 185619167
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/reclaim_the_realm.apk",
+        "apk_sha256": "ca613bd5be4c18bfda9817e33de13261df1eb91ffa1c897ca4a65f31bcf7a5ed",
+        "apk_size": 189103644
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
@@ -304,93 +304,57 @@
       "media": {
         "poster": "media/reclaim_the_realm/poster_9934f2a5c9.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.77/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.77/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.77/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.77/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.77/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.77/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.77/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.77/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.77/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.77/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.77/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.77/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.77/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.77/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.77/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_08.jpg"
         ]
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Der Boden hat jetzt Struktur: Gras mit weichen Flecken und Halmen, Wege mit Kieseln. Er passt so besser zu den Gebäuden im 3D-Look.",
-          "Ein neues Spiel meldet nicht mehr gleich «Neu in der Anleitung: Kombos»: Seiten zu Kombos, Varianten und Super öffnen erst mit einer Waffe, die du wirklich trägst.",
-          "Jeder Boss rast unter seinem eigenen Namen vor Zorn (vorher hiess es bei Karrak und allen anderen «Morgrim rast vor Zorn!»).",
-          "Nach einem Tod erklärt nur noch das Fenster «Du bist tot», was bleibt und was weg ist. Vorher sagten vier Texte dasselbe, und eine zweite Lektion konnte über dem Menü-Hinweis hängen, ohne dass man sie antippen konnte.",
-          "Du wachst vor dem Lagerfeuer auf statt darin: Die Flamme wuchs aus dem Hut.",
-          "Held, Kampf: Name, Waffenstufe und «EP ×3» passen in die Waffenkarte (der Text lief über Balken und Rand).",
-          "Tasche: Bei einer Waffe, die du nicht in der Hand hast, steht in der Mitte «Angezogen, wenn in der Hand» statt einer leeren Stelle.",
-          "Feedback geht nicht mehr verloren: Was noch nicht angekommen ist, bleibt auf dem Handy und wird später nochmals gesendet.",
-          "Die Sternwarte zeigt jetzt die Käfige gefangener Bewohner. Ein Riss-Zeichen gibt es nur noch, wo wirklich ein Riss offen ist.",
-          "Albtraum macht Gegner zäher, aber nicht mehr höher in der Stufe: keine Totenkopf-Gegner im Herz der Verderbnis mehr.",
-          "Liegt dein Ziel auf der anderen Karte, führt dich der gelbe Pfeil zum Teleport-Stein.",
-          "Wegsteine und Teleport-Steine öffnen doppelt so schnell.",
-          "Beute fällt nie mehr über der Stufe deiner Waffe, auch im Schacht.",
-          "In der Tasche zeigt jetzt jeder Waffen-Reiter (Schwert, Armbrust, Stab) seine eigene Zahl besserer Teile.",
-          "Auf Karte 2 gibt es auf jeder Stufe genug Gegner: Die ersten Stufen jedes Gebiets (etwa Stufe 52) hatten nur wenige Gruppen.",
-          "Normale Gegner kommen nach höchstens 2:30 Minuten wieder; nur Eliten, Lager und Bosse brauchen länger.",
-          "Ein rotes Horn auf Minimap und Karte zeigt das Torhaus, und eine kurze Erklärung zeigt, wie du mit dem Horn eine Belagerung startest.",
-          "Weniger Ruckler beim Erschaffen des Helden und beim Wechseln von Ausrüstung oder Waffe: Die Figur wird im Hintergrund etwa doppelt so schnell zusammengesetzt und sieht genau gleich aus.",
-          "Ein neues Spiel startet schneller ins erste Bild (das Meer um die Insel wird viel schneller vorbereitet).",
-          "Laufende Bauten zeigen auf Minimap und grosser Karte einen Hammer mit der Restzeit, fertige einen grünen Haken «bereit». In den Einstellungen unter Minimap kannst du sie ausblenden.",
-          "Doppeltipp auf die grosse Karte setzt deinen eigenen Marker: Der gelbe Pfeil führt dich hin. Antippen löscht ihn.",
-          "Im Lagerhaus kannst du die Tasche ausbauen: +6 Plätze je Stufe, bis 36.",
-          "Die Musik ist neu verteilt: Jedes Gebiet hat sein eigenes Stück, auch auf Karte 2.",
-          "«Held erschaffen» hat eigene Menü-Musik, die Belagerung des Grenzdorfs eigene Kampfmusik.",
-          "Die Palisade um das Grenzdorf sieht jetzt aus wie die Gebäude: spitze Holzpfähle im 3D-Look, auf Stufe 2 auf einer Steinmauer.",
-          "Runenrätsel: Bevor ein Runenstein leuchtet, entwirrst du seine Runenfäden. Zieh die Knoten, bis sich kein Faden mehr kreuzt (rot = kreuzt noch, blau = frei). Das erste Rätsel zeigt dir eine leuchtende Hand.",
-          "Tasche: Die Zeile «Tasche … (… andere) · Schmiedematerial» wird kleiner statt am Rand abgeschnitten.",
-          "Gegner klingen nach sich selbst: Tiere, Panzer, Steinwesen, Geister und Pflanzen haben eigene Schwert-Treffer, eigene Töne beim Besiegen und ein eigenes Elite-Knurren.",
-          "Die Heldin hat eine weibliche Stimme, wenn sie getroffen wird."
+          "Belohnungen feiern jetzt: Expeditionen, Truhen und erledigte Ziele zeigen ein Fenster, in dem die Symbole einfliegen und die Zahlen hochzählen. Tippen schliesst es; im Kampf wartet es, bis es ruhig ist.",
+          "Das Todesfenster sitzt unten, dein Held bleibt sichtbar; du wachst neben dem Feuer auf, nicht mehr darin.",
+          "Steht ein Gebäude vor dir, wird es nach Laden, Reise oder Tod sofort durchsichtig.",
+          "Die ersten Kämpfe im Tutorial sind etwas sanfter, und nach einem App-Wechsel treffen nicht mehr alle Schläge auf einmal.",
+          "Aufträge sind kürzer (Hinweise seitenweise), Ruhm zeigt, was eine Stufe bringt, und das Ziel «Gegenstand anlegen» zählt auch Waffen.",
+          "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück.",
+          "Neues App-Icon: der Ritter mit erhobenem Schwert.",
+          "Neuer Startbildschirm beim Laden: goldener Titel, Ritter, Dorf und Burg vor dem verdorbenen Land.",
+          "Truhen, Käfige, Schreine, Ruinen, Runensteine, Rätseltafeln, Lagerfeuer, Laternen, Fässer, Kisten, Zelte und Grasbüschel sind jetzt auch im 3D-Look.",
+          "Bäume, Felsen, Berge, Erze und Blumen sind jetzt im 3D-Look wie die Gebäude, in allen Gebieten beider Karten.",
+          "Die Warnung vor zu starken Gegnern (roter Ring, Totenkopf) kommt jetzt beim ersten solchen Gegner, nicht erst nach den ersten Toden."
         ],
         "en": [
-          "The ground now has texture: grass with soft patches and blades, paths with pebbles, so it fits the 3D-look buildings better.",
-          "A new game no longer says «New in the manual: Combos» at once: pages on combos, variants and the super open only with a weapon you really carry.",
-          "Every boss rages under its own name (before, Karrak and all others said «Morgrim is enraged!»).",
-          "After a death only the «You died» window explains what stays and what is gone. Before, four texts said the same, and a second lesson could hang over the menu hint where it could not be tapped.",
-          "You wake in front of the campfire instead of inside it: the flame grew out of your hat.",
-          "Hero, Fight: name, weapon level and «XP ×3» fit into the weapon card (the text ran over the bar and the border).",
-          "Bag: for a weapon not in your hand the middle says «Worn when in hand» instead of an empty spot.",
-          "Feedback is no longer lost: anything not delivered yet stays on the phone and is sent again later.",
-          "The observatory now shows the cages of captive residents. A rift sign only appears where a rift is really open.",
-          "Nightmare makes enemies tougher but no longer raises their level: no more skull enemies in the Heart of Corruption.",
-          "If your goal is on the other map, the yellow arrow leads you to the teleport stone.",
-          "Waystones and teleport stones open twice as fast.",
-          "Loot never drops above your weapon's level, in the shaft too.",
-          "In the bag, each weapon tab (sword, crossbow, staff) now shows its own number of better pieces.",
-          "Map 2 has enough enemies on every level: the first levels of each area (like level 52) had only a few groups.",
-          "Plain enemies come back after at most 2:30 minutes; only elites, camps and bosses take longer.",
-          "A red horn on the minimap and the map marks the gatehouse, and a short lesson shows how the horn starts a siege.",
-          "Less stutter while creating your hero and when changing gear or weapons: the figure is put together in the background about twice as fast and looks exactly the same.",
-          "A new game reaches its first picture faster (the sea around the island is prepared much faster).",
-          "Buildings under way show a hammer with the time left on the minimap and the big map, finished ones a green tick «ready». You can hide them in the settings under minimap.",
-          "Double tap the big map to set your own marker: the yellow arrow leads you there. Tap it to remove it.",
-          "At the storehouse you can make your bag bigger: +6 places per level, up to 36.",
-          "The music is newly arranged: every area has its own song, on map 2 too.",
-          "«Create hero» has its own menu music, the siege of the frontier village its own battle music.",
-          "The palisade around the Frontier Village now matches the buildings: pointed wooden stakes in the 3D look, on a stone wall at level 2.",
-          "Rune puzzles: before a rune stone lights up, you untangle its rune threads. Drag the knots until no thread crosses another (red = still crossing, blue = free). The first one shows you a glowing hand.",
-          "Bag: the line «Bag … (… other) · Smith material» shrinks instead of being cut off at the edge.",
-          "Enemies sound like themselves: beasts, shelled foes, stone creatures, spirits and plants have their own sword hits, defeat sounds and elite growls.",
-          "The heroine has a female voice when she is hit."
+          "Rewards now celebrate: expeditions, chests and finished goals show a window where the icons fly in and the numbers count up. Tap to close; during a fight it waits until things are calm.",
+          "The death window sits at the bottom so your hero stays visible; you wake up beside the fire, not in it.",
+          "A building in front of you turns see-through right after loading, travel or death.",
+          "The first tutorial fights are a bit gentler, and after switching apps all hits no longer land at once.",
+          "Quests are shorter (hints page by page), fame shows what a rank gives, and the goal 'Equip an item' counts weapons too.",
+          "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards.",
+          "New app icon: the knight with his sword raised.",
+          "New loading screen: golden title, the knight, village and castle in front of the corrupted land.",
+          "Chests, cages, shrines, ruins, rune stones, rune tablets, campfires, lanterns, barrels, crates, tents and grass tufts now have the 3D look too.",
+          "Trees, rocks, mountains, ores and flowers now have the same 3D look as the buildings, in every area of both maps.",
+          "The warning about too strong enemies (red ring, skull) now comes with the first such enemy, not only after your first deaths."
         ]
       },
       "test_task": {
-        "de": "Mit dem Schwert gegen Wölfe, Käfer, Golems und Sporlinge kämpfen: Klingt jede Gruppe anders und passend?",
-        "en": "Fight wolves, beetles, golems and sporelings with the sword: does each group sound different and fitting?"
+        "de": "Neues Spiel: Kommt die Warnung, bevor du gegen einen roten Gegner kämpfst?",
+        "en": "New game: does the warning come before you fight a red enemy?"
       }
     },
     {

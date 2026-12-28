@@ -3,6 +3,36 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.78",
+      "date": "2026-12-28",
+      "de": [
+        "Belohnungen feiern jetzt: Expeditionen, Truhen und erledigte Ziele zeigen ein Fenster, in dem die Symbole einfliegen und die Zahlen hochzählen. Tippen schliesst es; im Kampf wartet es, bis es ruhig ist.",
+        "Das Todesfenster sitzt unten, dein Held bleibt sichtbar; du wachst neben dem Feuer auf, nicht mehr darin.",
+        "Steht ein Gebäude vor dir, wird es nach Laden, Reise oder Tod sofort durchsichtig.",
+        "Die ersten Kämpfe im Tutorial sind etwas sanfter, und nach einem App-Wechsel treffen nicht mehr alle Schläge auf einmal.",
+        "Aufträge sind kürzer (Hinweise seitenweise), Ruhm zeigt, was eine Stufe bringt, und das Ziel «Gegenstand anlegen» zählt auch Waffen.",
+        "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück.",
+        "Neues App-Icon: der Ritter mit erhobenem Schwert.",
+        "Neuer Startbildschirm beim Laden: goldener Titel, Ritter, Dorf und Burg vor dem verdorbenen Land.",
+        "Truhen, Käfige, Schreine, Ruinen, Runensteine, Rätseltafeln, Lagerfeuer, Laternen, Fässer, Kisten, Zelte und Grasbüschel sind jetzt auch im 3D-Look.",
+        "Bäume, Felsen, Berge, Erze und Blumen sind jetzt im 3D-Look wie die Gebäude, in allen Gebieten beider Karten.",
+        "Die Warnung vor zu starken Gegnern (roter Ring, Totenkopf) kommt jetzt beim ersten solchen Gegner, nicht erst nach den ersten Toden."
+      ],
+      "en": [
+        "Rewards now celebrate: expeditions, chests and finished goals show a window where the icons fly in and the numbers count up. Tap to close; during a fight it waits until things are calm.",
+        "The death window sits at the bottom so your hero stays visible; you wake up beside the fire, not in it.",
+        "A building in front of you turns see-through right after loading, travel or death.",
+        "The first tutorial fights are a bit gentler, and after switching apps all hits no longer land at once.",
+        "Quests are shorter (hints page by page), fame shows what a rank gives, and the goal 'Equip an item' counts weapons too.",
+        "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards.",
+        "New app icon: the knight with his sword raised.",
+        "New loading screen: golden title, the knight, village and castle in front of the corrupted land.",
+        "Chests, cages, shrines, ruins, rune stones, rune tablets, campfires, lanterns, barrels, crates, tents and grass tufts now have the 3D look too.",
+        "Trees, rocks, mountains, ores and flowers now have the same 3D look as the buildings, in every area of both maps.",
+        "The warning about too strong enemies (red ring, skull) now comes with the first such enemy, not only after your first deaths."
+      ]
+    },
+    {
       "version": "0.2.77",
       "date": "2026-12-28",
       "de": [
@@ -1790,15 +1820,13 @@
     "de": [
       "Karte 2 bekommt eigene Figuren für die Elementare",
       "Neue Talentbäume: drei Bäume je Waffe mit echter Wahl",
-      "Eigene Töne je Gegnergruppe und eine Stimme für die Heldin",
-      "Bäume, Steine und Blumen im 3D-Look wie die Gebäude"
+      "Eigene Töne je Gegnergruppe und eine Stimme für die Heldin"
     ],
     "en": [
       "Map 2 gets its own figures for the elementals",
       "New talent trees: three trees per weapon with real choices",
-      "Own sounds per enemy group and a voice for the heroine",
-      "Trees, rocks and flowers in the same 3D look as the buildings"
+      "Own sounds per enemy group and a voice for the heroine"
     ]
   },
-  "updated": "2026-12-28T18:28:28Z"
+  "updated": "2026-12-28T21:03:09Z"
 }

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "starblob",
+  "changelog": [],
+  "roadmap": {
+    "de": [
+      "Eigene Töne und Musik für den Märchenwald",
+      "Zweites Gebiet hinter dem Pilzkönig",
+      "Mehr Mutationen und Kapsel-Module"
+    ],
+    "en": [
+      "Own sounds and music for the fairy-tale forest",
+      "A second area beyond the Mushroom King",
+      "More mutations and pod modules"
+    ]
+  },
+  "updated": "2026-12-28T00:36:29Z"
+}

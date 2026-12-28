@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T21:46:47Z",
+  "updated": "2026-12-28T00:36:29Z",
   "games": [
     {
       "id": "hub",
@@ -1223,6 +1223,66 @@
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.9/shot_06.jpg"
         ],
         "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.9/trailer.ogv"
+      }
+    },
+    {
+      "id": "starblob",
+      "status": "live",
+      "name": {
+        "de": "Starblob",
+        "en": "Starblob"
+      },
+      "tagline": {
+        "de": "Fressen, mutieren, wachsen",
+        "en": "Eat, mutate, grow"
+      },
+      "description": {
+        "de": "Ein kleiner Sternschleim ist im Märchenwald abgestürzt. Mit dem Daumen kriecht er, beissen tut er von selbst. Jeder gefressene Gegner macht ihn für immer stärker. Ringe zeigen, wer leicht ist und wer zu stark. Ab dem ersten Biss wehren sich die Waldbewohner, und jede Hecke geht erst auf, wenn du genug Gegner in deiner Zone besiegt hast. Mutationen wachsen sichtbar, die Kapsel sammelt DNA, auch wenn du weg bist. Am Ende wartet der Pilzkönig. Keine Leben, keine Käufe, eine Niederlage kostet nichts.",
+        "en": "A little star slime crashed in a fairy-tale forest. Your thumb makes it crawl, it bites on its own. Every enemy it eats makes it stronger for good. Rings show who is easy and who is too strong. After the first bite the forest folk fight back, and every hedge opens only once you have beaten enough enemies in your zone. Mutations grow visibly, the pod collects DNA while you are away. At the end the Mushroom King waits. No lives, no purchases, losing costs nothing."
+      },
+      "colors": {
+        "bg": "#F1ECFF",
+        "heading": "#2A1A5E",
+        "on_bg": "#4A3D66",
+        "primary": "#8A4DF0",
+        "primary_dark": "#6230C0",
+        "tint": "#E4DAFF"
+      },
+      "android": {
+        "package": "com.yaaidgames.starblob",
+        "version_name": "0.1.2",
+        "version_code": 2,
+        "min_version_code": 0,
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/starblob.apk",
+        "apk_sha256": "4a7751b20825e3329ea22ced261719e4f59d5948e02fa3b6c28614508213feed",
+        "apk_size": 33990909
+      },
+      "released": "2026-12-28",
+      "ios": {
+        "bundle": "com.yaaidgames.starblob",
+        "url_scheme": "yaaid-starblob"
+      },
+      "media": {
+        "poster": "media/starblob/poster_cb36d5877f.png",
+        "screenshots": [
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_10.jpg"
+        ],
+        "slideshow": [
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_08.jpg"
+        ],
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/trailer.ogv"
       }
     }
   ]

@@ -3,6 +3,18 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.49",
+      "date": "2026-12-28",
+      "de": [
+        "Feedback geht nicht mehr verloren: Was noch nicht angekommen ist, bleibt auf dem Handy und wird später nochmals gesendet.",
+        "Anleitung Level 1: Die Sprechblase «Hier siehst du dein Ziel und deine Züge» steht jetzt unter «Spielen» und verdeckt die Zugzahl nicht mehr."
+      ],
+      "en": [
+        "Feedback is no longer lost: anything not delivered yet stays on the phone and is sent again later.",
+        "Level 1 tutorial: the bubble «Here you see your goal and your moves» now sits below «Play» and no longer hides the moves."
+      ]
+    },
+    {
       "version": "0.4.48",
       "date": "2026-12-27",
       "de": [
@@ -486,5 +498,5 @@
       "Retune levels 521 to 720 after your feedback"
     ]
   },
-  "updated": "2026-12-27T17:28:07Z"
+  "updated": "2026-12-28T17:30:46Z"
 }

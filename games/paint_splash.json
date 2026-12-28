@@ -3,6 +3,18 @@
   "id": "paint_splash",
   "changelog": [
     {
+      "version": "0.3.35",
+      "date": "2026-12-28",
+      "de": [
+        "Keine Vorschau mehr: Gedrückthalten auf einem Klecks zeigt nicht mehr, was er malen würde. Was ein Klecks schafft, liest du selbst am Bild ab.",
+        "Das Tutorial ist dadurch zwei Schritte kürzer."
+      ],
+      "en": [
+        "No more preview: holding a blob no longer shows what it would paint. Read it from the picture yourself.",
+        "The tutorial is two steps shorter."
+      ]
+    },
+    {
       "version": "0.3.34",
       "date": "2026-12-25",
       "de": [
@@ -291,5 +303,5 @@
       "Fine-tune the difficulty with hidden blobs from your feedback"
     ]
   },
-  "updated": "2026-12-25T17:55:08Z"
+  "updated": "2026-12-28T09:39:46Z"
 }

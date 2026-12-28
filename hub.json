@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T00:37:35Z",
+  "updated": "2026-12-28T09:39:46Z",
   "games": [
     {
       "id": "hub",
@@ -151,52 +151,54 @@
       },
       "android": {
         "package": "com.yaaidgames.paint_splash",
-        "version_name": "0.3.34",
-        "version_code": 34,
+        "version_name": "0.3.35",
+        "version_code": 35,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.34/paint_splash.apk",
-        "apk_sha256": "f6264f9189269b2450d013e1dddc25ab58b284e8dc1e93954632c2a4d8022acb",
-        "apk_size": 35112815
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.35/paint_splash.apk",
+        "apk_sha256": "ed957ce44c0ee19b2786bc5939baa75253013ac27c907194373b352b1dbfc808",
+        "apk_size": 35113226
       },
       "ios": {
         "bundle": "com.yaaidgames.paintsplash",
         "url_scheme": "yaaid-paintsplash"
       },
-      "released": "2026-12-25",
+      "released": "2026-12-28",
       "media": {
         "poster": "media/paint_splash/poster_d0f45b742f.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.34/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.34/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.34/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.34/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.34/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.34/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.34/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.34/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.34/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.34/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.35/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.35/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.35/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.35/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.35/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.35/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.35/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.35/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.35/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.35/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.34/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.35/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.34/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.34/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.34/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.34/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.35/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.35/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.35/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.35/shot_08.jpg"
         ]
       },
       "feedback_key": "ps-91a6f3d07b",
       "whats_new": {
         "de": [
-          "Das Spiel heisst auch auf Deutsch wieder «Paint Splash» (statt «Farbklecks»), unter dem Symbol und im Spiel."
+          "Keine Vorschau mehr: Gedrückthalten auf einem Klecks zeigt nicht mehr, was er malen würde. Was ein Klecks schafft, liest du selbst am Bild ab.",
+          "Das Tutorial ist dadurch zwei Schritte kürzer."
         ],
         "en": [
-          "The German name «Farbklecks» is gone: the game is called «Paint Splash» in every language again."
+          "No more preview: holding a blob no longer shows what it would paint. Read it from the picture yourself.",
+          "The tutorial is two steps shorter."
         ]
       },
       "test_task": {
-        "de": "Stell das Handy auf Deutsch: Steht unter dem Symbol und im Startbild «Paint Splash»?",
-        "en": "Set your phone to German: does it say «Paint Splash» under the icon and on the start screen?"
+        "de": "Spiel das Tutorial und zwei Level: Halte einen Klecks gedrückt. Zeigt sich keine Vorschau mehr, und klappt alles ohne Hänger?",
+        "en": "Play the tutorial and two levels: hold a blob. Is there no preview any more, and does everything run without a hitch?"
       }
     },
     {

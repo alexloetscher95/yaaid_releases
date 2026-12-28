@@ -3,6 +3,16 @@
   "id": "hilltop_hamlet",
   "changelog": [
     {
+      "version": "0.7.40",
+      "date": "2026-12-28",
+      "de": [
+        "Kleiner Fehler behoben: Knöpfe, die sich gerade neu aufbauen, reagieren beim Antippen jetzt sauber."
+      ],
+      "en": [
+        "Small fix: buttons that are just being rebuilt now react cleanly when tapped."
+      ]
+    },
+    {
       "version": "0.7.39",
       "date": "2026-12-25",
       "de": [
@@ -155,5 +165,5 @@
       "Measure and fix stutters while walking on real devices"
     ]
   },
-  "updated": "2026-12-25T18:25:33Z"
+  "updated": "2026-12-28T10:11:33Z"
 }

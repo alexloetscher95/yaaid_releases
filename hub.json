@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T19:25:27Z",
+  "updated": "2026-12-28T20:38:47Z",
   "games": [
     {
       "id": "hub",
@@ -216,11 +216,11 @@
       },
       "android": {
         "package": "com.yaaidgames.hilltop_hamlet",
-        "version_name": "0.7.41",
-        "version_code": 41,
+        "version_name": "0.7.42",
+        "version_code": 42,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/hilltop_hamlet.apk",
-        "apk_sha256": "4b1a940ed2c4397e25cf9f3a83d85551726f822ba8aafc422cb2ff521d09073c",
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/hilltop_hamlet.apk",
+        "apk_sha256": "82cb6edb251aa64d37fe5bef727b42b0f534ce8ab0e1dac630c5a2c9e3c9ad23",
         "apk_size": 35228466
       },
       "ios": {
@@ -231,37 +231,45 @@
       "media": {
         "poster": "media/hilltop_hamlet/poster_82afcbccf4.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.41/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_08.jpg"
         ]
       },
       "feedback_key": "hh-2e5c8b14fa",
       "whats_new": {
         "de": [
-          "Feedback geht nicht mehr verloren: Was noch nicht angekommen ist, bleibt auf dem Handy und wird später nochmals gesendet."
+          "Tippst du auf einen grauen Knopf (zu wenig Rohstoffe), steht da, was dir noch fehlt: «Dir fehlen noch: 109 Eisen · 54 Moorholz».",
+          "Tutorial «Sammeln»: Ein Pfeil zeigt zum nächsten Baum oder Stein, die Erklärung steht oben unter dem Preis und verdeckt den Helden nicht mehr.",
+          "Die Nacht ist etwas heller.",
+          "Tutorial: Läuft der Held nach oben zur Werkbank, steht die Erklärung über ihm statt darauf.",
+          "Ein beschädigter Spielstand wird nicht mehr überschrieben, sondern als Kopie aufbewahrt (zum Retten)."
         ],
         "en": [
-          "Feedback is no longer lost: anything not delivered yet stays on the phone and is sent again later."
+          "Tapping a grey button (not enough resources) says what is still missing.",
+          "Tutorial «gather»: an arrow points to the nearest tree or rock; the explanation sits under the price and no longer covers the hero.",
+          "Nights are a little lighter.",
+          "Tutorial: when the hero walks up to the workbench, the explanation sits above him instead of covering him.",
+          "A damaged save is no longer overwritten but kept as a copy (to rescue it)."
         ]
       },
       "test_task": {
-        "de": "Schalte den Flugmodus ein und schick ein kurzes Feedback mit dem Wort «Flugmodus». Schalte das Internet wieder ein und öffne das Spiel nochmals: Das Feedback wird dann nachgeschickt.",
-        "en": "Turn on flight mode and send short feedback with the word «flight mode». Turn the internet back on and open the game again: the feedback is then sent later."
+        "de": "Starte ein neues Spiel und lauf im Tutorial zur Werkbank: Steht die Erklärung über dem Helden?",
+        "en": "Start a new game and walk to the workbench in the tutorial: does the explanation sit above the hero?"
       }
     },
     {

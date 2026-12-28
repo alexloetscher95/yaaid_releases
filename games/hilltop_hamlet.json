@@ -3,6 +3,24 @@
   "id": "hilltop_hamlet",
   "changelog": [
     {
+      "version": "0.7.42",
+      "date": "2026-12-28",
+      "de": [
+        "Tippst du auf einen grauen Knopf (zu wenig Rohstoffe), steht da, was dir noch fehlt: «Dir fehlen noch: 109 Eisen · 54 Moorholz».",
+        "Tutorial «Sammeln»: Ein Pfeil zeigt zum nächsten Baum oder Stein, die Erklärung steht oben unter dem Preis und verdeckt den Helden nicht mehr.",
+        "Die Nacht ist etwas heller.",
+        "Tutorial: Läuft der Held nach oben zur Werkbank, steht die Erklärung über ihm statt darauf.",
+        "Ein beschädigter Spielstand wird nicht mehr überschrieben, sondern als Kopie aufbewahrt (zum Retten)."
+      ],
+      "en": [
+        "Tapping a grey button (not enough resources) says what is still missing.",
+        "Tutorial «gather»: an arrow points to the nearest tree or rock; the explanation sits under the price and no longer covers the hero.",
+        "Nights are a little lighter.",
+        "Tutorial: when the hero walks up to the workbench, the explanation sits above him instead of covering him.",
+        "A damaged save is no longer overwritten but kept as a copy (to rescue it)."
+      ]
+    },
+    {
       "version": "0.7.41",
       "date": "2026-12-28",
       "de": [
@@ -175,5 +193,5 @@
       "Measure and fix stutters while walking on real devices"
     ]
   },
-  "updated": "2026-12-28T18:05:32Z"
+  "updated": "2026-12-28T20:38:47Z"
 }

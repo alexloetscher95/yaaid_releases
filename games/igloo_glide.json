@@ -3,6 +3,18 @@
   "id": "igloo_glide",
   "changelog": [
     {
+      "version": "0.1.21",
+      "date": "2026-12-28",
+      "de": [
+        "Feedback geht nicht mehr verloren: Was noch nicht angekommen ist, bleibt auf dem Handy und wird später nochmals gesendet.",
+        "Karte: Der «Spielen»-Knopf verdeckt das Level darunter nicht mehr, er rückt dann neben die aktuelle Scholle. Lange Kapitelnamen kleben nicht mehr am Tagesrätsel-Knopf."
+      ],
+      "en": [
+        "Feedback is no longer lost: anything not delivered yet stays on the phone and is sent again later.",
+        "Map: the «Play» button no longer covers the level below; it moves beside the current floe. Long chapter names keep a gap to the daily button."
+      ]
+    },
+    {
       "version": "0.1.20",
       "date": "2026-12-28",
       "de": [
@@ -223,5 +235,5 @@
       "Fish to collect and sliding ice blocks"
     ]
   },
-  "updated": "2026-12-28T10:24:33Z"
+  "updated": "2026-12-28T18:36:56Z"
 }

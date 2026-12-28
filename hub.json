@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T19:17:46Z",
+  "updated": "2026-12-28T19:25:27Z",
   "games": [
     {
       "id": "hub",
@@ -1204,29 +1204,33 @@
       "feedback_key": "rr-4b9d1e72a6",
       "android": {
         "package": "com.yaaidgames.rune_rush",
-        "version_name": "0.1.2",
-        "version_code": 2,
+        "version_name": "0.1.3",
+        "version_code": 3,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/rune_rush.apk",
-        "apk_sha256": "4092eb7085336d7c5ccdcc641c2f7f44d0261c1f4c1f52d45eabad7e63acf509",
-        "apk_size": 33563523
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.3/rune_rush.apk",
+        "apk_sha256": "0fca486aba4e8fe6a4e0c013051623c9c4214a0ab0e1ffd4712b737a2da60415",
+        "apk_size": 33566231
       },
-      "released": "2026-12-24",
+      "released": "2026-12-28",
       "ios": {
         "bundle": "com.yaaidgames.runerush",
         "url_scheme": "yaaid-runerush"
       },
       "whats_new": {
         "de": [
-          "Neu: Lautstärke-Regler für Musik und Töne in den Einstellungen (Reiter Ton). Die Schalter bleiben."
+          "Feedback geht nicht mehr verloren: Was noch nicht angekommen ist, bleibt auf dem Handy und wird später nochmals gesendet.",
+          "Tutorial: Das erste Teil passt nur in die Lücke der unteren Reihe; daneben gelegt kehrt es zurück, statt die Erklärung zu verwirren.",
+          "Startseite: «Noch kein Lauf beendet» statt eines missverständlichen Textes."
         ],
         "en": [
-          "New: volume sliders for music and sounds in the settings (Sound tab). The switches stay."
+          "Feedback is no longer lost: anything not delivered yet stays on the phone and is sent again later.",
+          "Tutorial: the first piece only fits the gap in the bottom row; dropped elsewhere it returns.",
+          "Home: «No run finished yet» instead of a confusing text."
         ]
       },
       "test_task": {
-        "de": "Öffne die Einstellungen, stelle Musik und Töne mit den Reglern leiser und sag, ob es im Spiel passt.",
-        "en": "Open the settings, turn music and sounds down with the sliders and tell us if it feels right in the game."
+        "de": "Schalte den Flugmodus ein und schick ein kurzes Feedback mit dem Wort «Flugmodus». Schalte das Internet wieder ein und öffne das Spiel nochmals: Das Feedback wird dann nachgeschickt.",
+        "en": "Turn on flight mode and send short feedback with the word «flight mode». Turn the internet back on and open the game again: the feedback is then sent later."
       },
       "known_issues": {
         "de": [
@@ -1239,24 +1243,24 @@
       "media": {
         "poster": "media/rune_rush/poster_8339c74252.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.3/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.3/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.3/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.3/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.3/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.3/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.3/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.3/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.3/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.3/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.3/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.3/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.3/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.3/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.2/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.3/trailer.ogv"
       }
     },
     {

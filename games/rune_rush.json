@@ -3,6 +3,20 @@
   "id": "rune_rush",
   "changelog": [
     {
+      "version": "0.1.3",
+      "date": "2026-12-28",
+      "de": [
+        "Feedback geht nicht mehr verloren: Was noch nicht angekommen ist, bleibt auf dem Handy und wird später nochmals gesendet.",
+        "Tutorial: Das erste Teil passt nur in die Lücke der unteren Reihe; daneben gelegt kehrt es zurück, statt die Erklärung zu verwirren.",
+        "Startseite: «Noch kein Lauf beendet» statt eines missverständlichen Textes."
+      ],
+      "en": [
+        "Feedback is no longer lost: anything not delivered yet stays on the phone and is sent again later.",
+        "Tutorial: the first piece only fits the gap in the bottom row; dropped elsewhere it returns.",
+        "Home: «No run finished yet» instead of a confusing text."
+      ]
+    },
+    {
       "version": "0.1.2",
       "date": "2026-12-24",
       "de": [
@@ -47,5 +61,5 @@
       "Idea: an endless mode after round 8"
     ]
   },
-  "updated": "2026-12-24T17:45:58Z"
+  "updated": "2026-12-28T19:25:27Z"
 }

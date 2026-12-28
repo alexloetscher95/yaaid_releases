@@ -3,6 +3,36 @@
   "id": "topping_hop",
   "changelog": [
     {
+      "version": "0.1.5",
+      "date": "2026-12-28",
+      "de": [
+        "Feedback geht nicht mehr verloren: Was noch nicht angekommen ist, bleibt auf dem Handy und wird später nochmals gesendet.",
+        "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück.",
+        "Spielst du über Pause › «Menü» oder «Neu starten» eine Figur frei, sagt das Spiel jetzt «Neu: …!» (auf der Startseite bzw. beim nächsten Lauf).",
+        "Nach einem kurzen Wechsel in eine andere App steht das Spiel nicht mehr ohne Pausenfenster still.",
+        "Pause › «Menü» oder «Neu starten» zählt den Lauf: Rekord, Meter und Beläge gehen nicht mehr verloren.",
+        "Tutorial: Der grüne Ring wird zusammen mit deinem Essen gezeigt und nie mehr am Rand abgeschnitten.",
+        "Tutorial: Das Spülwasser «folgt» dir (es steigt nie von selbst).",
+        "Neuer Look nach dem yaaid-Styleguide: Hauptknöpfe in einem dunkleren Tomatenrot mit gut lesbarer weisser Schrift, Nebenknöpfe weiss mit rotem Rand, Schalter mit Haken.",
+        "Je ein Knopf für Musik und für Töne: oben rechts auf dem Startbildschirm und in der Pause neben dem Titel.",
+        "Reiter und Figuren-Karten haben einen Rand und heben sich besser ab.",
+        "Beim Start erscheint das neue yaaid-Logo, im «Über»-Fenster die Plakette «ein Spiel von yaaid.»."
+      ],
+      "en": [
+        "Feedback is no longer lost: anything not delivered yet stays on the phone and is sent again later.",
+        "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards.",
+        "A figure earned in a run left through Pause › «Menu» or «Restart» is now announced («New: …!») on the home screen or in the next run.",
+        "After briefly switching to another app, the game no longer stands still without a pause window.",
+        "Pause › «Menu» or «Restart» counts the run: record, metres and toppings are no longer lost.",
+        "Tutorial: the green ring is shown together with your food and never cut off at the edge.",
+        "Tutorial: the dish water «follows» you (it never rises on its own).",
+        "New look following the yaaid style guide: main buttons in a darker tomato red with readable white text, side buttons white with a red rim, switches with a tick.",
+        "One button for music and one for sounds: top right on the start screen and next to the title in the pause window.",
+        "Tabs and figure cards have a rim and stand out better.",
+        "The new yaaid logo at start, and the «a game by yaaid.» plaque in About."
+      ]
+    },
+    {
       "version": "0.1.4",
       "date": "2026-12-24",
       "de": [
@@ -73,5 +103,5 @@
       "Daily tower: the same tower for everyone each day"
     ]
   },
-  "updated": "2026-12-24T17:16:53Z"
+  "updated": "2026-12-28T21:33:18Z"
 }

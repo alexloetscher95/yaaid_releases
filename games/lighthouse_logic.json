@@ -3,6 +3,18 @@
   "id": "lighthouse_logic",
   "changelog": [
     {
+      "version": "0.1.15",
+      "date": "2026-12-28",
+      "de": [
+        "Feedback geht nicht mehr verloren: Was noch nicht angekommen ist, bleibt auf dem Handy und wird später nochmals gesendet.",
+        "Der Tagesrätsel-Knopf auf der Karte ist breit genug für «Tagesrätsel»: der Text stösst nicht mehr an den Rand."
+      ],
+      "en": [
+        "Feedback is no longer lost: anything not delivered yet stays on the phone and is sent again later.",
+        "The daily puzzle button on the map fits its German title."
+      ]
+    },
+    {
       "version": "0.1.14",
       "date": "2026-12-24",
       "de": [
@@ -167,5 +179,5 @@
       "A small reward for full calendar months"
     ]
   },
-  "updated": "2026-12-24T14:22:43Z"
+  "updated": "2026-12-28T18:44:47Z"
 }

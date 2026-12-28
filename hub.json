@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T12:52:05Z",
+  "updated": "2026-12-28T13:49:51Z",
   "games": [
     {
       "id": "hub",
@@ -1085,55 +1085,89 @@
       "feedback_key": "mq-7c41d9e2a5",
       "android": {
         "package": "com.yaaidgames.moonquill",
-        "version_name": "0.2.13",
-        "version_code": 13,
+        "version_name": "0.2.14",
+        "version_code": 14,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/moonquill.apk",
-        "apk_sha256": "c0b0a13a07da70fc937d88ef7563f71eed41bc6de9e17baf67937215555b7b22",
-        "apk_size": 53660392
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.14/moonquill.apk",
+        "apk_sha256": "a2462a05eacf98d071144a2bca42ce132646ecc142ba81b26f8f87329edac849",
+        "apk_size": 65289594
       },
-      "released": "2026-12-27",
+      "released": "2026-12-28",
       "ios": {
         "bundle": "com.yaaidgames.moonquill",
         "url_scheme": "yaaid-moonquill"
       },
       "whats_new": {
         "de": [
-          "Behoben: Fehlermeldungen im Log beim Antippen von Knöpfen, die sich sofort neu aufbauen (z. B. Tutorial «Weiter»).",
-          "Ergebnisse sagen «Züge: 1» statt «1 Züge», etwa im Lichträtsel und beim Wettstreit.",
-          "Zeichenkunde hängt die Tafel nicht mehr zwei Tage hintereinander verkehrt herum auf: Dieselbe Überraschung kommt nie an zwei Tagen in Folge."
+          "Figur-Baukasten: Die drei Hinweise beim ersten Start sind kürzer.",
+          "Schuljahr 2: Duelle stürzen nach dem neuen Zeichen «Weg» nicht mehr ab. «Weg» und «Glut» haben jetzt eigene Farben.",
+          "Vier neue Abend-Überraschungen: Pfotenspuren, ein Kissen-Kätzchen, Tau fürs Beet und die summende Glocke.",
+          "Am Tag, an dem eine neue Aufgabe beginnt (zum Beispiel «Knappe Zutaten»), kommt keine Überraschung mehr dazu. Eins nach dem anderen.",
+          "Ab Woche 3 sagt die Eule Prüfungen kurz an: «Prüfung: Fach. Ein Stern reicht.»",
+          "Verwandlungskunde: Die lange Regel steht in den ersten zwei Lektionen, danach ein kurzer Satz.",
+          "Wettstreit am Freitag: Die Regeln stehen an den ersten zwei Freitagen ganz da, danach in einer Zeile.",
+          "Neue Frisuren im Figur-Baukasten: Locken, Afro und Kurz für beide, dazu zwei Zöpfe und Dutt für die Schülerin und lange Haare für den Schüler. Jede gibt es in jeder Haarfarbe.",
+          "Hat ein Reiter mehr Möglichkeiten, blätterst du mit der Karte «Mehr» weiter.",
+          "Prüfungstag: Nur noch eine Prüfung pro Freitag hat zwei Teile, die anderen einen.",
+          "Am ersten Tag sind der Rezept-Hinweis, die Zirkel-Wahl und die Freizeit-Erklärung kürzer.",
+          "Tränkekunde erklärt das Rezept zweimal ausführlich, danach kurz: «Braue Rost: gleiche Punkte wie auf dem Rezept.»",
+          "In Schuljahr 2, Woche 10, kommen zwei Mondräuber mit grossen Säcken zurück, als du nach der Glut siehst: Bewache sie im Duell.",
+          "In Schuljahr 2, Woche 3, schleicht Juna doch zum Bootssteg, und im Boot sitzen Moorkobolde mit dem Ruder: Rette Junas Boot im Duell.",
+          "In Schuljahr 2, Woche 2, wollen Moorkobolde im Nebel Oma Brannocks Setzlinge ins Moor tragen: Halte sie im Duell am Gewächshaus auf.",
+          "Tränke- und Sternkunde sagen jetzt «Zutaten: 1» und «Fäden: 3» statt «mit 1 Zutaten».",
+          "In Schuljahr 1, Woche 11, zupfen Moorkobolde Amberlys Zettel mit dem Zeichen Klang unter Pips Flügel hervor: Hol ihn im Duell am Fenster zurück.",
+          "Dein Tier aus dem Tierhof wohnt jetzt mit im Turmzimmer. Es sitzt neben deiner Figur, und wenn du es antippst, rollt es sich auf dem Teppich zusammen oder schnuppert an deinen Funden.",
+          "Die Eule schlägt einen versiegelten Raum nur noch an zwei Abenden vor, statt jeden Abend. Auf der Akademie-Karte leuchtet er weiter.",
+          "Zauberwesenkunde: Die lange Regel steht in den ersten zwei Lektionen, danach ein kurzer Satz."
         ],
         "en": [
-          "Fixed: error messages in the log when tapping buttons that rebuild at once (e.g. tutorial «Next»).",
-          "Results now say «Moves: 1» instead of «1 moves», for example in the light puzzle and the contest.",
-          "Sign lessons no longer hang the board upside down two days in a row: the same surprise never comes on two days running."
+          "Character creator: the three hints on the first start are shorter.",
+          "School year 2: duels no longer break after the new sign Path. Path and Kindle now have colours of their own.",
+          "Four new evening surprises: paw prints, a kitten pillow, dew for the beds and the humming bell.",
+          "On the day a new kind of task starts (for example «Scarce ingredients»), no surprise comes on top any more. One thing at a time.",
+          "From week 3 the owl announces exams in one short line: \"Exam: subject. One star passes.\"",
+          "Transformation: the long rule shows in the first two lessons, then a short line.",
+          "Friday contest: the rules show in full on the first two Fridays, then in one line.",
+          "New hair styles in the character creator: curls, afro and short for both, plus two braids and a bun for the girl and long hair for the boy. Each comes in every hair colour.",
+          "When a tab has more choices, the «More» card turns the page.",
+          "Exam day: only one exam each Friday has two parts, the others have one.",
+          "On the first day the recipe hint, the circle choice and the free-time tip are shorter.",
+          "Potion lessons explain the recipe in full twice, then briefly: «Brew Rust: the same dots as on the recipe.»",
+          "In school year 2, week 10, two moon robbers come back with big sacks while you check on the Kindle: guard it in a duel.",
+          "In school year 2, week 3, Juna sneaks to the jetty after all, and bog kobolds sit in the boat with the oar: save Juna's boat in a duel.",
+          "In school year 2, week 2, bog kobolds in the mist want to carry Granny Brannock's seedlings to the moor: stop them in a duel at the greenhouse.",
+          "Potion and star lessons now say «Ingredients: 1» and «Links: 3».",
+          "In school year 1, week 11, bog kobolds snatch Amberly's note with the sign Sound from under Pip's wing: get it back in a duel at the window.",
+          "Your animal from the farm now lives in your tower room too. It sits next to your figure, and when you tap it, it curls up on the rug or sniffs at your finds.",
+          "The owl suggests a sealed room on two evenings only, not every evening. It keeps glowing on the academy map.",
+          "Magical creatures: the long rule shows in the first two lessons, then a short line."
         ]
       },
       "test_task": {
-        "de": "Spiel Tag 3 und 4: Die verkehrte Tafel in Zeichenkunde kommt nur an einem der beiden Tage. Steht nach einem Rätsel «Züge: 1»?",
-        "en": "Play days 3 and 4: the upside-down board in sign lessons comes on only one of the two days. Does a puzzle result say «Moves: 1»?"
+        "de": "Spiel in Schuljahr 2 ab Woche 3 ein paar Duelle (Duellclub oder Geschichte) und nutze das Zeichen «Weg»: Läuft jedes Duell bis zum Ende durch?",
+        "en": "In school year 2, from week 3, play a few duels (duel club or story) and use the sign Path: does every duel run to the end?"
       },
       "media": {
         "poster": "media/moonquill/poster_9e5ccee8bb.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.14/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.14/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.14/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.14/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.14/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.14/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.14/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.14/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.14/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.14/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.14/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.14/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.14/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.14/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.13/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.14/trailer.ogv"
       }
     },
     {

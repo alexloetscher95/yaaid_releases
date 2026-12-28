@@ -3,6 +3,62 @@
   "id": "moonquill",
   "changelog": [
     {
+      "version": "0.2.15",
+      "date": "2026-12-28",
+      "de": [
+        "Zauberbuch: Alle sechs Reiter haben jetzt dieselbe Schriftgrösse.",
+        "Turmzimmer: «Aus dem Gewächshaus» passt wieder in die Karte der Seil-Ranke.",
+        "Duelle: Die Zeichen-Knöpfe in der Mondpause und die Knöpfe Funke und Schild sind jetzt gut lesbar.",
+        "Zirkelwahl: Die vier Laternen-Karten heben sich jetzt klar vom Nachthimmel ab.",
+        "Behoben: Ein seltener Fehler beim Zeichnen von Rätselbrettern direkt nach dem Öffnen.",
+        "Feedback geht nicht mehr verloren: Was noch nicht angekommen ist, bleibt auf dem Handy und wird später nochmals gesendet.",
+        "Figur-Baukasten: Neuer Reiter «Hut» mit Spitzhut, Barett, Mütze, Strohhut und Blumenkranz. Die Hüte passen auf jede Frisur, auch auf Afro und Locken.",
+        "Schuljahr 3 hat drei Zauberduelle in der Geschichte: Kobolde in der Tintenkammer, Mondräuber in der Schilfbucht und Kobolde im Sturm am Nordturm.",
+        "Figur-Baukasten: Neuer Reiter «Kleidung». Färbe die Jacke unter deinem Umhang in Moos, Marine, Weinrot, Pflaume oder Grau.",
+        "Zauberbuch: Die Zähler der Ziele liegen nicht mehr unter der Feedback-Lasche.",
+        "Duell gewonnen: Die Zeile mit dem Mut passt jetzt auf eine Zeile.",
+        "Duelle: Wechselst du mitten im Duell in eine andere App, wartet das Duell beim Zurückkommen hinter einem Pausenfenster. «Weiter» geht weiter.",
+        "Akademie-Karte: kleinere Zeichen und Namensschilder, die nur so breit sind wie der Name. Nichts liegt mehr übereinander oder ragt aus dem Bild.",
+        "Tintenkammer: grössere Zahlen am Rand des Rätsels.",
+        "Wochenfahrt und Expeditionen: Das nächste Rätsel wird schon vorbereitet, während du den Weg ansiehst. Das Antippen einer Station ruckelt nicht mehr.",
+        "Das Zauberbuch öffnet schneller: Die Seiten hinter den Reitern kommen nacheinander dazu.",
+        "Neu: Schuljahr 3 «Die erste Mondfeder». Nach den Ferien von Jahr 2 beginnt das dritte Jahr: Im Sternbild der Feder verblassen drei Sterne, und alte Schrift verschwindet. Das ganze Jahr ist da, mit zwölf Wochen Geschichte und einem Finale auf dem Sternendach.",
+        "Neues Zeichen Tinte nach der Prüfung von Woche 2 in Jahr 3. Es öffnet die Tintenkammer mit Tintenbildern: Die Zahlen am Rand sagen, wie viele Felder am Stück gefärbt sind. Grüne Zahlen sind fertig, rote haben zu viel Tinte.",
+        "Neues Zeichen Strömung nach der Prüfung von Woche 6 in Jahr 3. Es öffnet die Schilfbucht: Schieb die Boote längs ihrer Linie, bis das kleine goldene Boot rechts hinausfahren kann.",
+        "Finale von Jahr 3: Nach der letzten Prüfung steigen alle aufs Sternendach. Zwei grosse Tintenbilder schreiben die Feder wieder an den Himmel.",
+        "Neuer Look nach dem yaaid-Styleguide: Hauptknöpfe in einem dunkleren Laternen-Orange mit gut lesbarer weisser Schrift, Nebenknöpfe weiss mit orangem Rand, Schalter mit Haken.",
+        "In der Halle oben rechts je ein Knopf für Musik und für Töne.",
+        "Karten im Figur-Baukasten, Gewächshaus und Turmzimmer haben einen kräftigeren braunen Rand und heben sich besser ab.",
+        "Beim Start erscheint das neue yaaid-Logo, im «Über»-Fenster die Plakette «ein Spiel von yaaid.»."
+      ],
+      "en": [
+        "Spellbook: all six tabs now use the same font size.",
+        "Tower room: «From the greenhouse» fits inside the rope vine card again.",
+        "Duels: the sign buttons in the moon pause and the Spark and Shield buttons are now easy to read.",
+        "Circle choice: the four lantern cards now stand out clearly against the night sky.",
+        "Fixed: a rare error when a puzzle board was drawn right after opening.",
+        "Feedback is no longer lost: anything not delivered yet stays on the phone and is sent again later.",
+        "Character creator: new «Hat» tab with a pointed hat, beret, bobble hat, straw hat and flower crown. The hats fit every hair style, afro and curls too.",
+        "School year 3 has three spell duels in its story: kobolds in the ink chamber, moon robbers in the reed bay and kobolds in the storm at the north tower.",
+        "Character creator: new «Clothes» tab. Dye the jacket under your cloak moss, navy, wine red, plum or grey.",
+        "Spellbook: the goal counters no longer sit under the feedback tab.",
+        "Duel won: the courage line now fits on one line.",
+        "Duels: if you switch to another app mid-duel, the duel waits behind a pause window when you come back. «Continue» goes on.",
+        "Academy map: smaller markers and name plates only as wide as the name. Nothing overlaps or sticks out of the picture any more.",
+        "Ink chamber: bigger numbers along the puzzle's edge.",
+        "Weekly trip and expeditions: the next puzzle is prepared while you look at the path, so tapping a station no longer stutters.",
+        "The spell book opens faster: the pages behind the tabs are added one after another.",
+        "New: school year 3 «The first moonquill». After the holidays of year 2 the third year begins: three stars fade in the constellation of the Quill, and old writing disappears. The whole year is here, with twelve weeks of story and a finale on the star roof.",
+        "New sign Ink after the exam of week 2 in year 3. It opens the ink chamber with ink pictures: the numbers at the edge tell how many fields in a row are inked. Green numbers are done, red ones have too much ink.",
+        "New sign Current after the exam of week 6 in year 3. It opens the reed bay: slide the boats along their lines until the little gold boat can sail out on the right.",
+        "Finale of year 3: after the last exam everyone climbs onto the star roof. Two big ink pictures write the Quill back into the sky.",
+        "New look following the yaaid style guide: main buttons in a darker lantern orange with readable white text, side buttons white with an orange rim, switches with a tick.",
+        "One button for music and one for sounds at the top right of the hall.",
+        "Cards in the figure builder, greenhouse and tower room have a stronger brown edge and stand out better.",
+        "The new yaaid logo at start, and the «a game by yaaid.» plaque in About."
+      ]
+    },
+    {
       "version": "0.2.14",
       "date": "2026-12-28",
       "de": [
@@ -427,13 +483,15 @@
   ],
   "roadmap": {
     "de": [
+      "Schuljahr 3: Duelle unterwegs zur Mondfeder",
       "Am Emulator nachmessen: Räume, Einstellungen und Halle flüssiger",
-      "Figur-Baukasten: Kleidung und Hüte"
+      "Figur-Baukasten: neue Kleiderformen (Rock, Pullover)"
     ],
     "en": [
+      "School year 3: duels on the way to the moonquill",
       "Measured on a phone: smoother rooms, settings and hall",
-      "Character creator: clothes and hats"
+      "Character creator: new clothes (skirt, sweater)"
     ]
   },
-  "updated": "2026-12-28T13:49:51Z"
+  "updated": "2026-12-28T19:17:46Z"
 }

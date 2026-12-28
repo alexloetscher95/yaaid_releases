@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T18:44:47Z",
+  "updated": "2026-12-28T19:03:30Z",
   "games": [
     {
       "id": "hub",
@@ -990,55 +990,73 @@
       "feedback_key": "sd-4b9e17c2f8",
       "android": {
         "package": "com.yaaidgames.skydrake",
-        "version_name": "0.1.14",
-        "version_code": 14,
+        "version_name": "0.1.15",
+        "version_code": 15,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.14/skydrake.apk",
-        "apk_sha256": "5937f6953533a7d2978f7e011aadcad6d45124540bab21880e5b128198b8e4fe",
-        "apk_size": 60858896
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.15/skydrake.apk",
+        "apk_sha256": "4ac07c868d680ac4e3adf4532ec81f03a711ace119a59f0a7bb30f0fa24a630e",
+        "apk_size": 61007426
       },
-      "released": "2026-12-27",
+      "released": "2026-12-28",
       "ios": {
         "bundle": "com.yaaidgames.skydrake",
         "url_scheme": "yaaid-skydrake"
       },
       "whats_new": {
         "de": [
-          "Behoben: Fehlermeldungen im Log beim Antippen von Knöpfen, die sich sofort neu aufbauen (z. B. Tutorial «Weiter»).",
-          "Neu: Zoom-Knopf unter der Minikarte. Ein Tipp wechselt zwischen 100, 85 und 70 %, weit weg siehst du deutlich mehr von der Insel. Die Wahl bleibt gespeichert.",
-          "Der goldene Pfeil heisst jetzt «Neue Insel» und zeigt nur noch zu Inseln, die du schon erreichst. Ist der Weg noch zu, gibt es keinen Pfeil, die Zeile unten sagt, was fehlt."
+          "Feedback geht nicht mehr verloren: Was noch nicht angekommen ist, bleibt auf dem Handy und wird später nochmals gesendet.",
+          "Flüssiger im zweiten Leben: Die Minikarte braucht viel weniger Grafikarbeit, der Lebenswechsel geht schneller.",
+          "Nach einem kurzen Wechsel in eine andere App steht das Spiel nicht mehr ohne Pausenfenster still.",
+          "Der goldene Pfeil «Neue Insel» rutscht am rechten Rand nicht mehr unter die Minikarte, er bleibt darunter sichtbar.",
+          "«Neues Relikt» erscheint nur noch, wenn du das Relikt wirklich noch nicht hast (vorher in jedem Leben wieder).",
+          "Preise im Hort, die du noch nicht zahlen kannst, sind wieder lesbar (vorher fast unsichtbar).",
+          "Die Beschriftung «Neue Insel» liegt nicht mehr über den Auftrags- und Material-Zeilen.",
+          "Tutorial: Meldungen laufen nicht mehr über die Erklär-Blase, und es heisst «Feuer oder Frost», weil dein Drache je nach Futter auch Frost speit.",
+          "Neuer Look nach dem yaaid-Styleguide: Hauptknöpfe in einem dunkleren Glut-Orange mit gut lesbarer weisser Schrift, Nebenknöpfe weiss mit orangem Rand, Schalter mit Haken.",
+          "Im Pausenmenü oben rechts je ein Knopf für Musik und für Töne.",
+          "Fähigkeits-Karten, Begleiter und der Zoom-Knopf haben einen kräftigeren Rand und heben sich besser ab.",
+          "Beim Start erscheint das neue yaaid-Logo, im «Über»-Fenster die Plakette «ein Spiel von yaaid.»."
         ],
         "en": [
-          "Fixed: error messages in the log when tapping buttons that rebuild at once (e.g. tutorial «Next»).",
-          "New: zoom button under the minimap. A tap steps 100, 85 and 70 %; far out you see much more of the island. The choice is saved.",
-          "The gold arrow now says «New island» and only points to islands you can reach already. When the way is still closed there is no arrow; the line at the bottom says what is missing."
+          "Feedback is no longer lost: anything not delivered yet stays on the phone and is sent again later.",
+          "Smoother in your second life: the minimap needs far less drawing work, and starting a new life is quicker.",
+          "After briefly switching to another app, the game no longer stands still without a pause window.",
+          "The gold «New island» arrow no longer slides under the minimap at the right edge; it stays visible below it.",
+          "«New relic» only shows for relics you really do not have yet (it came back every life).",
+          "Hoard prices you cannot pay yet are readable again.",
+          "The «New island» label no longer covers the quest and material rows.",
+          "Tutorial: pop-ups no longer run over the bubble, and it says «fire or frost» since your dragon may breathe frost.",
+          "New look following the yaaid style guide: main buttons in a darker ember orange with readable white text, side buttons white with an orange rim, switches with a tick.",
+          "One button for music and one for sounds at the top right of the pause menu.",
+          "Skill cards, companions and the zoom button have a stronger edge and stand out better.",
+          "The new yaaid logo at start, and the «a game by yaaid.» plaque in About."
         ]
       },
       "test_task": {
-        "de": "Stell den Zoom auf 70 % und sag, ob die Sicht und das Tempo passen.",
-        "en": "Set the zoom to 70 % and tell us whether the view and the smoothness feel right."
+        "de": "Öffne die Pause, tippe Musik und Töne je einmal aus und wieder an und öffne Einstellungen > Hilfe > Über.",
+        "en": "Open the pause menu, switch music and sounds off and on again, then open Settings > Help > About."
       },
       "media": {
         "poster": "media/skydrake/poster_3da6663609.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.14/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.14/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.14/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.14/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.14/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.14/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.14/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.14/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.14/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.14/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.15/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.15/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.15/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.15/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.15/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.15/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.15/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.15/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.15/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.15/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.14/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.14/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.14/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.14/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.15/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.15/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.15/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.15/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.14/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.15/trailer.ogv"
       }
     },
     {

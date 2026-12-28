@@ -3,6 +3,38 @@
   "id": "skydrake",
   "changelog": [
     {
+      "version": "0.1.15",
+      "date": "2026-12-28",
+      "de": [
+        "Feedback geht nicht mehr verloren: Was noch nicht angekommen ist, bleibt auf dem Handy und wird später nochmals gesendet.",
+        "Flüssiger im zweiten Leben: Die Minikarte braucht viel weniger Grafikarbeit, der Lebenswechsel geht schneller.",
+        "Nach einem kurzen Wechsel in eine andere App steht das Spiel nicht mehr ohne Pausenfenster still.",
+        "Der goldene Pfeil «Neue Insel» rutscht am rechten Rand nicht mehr unter die Minikarte, er bleibt darunter sichtbar.",
+        "«Neues Relikt» erscheint nur noch, wenn du das Relikt wirklich noch nicht hast (vorher in jedem Leben wieder).",
+        "Preise im Hort, die du noch nicht zahlen kannst, sind wieder lesbar (vorher fast unsichtbar).",
+        "Die Beschriftung «Neue Insel» liegt nicht mehr über den Auftrags- und Material-Zeilen.",
+        "Tutorial: Meldungen laufen nicht mehr über die Erklär-Blase, und es heisst «Feuer oder Frost», weil dein Drache je nach Futter auch Frost speit.",
+        "Neuer Look nach dem yaaid-Styleguide: Hauptknöpfe in einem dunkleren Glut-Orange mit gut lesbarer weisser Schrift, Nebenknöpfe weiss mit orangem Rand, Schalter mit Haken.",
+        "Im Pausenmenü oben rechts je ein Knopf für Musik und für Töne.",
+        "Fähigkeits-Karten, Begleiter und der Zoom-Knopf haben einen kräftigeren Rand und heben sich besser ab.",
+        "Beim Start erscheint das neue yaaid-Logo, im «Über»-Fenster die Plakette «ein Spiel von yaaid.»."
+      ],
+      "en": [
+        "Feedback is no longer lost: anything not delivered yet stays on the phone and is sent again later.",
+        "Smoother in your second life: the minimap needs far less drawing work, and starting a new life is quicker.",
+        "After briefly switching to another app, the game no longer stands still without a pause window.",
+        "The gold «New island» arrow no longer slides under the minimap at the right edge; it stays visible below it.",
+        "«New relic» only shows for relics you really do not have yet (it came back every life).",
+        "Hoard prices you cannot pay yet are readable again.",
+        "The «New island» label no longer covers the quest and material rows.",
+        "Tutorial: pop-ups no longer run over the bubble, and it says «fire or frost» since your dragon may breathe frost.",
+        "New look following the yaaid style guide: main buttons in a darker ember orange with readable white text, side buttons white with an orange rim, switches with a tick.",
+        "One button for music and one for sounds at the top right of the pause menu.",
+        "Skill cards, companions and the zoom button have a stronger edge and stand out better.",
+        "The new yaaid logo at start, and the «a game by yaaid.» plaque in About."
+      ]
+    },
+    {
       "version": "0.1.14",
       "date": "2026-12-27",
       "de": [
@@ -333,5 +365,5 @@
       "Tune pace and prices after the first feedback"
     ]
   },
-  "updated": "2026-12-27T18:05:09Z"
+  "updated": "2026-12-28T19:03:30Z"
 }

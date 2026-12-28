@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T21:19:28Z",
+  "updated": "2026-12-28T21:26:20Z",
   "games": [
     {
       "id": "hub",
@@ -11,35 +11,35 @@
       },
       "android": {
         "package": "com.yaaidgames.hub",
-        "version_name": "0.2.19",
-        "version_code": 19,
+        "version_name": "0.2.20",
+        "version_code": 20,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.19/hub.apk",
-        "apk_sha256": "893eea9cc32da2d7447cb6d36e3823d4a22a4ccf95b5e5a8a59ff8d51edfecc8",
-        "apk_size": 33081068
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.20/hub.apk",
+        "apk_sha256": "395fd41d97de04ffe098c8bb6e0688472798d0fbfdf56bca01ef9f516ec085e8",
+        "apk_size": 33087166
       },
-      "released": "2026-12-24",
+      "released": "2026-12-28",
       "media": {
         "poster": "media/hub/poster_500072c8d8.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.19/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.19/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.19/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.19/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.19/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.19/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.19/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.19/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.19/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.19/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.20/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.20/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.20/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.20/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.20/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.20/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.20/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.20/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.20/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.20/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.19/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.19/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.19/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.19/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.20/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.20/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.20/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.20/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.19/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.20/trailer.ogv"
       },
       "description": {
         "de": "Every yaaid game to test: install, update, open.",
@@ -51,12 +51,21 @@
       },
       "whats_new": {
         "de": [
-          "Hub-Publish: --no-apk für Play-Spiele (kein APK in yaaid_releases)"
+          "Feedback geht nicht mehr verloren: Was noch nicht angekommen ist, bleibt auf dem Handy und wird später nochmals gesendet.",
+          "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück.",
+          "Spielseite: Der Trailer-Knopf sitzt oben rechts und verdeckt nicht mehr den Spielnamen.",
+          "Version und Datum stehen auf eigenen Zeilen, «Hub 0.2.x ist da» bricht nicht mehr dreimal um."
+        ],
+        "en": [
+          "Feedback is no longer lost: anything not delivered yet stays on the phone and is sent again later.",
+          "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards.",
+          "Game page: the trailer button sits top right and no longer covers the game's name.",
+          "Version and date on their own lines, «Hub 0.2.x is out» no longer wraps three times."
         ]
       },
       "test_task": {
-        "de": "Schalte beim Zahnrad die Benachrichtigungen ein. Kommt eine neue Nachricht von Alex, sollte innerhalb etwa einer Stunde still eine Benachrichtigung erscheinen.",
-        "en": "Turn on notifications at the gear. When Alex posts a new message, a quiet notification should appear within about an hour."
+        "de": "Öffne eine Liste mit Karten bis zum rechten Rand: Die Lasche darf keine Karte verdecken.",
+        "en": "Open a list with cards reaching the right edge: the tab must not cover a card."
       },
       "tagline": {
         "de": "Alle Testspiele an einem Ort",

@@ -3,6 +3,22 @@
   "id": "hub",
   "changelog": [
     {
+      "version": "0.2.20",
+      "date": "2026-12-28",
+      "de": [
+        "Feedback geht nicht mehr verloren: Was noch nicht angekommen ist, bleibt auf dem Handy und wird später nochmals gesendet.",
+        "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück.",
+        "Spielseite: Der Trailer-Knopf sitzt oben rechts und verdeckt nicht mehr den Spielnamen.",
+        "Version und Datum stehen auf eigenen Zeilen, «Hub 0.2.x ist da» bricht nicht mehr dreimal um."
+      ],
+      "en": [
+        "Feedback is no longer lost: anything not delivered yet stays on the phone and is sent again later.",
+        "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards.",
+        "Game page: the trailer button sits top right and no longer covers the game's name.",
+        "Version and date on their own lines, «Hub 0.2.x is out» no longer wraps three times."
+      ]
+    },
+    {
       "version": "0.2.19",
       "date": "2026-12-24",
       "de": [
@@ -176,5 +192,5 @@
     "de": [],
     "en": []
   },
-  "updated": "2026-12-24T14:28:24Z"
+  "updated": "2026-12-28T21:26:20Z"
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T00:36:29Z",
+  "updated": "2026-12-28T00:37:35Z",
   "games": [
     {
       "id": "hub",
@@ -1283,6 +1283,22 @@
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/shot_08.jpg"
         ],
         "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.2/trailer.ogv"
+      },
+      "whats_new": {
+        "de": [
+          "Die erste Version von Starblob: ein Sternschleim im Märchenwald im 3D-Look, vier Zonen mit Hecken, sieben Gegnerarten und der Pilzkönig.",
+          "Gegner wehren sich ab dem ersten Biss; Ringe zeigen ihre Stärke.",
+          "Werte, Mutationen und die Kapsel (sammelt auch, wenn du weg bist) werden nach und nach frei."
+        ],
+        "en": [
+          "The first version of Starblob: a star slime in a fairy-tale forest in a 3D look, four zones with hedges, seven kinds of enemies and the Mushroom King.",
+          "Enemies fight back after your first bite; rings show their strength.",
+          "Stats, mutations and the pod (collects while you are away) unlock step by step."
+        ]
+      },
+      "test_task": {
+        "de": "Spiel bis zum Pilzkönig: Wie lange hat es gedauert, und war ein Ring einmal unklar?",
+        "en": "Play until the Mushroom King: how long did it take, and was a ring ever unclear?"
       }
     }
   ]

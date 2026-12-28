@@ -1,7 +1,22 @@
 {
   "schema": 1,
   "id": "starblob",
-  "changelog": [],
+  "changelog": [
+    {
+      "version": "0.1.2",
+      "date": "2026-12-28",
+      "de": [
+        "Die erste Version von Starblob: ein Sternschleim im Märchenwald im 3D-Look, vier Zonen mit Hecken, sieben Gegnerarten und der Pilzkönig.",
+        "Gegner wehren sich ab dem ersten Biss; Ringe zeigen ihre Stärke.",
+        "Werte, Mutationen und die Kapsel (sammelt auch, wenn du weg bist) werden nach und nach frei."
+      ],
+      "en": [
+        "The first version of Starblob: a star slime in a fairy-tale forest in a 3D look, four zones with hedges, seven kinds of enemies and the Mushroom King.",
+        "Enemies fight back after your first bite; rings show their strength.",
+        "Stats, mutations and the pod (collects while you are away) unlock step by step."
+      ]
+    }
+  ],
   "roadmap": {
     "de": [
       "Eigene Töne und Musik für den Märchenwald",
@@ -14,5 +29,5 @@
       "More mutations and pod modules"
     ]
   },
-  "updated": "2026-12-28T00:36:29Z"
+  "updated": "2026-12-28T00:37:35Z"
 }

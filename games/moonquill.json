@@ -3,6 +3,16 @@
   "id": "moonquill",
   "changelog": [
     {
+      "version": "0.2.16",
+      "date": "2026-12-28",
+      "de": [
+        "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück."
+      ],
+      "en": [
+        "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards."
+      ]
+    },
+    {
       "version": "0.2.15",
       "date": "2026-12-28",
       "de": [
@@ -493,5 +503,5 @@
       "Character creator: new clothes (skirt, sweater)"
     ]
   },
-  "updated": "2026-12-28T19:17:46Z"
+  "updated": "2026-12-28T21:47:27Z"
 }

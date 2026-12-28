@@ -6,10 +6,10 @@
       "version": "0.1.20",
       "date": "2026-12-28",
       "de": [
-        "Kein «!is_inside_tree()» beim Antippen sich neu bauender Knöpfe",
-        "Werkzeug: Spielweisen-Bericht (style_report.gd)",
-        "Deutscher Name «Schlitterscholle» zurück: überall wieder «Igloo Glide»",
-        "Deutscher Name «Schlitterscholle» (config/name_localized, app_title)"
+        "Kleiner Fehler behoben: Knöpfe, die sich gerade neu aufbauen, reagieren beim Antippen jetzt sauber."
+      ],
+      "en": [
+        "Small fix: buttons that are just being rebuilt now react cleanly when tapped."
       ]
     },
     {

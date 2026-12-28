@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "wardfire",
+  "changelog": [
+    {
+      "version": "0.1.15",
+      "date": "2026-12-28",
+      "de": [
+        "Wardfire hat ein eigenes App-Symbol: der Ritter mit erhobenem Schwert vor dem Lagerfeuer.",
+        "Der Keulen-Ork ist etwas weniger zäh, und Minute 3 bis 4 ist etwas ruhiger.",
+        "Bei vielen Treffern vibriert das Handy seltener (weniger Ruckler).",
+        "Eigene Töne: Schwerthieb, Rüstung, Feuer, Gebrüll und Münzen klingen jetzt echt.",
+        "Neue Musik «Am Wachtfeuer» mit Laute, Flöte und knisterndem Lagerfeuer.",
+        "Erste Version von Wardfire: Kapitel 1 «Pilzwald», Ritter mit sechs Waffen, sechs Teilen und drei Fusionen.",
+        "Keulen-Ork als Elite mit Schatztruhe, Pilzfürst als Boss nach 10 Minuten.",
+        "Lager mit vier Talenten, geführter erster Lauf."
+      ],
+      "en": [
+        "Wardfire has its own app icon: the knight with his sword raised in front of the campfire.",
+        "The club orc is a little less tough, and minutes 3 to 4 are a little calmer.",
+        "When you take many hits the phone buzzes less often (fewer stutters).",
+        "Own sounds: sword swings, armour, fire, roars and coins now sound real.",
+        "New music «At the Watchfire» with lute, flute and a crackling campfire.",
+        "First version of Wardfire: chapter 1 «Mushroom Wood», a knight with six weapons, six items and three fusions.",
+        "Club orc as an elite with a treasure chest, the Mushroom Lord as the boss after 10 minutes.",
+        "Camp with four talents, guided first run."
+      ]
+    }
+  ],
+  "roadmap": {
+    "de": [
+      "Ausrüstung aus Truhen in neun Seltenheiten",
+      "Kapitel 2 im Moor und weitere Helden"
+    ],
+    "en": [
+      "Gear from chests in nine rarities",
+      "Chapter 2 in the moor and more heroes"
+    ]
+  },
+  "updated": "2026-12-28T14:09:24Z"
+}

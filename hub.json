@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T18:54:18Z",
+  "updated": "2026-12-29T19:25:46Z",
   "games": [
     {
       "id": "hub",
@@ -156,12 +156,12 @@
       },
       "android": {
         "package": "com.yaaidgames.paint_splash",
-        "version_name": "0.3.36",
-        "version_code": 36,
+        "version_name": "0.3.37",
+        "version_code": 37,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.36/paint_splash.apk",
-        "apk_sha256": "70b9548ff6c2f897fee6e68ad8688a9a08c74e17a0e8c3085c9b22b1ade15418",
-        "apk_size": 35161057
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.37/paint_splash.apk",
+        "apk_sha256": "8e64c8655d029798ab7dc631e0fc477160add406657b764790a7997cf9f53be6",
+        "apk_size": 35193320
       },
       "ios": {
         "bundle": "com.yaaidgames.paintsplash",
@@ -171,63 +171,39 @@
       "media": {
         "poster": "media/paint_splash/poster_d0f45b742f.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.36/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.36/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.36/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.36/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.36/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.36/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.36/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.36/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.36/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.36/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.37/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.37/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.37/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.37/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.37/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.37/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.37/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.37/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.37/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.37/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.36/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.37/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.36/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.36/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.36/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.36/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.37/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.37/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.37/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paint_splash-v0.3.37/shot_08.jpg"
         ]
       },
       "feedback_key": "ps-91a6f3d07b",
       "whats_new": {
         "de": [
-          "Letztes Kapitel: Sind alle Bilder gemalt, steht oben «Alle Bilder gemalt · neue kommen bald» statt leerer Fläche.",
-          "Nochmal gemalte Bilder: Das Siegfenster sagt «… ist schon in deinem Album» statt «kommt ins Album».",
-          "Feedback geht nicht mehr verloren: Was noch nicht angekommen ist, bleibt auf dem Handy und wird später nochmals gesendet.",
-          "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück.",
-          "Neu: Knobel-Muster. Ab Kapitel 2 ist jedes 3. Level ein Ring-Muster. Die inneren Farben werden erst frei, wenn die Ringe aussen gemalt sind. Wer nur durchklickt, verliert.",
-          "Beim ersten Muster (Level 14) erklärt eine kurze Lektion, wie es geht.",
-          "Die Motive, die den Mustern Platz machen, kommen als 4 neue Kapitel «Zugabe» nach Kapitel 13. Kein Bild fehlt im Album.",
-          "Verdeckte Felder sind weniger grau: Muster und Bilder sind schon vor dem Malen gut zu erkennen.",
-          "Wichtig: Kommst du mitten im Level aus einer anderen App zurück, erscheint wieder das Pausenfenster. Vorher stand das Level still, ohne Fenster, und nur die Zurück-Taste half.",
-          "Läuft gerade eine Erklärung (Hilfen, Ketten, Muster, verdeckte Kleckse), legt sich kein Pausenfenster mehr darunter.",
-          "Karte: Der Knopf «Spielen» liegt nicht mehr über dem Level darunter oder über der Zeile «Zurück zu Kapitel …».",
-          "Album: Der Reiter des offenen Kapitels ist sichtbar und markiert, auch bei späten Kapiteln wie «Zugabe».",
-          "Ältere Spielstände: Ein geschafftes Level zählt auch im Album als gemalt. Karte und Album zeigen dieselbe Zahl Bilder.",
-          "Text: «Noch 1 neues Bild bis zur nächsten Hilfe» statt «Noch 1 neue Bilder»."
+          "Endspurt: Die letzten Kleckse fahren wieder in gut sichtbarem Tempo. Jedes Feld wird sichtbar gemalt, und das Siegesfenster kommt erst, wenn der letzte Tropfen gelandet ist.",
+          "Neues yaaid-Logo beim Start und im «Über»."
         ],
         "en": [
-          "Last chapter: once every picture is painted, the top says «Every picture painted · new ones are coming» instead of empty space.",
-          "Replayed pictures: the win window says «… is in your album already» instead of «goes into your album».",
-          "Feedback is no longer lost: anything not delivered yet stays on the phone and is sent again later.",
-          "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards.",
-          "New: puzzle patterns. From chapter 2 on, every third level is a ring pattern. The inner colours only open once the outer rings are painted. Just tapping through loses.",
-          "A short lesson explains it on the first pattern (level 14).",
-          "The motifs that made room for the patterns come back as 4 new «Encore» chapters after chapter 13. No picture is missing from the album.",
-          "Covered cells are less grey: patterns and pictures are easy to see before you paint them.",
-          "Important: coming back from another app mid-level shows the pause window again. Before, the level stood still with no window and only the back key helped.",
-          "While a lesson shows (helpers, chains, patterns, hidden blobs), no pause window opens beneath it any more.",
-          "Map: the «Play» button no longer covers the level below it or the «Back to chapter …» line.",
-          "Album: the open chapter's tab is visible and marked, also for late chapters like «Encore».",
-          "Older saves: a won level also counts as painted in the album. Map and album show the same number of pictures.",
-          "Text: «1 more new picture for the next helper» instead of «1 more new pictures»."
+          "Final sprint: the last blobs ride at a pace you can follow again. Every cell is painted visibly, and the win window only appears once the last drop has landed.",
+          "New yaaid logo at start and in About."
         ]
       },
       "test_task": {
-        "de": "Wechsle mitten im Level kurz in eine andere App und zurück: Kommt das Pausenfenster, geht «Weiter»? Und: Öffne die Karte in Kapitel 2 und 9 und das Album bei einem späten Kapitel.",
-        "en": "Switch to another app mid-level and back: does the pause window come, does «Continue» work? Then open the map in chapters 2 and 9 and the album at a late chapter."
+        "de": "Spiel ein Level bis zum Endspurt: Siehst du, wie die letzten Felder gemalt werden, bevor «Bild fertig!» erscheint?",
+        "en": "Play a level into the final sprint: can you see the last cells being painted before «Picture done!» appears?"
       }
     },
     {

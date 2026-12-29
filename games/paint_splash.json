@@ -3,6 +3,18 @@
   "id": "paint_splash",
   "changelog": [
     {
+      "version": "0.3.37",
+      "date": "2026-12-29",
+      "de": [
+        "Endspurt: Die letzten Kleckse fahren wieder in gut sichtbarem Tempo. Jedes Feld wird sichtbar gemalt, und das Siegesfenster kommt erst, wenn der letzte Tropfen gelandet ist.",
+        "Neues yaaid-Logo beim Start und im «Über»."
+      ],
+      "en": [
+        "Final sprint: the last blobs ride at a pace you can follow again. Every cell is painted visibly, and the win window only appears once the last drop has landed.",
+        "New yaaid logo at start and in About."
+      ]
+    },
+    {
       "version": "0.3.36",
       "date": "2026-12-29",
       "de": [
@@ -339,5 +351,5 @@
       "Fine-tune the difficulty with hidden blobs from your feedback"
     ]
   },
-  "updated": "2026-12-29T14:40:18Z"
+  "updated": "2026-12-29T19:25:46Z"
 }

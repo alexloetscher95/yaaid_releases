@@ -3,6 +3,22 @@
   "id": "hilltop_hamlet",
   "changelog": [
     {
+      "version": "0.7.43",
+      "date": "2026-12-29",
+      "de": [
+        "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück.",
+        "Neuer Look nach dem yaaid-Styleguide: Hauptknöpfe in einem etwas tieferen Blau mit gut lesbarer weisser Schrift, Nebenknöpfe weiss mit blauem Rand, Schalter mit Haken statt AN/AUS.",
+        "Im Menü oben rechts je ein Knopf für Musik und für Töne.",
+        "Beim Start erscheint das neue yaaid-Logo, im «Über»-Fenster die Plakette «ein Spiel von yaaid.»."
+      ],
+      "en": [
+        "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards.",
+        "New look following the yaaid style guide: main buttons in a slightly deeper blue with readable white text, side buttons white with a blue rim, switches with a tick instead of ON/OFF.",
+        "One button for music and one for sounds at the top right of the menu.",
+        "The new yaaid logo at start, and the «a game by yaaid.» plaque in About."
+      ]
+    },
+    {
       "version": "0.7.42",
       "date": "2026-12-28",
       "de": [
@@ -193,5 +209,5 @@
       "Measure and fix stutters while walking on real devices"
     ]
   },
-  "updated": "2026-12-28T20:38:47Z"
+  "updated": "2026-12-29T17:10:18Z"
 }

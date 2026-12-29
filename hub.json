@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T16:20:04Z",
+  "updated": "2026-12-29T17:10:18Z",
   "games": [
     {
       "id": "hub",
@@ -243,60 +243,58 @@
       },
       "android": {
         "package": "com.yaaidgames.hilltop_hamlet",
-        "version_name": "0.7.42",
-        "version_code": 42,
+        "version_name": "0.7.43",
+        "version_code": 43,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/hilltop_hamlet.apk",
-        "apk_sha256": "82cb6edb251aa64d37fe5bef727b42b0f534ce8ab0e1dac630c5a2c9e3c9ad23",
-        "apk_size": 35228466
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.43/hilltop_hamlet.apk",
+        "apk_sha256": "52a04607e231ecced2537a485fc3f8c66133590fd0d4b2dbf8542c275ac6ad87",
+        "apk_size": 35410211
       },
       "ios": {
         "bundle": "com.yaaidgames.hilltophamlet",
         "url_scheme": "yaaid-hilltophamlet"
       },
-      "released": "2026-12-28",
+      "released": "2026-12-29",
       "media": {
         "poster": "media/hilltop_hamlet/poster_82afcbccf4.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.43/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.43/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.43/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.43/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.43/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.43/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.43/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.43/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.43/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.43/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.43/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.42/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.43/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.43/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.43/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hilltop_hamlet-v0.7.43/shot_08.jpg"
         ]
       },
       "feedback_key": "hh-2e5c8b14fa",
       "whats_new": {
         "de": [
-          "Tippst du auf einen grauen Knopf (zu wenig Rohstoffe), steht da, was dir noch fehlt: «Dir fehlen noch: 109 Eisen · 54 Moorholz».",
-          "Tutorial «Sammeln»: Ein Pfeil zeigt zum nächsten Baum oder Stein, die Erklärung steht oben unter dem Preis und verdeckt den Helden nicht mehr.",
-          "Die Nacht ist etwas heller.",
-          "Tutorial: Läuft der Held nach oben zur Werkbank, steht die Erklärung über ihm statt darauf.",
-          "Ein beschädigter Spielstand wird nicht mehr überschrieben, sondern als Kopie aufbewahrt (zum Retten)."
+          "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück.",
+          "Neuer Look nach dem yaaid-Styleguide: Hauptknöpfe in einem etwas tieferen Blau mit gut lesbarer weisser Schrift, Nebenknöpfe weiss mit blauem Rand, Schalter mit Haken statt AN/AUS.",
+          "Im Menü oben rechts je ein Knopf für Musik und für Töne.",
+          "Beim Start erscheint das neue yaaid-Logo, im «Über»-Fenster die Plakette «ein Spiel von yaaid.»."
         ],
         "en": [
-          "Tapping a grey button (not enough resources) says what is still missing.",
-          "Tutorial «gather»: an arrow points to the nearest tree or rock; the explanation sits under the price and no longer covers the hero.",
-          "Nights are a little lighter.",
-          "Tutorial: when the hero walks up to the workbench, the explanation sits above him instead of covering him.",
-          "A damaged save is no longer overwritten but kept as a copy (to rescue it)."
+          "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards.",
+          "New look following the yaaid style guide: main buttons in a slightly deeper blue with readable white text, side buttons white with a blue rim, switches with a tick instead of ON/OFF.",
+          "One button for music and one for sounds at the top right of the menu.",
+          "The new yaaid logo at start, and the «a game by yaaid.» plaque in About."
         ]
       },
       "test_task": {
-        "de": "Starte ein neues Spiel und lauf im Tutorial zur Werkbank: Steht die Erklärung über dem Helden?",
-        "en": "Start a new game and walk to the workbench in the tutorial: does the explanation sit above the hero?"
+        "de": "Tippe im Menü oben rechts Musik und Töne je einmal aus und wieder an und öffne Einstellungen > Über.",
+        "en": "In the menu, switch music and sounds off and on again with the buttons at the top right, then open Settings > About."
       }
     },
     {

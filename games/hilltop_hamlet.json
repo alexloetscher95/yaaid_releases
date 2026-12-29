@@ -3,6 +3,16 @@
   "id": "hilltop_hamlet",
   "changelog": [
     {
+      "version": "0.7.44",
+      "date": "2026-12-29",
+      "de": [
+        "Kleiner Feinschliff: Belohnungs-Fenster leuchten mit gleichmässigen Strahlen."
+      ],
+      "en": [
+        "Small polish: reward windows glow with even rays."
+      ]
+    },
+    {
       "version": "0.7.43",
       "date": "2026-12-29",
       "de": [
@@ -209,5 +219,5 @@
       "Measure and fix stutters while walking on real devices"
     ]
   },
-  "updated": "2026-12-29T17:10:18Z"
+  "updated": "2026-12-29T19:57:27Z"
 }

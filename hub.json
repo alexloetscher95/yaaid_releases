@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T15:19:15Z",
+  "updated": "2026-12-29T15:26:02Z",
   "games": [
     {
       "id": "hub",
@@ -463,24 +463,24 @@
       "feedback_key": "ig-5c2e8a71d4",
       "android": {
         "package": "com.yaaidgames.igloo_glide",
-        "version_name": "0.1.22",
-        "version_code": 22,
+        "version_name": "0.1.23",
+        "version_code": 23,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.22/igloo_glide.apk",
-        "apk_sha256": "2972662032c8adc288d021254f596c02c46489070123edc85cd309c51f63b3ff",
-        "apk_size": 35040175
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/igloo_glide.apk",
+        "apk_sha256": "498b16860ef696e50bc7ccb2e524968c12ab355442997f1739b8d8bab63c0154",
+        "apk_size": 35074745
       },
       "ios": {
         "bundle": "com.yaaidgames.iglooglide",
         "url_scheme": "yaaid-iglooglide"
       },
-      "released": "2026-12-28",
+      "released": "2026-12-29",
       "whats_new": {
         "de": [
-          "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück."
+          "Neues yaaid-Logo beim Start und im «Über»."
         ],
         "en": [
-          "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards."
+          "New yaaid logo at start and in About."
         ]
       },
       "test_task": {
@@ -494,23 +494,23 @@
       "media": {
         "poster": "media/igloo_glide/poster_9ad495ed44.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.22/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.22/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.22/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.22/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.22/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.22/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.22/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.22/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.22/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.22/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.22/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.22/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.22/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.22/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.22/shot_05.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_05.jpg"
         ]
       }
     },

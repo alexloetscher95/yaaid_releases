@@ -3,6 +3,18 @@
   "id": "echo_paws",
   "changelog": [
     {
+      "version": "0.1.12",
+      "date": "2026-12-29",
+      "de": [
+        "Neues Belohnungsfenster: Willkommensgeschenk, erledigte Aufgaben, Wochenbonus, eine neue Freundschaftsstufe, ein neues Andenken und ein neuer Gast im Besucherbuch fliegen jetzt als Kacheln ein, die Zahlen zählen hoch. Ein Tipp schliesst das Fenster.",
+        "Am Ende jeder Spielrunde fliegen Münzen und Sterne ins Ergebnisfenster."
+      ],
+      "en": [
+        "New reward window: the welcome gift, done tasks, the weekly bonus, a new friendship level, a new souvenir and a new guest in the visitor book now fly in as tiles while the numbers count up. A tap closes the window.",
+        "At the end of every game round, coins and stars fly into the result window."
+      ]
+    },
+    {
       "version": "0.1.11",
       "date": "2026-12-29",
       "de": [
@@ -335,5 +347,5 @@
       "Later: getting Echo Paws ready for the Play Store"
     ]
   },
-  "updated": "2026-12-29T17:39:44Z"
+  "updated": "2026-12-29T21:31:59Z"
 }

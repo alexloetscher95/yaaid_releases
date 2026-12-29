@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T21:20:07Z",
+  "updated": "2026-12-29T21:31:59Z",
   "games": [
     {
       "id": "hub",
@@ -1189,12 +1189,12 @@
       "feedback_key": "ep-105ea1bb24",
       "android": {
         "package": "com.yaaidgames.echo_paws",
-        "version_name": "0.1.11",
-        "version_code": 11,
+        "version_name": "0.1.12",
+        "version_code": 12,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.11/echo_paws.apk",
-        "apk_sha256": "a5fa3ae54839d912028d1ddf1294eae5b4d32fc1ca312fcb08beeadfd9debecb",
-        "apk_size": 40960646
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/echo_paws.apk",
+        "apk_sha256": "0a04627b5578663919a247ccde3c1d75e0633be99910044b9d8b37fe739b6575",
+        "apk_size": 40973093
       },
       "released": "2026-12-29",
       "ios": {
@@ -1203,34 +1203,36 @@
       },
       "whats_new": {
         "de": [
-          "Im Yaaid Hub zeigt das Bild in der Spieleliste jetzt das Kätzchen in seinem Zimmer."
+          "Neues Belohnungsfenster: Willkommensgeschenk, erledigte Aufgaben, Wochenbonus, eine neue Freundschaftsstufe, ein neues Andenken und ein neuer Gast im Besucherbuch fliegen jetzt als Kacheln ein, die Zahlen zählen hoch. Ein Tipp schliesst das Fenster.",
+          "Am Ende jeder Spielrunde fliegen Münzen und Sterne ins Ergebnisfenster."
         ],
         "en": [
-          "In the Yaaid Hub the picture in the game list now shows the kitten in its room."
+          "New reward window: the welcome gift, done tasks, the weekly bonus, a new friendship level, a new souvenir and a new guest in the visitor book now fly in as tiles while the numbers count up. A tap closes the window.",
+          "At the end of every game round, coins and stars fly into the result window."
         ]
       },
       "test_task": {
-        "de": "Tippe im Zimmer rechts Musik und Töne je einmal aus und wieder an und öffne Einstellungen > Hilfe > Über.",
-        "en": "In the room, switch music and sounds off and on again with the buttons at the right, then open Settings > Help > About."
+        "de": "Spiel eine Runde in der Spielkiste und sieh, wie Münzen und Sterne ins Ergebnis fliegen. Erledige danach eine Tagesaufgabe im Zimmer: Kommt das Belohnungsfenster, und schliesst ein Tipp es?",
+        "en": "Play a round in the toy box and watch coins and stars fly into the result. Then finish a daily task in the room: does the reward window come up, and does a tap close it?"
       },
       "media": {
         "poster": "media/echo_paws/poster_31f6f8aa2f.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.11/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.11/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.11/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.11/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.11/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.11/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.11/shot_07.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_07.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.11/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.11/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.11/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.11/shot_06.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_06.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.11/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/trailer.ogv"
       }
     },
     {

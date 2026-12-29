@@ -3,6 +3,18 @@
   "id": "skydrake",
   "changelog": [
     {
+      "version": "0.1.17",
+      "date": "2026-12-29",
+      "de": [
+        "Neu: echte Beute zeigt ein Belohnungsfenster. Beim Einsammeln im Hort, wenn ein Inselboss fällt und wenn sich ein neuer Begleiter anschliesst, fliegen die Bilder ein und die Zahlen zählen hoch. Ein Tipp schliesst es.",
+        "Bei der Häutung fliegen deine neuen Schuppen, Münzen und Relikte ins Zusammenfassungsfenster."
+      ],
+      "en": [
+        "New: real loot shows a reward window. When you collect in the hoard, when an island boss falls and when a new companion joins you, the pictures fly in and the numbers count up. A tap closes it.",
+        "When you molt, your new scales, coins and relics fly into the summary window."
+      ]
+    },
+    {
       "version": "0.1.16",
       "date": "2026-12-29",
       "de": [
@@ -381,5 +393,5 @@
       "Tune pace and prices after the first feedback"
     ]
   },
-  "updated": "2026-12-29T17:26:59Z"
+  "updated": "2026-12-29T20:37:59Z"
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T20:17:03Z",
+  "updated": "2026-12-29T20:37:59Z",
   "games": [
     {
       "id": "hub",
@@ -960,12 +960,12 @@
       "feedback_key": "sd-4b9e17c2f8",
       "android": {
         "package": "com.yaaidgames.skydrake",
-        "version_name": "0.1.16",
-        "version_code": 16,
+        "version_name": "0.1.17",
+        "version_code": 17,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.16/skydrake.apk",
-        "apk_sha256": "5bed78d30d502184412d3a3d18687021ebf4f8a063d7328fcbdaf4a7c25d298a",
-        "apk_size": 61007174
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.17/skydrake.apk",
+        "apk_sha256": "64cbebc3e5e390ba25a7718ed5f8caf28bdbe23f275c144f1d9effcc40a314ab",
+        "apk_size": 61036199
       },
       "released": "2026-12-29",
       "ios": {
@@ -974,43 +974,39 @@
       },
       "whats_new": {
         "de": [
-          "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück.",
-          "Behoben: Der Hort konnte nach dem Einsammeln ohne Knöpfe dastehen, und mit allen Materialien ragte er rechts über den Rand. Neu gibt es oben rechts zusätzlich ein X zum Schliessen.",
-          "Zoom: 70 % ist jetzt der Standard, der Knopf wechselt zwischen 70, 60 und 50 %.",
-          "Nachwachsende Monster tauchen nicht mehr plötzlich mitten im Bild auf, sondern ausserhalb der Sicht."
+          "Neu: echte Beute zeigt ein Belohnungsfenster. Beim Einsammeln im Hort, wenn ein Inselboss fällt und wenn sich ein neuer Begleiter anschliesst, fliegen die Bilder ein und die Zahlen zählen hoch. Ein Tipp schliesst es.",
+          "Bei der Häutung fliegen deine neuen Schuppen, Münzen und Relikte ins Zusammenfassungsfenster."
         ],
         "en": [
-          "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards.",
-          "Fixed: after collecting, the hoard could be left without its buttons, and with every material it stuck out on the right. There is now also an X at the top right to close it.",
-          "Zoom: 70 % is now the default; the button steps 70, 60 and 50 %.",
-          "Monsters that grow back no longer pop up in the middle of the screen; they appear out of sight."
+          "New: real loot shows a reward window. When you collect in the hoard, when an island boss falls and when a new companion joins you, the pictures fly in and the numbers count up. A tap closes it.",
+          "When you molt, your new scales, coins and relics fly into the summary window."
         ]
       },
       "test_task": {
-        "de": "Öffne den Hort mit vielen Begleitern, wechsle durch alle Reiter, sammle ein und schliesse ihn. Flieg dann ein paar Minuten auf 50 % Zoom: Tauchen Monster plötzlich mitten im Bild auf?",
-        "en": "Open the hoard with many companions, go through every tab, collect and close it. Then fly a few minutes at 50 % zoom: do monsters suddenly pop up on screen?"
+        "de": "Komm nach ein paar Stunden zurück und sammle im Hort ein, räume ein Rudel mit neuem Anführer und häute dich. Schliesst das Fenster mit einem Tipp und mit der Zurück-Taste, und fehlt nichts?",
+        "en": "Come back after a few hours and collect in the hoard, clear a herd with a new leader and molt. Does the window close with a tap and with the back key, and is nothing missing?"
       },
       "media": {
         "poster": "media/skydrake/poster_3da6663609.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.16/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.16/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.16/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.16/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.16/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.16/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.16/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.16/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.16/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.16/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.17/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.17/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.17/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.17/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.17/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.17/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.17/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.17/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.17/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.17/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.16/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.16/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.16/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.16/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.17/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.17/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.17/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.17/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.16/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.17/trailer.ogv"
       }
     },
     {

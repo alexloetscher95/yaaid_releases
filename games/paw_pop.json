@@ -3,6 +3,22 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.50",
+      "date": "2026-12-29",
+      "de": [
+        "Belohnungen feiern: Tagesgeschenk, Truhen, Missionen, Erfolge und gekaufte Pakete zeigen ihre Beute in einem Fenster mit Strahlen – die Symbole fliegen ein, die Zahlen zählen hoch, ein Tipp schliesst.",
+        "Im Siegesfenster fliegen neue Sterne und Münzen ein; alle Knöpfe bleiben.",
+        "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück.",
+        "Neues yaaid-Logo beim Start und im «Über»."
+      ],
+      "en": [
+        "Rewards are celebrated: the daily gift, chests, missions, achievements and bought packs show what you got in a window with rays – the icons fly in, the numbers count up, a tap closes it.",
+        "In the win window new stars and coins fly in; all buttons stay.",
+        "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards.",
+        "New yaaid logo at start and in About."
+      ]
+    },
+    {
       "version": "0.4.49",
       "date": "2026-12-28",
       "de": [
@@ -498,5 +514,5 @@
       "Retune levels 521 to 720 after your feedback"
     ]
   },
-  "updated": "2026-12-28T17:30:46Z"
+  "updated": "2026-12-29T18:54:18Z"
 }

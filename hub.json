@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T15:26:02Z",
+  "updated": "2026-12-29T15:33:03Z",
   "games": [
     {
       "id": "hub",
@@ -679,24 +679,24 @@
       "feedback_key": "ll-a0e9734e8f",
       "android": {
         "package": "com.yaaidgames.lighthouse_logic",
-        "version_name": "0.1.16",
-        "version_code": 16,
+        "version_name": "0.1.17",
+        "version_code": 17,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.16/lighthouse_logic.apk",
-        "apk_sha256": "32c1df230f0d0da83686be633a055092251c6188d8c5896bf3007f3c1528dbd5",
-        "apk_size": 36010128
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/lighthouse_logic.apk",
+        "apk_sha256": "4023f3bf46dac3352e263a62acf1e0ae2473dfb120d654beda1a1601a13b3628",
+        "apk_size": 36044694
       },
-      "released": "2026-12-28",
+      "released": "2026-12-29",
       "ios": {
         "bundle": "com.yaaidgames.lighthouselogic",
         "url_scheme": "yaaid-lighthouselogic"
       },
       "whats_new": {
         "de": [
-          "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück."
+          "Neues yaaid-Logo beim Start und im «Über»."
         ],
         "en": [
-          "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards."
+          "New yaaid logo at start and in About."
         ]
       },
       "test_task": {
@@ -710,23 +710,23 @@
       "media": {
         "poster": "media/lighthouse_logic/poster_b160d3e267.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.16/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.16/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.16/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.16/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.16/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.16/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.16/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.16/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.16/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.16/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.16/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.16/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.16/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.16/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.16/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_08.jpg"
         ]
       }
     },

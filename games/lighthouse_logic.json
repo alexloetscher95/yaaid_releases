@@ -3,6 +3,16 @@
   "id": "lighthouse_logic",
   "changelog": [
     {
+      "version": "0.1.17",
+      "date": "2026-12-29",
+      "de": [
+        "Neues yaaid-Logo beim Start und im «Über»."
+      ],
+      "en": [
+        "New yaaid logo at start and in About."
+      ]
+    },
+    {
       "version": "0.1.16",
       "date": "2026-12-28",
       "de": [
@@ -189,5 +199,5 @@
       "A small reward for full calendar months"
     ]
   },
-  "updated": "2026-12-28T21:19:28Z"
+  "updated": "2026-12-29T15:33:03Z"
 }

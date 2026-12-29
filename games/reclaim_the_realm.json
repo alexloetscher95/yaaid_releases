@@ -3,6 +3,26 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.80",
+      "date": "2026-12-29",
+      "de": [
+        "Das Belohnungs-Fenster leuchtet jetzt mit gleichmässigen Strahlen rundum hinter dem Fenster.",
+        "Neues Spiel: Du wählst zuerst deine Klasse (Schwert, Armbrust oder Stab) und behältst sie. Eine andere Klasse spielst du auf einem anderen Speicherplatz; die Platzliste zeigt die Klasse.",
+        "Jeder Gegner nimmt jetzt jeden Schaden. Dafür haben Nebelmoor und Glutklippen eine Eigenheit: Sumpfblasen und Glutregen, ein Kreis zeigt, wo es trifft.",
+        "Morgrim und Velka geben beim ersten Sieg eine epische Waffe deiner Art und einen Talentpunkt.",
+        "Alte Spielstände mit mehreren Waffen fragen einmal, welche Klasse der Platz behält. Die anderen Klassen kommen mit der ganzen Welt in freie Plätze oder warten unter Speicherplätze, bis einer frei ist.",
+        "Neues yaaid-Logo im «Über» und im Abspann."
+      ],
+      "en": [
+        "The reward window now glows with even rays all around behind it.",
+        "New game: you pick your class first (sword, crossbow or staff) and keep it. Another class plays in another save slot; the slot list shows the class.",
+        "Every enemy now takes every kind of damage. Instead the Mist Moor and the Ember Cliffs have a quirk: bog bubbles and falling embers, a circle shows where they strike.",
+        "Morgrim and Velka give an epic weapon of your kind and a talent point on their first defeat.",
+        "Old saves with several weapons ask once which class the slot keeps. The other classes go with the whole world into free slots, or wait under Save slots until one is free.",
+        "New yaaid logo in About and in the ending."
+      ]
+    },
+    {
       "version": "0.2.79",
       "date": "2026-12-29",
       "de": [
@@ -1842,5 +1862,5 @@
       "Own sounds per enemy group and a voice for the heroine"
     ]
   },
-  "updated": "2026-12-29T15:19:15Z"
+  "updated": "2026-12-29T21:12:28Z"
 }

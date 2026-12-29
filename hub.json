@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T20:50:37Z",
+  "updated": "2026-12-29T21:12:28Z",
   "games": [
     {
       "id": "hub",
@@ -288,12 +288,12 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.79",
-        "version_code": 79,
+        "version_name": "0.2.80",
+        "version_code": 80,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/reclaim_the_realm.apk",
-        "apk_sha256": "2db02879c669ffdc0c6cc94bfa132f09a78c70be0caacd3e7d486dd21c009d7b",
-        "apk_size": 189099937
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.80/reclaim_the_realm.apk",
+        "apk_sha256": "df0f136e863416034db7c5eef45b742a8e9c02db206d8f90a9ec4f40884649c8",
+        "apk_size": 189170634
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
@@ -303,41 +303,47 @@
       "media": {
         "poster": "media/reclaim_the_realm/poster_9934f2a5c9.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.80/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.80/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.80/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.80/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.80/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.80/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.80/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.80/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.80/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.80/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.80/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.80/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.80/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.80/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.80/shot_08.jpg"
         ]
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Das voll ausgebaute Torhaus öffnet sein Fenster wieder: Das Horn lässt sich auf jeder Stufe blasen. Gleich für Lagerhaus (Tasche) und Grenzhaus (Expeditionen).",
-          "Die Wahl beim Stufenaufstieg bringt jetzt spürbar mehr: Lauftempo +0,5 % und Beuteglück +1,5 % je Rang.",
-          "Neue Töne: Beute aufheben klingt nach Lederbeutel mit kleinem Glöckchen, Schwerttreffer sind voller und saftiger."
+          "Das Belohnungs-Fenster leuchtet jetzt mit gleichmässigen Strahlen rundum hinter dem Fenster.",
+          "Neues Spiel: Du wählst zuerst deine Klasse (Schwert, Armbrust oder Stab) und behältst sie. Eine andere Klasse spielst du auf einem anderen Speicherplatz; die Platzliste zeigt die Klasse.",
+          "Jeder Gegner nimmt jetzt jeden Schaden. Dafür haben Nebelmoor und Glutklippen eine Eigenheit: Sumpfblasen und Glutregen, ein Kreis zeigt, wo es trifft.",
+          "Morgrim und Velka geben beim ersten Sieg eine epische Waffe deiner Art und einen Talentpunkt.",
+          "Alte Spielstände mit mehreren Waffen fragen einmal, welche Klasse der Platz behält. Die anderen Klassen kommen mit der ganzen Welt in freie Plätze oder warten unter Speicherplätze, bis einer frei ist.",
+          "Neues yaaid-Logo im «Über» und im Abspann."
         ],
         "en": [
-          "The fully upgraded gatehouse opens its window again: the horn can be blown at every level. The same for the storehouse (bag) and the frontier house (expeditions).",
-          "The pick on each level-up now gives noticeably more: walking speed +0.5 % and loot luck +1.5 % per rank.",
-          "New sounds: picking up loot sounds like a leather pouch with a small bell, sword hits are fuller and juicier."
+          "The reward window now glows with even rays all around behind it.",
+          "New game: you pick your class first (sword, crossbow or staff) and keep it. Another class plays in another save slot; the slot list shows the class.",
+          "Every enemy now takes every kind of damage. Instead the Mist Moor and the Ember Cliffs have a quirk: bog bubbles and falling embers, a circle shows where they strike.",
+          "Morgrim and Velka give an epic weapon of your kind and a talent point on their first defeat.",
+          "Old saves with several weapons ask once which class the slot keeps. The other classes go with the whole world into free slots, or wait under Save slots until one is free.",
+          "New yaaid logo in About and in the ending."
         ]
       },
       "test_task": {
-        "de": "Kämpf mit dem Schwert und heb Beute auf: Gefallen dir die neuen Töne?",
-        "en": "Fight with the sword and pick up loot: do you like the new sounds?"
+        "de": "Starte auf einem freien Speicherplatz ein neues Spiel, wähle Armbrust oder Stab und spiele bis ins Nebelmoor. Passt die Klasse, und sind die Sumpfblasen fair? Lade auch deinen alten Spielstand: Kommt die Frage nach der Klasse, und liegen die anderen Klassen danach in den freien Plätzen?",
+        "en": "Start a new game in a free save slot, pick crossbow or staff and play into the Mist Moor. Does the class feel right, and are the bog bubbles fair? Also load your old save: does it ask for the class, and are the other classes in the free slots afterwards?"
       }
     },
     {

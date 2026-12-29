@@ -3,6 +3,18 @@
   "id": "rune_rush",
   "changelog": [
     {
+      "version": "0.1.5",
+      "date": "2026-12-29",
+      "de": [
+        "Kleiner Feinschliff: Belohnungs-Fenster leuchten mit gleichmässigen Strahlen.",
+        "Neue Siegel werden gefeiert: Schaltest du mit einem Lauf ein Siegel frei, fliegt es in einem eigenen Fenster ein. Ein Tipp schliesst es, danach siehst du dein Ergebnis wie gewohnt."
+      ],
+      "en": [
+        "Small polish: reward windows glow with even rays.",
+        "New seals are celebrated: when a run unlocks a seal, it flies in on its own window. A tap closes it, then you see your result as before."
+      ]
+    },
+    {
       "version": "0.1.4",
       "date": "2026-12-29",
       "de": [
@@ -79,5 +91,5 @@
       "Idea: an endless mode after round 8"
     ]
   },
-  "updated": "2026-12-29T16:20:04Z"
+  "updated": "2026-12-29T21:51:11Z"
 }

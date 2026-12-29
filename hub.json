@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T21:44:07Z",
+  "updated": "2026-12-29T21:51:11Z",
   "games": [
     {
       "id": "hub",
@@ -1100,12 +1100,12 @@
       "feedback_key": "rr-4b9d1e72a6",
       "android": {
         "package": "com.yaaidgames.rune_rush",
-        "version_name": "0.1.4",
-        "version_code": 4,
+        "version_name": "0.1.5",
+        "version_code": 5,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.4/rune_rush.apk",
-        "apk_sha256": "361c85975fb13866c542c5ec60fa38129f74bfe8524ab3683bd20bc322144284",
-        "apk_size": 33698679
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.5/rune_rush.apk",
+        "apk_sha256": "3fc42637b335edc9eadd58bea476967f5d5c199116cc7991ba6f6cdec2678ccd",
+        "apk_size": 33718410
       },
       "released": "2026-12-29",
       "ios": {
@@ -1114,23 +1114,17 @@
       },
       "whats_new": {
         "de": [
-          "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück.",
-          "Neuer Look nach dem yaaid-Styleguide: Hauptknöpfe in einem dunkleren Schmiede-Rot mit gut lesbarer weisser Schrift, Nebenknöpfe weiss mit rotem Rand, Schalter mit Haken.",
-          "In der Schmiede oben rechts je ein Knopf für Musik und für Töne.",
-          "Reiter, Siegel-Karten und Knöpfe im Lauf haben einen Rand und heben sich besser ab; lange Siegel-Texte passen jetzt in ihre Karte.",
-          "Beim Start erscheint das neue yaaid-Logo, im «Über»-Fenster die Plakette «ein Spiel von yaaid.»."
+          "Kleiner Feinschliff: Belohnungs-Fenster leuchten mit gleichmässigen Strahlen.",
+          "Neue Siegel werden gefeiert: Schaltest du mit einem Lauf ein Siegel frei, fliegt es in einem eigenen Fenster ein. Ein Tipp schliesst es, danach siehst du dein Ergebnis wie gewohnt."
         ],
         "en": [
-          "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards.",
-          "New look following the yaaid style guide: main buttons in a darker forge red with readable white text, side buttons white with a red rim, switches with a tick.",
-          "One button for music and one for sounds at the top right of the forge.",
-          "Tabs, seal cards and the buttons in a run have a rim and stand out better; long seal texts now fit their card.",
-          "The new yaaid logo at start, and the «a game by yaaid.» plaque in About."
+          "Small polish: reward windows glow with even rays.",
+          "New seals are celebrated: when a run unlocks a seal, it flies in on its own window. A tap closes it, then you see your result as before."
         ]
       },
       "test_task": {
-        "de": "Tippe in der Schmiede oben rechts Musik und Töne je einmal aus und wieder an und öffne Einstellungen > Hilfe > Über.",
-        "en": "In the forge, switch music and sounds off and on again with the buttons at the top right, then open Settings > Help > About."
+        "de": "Schalte ein Siegel frei (z. B. den ersten Tageslauf beenden oder drei Läufe spielen): Fliegt das Siegel im Fenster ein, und schliesst ein Tipp es erst nach einem kurzen Moment?",
+        "en": "Unlock a seal (e.g. finish your first daily run or play three runs): does the seal fly in on the window, and does a tap close it only after a short moment?"
       },
       "known_issues": {
         "de": [
@@ -1143,24 +1137,24 @@
       "media": {
         "poster": "media/rune_rush/poster_8339c74252.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.4/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.4/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.4/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.4/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.4/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.4/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.4/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.4/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.4/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.4/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.5/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.5/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.5/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.5/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.5/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.5/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.5/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.5/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.5/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.5/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.4/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.4/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.4/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.4/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.5/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.5/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.5/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.5/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.4/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/rune_rush-v0.1.5/trailer.ogv"
       }
     },
     {

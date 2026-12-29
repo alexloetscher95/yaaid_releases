@@ -3,6 +3,22 @@
   "id": "skydrake",
   "changelog": [
     {
+      "version": "0.1.16",
+      "date": "2026-12-29",
+      "de": [
+        "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück.",
+        "Behoben: Der Hort konnte nach dem Einsammeln ohne Knöpfe dastehen, und mit allen Materialien ragte er rechts über den Rand. Neu gibt es oben rechts zusätzlich ein X zum Schliessen.",
+        "Zoom: 70 % ist jetzt der Standard, der Knopf wechselt zwischen 70, 60 und 50 %.",
+        "Nachwachsende Monster tauchen nicht mehr plötzlich mitten im Bild auf, sondern ausserhalb der Sicht."
+      ],
+      "en": [
+        "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards.",
+        "Fixed: after collecting, the hoard could be left without its buttons, and with every material it stuck out on the right. There is now also an X at the top right to close it.",
+        "Zoom: 70 % is now the default; the button steps 70, 60 and 50 %.",
+        "Monsters that grow back no longer pop up in the middle of the screen; they appear out of sight."
+      ]
+    },
+    {
       "version": "0.1.15",
       "date": "2026-12-28",
       "de": [
@@ -365,5 +381,5 @@
       "Tune pace and prices after the first feedback"
     ]
   },
-  "updated": "2026-12-28T19:03:30Z"
+  "updated": "2026-12-29T17:26:59Z"
 }

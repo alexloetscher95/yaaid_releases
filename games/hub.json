@@ -3,6 +3,16 @@
   "id": "hub",
   "changelog": [
     {
+      "version": "0.2.21",
+      "date": "2026-12-29",
+      "de": [
+        "Neues yaaid-Logo beim Start und klarere Knöpfe: «Öffnen» und «Nein danke» haben jetzt einen dunklen Rand."
+      ],
+      "en": [
+        "New yaaid logo at start and clearer buttons: «Open» and «No thanks» now have a dark rim."
+      ]
+    },
+    {
       "version": "0.2.20",
       "date": "2026-12-28",
       "de": [
@@ -192,5 +202,5 @@
     "de": [],
     "en": []
   },
-  "updated": "2026-12-28T21:26:20Z"
+  "updated": "2026-12-29T15:38:30Z"
 }

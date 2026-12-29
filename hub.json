@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T14:40:18Z",
+  "updated": "2026-12-29T15:19:15Z",
   "games": [
     {
       "id": "hub",
@@ -322,72 +322,56 @@
       },
       "android": {
         "package": "com.yaaidgames.reclaim_the_realm",
-        "version_name": "0.2.78",
-        "version_code": 78,
+        "version_name": "0.2.79",
+        "version_code": 79,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/reclaim_the_realm.apk",
-        "apk_sha256": "ca613bd5be4c18bfda9817e33de13261df1eb91ffa1c897ca4a65f31bcf7a5ed",
-        "apk_size": 189103644
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/reclaim_the_realm.apk",
+        "apk_sha256": "2db02879c669ffdc0c6cc94bfa132f09a78c70be0caacd3e7d486dd21c009d7b",
+        "apk_size": 189099937
       },
       "ios": {
         "bundle": "com.yaaidgames.reclaimtherealm",
         "url_scheme": "yaaid-reclaimtherealm"
       },
-      "released": "2026-12-28",
+      "released": "2026-12-29",
       "media": {
         "poster": "media/reclaim_the_realm/poster_9934f2a5c9.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.78/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.79/shot_08.jpg"
         ]
       },
       "feedback_key": "rr-6d0a7c39e8",
       "whats_new": {
         "de": [
-          "Belohnungen feiern jetzt: Expeditionen, Truhen und erledigte Ziele zeigen ein Fenster, in dem die Symbole einfliegen und die Zahlen hochzählen. Tippen schliesst es; im Kampf wartet es, bis es ruhig ist.",
-          "Das Todesfenster sitzt unten, dein Held bleibt sichtbar; du wachst neben dem Feuer auf, nicht mehr darin.",
-          "Steht ein Gebäude vor dir, wird es nach Laden, Reise oder Tod sofort durchsichtig.",
-          "Die ersten Kämpfe im Tutorial sind etwas sanfter, und nach einem App-Wechsel treffen nicht mehr alle Schläge auf einmal.",
-          "Aufträge sind kürzer (Hinweise seitenweise), Ruhm zeigt, was eine Stufe bringt, und das Ziel «Gegenstand anlegen» zählt auch Waffen.",
-          "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück.",
-          "Neues App-Icon: der Ritter mit erhobenem Schwert.",
-          "Neuer Startbildschirm beim Laden: goldener Titel, Ritter, Dorf und Burg vor dem verdorbenen Land.",
-          "Truhen, Käfige, Schreine, Ruinen, Runensteine, Rätseltafeln, Lagerfeuer, Laternen, Fässer, Kisten, Zelte und Grasbüschel sind jetzt auch im 3D-Look.",
-          "Bäume, Felsen, Berge, Erze und Blumen sind jetzt im 3D-Look wie die Gebäude, in allen Gebieten beider Karten.",
-          "Die Warnung vor zu starken Gegnern (roter Ring, Totenkopf) kommt jetzt beim ersten solchen Gegner, nicht erst nach den ersten Toden."
+          "Das voll ausgebaute Torhaus öffnet sein Fenster wieder: Das Horn lässt sich auf jeder Stufe blasen. Gleich für Lagerhaus (Tasche) und Grenzhaus (Expeditionen).",
+          "Die Wahl beim Stufenaufstieg bringt jetzt spürbar mehr: Lauftempo +0,5 % und Beuteglück +1,5 % je Rang.",
+          "Neue Töne: Beute aufheben klingt nach Lederbeutel mit kleinem Glöckchen, Schwerttreffer sind voller und saftiger."
         ],
         "en": [
-          "Rewards now celebrate: expeditions, chests and finished goals show a window where the icons fly in and the numbers count up. Tap to close; during a fight it waits until things are calm.",
-          "The death window sits at the bottom so your hero stays visible; you wake up beside the fire, not in it.",
-          "A building in front of you turns see-through right after loading, travel or death.",
-          "The first tutorial fights are a bit gentler, and after switching apps all hits no longer land at once.",
-          "Quests are shorter (hints page by page), fame shows what a rank gives, and the goal 'Equip an item' counts weapons too.",
-          "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards.",
-          "New app icon: the knight with his sword raised.",
-          "New loading screen: golden title, the knight, village and castle in front of the corrupted land.",
-          "Chests, cages, shrines, ruins, rune stones, rune tablets, campfires, lanterns, barrels, crates, tents and grass tufts now have the 3D look too.",
-          "Trees, rocks, mountains, ores and flowers now have the same 3D look as the buildings, in every area of both maps.",
-          "The warning about too strong enemies (red ring, skull) now comes with the first such enemy, not only after your first deaths."
+          "The fully upgraded gatehouse opens its window again: the horn can be blown at every level. The same for the storehouse (bag) and the frontier house (expeditions).",
+          "The pick on each level-up now gives noticeably more: walking speed +0.5 % and loot luck +1.5 % per rank.",
+          "New sounds: picking up loot sounds like a leather pouch with a small bell, sword hits are fuller and juicier."
         ]
       },
       "test_task": {
-        "de": "Neues Spiel: Kommt die Warnung, bevor du gegen einen roten Gegner kämpfst?",
-        "en": "New game: does the warning come before you fight a red enemy?"
+        "de": "Kämpf mit dem Schwert und heb Beute auf: Gefallen dir die neuen Töne?",
+        "en": "Fight with the sword and pick up loot: do you like the new sounds?"
       }
     },
     {

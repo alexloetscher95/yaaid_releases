@@ -3,6 +3,20 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.79",
+      "date": "2026-12-29",
+      "de": [
+        "Das voll ausgebaute Torhaus öffnet sein Fenster wieder: Das Horn lässt sich auf jeder Stufe blasen. Gleich für Lagerhaus (Tasche) und Grenzhaus (Expeditionen).",
+        "Die Wahl beim Stufenaufstieg bringt jetzt spürbar mehr: Lauftempo +0,5 % und Beuteglück +1,5 % je Rang.",
+        "Neue Töne: Beute aufheben klingt nach Lederbeutel mit kleinem Glöckchen, Schwerttreffer sind voller und saftiger."
+      ],
+      "en": [
+        "The fully upgraded gatehouse opens its window again: the horn can be blown at every level. The same for the storehouse (bag) and the frontier house (expeditions).",
+        "The pick on each level-up now gives noticeably more: walking speed +0.5 % and loot luck +1.5 % per rank.",
+        "New sounds: picking up loot sounds like a leather pouch with a small bell, sword hits are fuller and juicier."
+      ]
+    },
+    {
       "version": "0.2.78",
       "date": "2026-12-28",
       "de": [
@@ -1828,5 +1842,5 @@
       "Own sounds per enemy group and a voice for the heroine"
     ]
   },
-  "updated": "2026-12-28T21:03:09Z"
+  "updated": "2026-12-29T15:19:15Z"
 }

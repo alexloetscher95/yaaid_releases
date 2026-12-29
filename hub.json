@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T15:38:30Z",
+  "updated": "2026-12-29T16:10:23Z",
   "games": [
     {
       "id": "hub",
@@ -1075,24 +1075,21 @@
       "feedback_key": "mq-7c41d9e2a5",
       "android": {
         "package": "com.yaaidgames.moonquill",
-        "version_name": "0.2.16",
-        "version_code": 16,
+        "version_name": "0.2.17",
+        "version_code": 17,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.16/moonquill.apk",
-        "apk_sha256": "4488bf717a6b64d19a1ec32c40a2ab7100df78704452cbed9acab720b148d1a6",
-        "apk_size": 67732939
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/moonquill.apk",
+        "apk_sha256": "c1bc15c1b0926b6eb22bc7aaddf3fc7050d26f6d5b4b6af11ee31d2360939ac0",
+        "apk_size": 67732842
       },
-      "released": "2026-12-28",
+      "released": "2026-12-29",
       "ios": {
         "bundle": "com.yaaidgames.moonquill",
         "url_scheme": "yaaid-moonquill"
       },
       "whats_new": {
         "de": [
-          "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück."
-        ],
-        "en": [
-          "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards."
+          "Letzte Layout-Fehler nach dem Styleguide behoben"
         ]
       },
       "test_task": {
@@ -1102,24 +1099,24 @@
       "media": {
         "poster": "media/moonquill/poster_9e5ccee8bb.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.16/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.16/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.16/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.16/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.16/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.16/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.16/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.16/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.16/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.16/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.16/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.16/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.16/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.16/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.16/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/trailer.ogv"
       }
     },
     {

@@ -3,6 +3,16 @@
   "id": "echo_paws",
   "changelog": [
     {
+      "version": "0.1.11",
+      "date": "2026-12-29",
+      "de": [
+        "Im Yaaid Hub zeigt das Bild in der Spieleliste jetzt das Kätzchen in seinem Zimmer."
+      ],
+      "en": [
+        "In the Yaaid Hub the picture in the game list now shows the kitten in its room."
+      ]
+    },
+    {
       "version": "0.1.10",
       "date": "2026-12-28",
       "de": [
@@ -325,5 +335,5 @@
       "Later: getting Echo Paws ready for the Play Store"
     ]
   },
-  "updated": "2026-12-28T21:59:45Z"
+  "updated": "2026-12-29T17:39:44Z"
 }

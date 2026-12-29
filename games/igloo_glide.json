@@ -3,6 +3,20 @@
   "id": "igloo_glide",
   "changelog": [
     {
+      "version": "0.1.24",
+      "date": "2026-12-29",
+      "de": [
+        "Kleiner Feinschliff: Belohnungs-Fenster leuchten mit gleichmässigen Strahlen.",
+        "Nach einem Sieg fliegen deine neuen Sterne ins Sieg-Fenster und zählen hoch.",
+        "Der erste Sieg in Level 12 zeigt zusätzlich: Das Tagesrätsel ist jetzt offen."
+      ],
+      "en": [
+        "Small polish: reward windows glow with even rays.",
+        "After a win, your new stars fly into the win window and count up.",
+        "The first win of level 12 also shows that the daily puzzle is now open."
+      ]
+    },
+    {
       "version": "0.1.23",
       "date": "2026-12-29",
       "de": [
@@ -255,5 +269,5 @@
       "Fish to collect and sliding ice blocks"
     ]
   },
-  "updated": "2026-12-29T15:26:02Z"
+  "updated": "2026-12-29T20:04:31Z"
 }

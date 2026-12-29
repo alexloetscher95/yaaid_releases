@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T19:57:27Z",
+  "updated": "2026-12-29T20:04:31Z",
   "games": [
     {
       "id": "hub",
@@ -429,12 +429,12 @@
       "feedback_key": "ig-5c2e8a71d4",
       "android": {
         "package": "com.yaaidgames.igloo_glide",
-        "version_name": "0.1.23",
-        "version_code": 23,
+        "version_name": "0.1.24",
+        "version_code": 24,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/igloo_glide.apk",
-        "apk_sha256": "498b16860ef696e50bc7ccb2e524968c12ab355442997f1739b8d8bab63c0154",
-        "apk_size": 35074745
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.24/igloo_glide.apk",
+        "apk_sha256": "7e53007b8919aef40df7511f8dcc49a8d91d59fad4b1f5d467563c7fc8ddbf51",
+        "apk_size": 35089591
       },
       "ios": {
         "bundle": "com.yaaidgames.iglooglide",
@@ -443,15 +443,19 @@
       "released": "2026-12-29",
       "whats_new": {
         "de": [
-          "Neues yaaid-Logo beim Start und im «Über»."
+          "Kleiner Feinschliff: Belohnungs-Fenster leuchten mit gleichmässigen Strahlen.",
+          "Nach einem Sieg fliegen deine neuen Sterne ins Sieg-Fenster und zählen hoch.",
+          "Der erste Sieg in Level 12 zeigt zusätzlich: Das Tagesrätsel ist jetzt offen."
         ],
         "en": [
-          "New yaaid logo at start and in About."
+          "Small polish: reward windows glow with even rays.",
+          "After a win, your new stars fly into the win window and count up.",
+          "The first win of level 12 also shows that the daily puzzle is now open."
         ]
       },
       "test_task": {
-        "de": "Öffne eine Liste mit Karten bis zum rechten Rand: Die Lasche darf keine Karte verdecken.",
-        "en": "Open a list with cards reaching the right edge: the tab must not cover a card."
+        "de": "Gewinne ein neues Level: Fliegen die Sterne nach der Bewertung ein? Spiele es nochmal ohne mehr Sterne: Jetzt kommt keine Kachel.",
+        "en": "Win a new level: do the stars fly in after the rating? Play it again without more stars: no tile should appear now."
       },
       "known_issues": {
         "de": [],
@@ -460,23 +464,23 @@
       "media": {
         "poster": "media/igloo_glide/poster_9ad495ed44.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.24/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.24/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.24/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.24/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.24/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.24/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.24/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.24/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.24/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.24/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.24/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.23/shot_05.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.24/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.24/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.24/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.24/shot_05.jpg"
         ]
       }
     },

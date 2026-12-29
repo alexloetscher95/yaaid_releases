@@ -3,6 +3,20 @@
   "id": "topping_hop",
   "changelog": [
     {
+      "version": "0.1.6",
+      "date": "2026-12-29",
+      "de": [
+        "Kleiner Feinschliff: Belohnungs-Fenster leuchten mit gleichmässigen Strahlen.",
+        "Neuer Rekord und neue Figuren fliegen jetzt nach dem Lauf als Kacheln ins «Platsch!»-Fenster.",
+        "Spielst du eine Figur frei und beendest den Lauf über die Pause, zeigt ein Belohnungsfenster «Neue Figur!» sie dir beim nächsten Lauf oder auf der Startseite."
+      ],
+      "en": [
+        "Small polish: reward windows glow with even rays.",
+        "A new best and new figures now fly into the «Splash!» card as tiles after a run.",
+        "Earn a figure and leave the run through the pause menu: a reward window «New figure!» shows it on your next run or on the home screen."
+      ]
+    },
+    {
       "version": "0.1.5",
       "date": "2026-12-28",
       "de": [
@@ -103,5 +117,5 @@
       "Daily tower: the same tower for everyone each day"
     ]
   },
-  "updated": "2026-12-28T21:33:18Z"
+  "updated": "2026-12-29T21:20:07Z"
 }

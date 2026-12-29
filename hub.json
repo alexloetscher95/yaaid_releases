@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T21:12:28Z",
+  "updated": "2026-12-29T21:20:07Z",
   "games": [
     {
       "id": "hub",
@@ -809,49 +809,33 @@
       "feedback_key": "th-555c492fbb",
       "android": {
         "package": "com.yaaidgames.topping_hop",
-        "version_name": "0.1.5",
-        "version_code": 5,
+        "version_name": "0.1.6",
+        "version_code": 6,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.5/topping_hop.apk",
-        "apk_sha256": "b7a50d9431b03f76723e16fe4a60fdcd532d00473819dfde0b8ae66f412c48ef",
-        "apk_size": 34617952
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.6/topping_hop.apk",
+        "apk_sha256": "7a8296b0bd662064dc2f36e25b6e81357d2b5c32a5b8fa1e5e5fbd152bd92906",
+        "apk_size": 34644790
       },
-      "released": "2026-12-28",
+      "released": "2026-12-29",
       "ios": {
         "bundle": "com.yaaidgames.toppinghop",
         "url_scheme": "yaaid-toppinghop"
       },
       "whats_new": {
         "de": [
-          "Feedback geht nicht mehr verloren: Was noch nicht angekommen ist, bleibt auf dem Handy und wird später nochmals gesendet.",
-          "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück.",
-          "Spielst du über Pause › «Menü» oder «Neu starten» eine Figur frei, sagt das Spiel jetzt «Neu: …!» (auf der Startseite bzw. beim nächsten Lauf).",
-          "Nach einem kurzen Wechsel in eine andere App steht das Spiel nicht mehr ohne Pausenfenster still.",
-          "Pause › «Menü» oder «Neu starten» zählt den Lauf: Rekord, Meter und Beläge gehen nicht mehr verloren.",
-          "Tutorial: Der grüne Ring wird zusammen mit deinem Essen gezeigt und nie mehr am Rand abgeschnitten.",
-          "Tutorial: Das Spülwasser «folgt» dir (es steigt nie von selbst).",
-          "Neuer Look nach dem yaaid-Styleguide: Hauptknöpfe in einem dunkleren Tomatenrot mit gut lesbarer weisser Schrift, Nebenknöpfe weiss mit rotem Rand, Schalter mit Haken.",
-          "Je ein Knopf für Musik und für Töne: oben rechts auf dem Startbildschirm und in der Pause neben dem Titel.",
-          "Reiter und Figuren-Karten haben einen Rand und heben sich besser ab.",
-          "Beim Start erscheint das neue yaaid-Logo, im «Über»-Fenster die Plakette «ein Spiel von yaaid.»."
+          "Kleiner Feinschliff: Belohnungs-Fenster leuchten mit gleichmässigen Strahlen.",
+          "Neuer Rekord und neue Figuren fliegen jetzt nach dem Lauf als Kacheln ins «Platsch!»-Fenster.",
+          "Spielst du eine Figur frei und beendest den Lauf über die Pause, zeigt ein Belohnungsfenster «Neue Figur!» sie dir beim nächsten Lauf oder auf der Startseite."
         ],
         "en": [
-          "Feedback is no longer lost: anything not delivered yet stays on the phone and is sent again later.",
-          "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards.",
-          "A figure earned in a run left through Pause › «Menu» or «Restart» is now announced («New: …!») on the home screen or in the next run.",
-          "After briefly switching to another app, the game no longer stands still without a pause window.",
-          "Pause › «Menu» or «Restart» counts the run: record, metres and toppings are no longer lost.",
-          "Tutorial: the green ring is shown together with your food and never cut off at the edge.",
-          "Tutorial: the dish water «follows» you (it never rises on its own).",
-          "New look following the yaaid style guide: main buttons in a darker tomato red with readable white text, side buttons white with a red rim, switches with a tick.",
-          "One button for music and one for sounds: top right on the start screen and next to the title in the pause window.",
-          "Tabs and figure cards have a rim and stand out better.",
-          "The new yaaid logo at start, and the «a game by yaaid.» plaque in About."
+          "Small polish: reward windows glow with even rays.",
+          "A new best and new figures now fly into the «Splash!» card as tiles after a run.",
+          "Earn a figure and leave the run through the pause menu: a reward window «New figure!» shows it on your next run or on the home screen."
         ]
       },
       "test_task": {
-        "de": "Schalte oben rechts auf dem Startbildschirm Musik und Töne je einmal aus und wieder an, pausiere ein Spiel und probier die Knöpfe dort, öffne dann Einstellungen > Hilfe > Über.",
-        "en": "Switch music and sounds off and on again at the top right of the start screen, pause a run and try the buttons there, then open Settings > Help > About."
+        "de": "Schaffe einen neuen Rekord und schau, ob Pokal und neue Figuren in «Platsch!» einfliegen. Spiele danach einen Lauf ohne Rekord: Dann soll nichts einfliegen.",
+        "en": "Beat your best and check that the trophy and any new figures fly into «Splash!». Then play a run without a new best: nothing should fly in."
       },
       "known_issues": {
         "de": [],
@@ -860,23 +844,23 @@
       "media": {
         "poster": "media/topping_hop/poster_80bd1e5a6d.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.5/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.5/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.5/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.5/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.5/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.5/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.5/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.5/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.5/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.5/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.6/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.6/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.6/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.6/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.6/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.6/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.6/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.6/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.6/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.6/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.5/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.6/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.5/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.5/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.5/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.5/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.6/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.6/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.6/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.6/shot_08.jpg"
         ]
       }
     },

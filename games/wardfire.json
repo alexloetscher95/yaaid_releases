@@ -3,6 +3,24 @@
   "id": "wardfire",
   "changelog": [
     {
+      "version": "0.1.17",
+      "date": "2026-12-29",
+      "de": [
+        "Boss-Beute: Nach einem gewonnenen Kapitel fliegt die gefundene Ausrüstung als Kacheln ein, mit dem Hinweis, welches Kapitel neu offen ist.",
+        "Im Ergebnis fliegt das Gold des Laufs ein und zählt hoch.",
+        "Eine neu gekaufte Heldin erscheint in einem Fenster «Freigeschaltet!».",
+        "Wurde die App mitten im Lauf geschlossen, zeigt der nächste Start das gerettete Gold im selben Fenster.",
+        "Die Minuten 5 bis 7 sind ruhiger: Braten fallen öfter und heilen mehr, im Pilzwald steigt die Horde sanfter an."
+      ],
+      "en": [
+        "Boss loot: after a won chapter the gear you found flies in as tiles, with a note on which chapter just opened.",
+        "The result now lets the run's gold fly in and count up.",
+        "A newly bought heroine appears in an «Unlocked!» window.",
+        "If the app was closed mid-run, the next start shows the saved gold in the same window.",
+        "Minutes 5 to 7 are calmer: roasts drop more often and heal more, and in the Mushroom Woods the horde grows more gently."
+      ]
+    },
+    {
       "version": "0.1.16",
       "date": "2026-12-28",
       "de": [
@@ -90,12 +108,8 @@
     }
   ],
   "roadmap": {
-    "de": [
-      "Feinschliff: Minute 5 bis 7 etwas ruhiger für entspannte Spieler"
-    ],
-    "en": [
-      "Polish: minutes 5 to 7 a bit calmer for relaxed players"
-    ]
+    "de": [],
+    "en": []
   },
-  "updated": "2026-12-28T22:18:17Z"
+  "updated": "2026-12-29T21:44:07Z"
 }

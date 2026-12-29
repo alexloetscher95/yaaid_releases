@@ -3,6 +3,20 @@
   "id": "starblob",
   "changelog": [
     {
+      "version": "0.1.5",
+      "date": "2026-12-29",
+      "de": [
+        "Kleiner Feinschliff: Belohnungs-Fenster leuchten mit gleichmässigen Strahlen.",
+        "Neu: das Belohnungsfenster! Besiegst du einen Boss zum ersten Mal, schaffst die Tagesjagd, sammelst die DNA der Kapsel ein oder beginnst als neue Form, fliegt deine Beute in einem leuchtenden Fenster ein.",
+        "Ein Tipp schliesst es, die Zurück-Taste auch. Lektionen kommen erst danach."
+      ],
+      "en": [
+        "Small polish: reward windows glow with even rays.",
+        "New: the reward window! When you beat a boss for the first time, finish the daily hunt, collect the pod's DNA or start over as a new form, your loot flies into a glowing window.",
+        "A tap closes it, so does the back button. Lessons come afterwards."
+      ]
+    },
+    {
       "version": "0.1.4",
       "date": "2026-12-28",
       "de": [
@@ -149,5 +163,5 @@
     "de": [],
     "en": []
   },
-  "updated": "2026-12-28T22:09:53Z"
+  "updated": "2026-12-29T22:21:50Z"
 }

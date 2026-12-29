@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T21:51:11Z",
+  "updated": "2026-12-29T22:21:50Z",
   "games": [
     {
       "id": "hub",
@@ -1254,14 +1254,14 @@
       },
       "android": {
         "package": "com.yaaidgames.starblob",
-        "version_name": "0.1.4",
-        "version_code": 4,
+        "version_name": "0.1.5",
+        "version_code": 5,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.4/starblob.apk",
-        "apk_sha256": "ac149860c6a03cf6aa22ec3f3b0068ba168d05fc8fe8b1da536bd6e0951642c4",
-        "apk_size": 37491545
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/starblob.apk",
+        "apk_sha256": "d2ad7a77e4dec2fbb5fa494049dd0adeeae1109e6320f509e3100e0f56f414c6",
+        "apk_size": 37511604
       },
-      "released": "2026-12-28",
+      "released": "2026-12-29",
       "ios": {
         "bundle": "com.yaaidgames.starblob",
         "url_scheme": "yaaid-starblob"
@@ -1269,104 +1269,40 @@
       "media": {
         "poster": "media/starblob/poster_cb36d5877f.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.4/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.4/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.4/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.4/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.4/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.4/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.4/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.4/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.4/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.4/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.4/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.4/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.4/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.4/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.4/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/trailer.ogv"
       },
       "whats_new": {
         "de": [
-          "Deine Ableger jagen auch, wenn du weg bist: Jeder bringt +25 % im Sporensammler der Kapsel.",
-          "Schleim-Ableger: Jede neue Form bringt einen kleinen Sternschleim mit (bis zu drei).",
-          "Die Ableger folgen dir und knabbern an jedem Gegner mit, der mit dir kämpft. Sie fangen nie selbst Streit an.",
-          "Gesperrte Gebiete zeigen im Reiter «Fliegen» jetzt ein Schloss statt eines blassen Knopfs.",
-          "Schwebende Zahlen am Bildrand bleiben ganz lesbar.",
-          "Die Bosse kämpfen anders: Der Frostwurm haucht eine Reihe Eiskreise, der Glutdrache lässt Feuer regnen.",
-          "Farbige Kreise warnen vorher, eine kurze Lektion erklärt es beim ersten Mal.",
-          "Bäume und Tannen werden durchsichtig, wenn dein Schleim oder ein Gegner dahinter steht: Du siehst immer, wer kämpft.",
-          "Kommst du nach einer Pause zurück (App war nur im Hintergrund), hat die Kapsel auch für diese Zeit DNA gesammelt.",
-          "Nach der ersten neuen Form passte das Kapsel-Fenster nicht mehr auf den Bildschirm: Der Reiter «Tagesjagd» ist wieder erreichbar.",
-          "Ein Tipp auf einen gesperrten Knopf sagt jetzt lesbar, wann er aufgeht.",
-          "Lektionen zeigen genau auf den Boss oder Gegner, nicht mehr daneben.",
-          "Kommazahlen auf Deutsch mit Komma (4,1 Tempo); im Werte-Fenster steht die DNA-Stufe auf eigener Zeile.",
-          "Feedback geht nicht mehr verloren: Was noch nicht angekommen ist, bleibt auf dem Handy und wird später nochmals gesendet.",
-          "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück.",
-          "Die Dornenhecken-Lektion zeigt die Hecke jetzt ganz, nicht mehr unter der oberen Leiste.",
-          "Nach einer Niederlage bleibt deine Stufe oben gleich (vorher zeigte sie kurz eine weniger).",
-          "Prozentzahlen brechen nicht mehr mitten im Text um.",
-          "Zwei neue Mutationen: Lauscher (Boss-Warnungen dauern länger) und Wellenkern (die Schleimwelle lädt schneller).",
-          "Beide sieht man am Schleim: runde Ohren und ein lila Stirnjuwel.",
-          "Die Welt läuft flüssiger, besonders auf der Lichtung: Unter dem Boden wird nichts mehr doppelt gemalt, das Bild bleibt gleich.",
-          "Neue Form: Nach dem Glutdrachen kannst du in der Kapsel neu beginnen. Jeder Boss wird zu Sternenstaub, der jeden weiteren Lauf schneller macht.",
-          "Dein Schleim wird dabei golden.",
-          "Neues Kapsel-Modul Rettungskapsel: Nach einer Niederlage wachst du vor der letzten offenen Hecke auf statt weit weg bei der Kapsel.",
-          "Jede Stufe macht die Schwäche danach kürzer.",
-          "Neue Fähigkeit Schleimwelle: Nach 40 Siegen erscheint ein runder Knopf. Ein Tipp trifft jeden Gegner um dich herum und stösst ihn zurück.",
-          "Die Welle lädt sich in 16 Sekunden von selbst wieder auf.",
-          "Neu: die Tages-Rangliste! Im Kapsel-Reiter «Tagesjagd» siehst du, wer heute am meisten von der Beute gefressen hat.",
-          "Deinen Ranglisten-Namen änderst du in den Einstellungen (Reiter «Spiel»), dort kannst du deine Daten auch löschen.",
-          "Neu: die Tagesjagd! Jeden Tag nennt die Kapsel eine Beute aus dem Märchenwald. Friss 15 davon für eine grosse DNA-Belohnung.",
-          "Die Kapsel hat dafür den Reiter «Tagesjagd».",
-          "Neuer Look nach dem yaaid-Styleguide: Hauptknöpfe im Sternschleim-Violett, Nebenknöpfe weiss mit violettem Rand, Schalter mit Haken.",
-          "In den Einstellungen oben rechts je ein Knopf für Musik und für Töne.",
-          "Die Knöpfe unten (Werte, Mutationen, Kapsel) und das Zahnrad haben einen violetten Rand und heben sich auch im Schnee ab.",
-          "Beim Start erscheint das neue yaaid-Logo, im «Über»-Fenster die Plakette «ein Spiel von yaaid.»."
+          "Kleiner Feinschliff: Belohnungs-Fenster leuchten mit gleichmässigen Strahlen.",
+          "Neu: das Belohnungsfenster! Besiegst du einen Boss zum ersten Mal, schaffst die Tagesjagd, sammelst die DNA der Kapsel ein oder beginnst als neue Form, fliegt deine Beute in einem leuchtenden Fenster ein.",
+          "Ein Tipp schliesst es, die Zurück-Taste auch. Lektionen kommen erst danach."
         ],
         "en": [
-          "Your offshoots hunt while you are away too: each adds +25 % to the pod's spore collector.",
-          "Slime offshoots: every new form brings a little star slime along (up to three).",
-          "They follow you and nibble at every enemy that fights you. They never start a fight themselves.",
-          "Locked areas in the «Fly» tab now show a lock instead of a pale button.",
-          "Floating numbers at the screen edge stay fully readable.",
-          "The bosses fight differently: the Frost Wyrm breathes a row of ice circles, the Ember Drake lets fire rain.",
-          "Coloured circles warn you first, a short lesson explains it the first time.",
-          "Trees and pines turn see-through when your slime or an enemy stands behind them: you always see who fights.",
-          "Back after a break (the app was only in the background), the pod gathered DNA for that time too.",
-          "After the first new form the pod window no longer fit the screen: the «Daily hunt» tab can be reached again.",
-          "Tapping a locked button now says readably when it opens.",
-          "Lessons point right at the boss or enemy, no longer beside it.",
-          "The stats window shows the DNA level on its own line.",
-          "Feedback is no longer lost: anything not delivered yet stays on the phone and is sent again later.",
-          "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards.",
-          "The thorn hedge lesson now shows the whole hedge, no longer under the top bar.",
-          "After a defeat your level at the top stays the same (it briefly showed one less).",
-          "Percentages no longer break across lines.",
-          "Two new mutations: Ears (boss warnings last longer) and Wave core (the slime wave charges faster).",
-          "Both show on your slime: round ears and a lilac brow gem.",
-          "The world runs smoother, especially in the glade: nothing is painted twice under the ground any more, the picture stays the same.",
-          "New form: after the Ember Drake you can start over in the pod. Every boss becomes stardust that makes every next run faster.",
-          "Your slime turns golden.",
-          "New pod module Rescue pod: after a defeat you wake just before the last open hedge instead of far away at the pod.",
-          "Each level makes the weakness afterwards shorter.",
-          "New skill slime wave: after 40 wins a round button appears. A tap hits every enemy around you and pushes it back.",
-          "The wave charges again by itself in 16 seconds.",
-          "New: the daily leaderboard! The pod's «Daily hunt» tab shows who ate the most of today's quarry.",
-          "Change your leaderboard name in the settings («Game» tab), where you can also delete your data.",
-          "New: the daily hunt! Every day the pod names one quarry from the fairy-tale forest. Eat 15 of it for a big DNA reward.",
-          "The pod has a new tab «Daily hunt» for it.",
-          "New look following the yaaid style guide: main buttons in star-slime violet, side buttons white with a violet rim, switches with a tick.",
-          "One button for music and one for sounds at the top right of the settings.",
-          "The buttons at the bottom (Stats, Mutations, Pod) and the gear have a violet rim and stand out on the snow too.",
-          "The new yaaid logo at start, and the «a game by yaaid.» plaque in About."
+          "Small polish: reward windows glow with even rays.",
+          "New: the reward window! When you beat a boss for the first time, finish the daily hunt, collect the pod's DNA or start over as a new form, your loot flies into a glowing window.",
+          "A tap closes it, so does the back button. Lessons come afterwards."
         ]
       },
       "test_task": {
-        "de": "Öffne mit dem Zahnrad die Einstellungen, tippe oben rechts Musik und Töne je einmal aus und wieder an und öffne dann Hilfe > Über.",
-        "en": "Open the settings with the gear, switch music and sounds off and on again with the buttons at the top right, then open Help > About."
+        "de": "Öffne die Kapsel und tippe «Einsammeln»: Fliegt die DNA in einem Fenster ein, und schliesst ein Tipp es erst nach einem kurzen Moment? Besiege danach einen Boss zum ersten Mal und schau, ob das Fenster vor der Lektion kommt.",
+        "en": "Open the pod and tap «Collect»: does the DNA fly into a window, and does a tap only close it after a short moment? Then beat a boss for the first time and check the window comes before the lesson."
       }
     },
     {

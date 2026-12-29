@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T20:04:31Z",
+  "updated": "2026-12-29T20:11:51Z",
   "games": [
     {
       "id": "hub",
@@ -649,12 +649,12 @@
       "feedback_key": "ll-a0e9734e8f",
       "android": {
         "package": "com.yaaidgames.lighthouse_logic",
-        "version_name": "0.1.17",
-        "version_code": 17,
+        "version_name": "0.1.18",
+        "version_code": 18,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/lighthouse_logic.apk",
-        "apk_sha256": "4023f3bf46dac3352e263a62acf1e0ae2473dfb120d654beda1a1601a13b3628",
-        "apk_size": 36044694
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.18/lighthouse_logic.apk",
+        "apk_sha256": "4bcd986b8e7d467a56dfa40853636d2cd48b986fc9876a2f3307db77668fa035",
+        "apk_size": 36062930
       },
       "released": "2026-12-29",
       "ios": {
@@ -663,15 +663,19 @@
       },
       "whats_new": {
         "de": [
-          "Neues yaaid-Logo beim Start und im «Über»."
+          "Kleiner Feinschliff: Belohnungs-Fenster leuchten mit gleichmässigen Strahlen.",
+          "Im Sieg-Fenster fliegen jetzt die neu gewonnenen Sterne ein und zählen hoch.",
+          "Wer eine Bucht abschliesst, sieht «Neue Bucht offen!»: die Leuchttürme der neuen Bucht und ab Bucht 5 ihr neues Element fliegen ein. Ein Tipp schliesst das Fenster."
         ],
         "en": [
-          "New yaaid logo at start and in About."
+          "Small polish: reward windows glow with even rays.",
+          "The win window now shows the stars you just earned flying in and counting up.",
+          "Finishing a bay shows «New bay open!»: the new bay's lighthouses and, from bay 5 on, its new element fly in. A tap closes the window."
         ]
       },
       "test_task": {
-        "de": "Öffne eine Liste mit Karten bis zum rechten Rand: Die Lasche darf keine Karte verdecken.",
-        "en": "Open a list with cards reaching the right edge: the tab must not cover a card."
+        "de": "Löse ein Level, das du noch nicht hattest, und schau, ob die Sterne ins Sieg-Fenster fliegen. Wenn du kurz vor dem Ende einer Bucht bist: Schliesse sie ab und tippe gleich auf «Weiter» – kommt zuerst «Neue Bucht offen!» und danach das nächste Level?",
+        "en": "Solve a level you have not won yet and check that the stars fly into the win window. If you are close to the end of a bay: finish it and tap «Next» right away – does «New bay open!» come first and then the next level?"
       },
       "known_issues": {
         "de": [],
@@ -680,23 +684,23 @@
       "media": {
         "poster": "media/lighthouse_logic/poster_b160d3e267.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.18/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.18/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.18/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.18/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.18/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.18/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.18/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.18/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.18/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.18/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.18/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.17/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.18/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.18/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.18/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.18/shot_08.jpg"
         ]
       }
     },

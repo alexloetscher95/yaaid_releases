@@ -3,6 +3,18 @@
   "id": "moonquill",
   "changelog": [
     {
+      "version": "0.2.18",
+      "date": "2026-12-29",
+      "de": [
+        "Belohnungen feiern: Ein Herz von Pip oder einer Lehrkraft, beste Freunde, eine erfüllte Aufgabe, ein Geschenk unterwegs und die Expeditions-Truhe zeigen jetzt ein Fenster, in dem die Bilder einfliegen und die Zahlen hochzählen. Ein Tipp geht weiter.",
+        "Am Ende einer Lektion, eines Rätsels oder eines Duells fliegen Silber, Zirkelpunkte und Erfahrung als Bilder ins Ergebnisfenster, auch in die Truhe der Wochenfahrt."
+      ],
+      "en": [
+        "Rewards celebrate: a heart from Pip or a teacher, best friends, a finished task, a gift on the way and the expedition chest now show a window where the pictures fly in and the numbers count up. A tap goes on.",
+        "At the end of a lesson, a puzzle or a duel, silver, circle points and experience fly into the result window as pictures, also in the chest of the weekly trip."
+      ]
+    },
+    {
       "version": "0.2.17",
       "date": "2026-12-29",
       "de": [
@@ -510,5 +522,5 @@
       "Character creator: new clothes (skirt, sweater)"
     ]
   },
-  "updated": "2026-12-29T16:10:23Z"
+  "updated": "2026-12-29T20:50:37Z"
 }

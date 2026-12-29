@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T20:37:59Z",
+  "updated": "2026-12-29T20:50:37Z",
   "games": [
     {
       "id": "hub",
@@ -1035,12 +1035,12 @@
       "feedback_key": "mq-7c41d9e2a5",
       "android": {
         "package": "com.yaaidgames.moonquill",
-        "version_name": "0.2.17",
-        "version_code": 17,
+        "version_name": "0.2.18",
+        "version_code": 18,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/moonquill.apk",
-        "apk_sha256": "c1bc15c1b0926b6eb22bc7aaddf3fc7050d26f6d5b4b6af11ee31d2360939ac0",
-        "apk_size": 67732842
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/moonquill.apk",
+        "apk_sha256": "333d26e797266b2a3a214efd48fb267b9a3bb6c8c5c9f35ac04414047016db74",
+        "apk_size": 67796165
       },
       "released": "2026-12-29",
       "ios": {
@@ -1049,34 +1049,39 @@
       },
       "whats_new": {
         "de": [
-          "Letzte Layout-Fehler nach dem Styleguide behoben"
+          "Belohnungen feiern: Ein Herz von Pip oder einer Lehrkraft, beste Freunde, eine erfüllte Aufgabe, ein Geschenk unterwegs und die Expeditions-Truhe zeigen jetzt ein Fenster, in dem die Bilder einfliegen und die Zahlen hochzählen. Ein Tipp geht weiter.",
+          "Am Ende einer Lektion, eines Rätsels oder eines Duells fliegen Silber, Zirkelpunkte und Erfahrung als Bilder ins Ergebnisfenster, auch in die Truhe der Wochenfahrt."
+        ],
+        "en": [
+          "Rewards celebrate: a heart from Pip or a teacher, best friends, a finished task, a gift on the way and the expedition chest now show a window where the pictures fly in and the numbers count up. A tap goes on.",
+          "At the end of a lesson, a puzzle or a duel, silver, circle points and experience fly into the result window as pictures, also in the chest of the weekly trip."
         ]
       },
       "test_task": {
-        "de": "Öffne eine Liste mit Karten bis zum rechten Rand: Die Lasche darf keine Karte verdecken.",
-        "en": "Open a list with cards reaching the right edge: the tab must not cover a card."
+        "de": "Spiel eine Lektion bis zum Ergebnis und schau, ob Silber und Erfahrung einfliegen. Triff danach Pip oder eine Lehrkraft in der Freizeit, bis ein Herz kommt: Fliegen die Bilder ein, und geht es mit einem Tipp weiter?",
+        "en": "Play a lesson to the result and check that silver and experience fly in. Then meet Pip or a teacher in free time until a heart comes: do the pictures fly in, and does one tap go on?"
       },
       "media": {
         "poster": "media/moonquill/poster_9e5ccee8bb.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.17/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/trailer.ogv"
       }
     },
     {

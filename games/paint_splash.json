@@ -3,6 +3,42 @@
   "id": "paint_splash",
   "changelog": [
     {
+      "version": "0.3.36",
+      "date": "2026-12-29",
+      "de": [
+        "Letztes Kapitel: Sind alle Bilder gemalt, steht oben «Alle Bilder gemalt · neue kommen bald» statt leerer Fläche.",
+        "Nochmal gemalte Bilder: Das Siegfenster sagt «… ist schon in deinem Album» statt «kommt ins Album».",
+        "Feedback geht nicht mehr verloren: Was noch nicht angekommen ist, bleibt auf dem Handy und wird später nochmals gesendet.",
+        "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück.",
+        "Neu: Knobel-Muster. Ab Kapitel 2 ist jedes 3. Level ein Ring-Muster. Die inneren Farben werden erst frei, wenn die Ringe aussen gemalt sind. Wer nur durchklickt, verliert.",
+        "Beim ersten Muster (Level 14) erklärt eine kurze Lektion, wie es geht.",
+        "Die Motive, die den Mustern Platz machen, kommen als 4 neue Kapitel «Zugabe» nach Kapitel 13. Kein Bild fehlt im Album.",
+        "Verdeckte Felder sind weniger grau: Muster und Bilder sind schon vor dem Malen gut zu erkennen.",
+        "Wichtig: Kommst du mitten im Level aus einer anderen App zurück, erscheint wieder das Pausenfenster. Vorher stand das Level still, ohne Fenster, und nur die Zurück-Taste half.",
+        "Läuft gerade eine Erklärung (Hilfen, Ketten, Muster, verdeckte Kleckse), legt sich kein Pausenfenster mehr darunter.",
+        "Karte: Der Knopf «Spielen» liegt nicht mehr über dem Level darunter oder über der Zeile «Zurück zu Kapitel …».",
+        "Album: Der Reiter des offenen Kapitels ist sichtbar und markiert, auch bei späten Kapiteln wie «Zugabe».",
+        "Ältere Spielstände: Ein geschafftes Level zählt auch im Album als gemalt. Karte und Album zeigen dieselbe Zahl Bilder.",
+        "Text: «Noch 1 neues Bild bis zur nächsten Hilfe» statt «Noch 1 neue Bilder»."
+      ],
+      "en": [
+        "Last chapter: once every picture is painted, the top says «Every picture painted · new ones are coming» instead of empty space.",
+        "Replayed pictures: the win window says «… is in your album already» instead of «goes into your album».",
+        "Feedback is no longer lost: anything not delivered yet stays on the phone and is sent again later.",
+        "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards.",
+        "New: puzzle patterns. From chapter 2 on, every third level is a ring pattern. The inner colours only open once the outer rings are painted. Just tapping through loses.",
+        "A short lesson explains it on the first pattern (level 14).",
+        "The motifs that made room for the patterns come back as 4 new «Encore» chapters after chapter 13. No picture is missing from the album.",
+        "Covered cells are less grey: patterns and pictures are easy to see before you paint them.",
+        "Important: coming back from another app mid-level shows the pause window again. Before, the level stood still with no window and only the back key helped.",
+        "While a lesson shows (helpers, chains, patterns, hidden blobs), no pause window opens beneath it any more.",
+        "Map: the «Play» button no longer covers the level below it or the «Back to chapter …» line.",
+        "Album: the open chapter's tab is visible and marked, also for late chapters like «Encore».",
+        "Older saves: a won level also counts as painted in the album. Map and album show the same number of pictures.",
+        "Text: «1 more new picture for the next helper» instead of «1 more new pictures»."
+      ]
+    },
+    {
       "version": "0.3.35",
       "date": "2026-12-28",
       "de": [
@@ -303,5 +339,5 @@
       "Fine-tune the difficulty with hidden blobs from your feedback"
     ]
   },
-  "updated": "2026-12-28T09:39:46Z"
+  "updated": "2026-12-29T14:40:18Z"
 }

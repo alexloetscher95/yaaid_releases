@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T18:53:04Z",
+  "updated": "2026-12-30T19:01:53Z",
   "games": [
     {
       "id": "hub",
@@ -1185,12 +1185,12 @@
       "feedback_key": "wf-3e8a51c7d2",
       "android": {
         "package": "com.yaaidgames.wardfire",
-        "version_name": "0.1.18",
-        "version_code": 18,
+        "version_name": "0.1.19",
+        "version_code": 19,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/wardfire.apk",
-        "apk_sha256": "b24a35b734f9aa37feab7962185e1183fd22e86b9f323ee291bbe257a393aca3",
-        "apk_size": 46646551
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.19/wardfire.apk",
+        "apk_sha256": "13757236348141767e5fbb1e1e6290e68e58ef836bd22f7a32f5fe4d0074a88b",
+        "apk_size": 51413551
       },
       "released": "2026-12-30",
       "ios": {
@@ -1199,34 +1199,55 @@
       },
       "whats_new": {
         "de": [
-          "Flüssigeres Spiel: Wald, Horde und Ausrüstung werden sparsamer gezeichnet, besonders wenn viele Gegner auf dem Bildschirm sind. Aussehen und Regeln bleiben gleich."
+          "Bessere Ausrüstung legt sich nach dem Lauf von selbst an, das Ergebnis sagt dir, was neu angelegt ist.",
+          "Im Reiter «Ausrüstung» zeigt jedes Teil mit einem Pfeil, ob es besser (grün) oder schwächer (rot) ist als dein angelegtes.",
+          "Beim Harnisch steht jetzt klar «weniger Schaden» statt eines Minus-Werts.",
+          "Behoben: Figuren, die nach links laufen, stehen wieder genau auf ihrem Schatten und über ihrem Lebensbalken.",
+          "Die Erfahrungs-Kristalle und Braten am Boden sind grösser.",
+          "Neu: Kapitel 4 «Glutberge»! Es öffnet, sobald du den Yeti besiegt hast.",
+          "Glutschleime, Feuerteufel, Lavakröten, der Basaltgolem und am Ende der Glutwyrm. Das meiste Gold und die beste Ausrüstung.",
+          "Das schwerste Kapitel: Kaufe vorher Talente und verschmilz deine Ausrüstung.",
+          "Die Kapitel-Knöpfe im Lager haben kurze Namen, der volle Name steht auf der Karte darunter.",
+          "Jetzt hat jede Waffe eine Fusion! Armbrust + Federschuh = Bolzensturm: Bolzen fliegen in alle Richtungen.",
+          "Eisdorn + Kristall = Eissturm: ein ganzes Feld aus Dornen, das Gegner lange bremst.",
+          "Feuerblüte + Magnetstein = Flammenmeer: ein weiter Feuerring, der Kristalle von weiter weg anzieht.",
+          "Der Ritter steckt mehr ein: 25 % Rüstung statt 10 %. So kommt er auch in den Glutbergen deutlich weiter."
         ],
         "en": [
-          "Smoother play: the forest, the horde and your gear are drawn more efficiently, especially with many enemies on screen. Looks and rules stay the same."
+          "Better gear now goes on by itself after a run, and the result tells you what is newly worn.",
+          "In the gear tab an arrow on each piece shows whether it is better (green) or weaker (red) than what you wear.",
+          "Armour now clearly says «less damage» instead of a minus value.",
+          "Fixed: figures walking left stand right on their shadow and above their life bar again.",
+          "Experience crystals and roasts on the ground are bigger.",
+          "New: Chapter 4 «Ember Mountains»! It opens once you have beaten the Yeti.",
+          "Ember slimes, imps, lava toads, the basalt golem and at the end the Ember Wyrm. The most gold and the best gear.",
+          "The hardest chapter: buy talents and merge your gear first.",
+          "The chapter buttons in the camp have short names, the full name is on the card below.",
+          "Every weapon now has a fusion! Crossbow + Feather boots = Bolt storm: bolts fly in every direction.",
+          "Ice spikes + Crystal = Blizzard: a whole field of spikes that slows enemies for long.",
+          "Fire bloom + Lodestone = Sea of flames: a wide ring of fire that draws in crystals from further away.",
+          "The knight can take more: 25 % armour instead of 10 %. Now he gets much further in the Ember Mountains too."
         ]
       },
-      "test_task": {
-        "de": "Spiel ein Kapitel bis zum Boss und öffne danach die Ausrüstung: Läuft beides flüssig?",
-        "en": "Play a chapter up to the boss, then open your gear: do both run smoothly?"
-      },
+      "test_task": "Bringe Armbrust, Eisdorn oder Feuerblüte auf Stufe 5, nimm das Partner-Teil und probiere die neue Fusion aus.",
       "media": {
-        "poster": "media/wardfire/poster_f419116d82.png",
+        "poster": "media/wardfire/poster_ce737c8faf.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_07.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.19/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.19/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.19/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.19/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.19/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.19/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.19/shot_07.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_06.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.19/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.19/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.19/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.19/shot_06.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.19/trailer.ogv"
       },
       "facts": {
         "group": [

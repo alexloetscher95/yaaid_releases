@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T13:27:35Z",
+  "updated": "2026-12-30T13:35:13Z",
   "games": [
     {
       "id": "hub",
@@ -1178,56 +1178,48 @@
       "feedback_key": "wf-3e8a51c7d2",
       "android": {
         "package": "com.yaaidgames.wardfire",
-        "version_name": "0.1.17",
-        "version_code": 17,
+        "version_name": "0.1.18",
+        "version_code": 18,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.17/wardfire.apk",
-        "apk_sha256": "5716419c63411fb22be59631566730e75fe06b23667f328040352c33c54e6ba2",
-        "apk_size": 46646640
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/wardfire.apk",
+        "apk_sha256": "b24a35b734f9aa37feab7962185e1183fd22e86b9f323ee291bbe257a393aca3",
+        "apk_size": 46646551
       },
-      "released": "2026-12-29",
+      "released": "2026-12-30",
       "ios": {
         "bundle": "com.yaaidgames.wardfire",
         "url_scheme": "yaaid-wardfire"
       },
       "whats_new": {
         "de": [
-          "Boss-Beute: Nach einem gewonnenen Kapitel fliegt die gefundene Ausrüstung als Kacheln ein, mit dem Hinweis, welches Kapitel neu offen ist.",
-          "Im Ergebnis fliegt das Gold des Laufs ein und zählt hoch.",
-          "Eine neu gekaufte Heldin erscheint in einem Fenster «Freigeschaltet!».",
-          "Wurde die App mitten im Lauf geschlossen, zeigt der nächste Start das gerettete Gold im selben Fenster.",
-          "Die Minuten 5 bis 7 sind ruhiger: Braten fallen öfter und heilen mehr, im Pilzwald steigt die Horde sanfter an."
+          "Flüssigeres Spiel: Wald, Horde und Ausrüstung werden sparsamer gezeichnet, besonders wenn viele Gegner auf dem Bildschirm sind. Aussehen und Regeln bleiben gleich."
         ],
         "en": [
-          "Boss loot: after a won chapter the gear you found flies in as tiles, with a note on which chapter just opened.",
-          "The result now lets the run's gold fly in and count up.",
-          "A newly bought heroine appears in an «Unlocked!» window.",
-          "If the app was closed mid-run, the next start shows the saved gold in the same window.",
-          "Minutes 5 to 7 are calmer: roasts drop more often and heal more, and in the Mushroom Woods the horde grows more gently."
+          "Smoother play: the forest, the horde and your gear are drawn more efficiently, especially with many enemies on screen. Looks and rules stay the same."
         ]
       },
       "test_task": {
-        "de": "Spiel einen Lauf ganz entspannt: Hältst du über Minute 6 hinaus?",
-        "en": "Play a run in a relaxed way: do you last past minute 6?"
+        "de": "Spiel ein Kapitel bis zum Boss und öffne danach die Ausrüstung: Läuft beides flüssig?",
+        "en": "Play a chapter up to the boss, then open your gear: do both run smoothly?"
       },
       "media": {
-        "poster": "media/wardfire/poster_822ce17362.png",
+        "poster": "media/wardfire/poster_f419116d82.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.17/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.17/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.17/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.17/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.17/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.17/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.17/shot_07.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_07.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.17/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.17/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.17/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.17/shot_06.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/shot_06.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.17/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.18/trailer.ogv"
       },
       "facts": {
         "group": [

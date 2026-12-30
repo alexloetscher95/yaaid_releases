@@ -3,6 +3,16 @@
   "id": "wardfire",
   "changelog": [
     {
+      "version": "0.1.18",
+      "date": "2026-12-30",
+      "de": [
+        "Flüssigeres Spiel: Wald, Horde und Ausrüstung werden sparsamer gezeichnet, besonders wenn viele Gegner auf dem Bildschirm sind. Aussehen und Regeln bleiben gleich."
+      ],
+      "en": [
+        "Smoother play: the forest, the horde and your gear are drawn more efficiently, especially with many enemies on screen. Looks and rules stay the same."
+      ]
+    },
+    {
       "version": "0.1.17",
       "date": "2026-12-29",
       "de": [
@@ -111,5 +121,5 @@
     "de": [],
     "en": []
   },
-  "updated": "2026-12-29T21:44:07Z"
+  "updated": "2026-12-30T13:35:13Z"
 }

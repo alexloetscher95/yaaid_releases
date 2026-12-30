@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T13:14:27Z",
+  "updated": "2026-12-30T13:27:35Z",
   "games": [
     {
       "id": "hub",
@@ -897,26 +897,24 @@
       "feedback_key": "mq-7c41d9e2a5",
       "android": {
         "package": "com.yaaidgames.moonquill",
-        "version_name": "0.2.18",
-        "version_code": 18,
+        "version_name": "0.2.19",
+        "version_code": 19,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/moonquill.apk",
-        "apk_sha256": "333d26e797266b2a3a214efd48fb267b9a3bb6c8c5c9f35ac04414047016db74",
-        "apk_size": 67796165
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/moonquill.apk",
+        "apk_sha256": "6cfc85d1d1a376ad05788900b6b4fb304460752de37bf66fe1dd804eaacf50d0",
+        "apk_size": 67796160
       },
-      "released": "2026-12-29",
+      "released": "2026-12-30",
       "ios": {
         "bundle": "com.yaaidgames.moonquill",
         "url_scheme": "yaaid-moonquill"
       },
       "whats_new": {
         "de": [
-          "Belohnungen feiern: Ein Herz von Pip oder einer Lehrkraft, beste Freunde, eine erfüllte Aufgabe, ein Geschenk unterwegs und die Expeditions-Truhe zeigen jetzt ein Fenster, in dem die Bilder einfliegen und die Zahlen hochzählen. Ein Tipp geht weiter.",
-          "Am Ende einer Lektion, eines Rätsels oder eines Duells fliegen Silber, Zirkelpunkte und Erfahrung als Bilder ins Ergebnisfenster, auch in die Truhe der Wochenfahrt."
+          "Truhe und Andenken: Die Sätze passen jetzt zu jedem Fund («Gefunden: Mondrosen. Neu in deinem Turmzimmer.» statt «Es steht …»)."
         ],
         "en": [
-          "Rewards celebrate: a heart from Pip or a teacher, best friends, a finished task, a gift on the way and the expedition chest now show a window where the pictures fly in and the numbers count up. A tap goes on.",
-          "At the end of a lesson, a puzzle or a duel, silver, circle points and experience fly into the result window as pictures, also in the chest of the weekly trip."
+          "Chest and souvenirs: the lines now fit every find («Found: Moon roses. New in your tower room.»)."
         ]
       },
       "test_task": {
@@ -926,24 +924,24 @@
       "media": {
         "poster": "media/moonquill/poster_9e5ccee8bb.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/trailer.ogv"
       },
       "facts": {
         "group": [

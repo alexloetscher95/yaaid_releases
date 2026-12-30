@@ -3,6 +3,16 @@
   "id": "moonquill",
   "changelog": [
     {
+      "version": "0.2.19",
+      "date": "2026-12-30",
+      "de": [
+        "Truhe und Andenken: Die Sätze passen jetzt zu jedem Fund («Gefunden: Mondrosen. Neu in deinem Turmzimmer.» statt «Es steht …»)."
+      ],
+      "en": [
+        "Chest and souvenirs: the lines now fit every find («Found: Moon roses. New in your tower room.»)."
+      ]
+    },
+    {
       "version": "0.2.18",
       "date": "2026-12-29",
       "de": [
@@ -522,5 +532,5 @@
       "Character creator: new clothes (skirt, sweater)"
     ]
   },
-  "updated": "2026-12-29T20:50:37Z"
+  "updated": "2026-12-30T13:27:35Z"
 }

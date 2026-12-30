@@ -3,6 +3,20 @@
   "id": "echo_paws",
   "changelog": [
     {
+      "version": "0.1.13",
+      "date": "2026-12-30",
+      "de": [
+        "Neues Spiel in der Spielkiste: «Backstube», eine kleine Fassung von River Market. Dein Tier bestellt Leckerli. Der Ofen backt Kirschen, zwei gleiche werden zu einem besseren Leckerli: Kirsche, Apfel, Ei, Keks, Torte. Wer klug aufhebt, backt weniger und holt drei Sterne.",
+        "«Wo ist das Leckerli?» auf langsamen Handys: Ruckelt es, läuft das Spiel kurz langsamer, statt das Leckerli oder einen Tausch zu überspringen.",
+        "Pfoten-Echo, «Wer fehlt?» und Futter-Memory auf langsamen Handys: Ruckelt es, geht keine leuchtende Pfote verloren, die Merkzeit bleibt gleich lang, und ein falsches Kartenpaar bleibt lange genug offen."
+      ],
+      "en": [
+        "New game in the toy box: \"Bakery\", a small version of River Market. Your pet orders treats. The oven bakes cherries, and two equal treats become a better one: cherry, apple, egg, cookie, cake. Keep the right treats, bake less and get three stars.",
+        "\"Where is the treat?\" on slow phones: when the phone stutters, the game slows down for a moment instead of skipping the treat or a swap.",
+        "Paw Echo, \"Who is missing?\" and Food Memory on slow phones: when the phone stutters, no lit paw is lost, the time to look stays as long, and a wrong pair of cards stays open long enough."
+      ]
+    },
+    {
       "version": "0.1.12",
       "date": "2026-12-29",
       "de": [
@@ -347,5 +361,5 @@
       "Later: getting Echo Paws ready for the Play Store"
     ]
   },
-  "updated": "2026-12-29T21:31:59Z"
+  "updated": "2026-12-30T18:39:46Z"
 }

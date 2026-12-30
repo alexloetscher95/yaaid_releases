@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T18:28:00Z",
+  "updated": "2026-12-30T18:39:46Z",
   "games": [
     {
       "id": "hub",
@@ -989,50 +989,49 @@
       "feedback_key": "ep-105ea1bb24",
       "android": {
         "package": "com.yaaidgames.echo_paws",
-        "version_name": "0.1.12",
-        "version_code": 12,
+        "version_name": "0.1.13",
+        "version_code": 13,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/echo_paws.apk",
-        "apk_sha256": "0a04627b5578663919a247ccde3c1d75e0633be99910044b9d8b37fe739b6575",
-        "apk_size": 40973093
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/echo_paws.apk",
+        "apk_sha256": "78b473fdea2be14144dc282d9c8c217e3de99022a8e57da62ebb8a2414b100de",
+        "apk_size": 40989807
       },
-      "released": "2026-12-29",
+      "released": "2026-12-30",
       "ios": {
         "bundle": "com.yaaidgames.echopaws",
         "url_scheme": "yaaid-echopaws"
       },
       "whats_new": {
         "de": [
-          "Neues Belohnungsfenster: Willkommensgeschenk, erledigte Aufgaben, Wochenbonus, eine neue Freundschaftsstufe, ein neues Andenken und ein neuer Gast im Besucherbuch fliegen jetzt als Kacheln ein, die Zahlen zählen hoch. Ein Tipp schliesst das Fenster.",
-          "Am Ende jeder Spielrunde fliegen Münzen und Sterne ins Ergebnisfenster."
+          "Neues Spiel in der Spielkiste: «Backstube», eine kleine Fassung von River Market. Dein Tier bestellt Leckerli. Der Ofen backt Kirschen, zwei gleiche werden zu einem besseren Leckerli: Kirsche, Apfel, Ei, Keks, Torte. Wer klug aufhebt, backt weniger und holt drei Sterne.",
+          "«Wo ist das Leckerli?» auf langsamen Handys: Ruckelt es, läuft das Spiel kurz langsamer, statt das Leckerli oder einen Tausch zu überspringen.",
+          "Pfoten-Echo, «Wer fehlt?» und Futter-Memory auf langsamen Handys: Ruckelt es, geht keine leuchtende Pfote verloren, die Merkzeit bleibt gleich lang, und ein falsches Kartenpaar bleibt lange genug offen."
         ],
         "en": [
-          "New reward window: the welcome gift, done tasks, the weekly bonus, a new friendship level, a new souvenir and a new guest in the visitor book now fly in as tiles while the numbers count up. A tap closes the window.",
-          "At the end of every game round, coins and stars fly into the result window."
+          "New game in the toy box: \"Bakery\", a small version of River Market. Your pet orders treats. The oven bakes cherries, and two equal treats become a better one: cherry, apple, egg, cookie, cake. Keep the right treats, bake less and get three stars.",
+          "\"Where is the treat?\" on slow phones: when the phone stutters, the game slows down for a moment instead of skipping the treat or a swap.",
+          "Paw Echo, \"Who is missing?\" and Food Memory on slow phones: when the phone stutters, no lit paw is lost, the time to look stays as long, and a wrong pair of cards stays open long enough."
         ]
       },
-      "test_task": {
-        "de": "Spiel eine Runde in der Spielkiste und sieh, wie Münzen und Sterne ins Ergebnis fliegen. Erledige danach eine Tagesaufgabe im Zimmer: Kommt das Belohnungsfenster, und schliesst ein Tipp es?",
-        "en": "Play a round in the toy box and watch coins and stars fly into the result. Then finish a daily task in the room: does the reward window come up, and does a tap close it?"
-      },
+      "test_task": "Spiel Pfoten-Echo: Siehst du jede leuchtende Pfote?",
       "media": {
         "poster": "media/echo_paws/poster_31f6f8aa2f.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_07.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_07.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_06.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_06.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/trailer.ogv"
       },
       "facts": {
         "group": [

@@ -3,6 +3,20 @@
   "id": "moonquill",
   "changelog": [
     {
+      "version": "0.2.20",
+      "date": "2026-12-30",
+      "de": [
+        "Figur-Baukasten: Ein Hut ersetzt jetzt die Kapuze. Setzt du einen Hut auf, schlägt deine Figur die Kapuze zurück; wählst du die Kapuze, kommt der Hut ab.",
+        "Figur-Baukasten: Neuer Reiter «Hutfarbe». Jeden Hut gibt es jetzt in Nachtblau, Moos, Weinrot, Pflaume, Sand und Grau.",
+        "Figur-Baukasten: Neuer Reiter «Outfit». Die Schülerin trägt jetzt auch Pullover oder einen langen Rock, der Schüler Pullover oder ein Hemd mit Hosenträgern, in jeder Kleiderfarbe."
+      ],
+      "en": [
+        "Character creator: a hat now replaces the hood. Put on a hat and your character pulls the hood back; pick the hood and the hat comes off.",
+        "Character creator: new «Hat colour» tab. Every hat now comes in night blue, moss, wine red, plum, sand and grey.",
+        "Character creator: new «Outfit» tab. The girl can wear a jumper or a long skirt, the boy a jumper or a shirt with braces, in every clothes colour."
+      ]
+    },
+    {
       "version": "0.2.19",
       "date": "2026-12-30",
       "de": [
@@ -523,14 +537,12 @@
   "roadmap": {
     "de": [
       "Schuljahr 3: Duelle unterwegs zur Mondfeder",
-      "Am Emulator nachmessen: Räume, Einstellungen und Halle flüssiger",
-      "Figur-Baukasten: neue Kleiderformen (Rock, Pullover)"
+      "Am Emulator nachmessen: Räume, Einstellungen und Halle flüssiger"
     ],
     "en": [
       "School year 3: duels on the way to the moonquill",
-      "Measured on a phone: smoother rooms, settings and hall",
-      "Character creator: new clothes (skirt, sweater)"
+      "Measured on a phone: smoother rooms, settings and hall"
     ]
   },
-  "updated": "2026-12-30T13:27:35Z"
+  "updated": "2026-12-30T18:28:00Z"
 }

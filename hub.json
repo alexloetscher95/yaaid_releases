@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T18:14:45Z",
+  "updated": "2026-12-30T18:28:00Z",
   "games": [
     {
       "id": "hub",
@@ -895,12 +895,12 @@
       "feedback_key": "mq-7c41d9e2a5",
       "android": {
         "package": "com.yaaidgames.moonquill",
-        "version_name": "0.2.19",
-        "version_code": 19,
+        "version_name": "0.2.20",
+        "version_code": 20,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/moonquill.apk",
-        "apk_sha256": "6cfc85d1d1a376ad05788900b6b4fb304460752de37bf66fe1dd804eaacf50d0",
-        "apk_size": 67796160
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.20/moonquill.apk",
+        "apk_sha256": "25fc886b37757744b66e4992215bcc1f937631950886194b2245241133e4c9fe",
+        "apk_size": 70418308
       },
       "released": "2026-12-30",
       "ios": {
@@ -909,37 +909,38 @@
       },
       "whats_new": {
         "de": [
-          "Truhe und Andenken: Die Sätze passen jetzt zu jedem Fund («Gefunden: Mondrosen. Neu in deinem Turmzimmer.» statt «Es steht …»)."
+          "Figur-Baukasten: Ein Hut ersetzt jetzt die Kapuze. Setzt du einen Hut auf, schlägt deine Figur die Kapuze zurück; wählst du die Kapuze, kommt der Hut ab.",
+          "Figur-Baukasten: Neuer Reiter «Hutfarbe». Jeden Hut gibt es jetzt in Nachtblau, Moos, Weinrot, Pflaume, Sand und Grau.",
+          "Figur-Baukasten: Neuer Reiter «Outfit». Die Schülerin trägt jetzt auch Pullover oder einen langen Rock, der Schüler Pullover oder ein Hemd mit Hosenträgern, in jeder Kleiderfarbe."
         ],
         "en": [
-          "Chest and souvenirs: the lines now fit every find («Found: Moon roses. New in your tower room.»)."
+          "Character creator: a hat now replaces the hood. Put on a hat and your character pulls the hood back; pick the hood and the hat comes off.",
+          "Character creator: new «Hat colour» tab. Every hat now comes in night blue, moss, wine red, plum, sand and grey.",
+          "Character creator: new «Outfit» tab. The girl can wear a jumper or a long skirt, the boy a jumper or a shirt with braces, in every clothes colour."
         ]
       },
-      "test_task": {
-        "de": "Spiel eine Lektion bis zum Ergebnis und schau, ob Silber und Erfahrung einfliegen. Triff danach Pip oder eine Lehrkraft in der Freizeit, bis ein Herz kommt: Fliegen die Bilder ein, und geht es mit einem Tipp weiter?",
-        "en": "Play a lesson to the result and check that silver and experience fly in. Then meet Pip or a teacher in free time until a heart comes: do the pictures fly in, and does one tap go on?"
-      },
+      "test_task": "Probier im Baukasten unter «Outfit» jede Form mit verschiedenen Frisuren und Kleiderfarben: Sitzt die Kleidung sauber unter Umhang und Haar?",
       "media": {
         "poster": "media/moonquill/poster_9e5ccee8bb.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.20/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.20/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.20/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.20/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.20/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.20/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.20/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.20/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.20/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.20/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.20/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.20/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.20/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.20/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.19/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.20/trailer.ogv"
       },
       "facts": {
         "group": [

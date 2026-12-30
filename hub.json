@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T18:39:46Z",
+  "updated": "2026-12-30T18:53:04Z",
   "games": [
     {
       "id": "hub",
@@ -1079,14 +1079,14 @@
       },
       "android": {
         "package": "com.yaaidgames.starblob",
-        "version_name": "0.1.5",
-        "version_code": 5,
+        "version_name": "0.1.6",
+        "version_code": 6,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/starblob.apk",
-        "apk_sha256": "d2ad7a77e4dec2fbb5fa494049dd0adeeae1109e6320f509e3100e0f56f414c6",
-        "apk_size": 37511604
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.6/starblob.apk",
+        "apk_sha256": "1408a597d3620cf204cc31a893ac083598abfbd09b6e371c24ba68ea47f2faba",
+        "apk_size": 38798215
       },
-      "released": "2026-12-29",
+      "released": "2026-12-30",
       "ios": {
         "bundle": "com.yaaidgames.starblob",
         "url_scheme": "yaaid-starblob"
@@ -1094,41 +1094,50 @@
       "media": {
         "poster": "media/starblob/poster_cb36d5877f.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.6/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.6/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.6/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.6/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.6/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.6/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.6/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.6/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.6/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.6/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.6/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.6/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.6/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.6/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.5/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/starblob-v0.1.6/trailer.ogv"
       },
       "whats_new": {
         "de": [
-          "Kleiner Feinschliff: Belohnungs-Fenster leuchten mit gleichmässigen Strahlen.",
-          "Neu: das Belohnungsfenster! Besiegst du einen Boss zum ersten Mal, schaffst die Tagesjagd, sammelst die DNA der Kapsel ein oder beginnst als neue Form, fliegt deine Beute in einem leuchtenden Fenster ein.",
-          "Ein Tipp schliesst es, die Zurück-Taste auch. Lektionen kommen erst danach."
+          "Dein Schleim lebt: Er blinzelt, holt vor dem Biss aus, beisst mit offenem Maul, schluckt mit rosa Backen und kneift bei Treffern die Augen zu.",
+          "Gegner atmen, werden von Bissen zurückgestossen, springen beim Angriff vor und fliegen gefressen in dein Maul. Hecken sinken beim Öffnen in den Boden.",
+          "Behoben: Schaut dein Schleim (oder ein Gegner) nach links, steht er jetzt wieder genau auf seinem Schatten und Ring.",
+          "Neu: der Schalter «Auto». Erst nach dem ersten Pilzkönig, standardmässig aus: Eingeschaltet jagt dein Schleim von selbst, sobald du loslässt.",
+          "Kaufen in der Kapsel und bei den Mutationen ruckelt weniger.",
+          "Neue Karte: Statt eines geraden Streifens hat jedes Gebiet jetzt eigene, wellige Lichtungen mit kleinen Nebenlichtungen und Teichen, verbunden durch schräge Pässe mit der Hecke in der Mitte.",
+          "Die Mutationen sitzen jetzt sauber am Schleim: Jede hat ihren eigenen Platz, wächst mit jeder Stufe, Flügel schlagen und Fühler wippen.",
+          "Neu: ein goldener Balken unter deinem Leben zeigt, wie nah die nächste Stufe ist.",
+          "Nach einem Boss-Sieg fliegst du mit «Weiter» direkt ins nächste Gebiet, nach dem Glutdrachen geht es zur Neuen Form. Mit «Hierbleiben» jagst du weiter wie bisher."
         ],
         "en": [
-          "Small polish: reward windows glow with even rays.",
-          "New: the reward window! When you beat a boss for the first time, finish the daily hunt, collect the pod's DNA or start over as a new form, your loot flies into a glowing window.",
-          "A tap closes it, so does the back button. Lessons come afterwards."
+          "Your slime comes alive: it blinks, winds up before a bite, bites with its mouth wide open, gulps with pink cheeks and squeezes its eyes shut when hit.",
+          "Enemies breathe, get knocked back by bites, leap forward when they strike and fly into your mouth when eaten. Hedges sink into the ground when a gate opens.",
+          "Fixed: when your slime (or an enemy) faces left, it now stands right on its shadow and ring again.",
+          "New: the «Auto» switch. Only after the first Mushroom King, off at first: switched on, your slime hunts by itself as soon as you let go.",
+          "Buying in the pod and the mutations stutters less.",
+          "New map: instead of a straight strip, every area now has its own winding clearings with small side clearings and ponds, joined by slanted passes with the hedge in the middle.",
+          "Mutations now sit neatly on the slime: each has its own spot, grows with every step, wings flap and feelers bob.",
+          "New: a gold bar under your life shows how close your next level is.",
+          "After a boss win, «On» flies you straight to the next area, after the Ember Drake it leads to the new form. «Stay here» keeps hunting as before."
         ]
       },
-      "test_task": {
-        "de": "Öffne die Kapsel und tippe «Einsammeln»: Fliegt die DNA in einem Fenster ein, und schliesst ein Tipp es erst nach einem kurzen Moment? Besiege danach einen Boss zum ersten Mal und schau, ob das Fenster vor der Lektion kommt.",
-        "en": "Open the pod and tap «Collect»: does the DNA fly into a window, and does a tap only close it after a short moment? Then beat a boss for the first time and check the window comes before the lesson."
-      },
+      "test_task": "Friss ein paar Gegner und schau, ob der goldene Balken wächst. Besiege einen Boss und tippe auf «Weiter»: Landest du im neuen Gebiet?",
       "facts": {
         "group": [
           "rpg"

@@ -3,6 +3,32 @@
   "id": "starblob",
   "changelog": [
     {
+      "version": "0.1.6",
+      "date": "2026-12-30",
+      "de": [
+        "Dein Schleim lebt: Er blinzelt, holt vor dem Biss aus, beisst mit offenem Maul, schluckt mit rosa Backen und kneift bei Treffern die Augen zu.",
+        "Gegner atmen, werden von Bissen zurückgestossen, springen beim Angriff vor und fliegen gefressen in dein Maul. Hecken sinken beim Öffnen in den Boden.",
+        "Behoben: Schaut dein Schleim (oder ein Gegner) nach links, steht er jetzt wieder genau auf seinem Schatten und Ring.",
+        "Neu: der Schalter «Auto». Erst nach dem ersten Pilzkönig, standardmässig aus: Eingeschaltet jagt dein Schleim von selbst, sobald du loslässt.",
+        "Kaufen in der Kapsel und bei den Mutationen ruckelt weniger.",
+        "Neue Karte: Statt eines geraden Streifens hat jedes Gebiet jetzt eigene, wellige Lichtungen mit kleinen Nebenlichtungen und Teichen, verbunden durch schräge Pässe mit der Hecke in der Mitte.",
+        "Die Mutationen sitzen jetzt sauber am Schleim: Jede hat ihren eigenen Platz, wächst mit jeder Stufe, Flügel schlagen und Fühler wippen.",
+        "Neu: ein goldener Balken unter deinem Leben zeigt, wie nah die nächste Stufe ist.",
+        "Nach einem Boss-Sieg fliegst du mit «Weiter» direkt ins nächste Gebiet, nach dem Glutdrachen geht es zur Neuen Form. Mit «Hierbleiben» jagst du weiter wie bisher."
+      ],
+      "en": [
+        "Your slime comes alive: it blinks, winds up before a bite, bites with its mouth wide open, gulps with pink cheeks and squeezes its eyes shut when hit.",
+        "Enemies breathe, get knocked back by bites, leap forward when they strike and fly into your mouth when eaten. Hedges sink into the ground when a gate opens.",
+        "Fixed: when your slime (or an enemy) faces left, it now stands right on its shadow and ring again.",
+        "New: the «Auto» switch. Only after the first Mushroom King, off at first: switched on, your slime hunts by itself as soon as you let go.",
+        "Buying in the pod and the mutations stutters less.",
+        "New map: instead of a straight strip, every area now has its own winding clearings with small side clearings and ponds, joined by slanted passes with the hedge in the middle.",
+        "Mutations now sit neatly on the slime: each has its own spot, grows with every step, wings flap and feelers bob.",
+        "New: a gold bar under your life shows how close your next level is.",
+        "After a boss win, «On» flies you straight to the next area, after the Ember Drake it leads to the new form. «Stay here» keeps hunting as before."
+      ]
+    },
+    {
       "version": "0.1.5",
       "date": "2026-12-29",
       "de": [
@@ -163,5 +189,5 @@
     "de": [],
     "en": []
   },
-  "updated": "2026-12-29T22:21:50Z"
+  "updated": "2026-12-30T18:53:04Z"
 }

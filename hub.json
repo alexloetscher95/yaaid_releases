@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T13:35:13Z",
+  "updated": "2026-12-30T17:59:39Z",
   "games": [
     {
       "id": "hub",
@@ -81,8 +81,8 @@
       },
       "android": {
         "package": "com.yaaidgames.paw_pop",
-        "version_name": "0.4.51",
-        "version_code": 51,
+        "version_name": "0.4.52",
+        "version_code": 52,
         "min_version_code": 0,
         "play_url": "https://play.google.com/apps/internaltest/4701069558395036077"
       },
@@ -94,36 +94,42 @@
       "media": {
         "poster": "media/paw_pop/poster_14901276b8.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.51/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.51/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.51/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.51/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.51/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.51/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.51/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.51/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.51/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.51/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.51/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.51/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.51/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.51/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.51/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_08.jpg"
         ]
       },
       "whats_new": {
         "de": [
-          "Werden zwei Tagesmissionen auf einmal fertig, stehen ihre Meldungen jetzt sauber untereinander."
+          "Viel mehr Musik: 25 weitere gemütliche Stücke mit Gitarre, Ukulele, Klavier und Glöckchen, jede Welt hat jetzt ihre eigenen Stücke",
+          "Neue Jingles für Sieg und Niederlage im Wechsel mit den bisherigen",
+          "Neue Musik: warme, akustische Stücke mit Klavier, Gitarre und Streichern statt Retro-Klang, in Menü, Karte, allen Welten und Rätsel-Leveln",
+          "Neuer Sieg-Jingle"
         ],
         "en": [
-          "When two daily missions finish at once, their messages now stack neatly instead of overlapping."
+          "Much more music: 25 more cozy tracks with guitar, ukulele, piano and bells, every world now has its own songs",
+          "New win and lose jingles, alternating with the old ones",
+          "New music: warm acoustic tracks with piano, guitar and strings instead of retro sounds, in the menu, on the map, in every world and in puzzle levels",
+          "New victory jingle"
         ]
       },
       "test_task": {
-        "de": "Öffne eine Liste mit Karten bis zum rechten Rand: Die Lasche darf keine Karte verdecken.",
-        "en": "Open a list with cards reaching the right edge: the tab must not cover a card."
+        "de": "Hör in Menü, Karte und zwei Welten rein: passt die Musik?",
+        "en": "Listen in the menu, on the map and in two worlds: does the music fit?"
       },
       "known_issues": {
         "de": [],

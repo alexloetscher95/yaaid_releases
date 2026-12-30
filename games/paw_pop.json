@@ -3,6 +3,22 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.52",
+      "date": "2026-12-30",
+      "de": [
+        "Viel mehr Musik: 25 weitere gemütliche Stücke mit Gitarre, Ukulele, Klavier und Glöckchen, jede Welt hat jetzt ihre eigenen Stücke",
+        "Neue Jingles für Sieg und Niederlage im Wechsel mit den bisherigen",
+        "Neue Musik: warme, akustische Stücke mit Klavier, Gitarre und Streichern statt Retro-Klang, in Menü, Karte, allen Welten und Rätsel-Leveln",
+        "Neuer Sieg-Jingle"
+      ],
+      "en": [
+        "Much more music: 25 more cozy tracks with guitar, ukulele, piano and bells, every world now has its own songs",
+        "New win and lose jingles, alternating with the old ones",
+        "New music: warm acoustic tracks with piano, guitar and strings instead of retro sounds, in the menu, on the map, in every world and in puzzle levels",
+        "New victory jingle"
+      ]
+    },
+    {
       "version": "0.4.51",
       "date": "2026-12-30",
       "de": [
@@ -524,5 +540,5 @@
       "Retune levels 521 to 720 after your feedback"
     ]
   },
-  "updated": "2026-12-30T12:43:56Z"
+  "updated": "2026-12-30T17:59:39Z"
 }

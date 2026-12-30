@@ -3,6 +3,16 @@
   "id": "lighthouse_logic",
   "changelog": [
     {
+      "version": "0.1.19",
+      "date": "2026-12-30",
+      "de": [
+        "Tagesrätsel gelöst: Der Teilen-Knopf im Sieg-Fenster ist wieder ein runder Knopf im Spiel-Stil statt eines grauen Kastens."
+      ],
+      "en": [
+        "Daily puzzle solved: the share button in the win window is a round button in the game's style again instead of a grey box."
+      ]
+    },
+    {
       "version": "0.1.18",
       "date": "2026-12-29",
       "de": [
@@ -213,5 +223,5 @@
       "A small reward for full calendar months"
     ]
   },
-  "updated": "2026-12-29T20:11:51Z"
+  "updated": "2026-12-30T18:14:45Z"
 }

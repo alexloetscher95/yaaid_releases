@@ -137,7 +137,27 @@
         "de": [],
         "en": []
       },
-      "feedback_key": "pp-7f3c1e9a52"
+      "feedback_key": "pp-7f3c1e9a52",
+      "facts": {
+        "group": [
+          "knobeln"
+        ],
+        "genre": {
+          "de": "Match-3",
+          "en": "Match-3"
+        },
+        "look": "flat",
+        "audience": [
+          "casual",
+          "family"
+        ],
+        "session": "kurz",
+        "stage": "beta",
+        "controls": {
+          "de": "Wischen",
+          "en": "Swipe"
+        }
+      }
     },
     {
       "id": "paint_splash",
@@ -204,6 +224,26 @@
       "test_task": {
         "de": "Spiel ein Level bis zum Endspurt: Siehst du, wie die letzten Felder gemalt werden, bevor «Bild fertig!» erscheint?",
         "en": "Play a level into the final sprint: can you see the last cells being painted before «Picture done!» appears?"
+      },
+      "facts": {
+        "group": [
+          "knobeln"
+        ],
+        "genre": {
+          "de": "Farb-Knobelspiel",
+          "en": "Colour puzzle"
+        },
+        "look": "pixel",
+        "audience": [
+          "casual",
+          "puzzler"
+        ],
+        "session": "kurz",
+        "stage": "alpha",
+        "controls": {
+          "de": "Tippen",
+          "en": "Tap"
+        }
       }
     },
     {
@@ -269,6 +309,27 @@
       "test_task": {
         "de": "Tippe im Menü oben rechts Musik und Töne je einmal aus und wieder an und öffne Einstellungen > Über.",
         "en": "In the menu, switch music and sounds off and on again with the buttons at the top right, then open Settings > About."
+      },
+      "facts": {
+        "group": [
+          "aufbau",
+          "rpg"
+        ],
+        "genre": {
+          "de": "Aufbau-Abenteuer",
+          "en": "Building adventure"
+        },
+        "look": "iso",
+        "audience": [
+          "progress",
+          "casual"
+        ],
+        "session": "lang",
+        "stage": "alpha",
+        "controls": {
+          "de": "Daumen-Joystick",
+          "en": "Thumb joystick"
+        }
       }
     },
     {
@@ -344,6 +405,25 @@
       "test_task": {
         "de": "Starte auf einem freien Speicherplatz ein neues Spiel, wähle Armbrust oder Stab und spiele bis ins Nebelmoor. Passt die Klasse, und sind die Sumpfblasen fair? Lade auch deinen alten Spielstand: Kommt die Frage nach der Klasse, und liegen die anderen Klassen danach in den freien Plätzen?",
         "en": "Start a new game in a free save slot, pick crossbow or staff and play into the Mist Moor. Does the class feel right, and are the bog bubbles fair? Also load your old save: does it ask for the class, and are the other classes in the free slots afterwards?"
+      },
+      "facts": {
+        "group": [
+          "rpg"
+        ],
+        "genre": {
+          "de": "Action-RPG",
+          "en": "Action RPG"
+        },
+        "look": "r3d",
+        "audience": [
+          "progress"
+        ],
+        "session": "lang",
+        "stage": "alpha",
+        "controls": {
+          "de": "Daumen-Joystick",
+          "en": "Thumb joystick"
+        }
       }
     },
     {
@@ -425,6 +505,26 @@
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.24/shot_04.jpg",
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/igloo_glide-v0.1.24/shot_05.jpg"
         ]
+      },
+      "facts": {
+        "group": [
+          "knobeln"
+        ],
+        "genre": {
+          "de": "Schiebe-Rätsel",
+          "en": "Sliding puzzle"
+        },
+        "look": "flat",
+        "audience": [
+          "puzzler",
+          "family"
+        ],
+        "session": "kurz",
+        "stage": "alpha",
+        "controls": {
+          "de": "Wischen",
+          "en": "Swipe"
+        }
       }
     },
     {
@@ -506,6 +606,25 @@
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.18/shot_06.jpg",
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/lighthouse_logic-v0.1.18/shot_08.jpg"
         ]
+      },
+      "facts": {
+        "group": [
+          "knobeln"
+        ],
+        "genre": {
+          "de": "Logikrätsel",
+          "en": "Logic puzzle"
+        },
+        "look": "flat",
+        "audience": [
+          "puzzler"
+        ],
+        "session": "kurz",
+        "stage": "alpha",
+        "controls": {
+          "de": "Tippen",
+          "en": "Tap"
+        }
       }
     },
     {
@@ -587,6 +706,26 @@
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.6/shot_06.jpg",
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/topping_hop-v0.1.6/shot_08.jpg"
         ]
+      },
+      "facts": {
+        "group": [
+          "arcade"
+        ],
+        "genre": {
+          "de": "Endlos-Arcade",
+          "en": "Endless arcade"
+        },
+        "look": "flat",
+        "audience": [
+          "casual",
+          "family"
+        ],
+        "session": "kurz",
+        "stage": "prototyp",
+        "controls": {
+          "de": "Ziehen",
+          "en": "Drag"
+        }
       }
     },
     {
@@ -662,6 +801,27 @@
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.17/shot_08.jpg"
         ],
         "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/skydrake-v0.1.17/trailer.ogv"
+      },
+      "facts": {
+        "group": [
+          "arcade",
+          "rpg"
+        ],
+        "genre": {
+          "de": "Fress-und-Wachs",
+          "en": "Eat and grow"
+        },
+        "look": "r3d",
+        "audience": [
+          "casual",
+          "progress"
+        ],
+        "session": "mittel",
+        "stage": "prototyp",
+        "controls": {
+          "de": "Daumen-Joystick",
+          "en": "Thumb joystick"
+        }
       }
     },
     {
@@ -737,6 +897,26 @@
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/shot_08.jpg"
         ],
         "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/moonquill-v0.2.18/trailer.ogv"
+      },
+      "facts": {
+        "group": [
+          "cozy"
+        ],
+        "genre": {
+          "de": "Zauberschul-Leben",
+          "en": "Wizard school life"
+        },
+        "look": "painted",
+        "audience": [
+          "cozy",
+          "family"
+        ],
+        "session": "mittel",
+        "stage": "prototyp",
+        "controls": {
+          "de": "Tippen, Zeichnen",
+          "en": "Tap, draw"
+        }
       }
     },
     {
@@ -809,6 +989,26 @@
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/shot_06.jpg"
         ],
         "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.12/trailer.ogv"
+      },
+      "facts": {
+        "group": [
+          "cozy"
+        ],
+        "genre": {
+          "de": "Haustier",
+          "en": "Virtual pet"
+        },
+        "look": "r3d",
+        "audience": [
+          "family",
+          "cozy"
+        ],
+        "session": "mittel",
+        "stage": "prototyp",
+        "controls": {
+          "de": "Streicheln, Sprechen",
+          "en": "Stroke, talk"
+        }
       }
     },
     {
@@ -885,6 +1085,26 @@
       "test_task": {
         "de": "Öffne die Kapsel und tippe «Einsammeln»: Fliegt die DNA in einem Fenster ein, und schliesst ein Tipp es erst nach einem kurzen Moment? Besiege danach einen Boss zum ersten Mal und schau, ob das Fenster vor der Lektion kommt.",
         "en": "Open the pod and tap «Collect»: does the DNA fly into a window, and does a tap only close it after a short moment? Then beat a boss for the first time and check the window comes before the lesson."
+      },
+      "facts": {
+        "group": [
+          "rpg"
+        ],
+        "genre": {
+          "de": "Idle-RPG",
+          "en": "Idle RPG"
+        },
+        "look": "r3d",
+        "audience": [
+          "progress",
+          "casual"
+        ],
+        "session": "lang",
+        "stage": "prototyp",
+        "controls": {
+          "de": "Daumen",
+          "en": "Thumb"
+        }
       }
     },
     {
@@ -963,6 +1183,26 @@
           "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.17/shot_06.jpg"
         ],
         "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/wardfire-v0.1.17/trailer.ogv"
+      },
+      "facts": {
+        "group": [
+          "rpg",
+          "arcade"
+        ],
+        "genre": {
+          "de": "Survivors-Roguelite",
+          "en": "Survivors roguelite"
+        },
+        "look": "r3d",
+        "audience": [
+          "progress"
+        ],
+        "session": "mittel",
+        "stage": "prototyp",
+        "controls": {
+          "de": "Daumen",
+          "en": "Thumb"
+        }
       }
     }
   ],

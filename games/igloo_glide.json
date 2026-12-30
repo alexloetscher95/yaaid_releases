@@ -3,6 +3,16 @@
   "id": "igloo_glide",
   "changelog": [
     {
+      "version": "0.1.25",
+      "date": "2026-12-30",
+      "de": [
+        "Tagesrätsel gelöst: Der Teilen-Knopf im Sieg-Fenster ist wieder ein runder Knopf im Spiel-Stil statt eines grauen Kastens."
+      ],
+      "en": [
+        "Daily puzzle solved: the share button in the win window is a round button in the game's style again instead of a grey box."
+      ]
+    },
+    {
       "version": "0.1.24",
       "date": "2026-12-29",
       "de": [
@@ -269,5 +279,5 @@
       "Fish to collect and sliding ice blocks"
     ]
   },
-  "updated": "2026-12-29T20:04:31Z"
+  "updated": "2026-12-30T18:07:08Z"
 }

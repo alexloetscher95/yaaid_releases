@@ -3,6 +3,14 @@
   "id": "hub",
   "changelog": [
     {
+      "version": "0.2.24",
+      "date": "2026-12-30",
+      "de": [
+        "Filter: keine abgeschnittenen Knöpfe mehr (Alex r5aeco)",
+        "Sterne-Schlüssel: klare Fehlermeldungen"
+      ]
+    },
+    {
       "version": "0.2.23",
       "date": "2026-12-30",
       "de": [
@@ -226,5 +234,5 @@
     "de": [],
     "en": []
   },
-  "updated": "2026-12-30T01:45:57Z"
+  "updated": "2026-12-30T13:14:27Z"
 }

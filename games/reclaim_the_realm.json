@@ -3,6 +3,42 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.82",
+      "date": "2026-12-30",
+      "de": [
+        "Der gelbe Kreis neben dem Lagerfeuer leuchtet nachts nicht mehr grell.",
+        "Die Schmelzhütte schmilzt während des Ausbaus nicht mehr.",
+        "Held, Gegner und Wolf flimmern beim Laufen nicht mehr.",
+        "Lava und Feuerblüten leuchten nachts in ihren eigenen Farben statt wie dunkle Löcher.",
+        "Schmelzen ist langsamer: Die Fertigkeit Schmelzen bringt nur noch Glück auf doppelte Barren und einen grösseren Ofen, kein Tempo.",
+        "Nachts zeigt ein Tipp auf den Mond den Weg zu deinem Bett im Wohnhaus.",
+        "Die Laterne am Gürtel des Helden leuchtet nachts jetzt warm, statt grau und dunkel zu sein.",
+        "Nachts wirft die Laterne einen warmen, hellen Lichtkreis um deinen Helden.",
+        "Beim Schmied gibt «Neu würfeln» jetzt immer andere Werte, nie mehr genau dieselben.",
+        "Schreine segnen dich erst, wenn du ihre Fäden entwirrt hast: Zieh die Knoten, bis sich kein Faden mehr kreuzt (rot = kreuzt noch, blau = frei).",
+        "Runensteine haben ein neues Rätsel: Tippe Steinplatten an, um sie zu drehen, bis das Runenlicht von unten ins goldene Siegel fliesst. Steine, die du schon entwirrt hast, bleiben frei.",
+        "Beide Rätsel zeigen dir beim ersten Mal mit einer leuchtenden Hand, wie es geht. Im AUTO-Modus ohne Stick öffnet sich kein Rätsel.",
+        "Der Super-Knopf zeigt jetzt, was die Super tut: Klingensturm, Bolzenregen oder Meteor, und mit einem Super-Talent dessen Form (zum Beispiel Eiskomet oder Lichtsäulen)",
+        "Der Turm der Grenze steht jetzt auf Minimap und grosser Karte, mit deiner höchsten Etage. Der Kodex nennt sie auch."
+      ],
+      "en": [
+        "The yellow circle beside the campfire no longer glares at night.",
+        "The smelter no longer smelts while it is being upgraded.",
+        "Hero, enemies and wolf no longer flicker while moving.",
+        "Lava pools and fire blooms glow in their own colours at night instead of looking like dark holes.",
+        "Smelting is slower: the smelting skill now only brings luck for double bars and a bigger furnace, no pace.",
+        "At night a tap on the moon shows the way to your bed in the house.",
+        "The lantern at the hero's belt now glows warmly at night instead of looking grey and dark.",
+        "At night the lantern casts a warm, bright circle of light around your hero.",
+        "At the smith, «Reroll» now always gives new values, never the very same ones.",
+        "Shrines bless you only after you untangle their threads: drag the knots until no thread crosses another (red = still crossing, blue = free).",
+        "Rune stones have a new puzzle: tap stone plates to turn them until the rune light flows from below into the golden seal. Stones you already untangled stay free.",
+        "Both puzzles show you how with a glowing hand the first time. In AUTO mode without the stick no puzzle opens.",
+        "The super button now shows what the super does: blade storm, bolt rain or meteor, and with a super talent its new form (for example ice comet or light pillars)",
+        "The frontier tower now shows on the minimap and the big map with your highest floor. The codex names it too."
+      ]
+    },
+    {
       "version": "0.2.81",
       "date": "2026-12-30",
       "de": [
@@ -1936,5 +1972,5 @@
       "Map 2 gets its own figures for the remaining elementals (earth colossus, flame wisp, storm caller, tide spirit)"
     ]
   },
-  "updated": "2026-12-30T13:05:43Z"
+  "updated": "2026-12-30T19:42:02Z"
 }

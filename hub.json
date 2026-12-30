@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T22:44:42Z",
+  "updated": "2026-12-30T01:45:57Z",
   "games": [
     {
       "id": "hub",
@@ -11,35 +11,35 @@
       },
       "android": {
         "package": "com.yaaidgames.hub",
-        "version_name": "0.2.22",
-        "version_code": 22,
+        "version_name": "0.2.23",
+        "version_code": 23,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.22/hub.apk",
-        "apk_sha256": "8a07cb7ccd539808fb42595c1840322ffbf2aaabdc08c8ce0d93add0ba78976f",
-        "apk_size": 33226108
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.23/hub.apk",
+        "apk_sha256": "f292edee93270c04afdf489cbae755a06673a00fe7b4599ae241f949f869810f",
+        "apk_size": 33296581
       },
-      "released": "2026-12-29",
+      "released": "2026-12-30",
       "media": {
         "poster": "media/hub/poster_500072c8d8.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.22/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.22/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.22/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.22/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.22/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.22/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.22/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.22/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.22/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.22/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.23/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.23/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.23/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.23/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.23/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.23/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.23/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.23/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.23/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.23/shot_10.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.22/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.22/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.22/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.22/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.23/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.23/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.23/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.23/shot_08.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.22/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/hub-v0.2.23/trailer.ogv"
       },
       "description": {
         "de": "Every yaaid game to test: install, update, open.",
@@ -51,15 +51,19 @@
       },
       "whats_new": {
         "de": [
-          "Kleiner Feinschliff: Belohnungs-Fenster leuchten mit gleichmässigen Strahlen."
+          "Spiele filtern: nach Genre, Rundenlänge, Entwicklungsstand, Grafik und Zielgruppe, mit Anzahl je Auswahl",
+          "Schnellknöpfe für ein Genre über der Liste, dazu Sortieren (Empfohlen, Neueste, Name, am weitesten)",
+          "Jede Karte zeigt Stand, Genre und Grafik; die Detailseite hat einen Steckbrief"
         ],
         "en": [
-          "Small polish: reward windows glow with even rays."
+          "Filter the games by genre, round length, development stage, graphics and audience, with a count per choice",
+          "Quick genre buttons above the list, plus sorting (recommended, newest, name, furthest)",
+          "Every card shows stage, genre and graphics; the detail page has a fact sheet"
         ]
       },
       "test_task": {
-        "de": "Sieh dir die Liste und eine Spielseite an: Sind alle Knöpfe gut zu erkennen?",
-        "en": "Look at the list and one game page: are all buttons easy to see?"
+        "de": "Tippe auf «Filter» und such dir nur gemütliche Spiele oder nur Knobelspiele heraus. War sofort klar, wie viele Spiele übrig bleiben?",
+        "en": "Tap «Filter» and pick only cozy games or only puzzle games. Was it clear at once how many games are left?"
       },
       "tagline": {
         "de": "Alle Testspiele an einem Ort",

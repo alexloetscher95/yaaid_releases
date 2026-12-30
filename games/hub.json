@@ -3,6 +3,20 @@
   "id": "hub",
   "changelog": [
     {
+      "version": "0.2.23",
+      "date": "2026-12-30",
+      "de": [
+        "Spiele filtern: nach Genre, Rundenlänge, Entwicklungsstand, Grafik und Zielgruppe, mit Anzahl je Auswahl",
+        "Schnellknöpfe für ein Genre über der Liste, dazu Sortieren (Empfohlen, Neueste, Name, am weitesten)",
+        "Jede Karte zeigt Stand, Genre und Grafik; die Detailseite hat einen Steckbrief"
+      ],
+      "en": [
+        "Filter the games by genre, round length, development stage, graphics and audience, with a count per choice",
+        "Quick genre buttons above the list, plus sorting (recommended, newest, name, furthest)",
+        "Every card shows stage, genre and graphics; the detail page has a fact sheet"
+      ]
+    },
+    {
       "version": "0.2.22",
       "date": "2026-12-29",
       "de": [
@@ -212,5 +226,5 @@
     "de": [],
     "en": []
   },
-  "updated": "2026-12-29T20:17:03Z"
+  "updated": "2026-12-30T01:45:57Z"
 }

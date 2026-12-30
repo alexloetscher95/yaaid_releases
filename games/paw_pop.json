@@ -3,6 +3,16 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.51",
+      "date": "2026-12-30",
+      "de": [
+        "Werden zwei Tagesmissionen auf einmal fertig, stehen ihre Meldungen jetzt sauber untereinander."
+      ],
+      "en": [
+        "When two daily missions finish at once, their messages now stack neatly instead of overlapping."
+      ]
+    },
+    {
       "version": "0.4.50",
       "date": "2026-12-29",
       "de": [
@@ -514,5 +524,5 @@
       "Retune levels 521 to 720 after your feedback"
     ]
   },
-  "updated": "2026-12-29T18:54:18Z"
+  "updated": "2026-12-30T12:43:56Z"
 }

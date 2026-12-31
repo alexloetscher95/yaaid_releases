@@ -3,6 +3,52 @@
   "id": "reclaim_the_realm",
   "changelog": [
     {
+      "version": "0.2.84",
+      "date": "2026-12-31",
+      "de": [
+        "Das Torhaus zeigt zu jeder Belagerungs-Stufe, welche Ausbaustufe von Torhaus und Turm empfohlen ist.",
+        "Belagerungen haben jetzt 50 Stufen: Im Torhaus wählst du die Stufe, die Gegner stehen auf Stufe 50 bis 100, jede fünfte ist eine Bossbelagerung, und jeder erste Sieg öffnet die nächste.",
+        "Die Bewohner sprechen jetzt als 3D-Büste im Gesprächsfenster.",
+        "Bosskämpfe laufen wieder flüssig, auch wenn Morgrims Dornenwall steht. Die Lektion zum Dornenwall wartet jetzt, bis Morgrim nicht mehr taumelt.",
+        "Die Bosse von Karte 1 messen sich an deiner Stärke: Mit guter Waffe, Ausrüstung und Talenten haben sie bis zu 2,5-mal so viel Leben. Ein Hinweis zeigt den Faktor.",
+        "Hjelda ruft in ihrer zweiten Phase einen Schneesturm: Du siehst nur noch nah, und die Kälte kriecht heran. Wärm dich an den Feuerschalen. In ihrer letzten Phase rollen Eiswellen: Stell dich zu einer Eissäule.",
+        "Ein neues Spiel beginnt mit einem kurzen Gespräch: Anselm begrüsst dich, erzählt, warum das Reich dich braucht, und bietet das erste Kapitel «Erste Schritte» an (mit «Überspringen»).",
+        "Die Knöpfe «Später» und «Überspringen» im Gespräch haben einen Holzrand und sind besser zu sehen.",
+        "Karrak steigt in seiner zweiten Phase in die Luft: Oben trifft ihn nichts, Feuerbahnen brennen durch die Arena. In der letzten Phase quillt Lava unter dir hervor.",
+        "Velka hält jetzt mehr aus und trifft härter.",
+        "Zwischen den Belagerungswellen schlägt jetzt eine tiefe Kriegstrommel statt des alten Wellenrufs.",
+        "Torhaus und Turm haben je zwei neue Stufen: Steinmauer und Steinmauer mit Wehrgang, dazu ein Katapult auf dem Turm, das Steine in die dichteste Gruppe der Belagerer wirft, und auf Stufe 4 zwei Schützen.",
+        "Morvath verbreitet in seiner zweiten Phase Verderbnis auf dem Boden: Darin wirst du langsam und verbrennst. Berühr eine Lichtkugel, sie reinigt den Boden darum und heilt dich.",
+        "Die Palisade im Grenzdorf ist neu gebaut: ungleich hohe Pfähle mit Querbalken. Der Turm am Tor ist jetzt ein Bolzenturm, auf Stufe 2 mit Wehrgang.",
+        "Neue Kapitel von Anselm und Ragna und die Aufträge befreiter Bewohner erscheinen nicht mehr von selbst: Ein «!» zeigt, wer etwas für dich hat, und im Gespräch wählst du «Annehmen» oder «Später».",
+        "Bewohner können im Grenzdorf auf dem Turm Wache halten: Jede Wache lässt den Turm in der Belagerung öfter schiessen.",
+        "Nach Morvath schläft der Teleport-Stein zur zweiten Karte, bis du beim Schmied das Wams des Sternenwanderers geschmiedet hast. Wer schon drüben war, reist wie bisher.",
+        "Die Garderobe geht jetzt auch auf, sobald du die erste Rüstung von Karte 2 anziehst.",
+        "Ysolde schützt sich in ihrer zweiten Phase mit vier Schildkristallen: Zerschlag sie, dann taumelt sie. In ihrer letzten Phase werfen Spiegelkristalle Splitter nach dir."
+      ],
+      "en": [
+        "The gatehouse shows which gatehouse and tower level each siege step recommends.",
+        "Sieges now have 50 steps: pick the step at the gatehouse, foes stand at level 50 to 100, every fifth is a boss siege, and each first win opens the next.",
+        "Residents now speak as 3D busts in the talk window.",
+        "Boss fights run smoothly again, even with Morgrim's thorn wall up. The thorn wall lesson now waits until Morgrim stops reeling.",
+        "Karte 1's bosses measure your strength: with a good weapon, gear and talents they have up to 2.5 times the life. A hint shows the factor.",
+        "In her second phase Hjelda calls a blizzard: you only see near you and the cold creeps in. Warm up at the fire bowls. In her last phase frost waves roll: stand next to an ice pillar.",
+        "A new game starts with a short talk: Anselm greets you, tells why the realm needs you and offers the first chapter «First steps» (with «Skip»).",
+        "The «Later» and «Skip» buttons in talks have a wooden rim and are easier to see.",
+        "In his second phase Karrak takes to the air: no hit reaches him there, fire lanes burn across the arena. In his last phase lava wells up under you.",
+        "Velka now lasts longer and hits harder.",
+        "Between siege waves a deep war drum now beats instead of the old wave call.",
+        "Gatehouse and tower get two new levels each: a stone wall and a stone wall with a wall walk, a catapult on the tower that throws stones into the thickest group of besiegers, and two shooters on level 4.",
+        "In his second phase Morvath spreads corruption on the floor: in it you slow down and burn. Touch a light orb: it cleanses the floor round it and heals you.",
+        "The Grenzdorf palisade is rebuilt with uneven stakes and cross beams. The tower by the gate is now a bolt tower, with a gallery on level 2.",
+        "New chapters from Anselm and Ragna and the tasks of freed residents no longer just appear: an «!» shows who has something for you, and in the talk you choose «Accept» or «Later».",
+        "Residents can stand guard on the Grenzdorf tower: each guard makes it shoot more often in a siege.",
+        "After Morvath the teleport stone to the second map sleeps until you forge the star wanderer's tunic at the smith. If you have been there already, you travel as before.",
+        "The wardrobe now also opens as soon as you put on your first armour from map 2.",
+        "In her second phase Ysolde shields herself with four crystals: break them and she reels. In her last phase mirror crystals throw shards at you."
+      ]
+    },
+    {
       "version": "0.2.83",
       "date": "2026-12-31",
       "de": [
@@ -2072,5 +2118,5 @@
       "Map 2 gets its own figures for the remaining elementals (earth colossus, flame wisp, storm caller, tide spirit)"
     ]
   },
-  "updated": "2026-12-31T14:50:27Z"
+  "updated": "2026-12-31T19:55:11Z"
 }

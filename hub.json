@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-31T14:00:53Z",
+  "updated": "2026-12-31T14:15:30Z",
   "games": [
     {
       "id": "hub",
@@ -973,49 +973,91 @@
       "feedback_key": "ep-105ea1bb24",
       "android": {
         "package": "com.yaaidgames.echo_paws",
-        "version_name": "0.1.13",
-        "version_code": 13,
+        "version_name": "0.1.14",
+        "version_code": 14,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/echo_paws.apk",
-        "apk_sha256": "78b473fdea2be14144dc282d9c8c217e3de99022a8e57da62ebb8a2414b100de",
-        "apk_size": 40989807
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.14/echo_paws.apk",
+        "apk_sha256": "f8ec185e279badeb5c443f5947d5899655625f854cd1fed38ede505d0db010c9",
+        "apk_size": 41894868
       },
-      "released": "2026-12-30",
+      "released": "2026-12-31",
       "ios": {
         "bundle": "com.yaaidgames.echopaws",
         "url_scheme": "yaaid-echopaws"
       },
       "whats_new": {
         "de": [
-          "Neues Spiel in der Spielkiste: «Backstube», eine kleine Fassung von River Market. Dein Tier bestellt Leckerli. Der Ofen backt Kirschen, zwei gleiche werden zu einem besseren Leckerli: Kirsche, Apfel, Ei, Keks, Torte. Wer klug aufhebt, backt weniger und holt drei Sterne.",
-          "«Wo ist das Leckerli?» auf langsamen Handys: Ruckelt es, läuft das Spiel kurz langsamer, statt das Leckerli oder einen Tausch zu überspringen.",
-          "Pfoten-Echo, «Wer fehlt?» und Futter-Memory auf langsamen Handys: Ruckelt es, geht keine leuchtende Pfote verloren, die Merkzeit bleibt gleich lang, und ein falsches Kartenpaar bleibt lange genug offen."
+          "Neues Spiel in der Spielkiste: «Bauklötze», eine kleine Fassung von Rune Rush. Zieh Klötze aufs Brett, ihr Schatten zeigt, wo sie landen. Volle Reihen und Spalten räumen sich ab. Wer mit wenigen Klötzen 8 Reihen schafft, holt drei Sterne.",
+          "Fix: Wer mitten in einem Spiel mit Uhr kurz die App wechselte, fand beim Zurückkommen ein stehendes Spiel ohne Pause-Fenster. Jetzt wartet das Spiel hinter «Pause».",
+          "Vierter Ausflugsort: der Bergsee! Beim Sonnenschirm im Garten wählbar. Dein Tier wühlt in Kieselhaufen auf der Alpwiese und findet Edelweiss, Enzian, einen Bergkristall oder sogar ein Goldkorn. Tipp auf den See, dann lässt es einen Kiesel übers Wasser hüpfen.",
+          "Neu: Erinnerungen im Album! Besondere Momente mit deinem Tier kommen von selbst hinein, zum Beispiel der Einzug, der erste Tag am Strand, das erste Andenken oder wenn es erwachsen wird. Du findest sie im Album unter dem neuen Reiter «Erinnerungen», jede mit Bild und Datum.",
+          "Zu Halloween (30. Oktober bis 1. November) hängen Kürbisse und kleine Fledermäuse über dem Sofa, und ein leuchtender Kürbis lächelt darauf. Beim ersten Besuch bekommt dein Tier Fledermausflügel geschenkt, die es nur zu Halloween gibt.",
+          "Frohes neues Jahr! Vom 31. Dezember bis 2. Januar ist das Zimmer geschmückt: eine bunte Wimpelgirlande über dem Sofa und ein Glücksschwein darauf. Beim ersten Besuch bekommt dein Tier die Kleeblatt-Brille geschenkt, die es nur zu Neujahr gibt.",
+          "Frohe Ostern! Von Karfreitag bis Ostermontag hängen bunte Ostereier über dem Sofa, und ein Küken sitzt in seiner Eierschale darauf. Beim ersten Besuch bekommt dein Tier die Eier-Brille geschenkt, die es nur zu Ostern gibt.",
+          "Zum Valentinstag (13. bis 15. Februar) ist das Zimmer mit einer Herz-Girlande und einem Herzkissen geschmückt. Beim ersten Besuch bekommt dein Tier Herzflügel geschenkt, die es nur zum Valentinstag gibt.",
+          "Neu: Dein Tier erzählt dir jeden Tag eine kleine Geschichte! Sagt die Blase «Ich muss dir was erzählen!», tipp sie an. Es hat etwas geträumt, gesehen oder gefunden, und Zuhören bringt 2 Herzen.",
+          "Neues Spiel in der Spielkiste: «Glitzerkette», eine kleine Fassung von Shard Swipe. Kristalle fliegen hoch, ein Wisch schneidet sie, grosse teilen sich in zwei. Schneidest du eine Farbe nach der anderen, zählt die Kette doppelt und dreifach. Graue Steine brechen sie.",
+          "Neues Spiel in der Spielkiste: «Pfotenbild», eine kleine Fassung der Zeichenkunde aus Moonquill. Dein Tier hat Pfotenabdrücke hinterlassen, die ein Bild ergeben. Fahr sie mit dem Finger nach, dann wird das Bild zum echten Ding. Je näher du an der Linie bleibst, desto mehr Sterne.",
+          "Neues Spiel in der Spielkiste: «Schnippeln», eine kleine Fassung von Slice & Simmer. Leckerli fliegen hoch, und ein Wisch schneidet sie. Nur was das Rezept will (grüner Ring), kommt in die Schüssel. Falsches nimmt Stücke wieder heraus.",
+          "Fix: Bei Spielen mit Uhr (Seifenblasen, Becher, Pfoten-Echo) kam ab der zweiten Runde kein Pause-Fenster mehr, wenn man kurz die App wechselte.",
+          "Neu in der Spielkiste: das Spiel des Tages. Jeden Tag ein anderes Spiel, alle spielen dieselben Runden. In der Rangliste von heute siehst du die Besten. Wer mitmacht, bekommt am nächsten Tag Sterne, und der Sieger trägt einen Tag lang die Krone.",
+          "Backstube ist kürzer: zwei Runden mit der Torte als Abschluss. Dafür gibt es drei Sterne nur, wenn nichts zu viel gebacken wird.",
+          "Schnippeln ist freundlicher: Ein falsches Leckerli nimmt nur noch ein Stück heraus, und zwei Rezepte geben schon zwei Sterne.",
+          "Backstube: Steckt das Blech fest, nascht das Tier jetzt zuerst ein überzähliges Leckerli (auch eine Torte zu viel), damit es nie hängen bleibt.",
+          "Die Spielkiste hat jetzt drei Reiter: Flink, Merken und Knobeln. Die Karten sind wieder grösser, und nach einem Spiel öffnet die Kiste auf seinem Reiter.",
+          "Fix: Im Garten konnte sich ein Hinweis über das Fenster «Neu im Besucherbuch» legen, und das Fenster liess sich nicht mehr wegtippen. Hinweise warten jetzt, bis das Fenster zu ist.",
+          "Im Tierladen steht dein Tier jetzt in einem Stück Wohnzimmer, so siehst du gleich, wie ein Möbel neben ihm wirkt. Auf hohen Handys ist die leere Fläche darüber weg.",
+          "Freie Plätze in den Spielständen sagen kurz «Platz für ein neues Tier.» auf einer Zeile.",
+          "Neues Spiel in der Spielkiste: «Was war wo?» (Reiter «Merken»). In einem Regal mit neun Kistchen liegen ein paar Dinge. Schau sie dir an, dann gehen die Deckel zu, und dein Tier wünscht sich eins nach dem anderen. Tipp auf das Kistchen, in dem es liegt. Vier Runden mit immer mehr Dingen.",
+          "Neu: Wochenziele! Im Aufgaben-Fenster gibt es jetzt den Reiter «Diese Woche» mit drei grösseren Zielen, etwa zehnmal füttern oder zwölf Spiele spielen. Sie zählen die ganze Woche, und jedes bringt 8 Sterne. Am Montag kommen drei neue, verpasst kostet nichts.",
+          "Neues Spiel in der Spielkiste: «Wolkenhüpfen», eine kleine Fassung von Topping Hop. Wolken gleiten durch den Traumhimmel, und ein Tipp lässt dein Tier eine Wolke höher springen. Trägt die nächste Wolke einen grünen Ring, fängt sie den Sprung. Wie hoch kommst du in 40 Sekunden?"
         ],
         "en": [
-          "New game in the toy box: \"Bakery\", a small version of River Market. Your pet orders treats. The oven bakes cherries, and two equal treats become a better one: cherry, apple, egg, cookie, cake. Keep the right treats, bake less and get three stars.",
-          "\"Where is the treat?\" on slow phones: when the phone stutters, the game slows down for a moment instead of skipping the treat or a swap.",
-          "Paw Echo, \"Who is missing?\" and Food Memory on slow phones: when the phone stutters, no lit paw is lost, the time to look stays as long, and a wrong pair of cards stays open long enough."
+          "New game in the toy box: \"Toy blocks\", a small version of Rune Rush. Pull blocks onto the board, their shadow shows where they land. Full rows and columns clear. Clear 8 lines with few blocks for three stars.",
+          "Fix: switching apps in the middle of a timed game left it frozen without a pause window. Now the game waits behind \"Pause\".",
+          "Fourth trip: the mountain lake! Pick it at the parasol in the garden. Your pet rummages in pebble heaps on the alpine meadow and finds edelweiss, a gentian, a rock crystal or even a gold nugget. Tap the lake and it skips a pebble across the water.",
+          "New: memories in the album! Special moments with your pet go in by themselves, like the day it moved in, the first day at the beach, the first souvenir or when it grows up. You find them in the album under the new \"Memories\" tab, each with a picture and its date.",
+          "For Halloween (30 October to 1 November) pumpkins and little bats hang over the sofa, and a glowing pumpkin smiles on it. On the first visit your pet gets bat wings as a present, which you only get at Halloween.",
+          "Happy New Year! From 31 December to 2 January the room is decorated: colourful bunting over the sofa and a lucky pig on it. On the first visit your pet gets the clover glasses as a present, which you only get at New Year.",
+          "Happy Easter! From Good Friday to Easter Monday colourful eggs hang over the sofa, and a chick sits in its egg shell on it. On the first visit your pet gets the egg glasses as a present, which you only get at Easter.",
+          "For Valentine's Day (13 to 15 February) the room is decorated with a garland of hearts and a heart cushion. On the first visit your pet gets heart wings as a present, which you only get on Valentine's Day.",
+          "New: your pet tells you a little story every day! When the bubble says \"I have something to tell you!\", tap it. Your pet dreamt, saw or found something, and listening brings 2 hearts.",
+          "New game in the toy box: \"Glitter chain\", a small version of Shard Swipe. Crystals fly up, a swipe cuts them and big ones split in two. Cut one colour after the other and the chain counts double, then triple. Grey stones break it.",
+          "New game in the toy box: \"Paw picture\", a small version of the sign lessons from Moonquill. Your pet left paw prints that make a picture. Trace them with your finger and the picture turns into the real thing. The closer you stay to the line, the more stars.",
+          "New game in the toy box: \"Snip snip\", a small version of Slice & Simmer. Treats fly up and a swipe cuts them. Only what the recipe wants (green ring) goes in the bowl. Anything else takes pieces out again.",
+          "Fix: in timed games (bubbles, cups, paw echo) the pause window no longer came from the second round on after switching apps.",
+          "New in the toy box: the game of the day. A different game every day, everyone plays the same rounds. Today's ranking shows the best. If you join, you get stars the next day, and the winner wears the crown for a day.",
+          "The bakery is shorter: two rounds, the cake as the finale. Three stars now need zero extra bakes.",
+          "Snip snip is kinder: a wrong treat takes only one piece out, and two recipes already give two stars.",
+          "Bakery: when the tray is stuck, the pet now first nibbles a spare treat (even a cake too many), so it never gets stuck.",
+          "The toy box now has three tabs: Quick, Memory and Puzzles. The cards are bigger again, and after a game the box opens on its tab.",
+          "Fix: in the garden a hint could cover the \"New in the visitor book\" window, which then could not be tapped away. Hints now wait until the window is closed.",
+          "In the shop your pet now stands in a piece of the living room, so you can see right away how a piece of furniture looks next to it. On tall phones the empty space above is gone.",
+          "Free places in the save slots now just say \"Room for a new pet.\" on one line.",
+          "New game in the toy box: \"What was where?\" (\"Remember\" tab). A few things lie in a shelf with nine little boxes. Look at them, then the lids close and your pet wishes for one after the other. Tap the box it is in. Four rounds with more and more things.",
+          "New: weekly goals! The tasks window now has a \"This week\" tab with three bigger goals, like feeding ten times or playing twelve games. They count all week, and each one brings 8 stars. Monday brings three new ones, and missing one costs nothing.",
+          "New game in the toy box: \"Cloud hop\", a small version of Topping Hop. Clouds glide through the dream sky and a tap makes your pet jump one cloud up. When the next cloud wears a green ring, it catches the jump. How high do you get in 40 seconds?"
         ]
       },
-      "test_task": "Spiel Pfoten-Echo: Siehst du jede leuchtende Pfote?",
+      "test_task": "Spiel einmal «Wolkenhüpfen» (Reiter «Flink»): Landet das Tier immer, wenn der Ring grün ist?",
       "media": {
         "poster": "media/echo_paws/poster_31f6f8aa2f.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_07.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.14/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.14/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.14/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.14/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.14/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.14/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.14/shot_07.jpg"
         ],
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/shot_06.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.14/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.14/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.14/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.14/shot_06.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.13/trailer.ogv"
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/echo_paws-v0.1.14/trailer.ogv"
       },
       "facts": {
         "group": [

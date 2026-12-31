@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T19:42:02Z",
+  "updated": "2026-12-31T13:38:43Z",
   "games": [
     {
       "id": "hub",
@@ -81,8 +81,8 @@
       },
       "android": {
         "package": "com.yaaidgames.paw_pop",
-        "version_name": "0.4.52",
-        "version_code": 52,
+        "version_name": "0.4.53",
+        "version_code": 53,
         "min_version_code": 0,
         "play_url": "https://play.google.com/apps/internaltest/4701069558395036077"
       },
@@ -90,46 +90,72 @@
         "bundle": "com.yaaidgames.pawpop",
         "url_scheme": "yaaid-pawpop"
       },
-      "released": "2026-12-30",
+      "released": "2026-12-31",
       "media": {
         "poster": "media/paw_pop/poster_14901276b8.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.53/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.53/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.53/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.53/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.53/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.53/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.53/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.53/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.53/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.53/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.53/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.52/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.53/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.53/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.53/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.53/shot_08.jpg"
         ]
       },
       "whats_new": {
         "de": [
-          "Viel mehr Musik: 25 weitere gemütliche Stücke mit Gitarre, Ukulele, Klavier und Glöckchen, jede Welt hat jetzt ihre eigenen Stücke",
-          "Neue Jingles für Sieg und Niederlage im Wechsel mit den bisherigen",
-          "Neue Musik: warme, akustische Stücke mit Klavier, Gitarre und Streichern statt Retro-Klang, in Menü, Karte, allen Welten und Rätsel-Leveln",
-          "Neuer Sieg-Jingle"
+          "Neues Hauptmenü: Hinter den Knöpfen steht jetzt die Baumhöhle von Snug Hollow.",
+          "Das Spielbrett sitzt jetzt in einem Holzrahmen mit Moos und Fliegenpilz.",
+          "Die Abenteuer-Karte ist jetzt gemalt: ein Erdweg, Flüsse mit Holzbrücken und Höhlenhäuschen.",
+          "Die Kauf-Welten 27 bis 36 sind neu: Bretter in Bildform (Herz, Pfote, Fisch, Stern und mehr) und eine neue Regel.",
+          "Neu ab Level 521: Eier! Zweimal daneben eine Reihe, dann schlüpft ein Tierbaby mit Reihen-Kraft.",
+          "Neu ab Level 561: Chamäleons wechseln nach jedem Zug die Farbe, der kleine Kreis zeigt, welche.",
+          "Neu ab Level 601: Riesen! Dreimal füttern, dann stampfen sie zwei ganze Spalten frei.",
+          "Neu ab Level 641: wilde Ranken wachsen, wenn ein Zug keine Ranke kappt.",
+          "Neu ab Level 681: Laternen! Eine Reihe daneben zündet sie an, aber nur für ein paar Züge. Bring alle gleichzeitig zum Leuchten.",
+          "Jede Kauf-Welt endet mit einem Finale: die neusten Regeln zusammen, ein Pokal auf der Karte und beim ersten Sieg 150 Münzen.",
+          "Weniger Ruckler beim Wechsel der Musik: Lieder laden jetzt im Hintergrund.",
+          "Neue Runde: Wer alle 520 Abenteuer-Level geschafft hat, kann das Abenteuer im Avatar-Fenster neu starten. Tiere, Pakete, Münzen und Erfolge bleiben, die Sterne bleiben zum Ausgeben.",
+          "Rahmen für den Avatar: Bronze, Silber, Gold und Regenbogen für jede Runde, dazu Blüten, Schnee und Herzen gegen Sterne. Die Rahmen sieht man auch in der Rangliste.",
+          "Weniger Ruckler: Einstellungen speichern im Hintergrund, und das Fenster «Tiere» öffnet schneller.",
+          "Neu: das Tageslevel. Jeden Tag ein Level, für alle gleich, ohne Hilfen. Spiel so oft du willst, die besten Punkte kommen in die Tagesrangliste.",
+          "Am nächsten Tag gibt es Münzen für deinen Platz, Platz 1 bis 3 bekommen dazu Krone oder Lorbeer für den Avatar.",
+          "Neue, weichere Toneffekte: Tropfen, Plopps und sanfte Bestätigungen statt der alten Töne."
         ],
         "en": [
-          "Much more music: 25 more cozy tracks with guitar, ukulele, piano and bells, every world now has its own songs",
-          "New win and lose jingles, alternating with the old ones",
-          "New music: warm acoustic tracks with piano, guitar and strings instead of retro sounds, in the menu, on the map, in every world and in puzzle levels",
-          "New victory jingle"
+          "New main menu: the Snug Hollow tree house now stands behind the buttons.",
+          "The board now sits in a wooden frame with moss and a toadstool.",
+          "The adventure map is now painted: an earth path, rivers with wooden bridges and burrow houses.",
+          "The paid worlds 27 to 36 are new: picture-shaped boards (heart, paw, fish, star and more) and a new rule.",
+          "New from level 521: eggs! Match next to one twice and a baby animal hatches with a row power.",
+          "New from level 561: chameleons change colour after every move, the little badge shows which.",
+          "New from level 601: giants! Feed them three times and they stomp two whole columns clear.",
+          "New from level 641: wild vines grow when a move cuts no vine.",
+          "New from level 681: lanterns! A match next to one lights it, but only for a few moves. Make them all glow at once.",
+          "Every paid world ends with a finale: the newest rules together, a cup on the map and 150 coins on the first win.",
+          "Less stutter when the music changes: songs now load in the background.",
+          "New round: once you have beaten all 520 adventure levels, you can restart the adventure from the avatar window. Animals, packs, coins and achievements stay, and your stars stay to spend.",
+          "Avatar frames: bronze, silver, gold and rainbow for each round, plus blossoms, snow and hearts for stars. Frames show in the leaderboard too.",
+          "Less stutter: settings save in the background, and the Animals window opens faster.",
+          "New: the daily level. One level a day, the same for everyone, no boosters. Play as often as you like, your best points go on the daily leaderboard.",
+          "The next day your place pays coins, and places 1 to 3 also get a crown or laurel for your avatar.",
+          "New, softer sound effects: drops, pops and gentle confirmations instead of the old tones."
         ]
       },
       "test_task": {
-        "de": "Hör in Menü, Karte und zwei Welten rein: passt die Musik?",
-        "en": "Listen in the menu, on the map and in two worlds: does the music fit?"
+        "de": "Spiel zwei Level mit Ton: Passen die neuen Effekte zur Musik, und ist keiner zu laut oder zu leise?",
+        "en": "Play two levels with sound on: do the new effects fit the music, and is any of them too loud or too quiet?"
       },
       "known_issues": {
         "de": [],

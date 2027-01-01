@@ -2,6 +2,54 @@
   "schema": 1,
   "news": [
     {
+      "id": "2027-01-01-snug-hollow-play",
+      "date": "2027-01-01",
+      "title": {
+        "de": "Snug Hollow bald im Play Store",
+        "en": "Snug Hollow coming soon to the Play Store"
+      },
+      "body": {
+        "de": [
+          "Ein gutes neues Jahr! Snug Hollow ist in der Alpha bei Google Play. Der Test läuft bis etwa Mitte Januar, danach hoffe ich auf den baldigen Start im Play Store."
+        ],
+        "en": [
+          "Happy New Year! Snug Hollow is in the alpha on Google Play. The test runs until about mid-January, and after that I hope it launches in the Play Store soon."
+        ]
+      }
+    },
+    {
+      "id": "2027-01-01-testflight",
+      "date": "2027-01-01",
+      "title": {
+        "de": "iPhone: TestFlight geht wieder",
+        "en": "iPhone: TestFlight works again"
+      },
+      "body": {
+        "de": [
+          "Auf dem iPhone kommen die Spiele wieder über TestFlight, nach und nach alle aktiven Spiele."
+        ],
+        "en": [
+          "On the iPhone the games come through TestFlight again, one active game after another."
+        ]
+      }
+    },
+    {
+      "id": "2027-01-01-games-resting",
+      "date": "2027-01-01",
+      "title": {
+        "de": "Einige Spiele machen Pause",
+        "en": "Some games are taking a break"
+      },
+      "body": {
+        "de": [
+          "Hearthwood, River Market, Rune Rush, Shard Swipe, Slice & Simmer und Vine Leap ruhen vorerst und sind nicht mehr im Hub. Installiert kannst du sie weiter spielen."
+        ],
+        "en": [
+          "Hearthwood, River Market, Rune Rush, Shard Swipe, Slice & Simmer and Vine Leap are resting for now and no longer in the Hub. If installed, you can keep playing them."
+        ]
+      }
+    },
+    {
       "id": "2026-12-11-news",
       "date": "2026-12-11",
       "title": {

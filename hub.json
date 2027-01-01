@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2027-01-01T13:46:34Z",
+  "updated": "2027-01-01T23:18:52Z",
   "games": [
     {
       "id": "hub",
@@ -1319,6 +1319,66 @@
           "en": "Thumb"
         }
       }
+    },
+    {
+      "id": "river_market",
+      "status": "live",
+      "name": {
+        "de": "River Market",
+        "en": "River Market"
+      },
+      "tagline": {
+        "de": "Verschmelzen, liefern, bauen",
+        "en": "Merge, deliver, build"
+      },
+      "description": {
+        "de": "Dein Marktstand am Fluss: Tippe Obstbaum, Fischernetz und Webstuhl an, verschmelze gleiche Waren zu besseren und liefere den Händlerbooten, was sie wünschen. Die Geduld der Boote zählt deine Handgriffe, nicht die Sekunden. Mit den Sternen baust du das Flussdorf aus. Ohne Energie, ohne Käufe, ohne Werbung.",
+        "en": "Your market stall by the river: tap the fruit tree, the fishing net and the loom, merge equal goods into better ones and hand the merchant boats what they ask for. A boat's patience counts your taps, not seconds. Stars build the river village. No energy, no purchases, no ads."
+      },
+      "colors": {
+        "bg": "#FFF1D6",
+        "heading": "#3A2416",
+        "on_bg": "#5A3E2A",
+        "primary": "#E5482F",
+        "primary_dark": "#B93320",
+        "tint": "#DFF3E4"
+      },
+      "feedback_key": "rm-7c41d9e3a6",
+      "android": {
+        "package": "com.yaaidgames.river_market",
+        "version_name": "0.1.4",
+        "version_code": 4,
+        "min_version_code": 0,
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.4/river_market.apk",
+        "apk_sha256": "7a7d14d40190f92251f7d2ab00f2e73335cd84fa75f8175814f608c5df6d2062",
+        "apk_size": 30943841
+      },
+      "released": "2026-12-17",
+      "ios": {
+        "bundle": "com.yaaidgames.rivermarket",
+        "url_scheme": "yaaid-rivermarket"
+      },
+      "whats_new": {
+        "de": [
+          "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat."
+        ],
+        "en": [
+          "Android now recognises the app as a game, so it stays in portrait on tablets."
+        ]
+      },
+      "test_task": {
+        "de": "Spiel ein paar Markttage nach dem Bau der Hafenschenke: Fühlt sich das Trinkgeld jetzt erreichbar an?",
+        "en": "Play a few market days after building the harbour inn: do tips feel reachable now?"
+      },
+      "media": {
+        "screenshots": [
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.4/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.4/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.4/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.4/shot_04.jpg"
+        ],
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.4/trailer.ogv"
+      }
     }
   ],
   "archived": [
@@ -1383,67 +1443,6 @@
       "test_task": {
         "de": "Feedback öffnen, einen längeren Text tippen und mit dem Finger im Textfeld ziehen: Der Text bleibt, wie er ist.",
         "en": "Open feedback, type a longer text and drag a finger in the text field: the text stays as it is."
-      },
-      "archived": "2026-12-29"
-    },
-    {
-      "id": "river_market",
-      "status": "live",
-      "name": {
-        "de": "River Market",
-        "en": "River Market"
-      },
-      "tagline": {
-        "de": "Verschmelzen, liefern, bauen",
-        "en": "Merge, deliver, build"
-      },
-      "description": {
-        "de": "Dein Marktstand am Fluss: Tippe Obstbaum, Fischernetz und Webstuhl an, verschmelze gleiche Waren zu besseren und liefere den Händlerbooten, was sie wünschen. Die Geduld der Boote zählt deine Handgriffe, nicht die Sekunden. Mit den Sternen baust du das Flussdorf aus. Ohne Energie, ohne Käufe, ohne Werbung.",
-        "en": "Your market stall by the river: tap the fruit tree, the fishing net and the loom, merge equal goods into better ones and hand the merchant boats what they ask for. A boat's patience counts your taps, not seconds. Stars build the river village. No energy, no purchases, no ads."
-      },
-      "colors": {
-        "bg": "#FFF1D6",
-        "heading": "#3A2416",
-        "on_bg": "#5A3E2A",
-        "primary": "#E5482F",
-        "primary_dark": "#B93320",
-        "tint": "#DFF3E4"
-      },
-      "feedback_key": "rm-7c41d9e3a6",
-      "android": {
-        "package": "com.yaaidgames.river_market",
-        "version_name": "0.1.4",
-        "version_code": 4,
-        "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.4/river_market.apk",
-        "apk_sha256": "7a7d14d40190f92251f7d2ab00f2e73335cd84fa75f8175814f608c5df6d2062",
-        "apk_size": 30943841
-      },
-      "released": "2026-12-17",
-      "ios": {
-        "bundle": "com.yaaidgames.rivermarket",
-        "url_scheme": "yaaid-rivermarket"
-      },
-      "whats_new": {
-        "de": [
-          "Android erkennt die App jetzt als Spiel. Auf Tablets bleibt sie darum im Hochformat."
-        ],
-        "en": [
-          "Android now recognises the app as a game, so it stays in portrait on tablets."
-        ]
-      },
-      "test_task": {
-        "de": "Spiel ein paar Markttage nach dem Bau der Hafenschenke: Fühlt sich das Trinkgeld jetzt erreichbar an?",
-        "en": "Play a few market days after building the harbour inn: do tips feel reachable now?"
-      },
-      "media": {
-        "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.4/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.4/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.4/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.4/shot_04.jpg"
-        ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.4/trailer.ogv"
       },
       "archived": "2026-12-29"
     },

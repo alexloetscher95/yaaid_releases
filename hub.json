@@ -370,25 +370,25 @@
       },
       "released": "2026-12-31",
       "media": {
-        "poster": "media/reclaim_the_realm/poster_9934f2a5c9.png",
+        "poster": "media/reclaim_the_realm/poster_43104ec701.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.84/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.84/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.84/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.84/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.84/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.84/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.84/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.84/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.84/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.84/shot_10.jpg"
+          "media/reclaim_the_realm/shot_01_4690a745f9.jpg",
+          "media/reclaim_the_realm/shot_02_34c84e7c13.jpg",
+          "media/reclaim_the_realm/shot_03_83c51c0d68.jpg",
+          "media/reclaim_the_realm/shot_04_c77a8149db.jpg",
+          "media/reclaim_the_realm/shot_05_e6b489dd5a.jpg",
+          "media/reclaim_the_realm/shot_06_6b16b4779a.jpg",
+          "media/reclaim_the_realm/shot_07_4ce06d9f4a.jpg",
+          "media/reclaim_the_realm/shot_08_1eb5695f50.jpg",
+          "media/reclaim_the_realm/shot_09_6783273f86.jpg",
+          "media/reclaim_the_realm/shot_10_7c7ad4b0dc.jpg"
         ],
         "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.84/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.84/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.84/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.84/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/reclaim_the_realm-v0.2.84/shot_08.jpg"
+          "media/reclaim_the_realm/shot_02_34c84e7c13.jpg",
+          "media/reclaim_the_realm/shot_04_c77a8149db.jpg",
+          "media/reclaim_the_realm/shot_05_e6b489dd5a.jpg",
+          "media/reclaim_the_realm/shot_07_4ce06d9f4a.jpg"
         ]
       },
       "feedback_key": "rr-6d0a7c39e8",

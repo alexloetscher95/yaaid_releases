@@ -3,6 +3,30 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.54",
+      "date": "2027-01-01",
+      "de": [
+        "Das Avatar-Fenster öffnet schneller.",
+        "Weniger Ruckler beim Ändern der Einstellungen.",
+        "Kein Hindernis liegt mehr eingemauert zwischen Löchern: In Level 670 und fünf weiteren Leveln hat jetzt jeder Ballon, jedes Ei und jeder Stein Nachbarfelder für Matches.",
+        "Wer alle Level geschafft hat, sieht oben auf der Karte ein Schild «Alles geschafft!» mit dem Knopf «Neue Runde».",
+        "Wer eine Lektion verpasst hat (zum Beispiel nach einer Neuinstallation), bekommt sie jetzt im nächsten Level mit dieser Mechanik, etwa für Riesen und wilde Ranken.",
+        "Google Play Games: 42 Erfolge (Tiere, Sterne, Bomben, Welten und mehr) und ein Knopf «Erfolge» in den Einstellungen.",
+        "Das Tiere-Fenster öffnet flüssiger.",
+        "Die offene Truhe auf der Karte sieht wieder richtig aus: Der Deckel schwebt nicht mehr und ist nicht mehr abgeschnitten."
+      ],
+      "en": [
+        "The avatar window opens faster.",
+        "Less stutter when changing settings.",
+        "No obstacle is walled in by holes any more: in level 670 and five more levels every balloon, egg and rock now has neighbouring cells for matches.",
+        "Finished every level? A sign «All done!» at the top of the map now offers a new round.",
+        "Missed a lesson (for example after reinstalling)? The next level with that mechanic now shows it, for example for giants and wild vines.",
+        "Google Play Games: 42 achievements (animals, stars, bombs, worlds and more) and an «Achievements» button in the settings.",
+        "The animals window opens more smoothly.",
+        "The open chest on the map looks right again: its lid no longer floats and is no longer cut off."
+      ]
+    },
+    {
       "version": "0.4.53",
       "date": "2026-12-31",
       "de": [
@@ -580,5 +604,5 @@
       "Game Center on iPhone: cloud save and leaderboards"
     ]
   },
-  "updated": "2026-12-31T13:38:43Z"
+  "updated": "2027-01-01T10:01:57Z"
 }

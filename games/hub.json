@@ -3,6 +3,16 @@
   "id": "hub",
   "changelog": [
     {
+      "version": "0.2.25",
+      "date": "2027-01-01",
+      "de": [
+        "«Neues von Alex» öffnet sich als Fenster, sobald es etwas Neues gibt, und bleibt oben über die Sprechblase erreichbar. Die Liste beginnt dadurch kürzer."
+      ],
+      "en": [
+        "«News from Alex» opens as a window when there is something new and stays available through the speech bubble at the top. The list starts shorter."
+      ]
+    },
+    {
       "version": "0.2.24",
       "date": "2026-12-30",
       "de": [
@@ -234,5 +244,5 @@
     "de": [],
     "en": []
   },
-  "updated": "2026-12-30T13:14:27Z"
+  "updated": "2027-01-01T13:46:34Z"
 }

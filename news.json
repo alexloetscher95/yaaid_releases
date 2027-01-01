@@ -2,6 +2,58 @@
   "schema": 1,
   "news": [
     {
+      "id": "2027-01-01-snug-hollow-play",
+      "date": "2027-01-01",
+      "title": {
+        "de": "Snug Hollow ist im Test bei Google Play",
+        "en": "Snug Hollow is in testing on Google Play"
+      },
+      "body": {
+        "de": [
+          "Ein gutes neues Jahr! Snug Hollow ist seit heute in der Alpha bei Google Play, also im geschlossenen Test vor dem Start im Play Store. Die neue Version 0.4.54 bringt Erfolge und Ranglisten über Google Play Spiele.",
+          "Der Test läuft noch bis etwa Mitte Januar. Danach beantrage ich bei Google den Start für alle. Ein festes Datum gibt es noch nicht, aber ich hoffe, dass Snug Hollow bald öffentlich auf Android ist.",
+          "Bitte lass Snug Hollow bis dahin installiert und spiel ab und zu eine Runde. Google schaut, ob genug Tester dabeibleiben. Danke!"
+        ],
+        "en": [
+          "Happy New Year! Snug Hollow is now in the alpha on Google Play, the closed test before the launch in the Play Store. The new version 0.4.54 adds achievements and leaderboards through Google Play Games.",
+          "The test runs until about mid-January. After that I will ask Google to open it for everyone. There is no fixed date yet, but I hope Snug Hollow will be public on Android soon.",
+          "Please keep Snug Hollow installed until then and play a round now and then. Google checks that enough testers stay. Thank you!"
+        ]
+      }
+    },
+    {
+      "id": "2027-01-01-testflight",
+      "date": "2027-01-01",
+      "title": {
+        "de": "iPhone: TestFlight geht wieder",
+        "en": "iPhone: TestFlight works again"
+      },
+      "body": {
+        "de": [
+          "Auf dem iPhone kommen die Spiele wieder über TestFlight. Ich stelle gerade alle aktiven Spiele nach und nach dorthin, auch Moonquill, Echo Paws, Starblob und Wardfire. Du bekommst dafür eine Einladung von Apple."
+        ],
+        "en": [
+          "On the iPhone the games come through TestFlight again. I am moving all active games there one by one, including Moonquill, Echo Paws, Starblob and Wardfire. You will get an invitation from Apple for it."
+        ]
+      }
+    },
+    {
+      "id": "2027-01-01-games-resting",
+      "date": "2027-01-01",
+      "title": {
+        "de": "Einige Spiele machen Pause",
+        "en": "Some games are taking a break"
+      },
+      "body": {
+        "de": [
+          "Hearthwood, River Market, Rune Rush, Shard Swipe, Slice & Simmer und Vine Leap ruhen vorerst und sind nicht mehr im Hub. Wenn du eines installiert hast, kannst du es weiter spielen, es bekommt nur keine Updates mehr. So bleibt mehr Zeit für die Spiele, die gerade wachsen."
+        ],
+        "en": [
+          "Hearthwood, River Market, Rune Rush, Shard Swipe, Slice & Simmer and Vine Leap are resting for now and no longer in the Hub. If you have one installed you can keep playing it, it just won't get updates. That leaves more time for the games that are growing right now."
+        ]
+      }
+    },
+    {
       "id": "2026-12-11-news",
       "date": "2026-12-11",
       "title": {

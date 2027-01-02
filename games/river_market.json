@@ -3,6 +3,16 @@
   "id": "river_market",
   "changelog": [
     {
+      "version": "0.1.6",
+      "date": "2027-01-02",
+      "de": [
+        "Verlangt ein Boot eine Ware zum ersten Mal, erklärt eine Blase sie von selbst: Name, Stufe und woraus sie entsteht."
+      ],
+      "en": [
+        "When a boat asks for a good for the first time, a bubble explains it by itself: name, level and what it is made from."
+      ]
+    },
+    {
       "version": "0.1.5",
       "date": "2027-01-02",
       "de": [
@@ -111,5 +121,5 @@
       "Combined goods from two chains"
     ]
   },
-  "updated": "2027-01-02T02:00:20Z"
+  "updated": "2027-01-02T02:06:52Z"
 }

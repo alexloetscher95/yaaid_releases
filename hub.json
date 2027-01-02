@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2027-01-02T02:00:20Z",
+  "updated": "2027-01-02T02:06:52Z",
   "games": [
     {
       "id": "hub",
@@ -1346,12 +1346,12 @@
       "feedback_key": "rm-7c41d9e3a6",
       "android": {
         "package": "com.yaaidgames.river_market",
-        "version_name": "0.1.5",
-        "version_code": 5,
+        "version_name": "0.1.6",
+        "version_code": 6,
         "min_version_code": 0,
-        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.5/river_market.apk",
-        "apk_sha256": "163c8e30609bd778f6d41f67be15e9a677a35a73ba2fca185e0feb40c1119b3c",
-        "apk_size": 31685451
+        "apk_url": "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.6/river_market.apk",
+        "apk_sha256": "1725d3907fc941f085b75c01518aa7c4bffc9e379dc74be5619613fa8b6f05ac",
+        "apk_size": 31680549
       },
       "released": "2027-01-02",
       "ios": {
@@ -1360,70 +1360,36 @@
       },
       "whats_new": {
         "de": [
-          "Einstellungen in Reitern: Ton, Anzeige, Spiel und Hilfe – wie in allen yaaid-Spielen. Jeder Reiter hat nur wenige Zeilen, die Navigation unten bleibt sichtbar.",
-          "Feedback: Auf Android schreibst du jetzt im normalen Textfenster des Handys (Cursor, Markieren, Autokorrektur und Diktieren wie in jeder App). Der Text kommt nicht mehr durcheinander an.",
-          "Feedback: Bis zu 5000 Zeichen, mit Zähler unter dem Feld.",
-          "Feedback geht nicht mehr verloren: Was noch nicht angekommen ist, bleibt auf dem Handy und wird später nochmals gesendet.",
-          "Die Feedback-Lasche am rechten Rand liegt nicht mehr über Karten und Knöpfen: Sie rutscht auf die nächste freie Höhe und kehrt danach an ihren Platz zurück.",
-          "Feedback-Formular: Ein Fingerzug im Textfeld markiert und verschiebt keinen Text mehr, er blättert nur noch.",
-          "Neu: der Hafenrang. Steht das ganze Dorf, steigst du im Zunfthaus auf, so oft du willst.",
-          "Jeder Rang kostet Sterne und Münzen. Die Boote zahlen dann mehr, aber es kommen mehr Handelsschiffe, und Trinkgeld gibt es nur, wenn du schneller lieferst.",
-          "Ab Markttag 40 kommen in jedem Spielstand mehr grosse Boote.",
-          "Musik und Töne haben in den Einstellungen (Reiter Ton) jetzt je einen Lautstärke-Regler. Den Regler bewegen schaltet den Ton auch wieder ein.",
-          "Die Hinweiszeile sagt nach dem Liefern «Ruderboot legt ab: 8 Münzen», damit klar ist, dass das abfahrende Boot gemeint ist.",
-          "Statt «Generator» nennen die Texte jetzt Obstbaum, Fischernetz und Webstuhl.",
-          "Neues Dorfviertel «Am Hang»: 10 neue Gebäude in drei neuen Dorfstufen.",
-          "Vier neue Rohstoffquellen: Holzplatz, Gerberrahmen, Bergwerk und Goldwäsche. Sie bringen Holz, Leder, Kupfer, Silber, Gold und Edelsteine (32 neue Waren).",
-          "Neu: die Königsbarke mit vier Wünschen und 6 Sternen, und mit dem Zunfthaus ein Boot mehr pro Tag.",
-          "Das Dorf reicht jetzt für rund 80 Markttage. Dein Spielstand bleibt erhalten.",
-          "Behoben: Fehlermeldungen im Log beim Antippen von Knöpfen, die sich sofort neu aufbauen (z. B. Tutorial «Weiter»).",
-          "Neues Aussehen nach dem yaaid-Styleguide: kräftigere Hauptknöpfe, weisse Nebenknöpfe mit rotem Rand, besser lesbare Farben.",
-          "Oben rechts auf dem Startbildschirm und in der Pause schaltest du Musik und Töne je mit einem eigenen Knopf.",
-          "Beim Löschen eines Spielstands ist «Abbrechen» jetzt der grosse Knopf; im «Über» steht das yaaid-Logo."
+          "Verlangt ein Boot eine Ware zum ersten Mal, erklärt eine Blase sie von selbst: Name, Stufe und woraus sie entsteht."
         ],
         "en": [
-          "Settings in tabs: Sound, Display, Game and Help – the same in every yaaid game. Each tab has only a few rows, the navigation below stays visible.",
-          "Feedback: On Android you now write in the phone's own text window (cursor, selection, autocorrect and dictation as in any app). Text no longer arrives jumbled.",
-          "Feedback: Up to 5000 characters, with a counter under the field.",
-          "Feedback is no longer lost: anything not delivered yet stays on the phone and is sent again later.",
-          "The feedback tab on the right edge no longer covers cards and buttons: it slides to the nearest free height and returns to its spot afterwards.",
-          "Feedback form: a finger drag in the text field no longer selects and moves text, it only scrolls.",
-          "New: the harbour rank. Once the whole village stands, you rise in the guild house as often as you like.",
-          "Each rank costs stars and coins. Boats then pay more, but more trading ships come, and they only tip when you deliver faster.",
-          "From market day 40 more big boats come in every save.",
-          "Music and sounds now each have a volume slider in the settings (Sound tab). Moving a slider also turns the sound back on.",
-          "After a delivery the message line says «Rowboat sails off: 8 coins», so it is clear that the leaving boat is meant.",
-          "Texts now name the fruit tree, fishing net and loom instead of «generator».",
-          "New village quarter «On the hill»: 10 new buildings in three new village levels.",
-          "Four new resource sources: woodpile, tannery frame, mine and gold pan. They bring wood, leather, copper, silver, gold and gems (32 new goods).",
-          "New: the royal barge with four wishes and 6 stars, and with the guild house one more boat per day.",
-          "The village now lasts for about 80 market days. Your save is kept.",
-          "Fixed: error messages in the log when tapping buttons that rebuild at once (e.g. tutorial «Next»).",
-          "New look following the yaaid style guide: stronger main buttons, white side buttons with a red rim, easier-to-read colours.",
-          "On the start screen and in the pause menu, music and sounds each have their own button at the top right.",
-          "When deleting a save, «Cancel» is now the big button; About shows the yaaid logo."
+          "When a boat asks for a good for the first time, a bubble explains it by itself: name, level and what it is made from."
         ]
       },
       "test_task": {
-        "de": "Spiele bis Dorfstufe 4, öffne «Am Hang» und baue das Sägewerk. Passt der neue Holzplatz aufs Brett? Nebenbei: Der Musik-Knopf oben rechts schaltet nur die Musik aus.",
-        "en": "Play to village level 4, open «On the hill» and build the sawmill. Does the new woodpile fit on the board? Also: the music button at the top right only turns off the music."
+        "de": "Achte auf die erste neue Ware eines Boots: Verstehst du dank der Blase, wie du sie machst?",
+        "en": "Watch for a boat's first new good: does the bubble tell you how to make it?"
       },
       "media": {
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.5/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.5/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.5/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.5/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.5/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.5/shot_06.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.6/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.6/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.6/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.6/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.6/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.6/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.6/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.6/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.6/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.6/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.5/trailer.ogv",
-        "poster": "media/river_market/poster_94bcafed66.png",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.6/trailer.ogv",
+        "poster": "media/river_market/poster_b6131d3762.png",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.5/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.5/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.5/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.5/shot_05.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.6/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.6/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.6/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/river_market-v0.1.6/shot_08.jpg"
         ]
       }
     }

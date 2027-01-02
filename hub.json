@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2027-01-02T02:06:52Z",
+  "updated": "2027-01-02T02:41:41Z",
   "games": [
     {
       "id": "hub",
@@ -83,8 +83,8 @@
       },
       "android": {
         "package": "com.yaaidgames.paw_pop",
-        "version_name": "0.4.54",
-        "version_code": 54,
+        "version_name": "0.4.55",
+        "version_code": 55,
         "min_version_code": 0,
         "play_url": "https://play.google.com/apps/internaltest/4701069558395036077"
       },
@@ -92,55 +92,46 @@
         "bundle": "com.yaaidgames.pawpop",
         "url_scheme": "yaaid-pawpop"
       },
-      "released": "2027-01-01",
+      "released": "2027-01-02",
       "media": {
-        "poster": "media/paw_pop/poster_14901276b8.png",
+        "poster": "media/paw_pop/poster_5944c5badd.png",
         "screenshots": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.54/shot_01.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.54/shot_02.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.54/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.54/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.54/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.54/shot_06.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.54/shot_07.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.54/shot_08.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.54/shot_09.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.54/shot_10.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.55/shot_01.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.55/shot_02.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.55/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.55/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.55/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.55/shot_06.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.55/shot_07.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.55/shot_08.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.55/shot_09.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.55/shot_10.jpg"
         ],
-        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.54/trailer.ogv",
+        "trailer": "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.55/trailer.ogv",
         "slideshow": [
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.54/shot_03.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.54/shot_04.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.54/shot_05.jpg",
-          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.54/shot_08.jpg"
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.55/shot_03.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.55/shot_04.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.55/shot_05.jpg",
+          "https://github.com/alexloetscher95/yaaid_releases/releases/download/paw_pop-v0.4.55/shot_08.jpg"
         ]
       },
       "whats_new": {
         "de": [
-          "Das Avatar-Fenster öffnet schneller.",
-          "Weniger Ruckler beim Ändern der Einstellungen.",
-          "Kein Hindernis liegt mehr eingemauert zwischen Löchern: In Level 670 und fünf weiteren Leveln hat jetzt jeder Ballon, jedes Ei und jeder Stein Nachbarfelder für Matches.",
-          "Wer alle Level geschafft hat, sieht oben auf der Karte ein Schild «Alles geschafft!» mit dem Knopf «Neue Runde».",
-          "Wer eine Lektion verpasst hat (zum Beispiel nach einer Neuinstallation), bekommt sie jetzt im nächsten Level mit dieser Mechanik, etwa für Riesen und wilde Ranken.",
-          "Google Play Games: 42 Erfolge (Tiere, Sterne, Bomben, Welten und mehr) und ein Knopf «Erfolge» in den Einstellungen.",
-          "Das Tiere-Fenster öffnet flüssiger.",
-          "Die offene Truhe auf der Karte sieht wieder richtig aus: Der Deckel schwebt nicht mehr und ist nicht mehr abgeschnitten."
+          "Der Avatar mit Rahmen passt jetzt ganz in die Rangliste, und die Rundenzahl ist eine kleine Medaille.",
+          "Neu: fünf Flusswelten mit 100 Leveln (721–820). Reihen im Wasser treiben nach jedem Zug ein Feld weiter.",
+          "Der Reiter «Rahmen» im Avatar-Fenster öffnet ohne Ruckler.",
+          "Punkte, Sternbalken und Ziele zählen jetzt bei jedem Match mit. Die Sterne über dem Balken sitzen genau.",
+          "Die Musik hängt nicht mehr wie eine kaputte Schallplatte: Wechselst du schnell zwischen Menü, Karte und Level, spielt danach wieder ein Lied ruhig weiter."
         ],
         "en": [
-          "The avatar window opens faster.",
-          "Less stutter when changing settings.",
-          "No obstacle is walled in by holes any more: in level 670 and five more levels every balloon, egg and rock now has neighbouring cells for matches.",
-          "Finished every level? A sign «All done!» at the top of the map now offers a new round.",
-          "Missed a lesson (for example after reinstalling)? The next level with that mechanic now shows it, for example for giants and wild vines.",
-          "Google Play Games: 42 achievements (animals, stars, bombs, worlds and more) and an «Achievements» button in the settings.",
-          "The animals window opens more smoothly.",
-          "The open chest on the map looks right again: its lid no longer floats and is no longer cut off."
+          "Your framed avatar now fits the leaderboard row, and the round number is a small medal.",
+          "New: five river worlds with 100 levels (721–820). Rows in the water drift one field after every move.",
+          "The «Frames» tab in the avatar window opens without a stutter.",
+          "Score, star bar and goals now count with every match. The stars on the bar sit exactly where they belong.",
+          "The music no longer skips like a broken record: after switching quickly between menu, map and level, one song plays on calmly again."
         ]
       },
-      "test_task": {
-        "de": "In den Einstellungen bei Google Play Games anmelden, ein Level spielen und dann «Erfolge» öffnen: Sind deine bisherigen Erfolge und der Fortschritt da?",
-        "en": "Sign in to Google Play Games in the settings, play a level, then open «Achievements»: are your earlier achievements and progress there?"
-      },
+      "test_task": "Tippe schnell Menü → Karte → Level → zurück und hör 20 Sekunden zu: Die Musik soll nicht immer wieder neu anfangen.",
       "known_issues": {
         "de": [],
         "en": []

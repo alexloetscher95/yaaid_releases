@@ -3,6 +3,24 @@
   "id": "paw_pop",
   "changelog": [
     {
+      "version": "0.4.55",
+      "date": "2027-01-02",
+      "de": [
+        "Der Avatar mit Rahmen passt jetzt ganz in die Rangliste, und die Rundenzahl ist eine kleine Medaille.",
+        "Neu: fünf Flusswelten mit 100 Leveln (721–820). Reihen im Wasser treiben nach jedem Zug ein Feld weiter.",
+        "Der Reiter «Rahmen» im Avatar-Fenster öffnet ohne Ruckler.",
+        "Punkte, Sternbalken und Ziele zählen jetzt bei jedem Match mit. Die Sterne über dem Balken sitzen genau.",
+        "Die Musik hängt nicht mehr wie eine kaputte Schallplatte: Wechselst du schnell zwischen Menü, Karte und Level, spielt danach wieder ein Lied ruhig weiter."
+      ],
+      "en": [
+        "Your framed avatar now fits the leaderboard row, and the round number is a small medal.",
+        "New: five river worlds with 100 levels (721–820). Rows in the water drift one field after every move.",
+        "The «Frames» tab in the avatar window opens without a stutter.",
+        "Score, star bar and goals now count with every match. The stars on the bar sit exactly where they belong.",
+        "The music no longer skips like a broken record: after switching quickly between menu, map and level, one song plays on calmly again."
+      ]
+    },
+    {
       "version": "0.4.54",
       "date": "2027-01-01",
       "de": [
@@ -604,5 +622,5 @@
       "Game Center on iPhone: cloud save and leaderboards"
     ]
   },
-  "updated": "2027-01-01T10:01:57Z"
+  "updated": "2027-01-02T02:41:41Z"
 }
